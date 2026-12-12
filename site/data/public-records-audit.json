@@ -2,36 +2,46 @@
   "changes": [
     {
       "details": {
-        "current_sha256": "fe73a2425d9551dedb93280e3b15644cf6f66b54350807b998d97afff1160483",
+        "current_sha256": "e2570bf39777732cc7adfb0cf0452d5970744e4f92bbf5e56272f78ecbb6290f",
         "note": "Page content changed; no individual document or grant facts verified.",
-        "previous_sha256": "11e6c2d45f81325df8527115aec5b66bcacf99201c6eb7aa5e5a67c88413ca39"
+        "previous_sha256": "467c4bf7653f55271ef1907f87f202913b1f10852a1ba9352337c89058b4e120"
       },
-      "detected_at": "2026-12-11T06:49:25+00:00",
-      "id": "eeed732744108b201ef3f46b",
-      "requires_human_review": true,
-      "source_id": "posey-meetings",
-      "type": "INDEX_CONTENT_CHANGED"
-    },
-    {
-      "details": {
-        "current_sha256": "467c4bf7653f55271ef1907f87f202913b1f10852a1ba9352337c89058b4e120",
-        "note": "Page content changed; no individual document or grant facts verified.",
-        "previous_sha256": "bfd5173e1859c6d5bb187bfaddb3054bad8c8a9c220115581dc502937e0a9ed6"
-      },
-      "detected_at": "2026-12-11T06:49:25+00:00",
-      "id": "c101e2bd484d25cae9432cf2",
+      "detected_at": "2026-12-12T06:46:05+00:00",
+      "id": "f4bf7aa8c545d28217b94412",
       "requires_human_review": true,
       "source_id": "posey-area-plan",
       "type": "INDEX_CONTENT_CHANGED"
     },
     {
       "details": {
-        "current_sha256": "14d77cbbcdefe5d9c4702e826d189013b276012ea7287e22067c1cb3a30344ab",
-        "note": "Page content changed; no individual document or grant facts verified.",
-        "previous_sha256": "f6d64cc2e8aba01f3526a5b8a5c40f6cd8855def0dd9b091cc2f1e09df6046da"
+        "note": "Linked from indexed public source; contents not downloaded.",
+        "url": "https://www.poseycountyin.gov/wp-content/uploads/2026/12/APC-Minutes-10-8-26.pdf"
       },
-      "detected_at": "2026-12-11T06:49:25+00:00",
-      "id": "f6b4e82c0a58764b38ebd0f4",
+      "detected_at": "2026-12-12T06:46:05+00:00",
+      "id": "53ace24a927810531f0880c4",
+      "requires_human_review": true,
+      "source_id": "posey-area-plan",
+      "type": "NEW_DOCUMENT_LINK_REVIEW"
+    },
+    {
+      "details": {
+        "note": "Linked from indexed public source; contents not downloaded.",
+        "url": "https://www.poseycountyin.gov/wp-content/uploads/2026/12/BZA-Minutes-10-8-26.pdf"
+      },
+      "detected_at": "2026-12-12T06:46:05+00:00",
+      "id": "aa3e47a03350f926d013aa66",
+      "requires_human_review": true,
+      "source_id": "posey-area-plan",
+      "type": "NEW_DOCUMENT_LINK_REVIEW"
+    },
+    {
+      "details": {
+        "current_sha256": "5ea50d19489aa57d92ea1a167457783344c597a95f0dfea6fdd9253881d24a1a",
+        "note": "Page content changed; no individual document or grant facts verified.",
+        "previous_sha256": "14d77cbbcdefe5d9c4702e826d189013b276012ea7287e22067c1cb3a30344ab"
+      },
+      "detected_at": "2026-12-12T06:46:05+00:00",
+      "id": "5b6ae4d78b37e0c9d8a6fdbd",
       "requires_human_review": true,
       "source_id": "vanderburgh-granicus",
       "type": "INDEX_CONTENT_CHANGED"
@@ -39,68 +49,105 @@
     {
       "details": {
         "note": "Linked from indexed public source; contents not downloaded.",
-        "url": "https://evansville.granicus.com/AgendaViewer.php?view_id=1&event_id=10202"
+        "url": "https://evansville.granicus.com/AgendaViewer.php?view_id=1&event_id=9904"
       },
-      "detected_at": "2026-12-11T06:49:25+00:00",
-      "id": "6f55e9334c5519f1fbb6f47f",
+      "detected_at": "2026-12-12T06:46:05+00:00",
+      "id": "dd55dab6bfbb43cf44b6d4a8",
       "requires_human_review": true,
       "source_id": "vanderburgh-granicus",
       "type": "NEW_DOCUMENT_LINK_REVIEW"
     },
     {
       "details": {
-        "note": "Linked from indexed public source; contents not downloaded.",
-        "url": "https://evansville.granicus.com/AgendaViewer.php?view_id=1&event_id=9879"
-      },
-      "detected_at": "2026-12-11T06:49:25+00:00",
-      "id": "3b521bab7155f4c4aba1375f",
-      "requires_human_review": true,
-      "source_id": "vanderburgh-granicus",
-      "type": "NEW_DOCUMENT_LINK_REVIEW"
-    },
-    {
-      "details": {
-        "note": "Not in current index; may still be online.",
-        "url": "https://evansville.granicus.com/AgendaViewer.php?view_id=1&event_id=10189"
-      },
-      "detected_at": "2026-12-11T06:49:25+00:00",
-      "id": "2269f2ef1df9f41398af98a8",
-      "requires_human_review": true,
-      "source_id": "vanderburgh-granicus",
-      "type": "DOCUMENT_LINK_NO_LONGER_LISTED"
-    },
-    {
-      "details": {
-        "current_sha256": "1680968558557da8af0c08102e9bfdfa8a61b913e6f33e1320a2cc33d5f8d10e",
+        "current_sha256": "87027d467af5ecd2e0b5ca3b29d9dcc54cf8b0ede58a56e092610eb25e697190",
         "note": "Page content changed; no individual document or grant facts verified.",
-        "previous_sha256": "651bca46e129539571adbaf36dbe4febc622ba7ae5e557643328e7ce009328d6"
+        "previous_sha256": "1680968558557da8af0c08102e9bfdfa8a61b913e6f33e1320a2cc33d5f8d10e"
       },
-      "detected_at": "2026-12-11T06:49:25+00:00",
-      "id": "a6d6b6720ce0b8f6c580b2a8",
+      "detected_at": "2026-12-12T06:46:05+00:00",
+      "id": "a2739a0a17d5fb627dffa398",
       "requires_human_review": true,
       "source_id": "gibson-public",
       "type": "INDEX_CONTENT_CHANGED"
     },
     {
       "details": {
-        "current_sha256": "c35aad12ae6035b0a237791da381e38d2bd600e8fb6c6012be1410f235f63145",
+        "current_sha256": "4e1c3d2d72e60f620ca2d195623556edade759238e17112c529881ca91b753df",
         "note": "Page content changed; no individual document or grant facts verified.",
-        "previous_sha256": "1595f3e7409e4ef608a5a31c5b57eae99d5edd58f5dc1c3a1474fe8892edebf0"
+        "previous_sha256": "c35aad12ae6035b0a237791da381e38d2bd600e8fb6c6012be1410f235f63145"
       },
-      "detected_at": "2026-12-11T06:49:25+00:00",
-      "id": "bc9e070749f8773ef1db13f8",
+      "detected_at": "2026-12-12T06:46:05+00:00",
+      "id": "6d3c86e5cea07142353755a4",
       "requires_human_review": true,
       "source_id": "gibson-council",
       "type": "INDEX_CONTENT_CHANGED"
     },
     {
       "details": {
-        "current_sha256": "5895a83c905157baafa3633237d5f76312bc21be947b50c5404bcef72268337b",
+        "current_sha256": "7d90db86c888586d46ebeb99a942a4779c09e4f64bfb184d0f2d77bffc21ae73",
         "note": "Page content changed; no individual document or grant facts verified.",
-        "previous_sha256": "95561660b5f75caa24ddcf8cd238e5fbf7d7ea15d5f8b1d55dad66dcc952786d"
+        "previous_sha256": "91d5c494369d324b5a7a09a0a3a1a05432778407360fb96a6e52b53a03761433"
       },
-      "detected_at": "2026-12-11T06:49:25+00:00",
-      "id": "2de56dfe1261d6a401d250cd",
+      "detected_at": "2026-12-12T06:46:05+00:00",
+      "id": "906b0a12e4dc92af8a4a2f90",
+      "requires_human_review": true,
+      "source_id": "warrick-commissioners",
+      "type": "INDEX_CONTENT_CHANGED"
+    },
+    {
+      "details": {
+        "current_sha256": "c10f2470c273de1c4968d950da41fa0288e99c428f5027693a8106da287b9e68",
+        "note": "Page content changed; no individual document or grant facts verified.",
+        "previous_sha256": "73fe973ca99913fd225e9e967d86c5857d1417a237945ce739f680fbd2b87671"
+      },
+      "detected_at": "2026-12-12T06:46:05+00:00",
+      "id": "96a39041df07bcaef240387a",
+      "requires_human_review": true,
+      "source_id": "warrick-records",
+      "type": "INDEX_CONTENT_CHANGED"
+    },
+    {
+      "details": {
+        "note": "Linked from indexed public source; contents not downloaded.",
+        "url": "https://warrickcountymeetings.vivabove.com/Commissioner Files/Agenda 12-14-26 (1) (1).docx"
+      },
+      "detected_at": "2026-12-12T06:46:05+00:00",
+      "id": "b9b2d6cd01a624dc531e70e9",
+      "requires_human_review": true,
+      "source_id": "warrick-records",
+      "type": "NEW_DOCUMENT_LINK_REVIEW"
+    },
+    {
+      "details": {
+        "current_sha256": "19890ed486a6529713fcd983322f3ac64df9ac708b093124ab129608e66776bf",
+        "note": "Page content changed; no individual document or grant facts verified.",
+        "previous_sha256": "88e9c29fa686f497d5d7816adb665dc0ac3c5b7627a8aca78ce9b29eb448981b"
+      },
+      "detected_at": "2026-12-12T06:46:05+00:00",
+      "id": "42d718d99c4979c9368571c9",
+      "requires_human_review": true,
+      "source_id": "white-minutes",
+      "type": "INDEX_CONTENT_CHANGED"
+    },
+    {
+      "details": {
+        "current_sha256": "289288fecfdea822dbdd197e13c760ccf67b61882f045b87239d80869439c7b6",
+        "note": "Page content changed; no individual document or grant facts verified.",
+        "previous_sha256": "ef8d3a0abd2dcf66a1f92f163a08e56304abcc060254cfd0b5b4a150edaef719"
+      },
+      "detected_at": "2026-12-12T06:46:05+00:00",
+      "id": "4656c0f4787ff2a4cff82461",
+      "requires_human_review": true,
+      "source_id": "white-agendas",
+      "type": "INDEX_CONTENT_CHANGED"
+    },
+    {
+      "details": {
+        "current_sha256": "046e9a5342663d80ca609ba371334605a078d58f347054d1b096896a8897320c",
+        "note": "Page content changed; no individual document or grant facts verified.",
+        "previous_sha256": "5895a83c905157baafa3633237d5f76312bc21be947b50c5404bcef72268337b"
+      },
+      "detected_at": "2026-12-12T06:46:05+00:00",
+      "id": "1a06ce0f7bd50b1a15d91fea",
       "requires_human_review": true,
       "source_id": "henderson-fiscal",
       "type": "INDEX_CONTENT_CHANGED"
@@ -109,6 +156,158 @@
   "counties_with_official_archives": 8,
   "covered_counties": 9,
   "events": [
+    {
+      "details": {
+        "current_sha256": "e2570bf39777732cc7adfb0cf0452d5970744e4f92bbf5e56272f78ecbb6290f",
+        "note": "Page content changed; no individual document or grant facts verified.",
+        "previous_sha256": "467c4bf7653f55271ef1907f87f202913b1f10852a1ba9352337c89058b4e120"
+      },
+      "detected_at": "2026-12-12T06:46:05+00:00",
+      "id": "f4bf7aa8c545d28217b94412",
+      "requires_human_review": true,
+      "source_id": "posey-area-plan",
+      "type": "INDEX_CONTENT_CHANGED"
+    },
+    {
+      "details": {
+        "note": "Linked from indexed public source; contents not downloaded.",
+        "url": "https://www.poseycountyin.gov/wp-content/uploads/2026/12/APC-Minutes-10-8-26.pdf"
+      },
+      "detected_at": "2026-12-12T06:46:05+00:00",
+      "id": "53ace24a927810531f0880c4",
+      "requires_human_review": true,
+      "source_id": "posey-area-plan",
+      "type": "NEW_DOCUMENT_LINK_REVIEW"
+    },
+    {
+      "details": {
+        "note": "Linked from indexed public source; contents not downloaded.",
+        "url": "https://www.poseycountyin.gov/wp-content/uploads/2026/12/BZA-Minutes-10-8-26.pdf"
+      },
+      "detected_at": "2026-12-12T06:46:05+00:00",
+      "id": "aa3e47a03350f926d013aa66",
+      "requires_human_review": true,
+      "source_id": "posey-area-plan",
+      "type": "NEW_DOCUMENT_LINK_REVIEW"
+    },
+    {
+      "details": {
+        "current_sha256": "5ea50d19489aa57d92ea1a167457783344c597a95f0dfea6fdd9253881d24a1a",
+        "note": "Page content changed; no individual document or grant facts verified.",
+        "previous_sha256": "14d77cbbcdefe5d9c4702e826d189013b276012ea7287e22067c1cb3a30344ab"
+      },
+      "detected_at": "2026-12-12T06:46:05+00:00",
+      "id": "5b6ae4d78b37e0c9d8a6fdbd",
+      "requires_human_review": true,
+      "source_id": "vanderburgh-granicus",
+      "type": "INDEX_CONTENT_CHANGED"
+    },
+    {
+      "details": {
+        "note": "Linked from indexed public source; contents not downloaded.",
+        "url": "https://evansville.granicus.com/AgendaViewer.php?view_id=1&event_id=9904"
+      },
+      "detected_at": "2026-12-12T06:46:05+00:00",
+      "id": "dd55dab6bfbb43cf44b6d4a8",
+      "requires_human_review": true,
+      "source_id": "vanderburgh-granicus",
+      "type": "NEW_DOCUMENT_LINK_REVIEW"
+    },
+    {
+      "details": {
+        "current_sha256": "87027d467af5ecd2e0b5ca3b29d9dcc54cf8b0ede58a56e092610eb25e697190",
+        "note": "Page content changed; no individual document or grant facts verified.",
+        "previous_sha256": "1680968558557da8af0c08102e9bfdfa8a61b913e6f33e1320a2cc33d5f8d10e"
+      },
+      "detected_at": "2026-12-12T06:46:05+00:00",
+      "id": "a2739a0a17d5fb627dffa398",
+      "requires_human_review": true,
+      "source_id": "gibson-public",
+      "type": "INDEX_CONTENT_CHANGED"
+    },
+    {
+      "details": {
+        "current_sha256": "4e1c3d2d72e60f620ca2d195623556edade759238e17112c529881ca91b753df",
+        "note": "Page content changed; no individual document or grant facts verified.",
+        "previous_sha256": "c35aad12ae6035b0a237791da381e38d2bd600e8fb6c6012be1410f235f63145"
+      },
+      "detected_at": "2026-12-12T06:46:05+00:00",
+      "id": "6d3c86e5cea07142353755a4",
+      "requires_human_review": true,
+      "source_id": "gibson-council",
+      "type": "INDEX_CONTENT_CHANGED"
+    },
+    {
+      "details": {
+        "current_sha256": "7d90db86c888586d46ebeb99a942a4779c09e4f64bfb184d0f2d77bffc21ae73",
+        "note": "Page content changed; no individual document or grant facts verified.",
+        "previous_sha256": "91d5c494369d324b5a7a09a0a3a1a05432778407360fb96a6e52b53a03761433"
+      },
+      "detected_at": "2026-12-12T06:46:05+00:00",
+      "id": "906b0a12e4dc92af8a4a2f90",
+      "requires_human_review": true,
+      "source_id": "warrick-commissioners",
+      "type": "INDEX_CONTENT_CHANGED"
+    },
+    {
+      "details": {
+        "current_sha256": "c10f2470c273de1c4968d950da41fa0288e99c428f5027693a8106da287b9e68",
+        "note": "Page content changed; no individual document or grant facts verified.",
+        "previous_sha256": "73fe973ca99913fd225e9e967d86c5857d1417a237945ce739f680fbd2b87671"
+      },
+      "detected_at": "2026-12-12T06:46:05+00:00",
+      "id": "96a39041df07bcaef240387a",
+      "requires_human_review": true,
+      "source_id": "warrick-records",
+      "type": "INDEX_CONTENT_CHANGED"
+    },
+    {
+      "details": {
+        "note": "Linked from indexed public source; contents not downloaded.",
+        "url": "https://warrickcountymeetings.vivabove.com/Commissioner Files/Agenda 12-14-26 (1) (1).docx"
+      },
+      "detected_at": "2026-12-12T06:46:05+00:00",
+      "id": "b9b2d6cd01a624dc531e70e9",
+      "requires_human_review": true,
+      "source_id": "warrick-records",
+      "type": "NEW_DOCUMENT_LINK_REVIEW"
+    },
+    {
+      "details": {
+        "current_sha256": "19890ed486a6529713fcd983322f3ac64df9ac708b093124ab129608e66776bf",
+        "note": "Page content changed; no individual document or grant facts verified.",
+        "previous_sha256": "88e9c29fa686f497d5d7816adb665dc0ac3c5b7627a8aca78ce9b29eb448981b"
+      },
+      "detected_at": "2026-12-12T06:46:05+00:00",
+      "id": "42d718d99c4979c9368571c9",
+      "requires_human_review": true,
+      "source_id": "white-minutes",
+      "type": "INDEX_CONTENT_CHANGED"
+    },
+    {
+      "details": {
+        "current_sha256": "289288fecfdea822dbdd197e13c760ccf67b61882f045b87239d80869439c7b6",
+        "note": "Page content changed; no individual document or grant facts verified.",
+        "previous_sha256": "ef8d3a0abd2dcf66a1f92f163a08e56304abcc060254cfd0b5b4a150edaef719"
+      },
+      "detected_at": "2026-12-12T06:46:05+00:00",
+      "id": "4656c0f4787ff2a4cff82461",
+      "requires_human_review": true,
+      "source_id": "white-agendas",
+      "type": "INDEX_CONTENT_CHANGED"
+    },
+    {
+      "details": {
+        "current_sha256": "046e9a5342663d80ca609ba371334605a078d58f347054d1b096896a8897320c",
+        "note": "Page content changed; no individual document or grant facts verified.",
+        "previous_sha256": "5895a83c905157baafa3633237d5f76312bc21be947b50c5404bcef72268337b"
+      },
+      "detected_at": "2026-12-12T06:46:05+00:00",
+      "id": "1a06ce0f7bd50b1a15d91fea",
+      "requires_human_review": true,
+      "source_id": "henderson-fiscal",
+      "type": "INDEX_CONTENT_CHANGED"
+    },
     {
       "details": {
         "current_sha256": "fe73a2425d9551dedb93280e3b15644cf6f66b54350807b998d97afff1160483",
@@ -1705,164 +1904,9 @@
       "requires_human_review": true,
       "source_id": "gibson-public",
       "type": "INDEX_CONTENT_CHANGED"
-    },
-    {
-      "details": {
-        "current_sha256": "cd2b811535cd6fda6b4f46326e55cd96e8e31829fc928fef9b5f41560281c0d4",
-        "note": "Page content changed; no individual document or grant facts verified.",
-        "previous_sha256": "d129f538b3a9b07b6e38b5e0755cd55806c956233a7a65da65c3ecb821a68cd7"
-      },
-      "detected_at": "2026-11-27T22:20:25+00:00",
-      "id": "2c2d602ca99271ca3f6ddd4a",
-      "requires_human_review": true,
-      "source_id": "gibson-council",
-      "type": "INDEX_CONTENT_CHANGED"
-    },
-    {
-      "details": {
-        "current_sha256": "d61a4db0d28028a9fa25ee2a1e92bbd651987692cda5fb76d5d316b5f36857cc",
-        "note": "Page content changed; no individual document or grant facts verified.",
-        "previous_sha256": "1c7465cd0ef4e4b09c7ed747db3f24fa3384e94a1a012a3ef807064b6ddd182a"
-      },
-      "detected_at": "2026-11-27T22:20:25+00:00",
-      "id": "d892c199b1291d8877eec771",
-      "requires_human_review": true,
-      "source_id": "warrick-commissioners",
-      "type": "INDEX_CONTENT_CHANGED"
-    },
-    {
-      "details": {
-        "current_sha256": "e2027cb10c5fd2fdaae0eb1d9112cff61c0fce724d88d0c8c8079ab28a8b5486",
-        "note": "Page content changed; no individual document or grant facts verified.",
-        "previous_sha256": "d46e94b65d1e68fe6a1c57fa56ffe84058c84f8fd6ae005f322846078ed8e777"
-      },
-      "detected_at": "2026-11-27T22:20:25+00:00",
-      "id": "e4c99c08ef42a2ed60720353",
-      "requires_human_review": true,
-      "source_id": "white-minutes",
-      "type": "INDEX_CONTENT_CHANGED"
-    },
-    {
-      "details": {
-        "current_sha256": "525274e61c2934f23b7d1a9fe0acb59027ca1c2be57975889baa0748791a3b75",
-        "note": "Page content changed; no individual document or grant facts verified.",
-        "previous_sha256": "0fc0c0fa2510198fa41fc5b990bdb809fe071c2325b3cfcc82b45a660627ddc6"
-      },
-      "detected_at": "2026-11-27T22:20:25+00:00",
-      "id": "e9da345352d31dc296ae2af7",
-      "requires_human_review": true,
-      "source_id": "white-agendas",
-      "type": "INDEX_CONTENT_CHANGED"
-    },
-    {
-      "details": {
-        "current_sha256": "d53fb5127bf1f87c8ad86345e6113778c34ef7676d8cc53f529566eb18251a30",
-        "note": "Page content changed; no individual document or grant facts verified.",
-        "previous_sha256": "c71e0ddf32e477ff3dc5c63ab546a09c1f337483549fb88f1a917feead0b32ea"
-      },
-      "detected_at": "2026-11-27T22:20:25+00:00",
-      "id": "e024edf4f7d4ab8960e225bf",
-      "requires_human_review": true,
-      "source_id": "henderson-fiscal",
-      "type": "INDEX_CONTENT_CHANGED"
-    },
-    {
-      "details": {
-        "current_sha256": "ad206aa7a9e856064c1a0894b6d156a6d6fb892918533396324d17e6d7938fa6",
-        "note": "Page content changed; no individual document or grant facts verified.",
-        "previous_sha256": "3b75d5ed7942146fe9a695d08ecd70d93b91f94bd57f968134087dda01347c7b"
-      },
-      "detected_at": "2026-11-26T22:36:10+00:00",
-      "id": "2dda15aebb8ce4ba55e68b8d",
-      "requires_human_review": true,
-      "source_id": "posey-area-plan",
-      "type": "INDEX_CONTENT_CHANGED"
-    },
-    {
-      "details": {
-        "current_sha256": "2bd8d1117b87bdb67c1524dffd0cf35c51e0fd61398fe7e33702f31b746d2e98",
-        "note": "Page content changed; no individual document or grant facts verified.",
-        "previous_sha256": "f5d109178479a8c737d67f3b3ff1569abdd844f5f6ced88e3bb7470a3498d4d0"
-      },
-      "detected_at": "2026-11-26T22:36:10+00:00",
-      "id": "e7e0b72cb01223f484c09636",
-      "requires_human_review": true,
-      "source_id": "vanderburgh-granicus",
-      "type": "INDEX_CONTENT_CHANGED"
-    },
-    {
-      "details": {
-        "current_sha256": "84c796bb6182e312626ec94f9948a51947d70a0ca3a566560e9ef60aab77cc0e",
-        "note": "Page content changed; no individual document or grant facts verified.",
-        "previous_sha256": "883e60fae646bcee44fa13eb95ca484c8964518015a9027c70c77cab87b2821a"
-      },
-      "detected_at": "2026-11-26T22:36:10+00:00",
-      "id": "bc9d112be845a01c8d569dc8",
-      "requires_human_review": true,
-      "source_id": "gibson-public",
-      "type": "INDEX_CONTENT_CHANGED"
-    },
-    {
-      "details": {
-        "current_sha256": "d129f538b3a9b07b6e38b5e0755cd55806c956233a7a65da65c3ecb821a68cd7",
-        "note": "Page content changed; no individual document or grant facts verified.",
-        "previous_sha256": "0a2fa7408cb7859102963c52ed90fb61d12a88b592682d2f0c11ef7ac9a9e1cc"
-      },
-      "detected_at": "2026-11-26T22:36:10+00:00",
-      "id": "a9f37abf415c6ffcef904ec0",
-      "requires_human_review": true,
-      "source_id": "gibson-council",
-      "type": "INDEX_CONTENT_CHANGED"
-    },
-    {
-      "details": {
-        "current_sha256": "d46e94b65d1e68fe6a1c57fa56ffe84058c84f8fd6ae005f322846078ed8e777",
-        "note": "Page content changed; no individual document or grant facts verified.",
-        "previous_sha256": "23b3c905f0a290fc7e0afa8684e1f2755f45981edccaa57ab149bbf514c75991"
-      },
-      "detected_at": "2026-11-26T22:36:10+00:00",
-      "id": "14b5dacd3f79bf2f7ce64af4",
-      "requires_human_review": true,
-      "source_id": "white-minutes",
-      "type": "INDEX_CONTENT_CHANGED"
-    },
-    {
-      "details": {
-        "current_sha256": "c71e0ddf32e477ff3dc5c63ab546a09c1f337483549fb88f1a917feead0b32ea",
-        "note": "Page content changed; no individual document or grant facts verified.",
-        "previous_sha256": "16e84caa554c153ebc5c73f21d3742d68b76a8d635513eb14142aa52031359d5"
-      },
-      "detected_at": "2026-11-26T22:36:10+00:00",
-      "id": "9728e0d9284a1be716aea24f",
-      "requires_human_review": true,
-      "source_id": "henderson-fiscal",
-      "type": "INDEX_CONTENT_CHANGED"
-    },
-    {
-      "details": {
-        "current_sha256": "506754a046c97b7566b4ace57d1dbd5a466746c74d43a0e040ce79b5e05fe848",
-        "note": "Page content changed; no individual document or grant facts verified.",
-        "previous_sha256": "4c0c7bff7dc72daa697694db8b6133410bbc6a3bf8985032bed6f6148eabb713"
-      },
-      "detected_at": "2026-11-25T22:46:42+00:00",
-      "id": "43d2ac8a4962c60a77a56178",
-      "requires_human_review": true,
-      "source_id": "posey-meetings",
-      "type": "INDEX_CONTENT_CHANGED"
-    },
-    {
-      "details": {
-        "note": "Linked from indexed public source; contents not downloaded.",
-        "url": "https://www.poseycountyin.gov/udo-documents-for-11-30-commissioners-meeting/"
-      },
-      "detected_at": "2026-11-25T22:46:42+00:00",
-      "id": "d54c9db6c1ca1ea498305bd5",
-      "requires_human_review": true,
-      "source_id": "posey-meetings",
-      "type": "NEW_DOCUMENT_LINK_REVIEW"
     }
   ],
-  "last_run": "2026-12-11T06:49:25+00:00",
+  "last_run": "2026-12-12T06:46:05+00:00",
   "policy": "Source-index HTTP and SHA-256 observation only; not verification of grant eligibility, amounts, meeting actions, or document contents. Failed requests preserve previous evidence as stale.",
   "registry_reviewed_on": "2026-11-23",
   "schema": "tristate.public-records-audit.v1",
@@ -1870,7 +1914,7 @@
     "gallatin-board": {
       "authority": "official_county",
       "cached_evidence_only": true,
-      "checked_at": "2026-12-11T06:49:25+00:00",
+      "checked_at": "2026-12-12T06:46:05+00:00",
       "content_sha256": null,
       "county_fips": "17059",
       "document_index_truncated": false,
@@ -1887,9 +1931,9 @@
     "gibson-council": {
       "authority": "official_county",
       "cached_evidence_only": false,
-      "checked_at": "2026-12-11T06:49:25+00:00",
+      "checked_at": "2026-12-12T06:46:05+00:00",
       "content_hash_scope": "complete_response",
-      "content_sha256": "c35aad12ae6035b0a237791da381e38d2bd600e8fb6c6012be1410f235f63145",
+      "content_sha256": "4e1c3d2d72e60f620ca2d195623556edade759238e17112c529881ca91b753df",
       "content_truncated": false,
       "content_type": "text/html",
       "county_fips": "18051",
@@ -2048,8 +2092,8 @@
       "etag": null,
       "final_url": "https://gibsoncounty-in.gov/council/cl-documents/",
       "http_status": 200,
-      "last_modified": "Fri, 11 Dec 2026 04:54:35 GMT",
-      "last_success_at": "2026-12-11T06:49:25+00:00",
+      "last_modified": "Fri, 11 Dec 2026 22:50:48 GMT",
+      "last_success_at": "2026-12-12T06:46:05+00:00",
       "source_id": "gibson-council",
       "status": "REACHABLE",
       "title": "Gibson County Council documents",
@@ -2058,9 +2102,9 @@
     "gibson-public": {
       "authority": "official_county",
       "cached_evidence_only": false,
-      "checked_at": "2026-12-11T06:49:25+00:00",
+      "checked_at": "2026-12-12T06:46:05+00:00",
       "content_hash_scope": "complete_response",
-      "content_sha256": "1680968558557da8af0c08102e9bfdfa8a61b913e6f33e1320a2cc33d5f8d10e",
+      "content_sha256": "87027d467af5ecd2e0b5ca3b29d9dcc54cf8b0ede58a56e092610eb25e697190",
       "content_truncated": false,
       "content_type": "text/html",
       "county_fips": "18051",
@@ -2095,8 +2139,8 @@
       "etag": null,
       "final_url": "https://gibsoncounty-in.gov/public-meetings/",
       "http_status": 200,
-      "last_modified": "Fri, 11 Dec 2026 05:12:37 GMT",
-      "last_success_at": "2026-12-11T06:49:25+00:00",
+      "last_modified": "Fri, 11 Dec 2026 21:10:41 GMT",
+      "last_success_at": "2026-12-12T06:46:05+00:00",
       "source_id": "gibson-public",
       "status": "REACHABLE",
       "title": "Gibson County public meetings",
@@ -2105,9 +2149,9 @@
     "henderson-fiscal": {
       "authority": "official_county",
       "cached_evidence_only": false,
-      "checked_at": "2026-12-11T06:49:25+00:00",
+      "checked_at": "2026-12-12T06:46:05+00:00",
       "content_hash_scope": "complete_response",
-      "content_sha256": "5895a83c905157baafa3633237d5f76312bc21be947b50c5404bcef72268337b",
+      "content_sha256": "046e9a5342663d80ca609ba371334605a078d58f347054d1b096896a8897320c",
       "content_truncated": false,
       "content_type": "text/html",
       "county_fips": "21101",
@@ -2379,7 +2423,7 @@
       "final_url": "https://www.hendersoncountyky.gov/AgendaCenter/Fiscal-Court-2",
       "http_status": 200,
       "last_modified": null,
-      "last_success_at": "2026-12-11T06:49:25+00:00",
+      "last_success_at": "2026-12-12T06:46:05+00:00",
       "source_id": "henderson-fiscal",
       "status": "REACHABLE",
       "title": "Henderson County Fiscal Court Agenda Center",
@@ -2388,14 +2432,14 @@
     "posey-area-plan": {
       "authority": "official_county",
       "cached_evidence_only": false,
-      "checked_at": "2026-12-11T06:49:25+00:00",
+      "checked_at": "2026-12-12T06:46:05+00:00",
       "content_hash_scope": "complete_response",
-      "content_sha256": "467c4bf7653f55271ef1907f87f202913b1f10852a1ba9352337c89058b4e120",
+      "content_sha256": "e2570bf39777732cc7adfb0cf0452d5970744e4f92bbf5e56272f78ecbb6290f",
       "content_truncated": false,
       "content_type": "text/html",
       "county_fips": "18129",
       "document_index_truncated": false,
-      "document_links_sha256": "18df75c9ae8d77e6c68840baf9fee52a90db3e09c5f3ca096464b05b3c328f43",
+      "document_links_sha256": "15882a7bbcca870d9dae9cabbd00b958c23c2c2d7850f41ddbdeefb960329dc5",
       "documents": [
         {
           "label": ">",
@@ -3716,13 +3760,21 @@
         {
           "label": "POSEY--v5 Noise-Transportation Ordinance REDLINED 170.1 KB",
           "url": "https://www.poseycountyin.gov/wp-content/uploads/2026/11/POSEY-v5-Noise-Transportation-Ordinance-REDLINED.pdf"
+        },
+        {
+          "label": "APC Minutes 10-8-26 2.7 MB December 11, 2026",
+          "url": "https://www.poseycountyin.gov/wp-content/uploads/2026/12/APC-Minutes-10-8-26.pdf"
+        },
+        {
+          "label": "BZA Minutes 10-8-26 984.3 KB December 11, 2026",
+          "url": "https://www.poseycountyin.gov/wp-content/uploads/2026/12/BZA-Minutes-10-8-26.pdf"
         }
       ],
       "etag": null,
       "final_url": "https://www.poseycountyin.gov/county-offices/area-plan-commission/",
       "http_status": 200,
       "last_modified": null,
-      "last_success_at": "2026-12-11T06:49:25+00:00",
+      "last_success_at": "2026-12-12T06:46:05+00:00",
       "source_id": "posey-area-plan",
       "status": "REACHABLE",
       "title": "Posey Area Plan Commission minutes and agendas",
@@ -3730,12 +3782,9 @@
     },
     "posey-meetings": {
       "authority": "official_county",
-      "cached_evidence_only": false,
-      "checked_at": "2026-12-11T06:49:25+00:00",
-      "content_hash_scope": "complete_response",
+      "cached_evidence_only": true,
+      "checked_at": "2026-12-12T06:46:05+00:00",
       "content_sha256": "fe73a2425d9551dedb93280e3b15644cf6f66b54350807b998d97afff1160483",
-      "content_truncated": false,
-      "content_type": "text/html",
       "county_fips": "18129",
       "document_index_truncated": false,
       "document_links_sha256": "a7cc0b1b53ca194f6b8c751f61b738dfe3ec67a6c832550b55996147fac01969",
@@ -5222,10 +5271,10 @@
         }
       ],
       "etag": "\"18-1796944303;;;\"",
-      "final_url": "https://www.poseycountyin.gov/meetings/",
-      "http_status": 200,
+      "http_status": 304,
       "last_modified": null,
       "last_success_at": "2026-12-11T06:49:25+00:00",
+      "observation": "NOT_MODIFIED",
       "source_id": "posey-meetings",
       "status": "REACHABLE",
       "title": "Posey County Commissioners and Council Minutes",
@@ -5234,7 +5283,7 @@
     "union-fiscal": {
       "authority": "official_county",
       "cached_evidence_only": true,
-      "checked_at": "2026-12-11T06:49:25+00:00",
+      "checked_at": "2026-12-12T06:46:05+00:00",
       "content_sha256": null,
       "county_fips": "21225",
       "document_index_truncated": false,
@@ -5250,14 +5299,14 @@
     "vanderburgh-granicus": {
       "authority": "official_delegated",
       "cached_evidence_only": false,
-      "checked_at": "2026-12-11T06:49:25+00:00",
+      "checked_at": "2026-12-12T06:46:05+00:00",
       "content_hash_scope": "complete_response",
-      "content_sha256": "14d77cbbcdefe5d9c4702e826d189013b276012ea7287e22067c1cb3a30344ab",
+      "content_sha256": "5ea50d19489aa57d92ea1a167457783344c597a95f0dfea6fdd9253881d24a1a",
       "content_truncated": false,
       "content_type": "text/html",
       "county_fips": "18163",
       "document_index_truncated": false,
-      "document_links_sha256": "716bc24669ab694f7fe439b9970018684c08463b67b49d0ca3c347cb05505211",
+      "document_links_sha256": "4fe6845e25e7a21db50cb16828eb7e8c252d5e3513df65f8a20b1990144a4711",
       "documents": [
         {
           "label": "Agenda",
@@ -5290,13 +5339,17 @@
         {
           "label": "Agenda",
           "url": "https://evansville.granicus.com/AgendaViewer.php?view_id=1&event_id=9879"
+        },
+        {
+          "label": "Agenda",
+          "url": "https://evansville.granicus.com/AgendaViewer.php?view_id=1&event_id=9904"
         }
       ],
       "etag": null,
       "final_url": "https://evansville.granicus.com/ViewPublisher.php?view_id=1",
       "http_status": 200,
       "last_modified": null,
-      "last_success_at": "2026-12-11T06:49:25+00:00",
+      "last_success_at": "2026-12-12T06:46:05+00:00",
       "source_id": "vanderburgh-granicus",
       "status": "REACHABLE",
       "title": "City of Evansville and Vanderburgh County archived meetings",
@@ -5305,9 +5358,9 @@
     "warrick-commissioners": {
       "authority": "official_county",
       "cached_evidence_only": false,
-      "checked_at": "2026-12-11T06:49:25+00:00",
+      "checked_at": "2026-12-12T06:46:05+00:00",
       "content_hash_scope": "complete_response",
-      "content_sha256": "91d5c494369d324b5a7a09a0a3a1a05432778407360fb96a6e52b53a03761433",
+      "content_sha256": "7d90db86c888586d46ebeb99a942a4779c09e4f64bfb184d0f2d77bffc21ae73",
       "content_truncated": false,
       "content_type": "text/html",
       "county_fips": "18173",
@@ -5415,11 +5468,11 @@
           "url": "https://www.warrickcounty.gov/county-council"
         }
       ],
-      "etag": "W/\"-1294494869\"",
+      "etag": "W/\"-966607981\"",
       "final_url": "https://www.warrickcounty.gov/commissioners",
       "http_status": 200,
       "last_modified": null,
-      "last_success_at": "2026-12-11T06:49:25+00:00",
+      "last_success_at": "2026-12-12T06:46:05+00:00",
       "source_id": "warrick-commissioners",
       "status": "REACHABLE",
       "title": "Warrick County Commissioners and official meeting-archive referral",
@@ -5427,12 +5480,15 @@
     },
     "warrick-records": {
       "authority": "official_delegated",
-      "cached_evidence_only": true,
-      "checked_at": "2026-12-11T06:49:25+00:00",
-      "content_sha256": "73fe973ca99913fd225e9e967d86c5857d1417a237945ce739f680fbd2b87671",
+      "cached_evidence_only": false,
+      "checked_at": "2026-12-12T06:46:05+00:00",
+      "content_hash_scope": "complete_response",
+      "content_sha256": "c10f2470c273de1c4968d950da41fa0288e99c428f5027693a8106da287b9e68",
+      "content_truncated": false,
+      "content_type": "text/html",
       "county_fips": "18173",
       "document_index_truncated": false,
-      "document_links_sha256": "1bec027d79d1aefbb0d5e1e8c792444c56fbab0421f60730764bacc198f12374",
+      "document_links_sha256": "01cc62b23de5608854765f924c3226ca346965ceaee406546e6f3e1bf839c8fa",
       "documents": [
         {
           "label": "CLICK TO DOWNLOAD",
@@ -6248,6 +6304,10 @@
         },
         {
           "label": "CLICK TO DOWNLOAD",
+          "url": "https://warrickcountymeetings.vivabove.com/Commissioner Files/Agenda 12-14-26 (1) (1).docx"
+        },
+        {
+          "label": "CLICK TO DOWNLOAD",
           "url": "https://warrickcountymeetings.vivabove.com/Commissioner Files/Agenda 2-9-26.docx"
         },
         {
@@ -6316,10 +6376,10 @@
         }
       ],
       "etag": null,
-      "http_status": 304,
-      "last_modified": "Mon, 23 Nov 2026 22:01:08 GMT",
-      "last_success_at": "2026-11-24T23:17:10+00:00",
-      "observation": "NOT_MODIFIED",
+      "final_url": "https://warrickcountymeetings.vivabove.com/commissioner.html",
+      "http_status": 200,
+      "last_modified": "Fri, 11 Dec 2026 15:01:01 GMT",
+      "last_success_at": "2026-12-12T06:46:05+00:00",
       "source_id": "warrick-records",
       "status": "REACHABLE",
       "title": "Warrick Commissioners minutes and agendas (county-linked vendor)",
@@ -6328,9 +6388,9 @@
     "white-agendas": {
       "authority": "official_county",
       "cached_evidence_only": false,
-      "checked_at": "2026-12-11T06:49:25+00:00",
+      "checked_at": "2026-12-12T06:46:05+00:00",
       "content_hash_scope": "complete_response",
-      "content_sha256": "ef8d3a0abd2dcf66a1f92f163a08e56304abcc060254cfd0b5b4a150edaef719",
+      "content_sha256": "289288fecfdea822dbdd197e13c760ccf67b61882f045b87239d80869439c7b6",
       "content_truncated": false,
       "content_type": "text/html",
       "county_fips": "17193",
@@ -6538,11 +6598,11 @@
           "url": "https://www.whitecounty-il.gov/white-county-budget"
         }
       ],
-      "etag": "W/\"-1938179156\"",
+      "etag": "W/\"935659897\"",
       "final_url": "https://www.whitecounty-il.gov/agendas",
       "http_status": 200,
       "last_modified": null,
-      "last_success_at": "2026-12-11T06:49:25+00:00",
+      "last_success_at": "2026-12-12T06:46:05+00:00",
       "source_id": "white-agendas",
       "status": "REACHABLE",
       "title": "White County Board Agendas",
@@ -6551,9 +6611,9 @@
     "white-minutes": {
       "authority": "official_county",
       "cached_evidence_only": false,
-      "checked_at": "2026-12-11T06:49:25+00:00",
+      "checked_at": "2026-12-12T06:46:05+00:00",
       "content_hash_scope": "complete_response",
-      "content_sha256": "88e9c29fa686f497d5d7816adb665dc0ac3c5b7627a8aca78ce9b29eb448981b",
+      "content_sha256": "19890ed486a6529713fcd983322f3ac64df9ac708b093124ab129608e66776bf",
       "content_truncated": false,
       "content_type": "text/html",
       "county_fips": "17193",
@@ -6821,11 +6881,11 @@
           "url": "https://www.whitecounty-il.gov/white-county-budget"
         }
       ],
-      "etag": "W/\"1731355325\"",
+      "etag": "W/\"-483194309\"",
       "final_url": "https://www.whitecounty-il.gov/minutes",
       "http_status": 200,
       "last_modified": null,
-      "last_success_at": "2026-12-11T06:49:25+00:00",
+      "last_success_at": "2026-12-12T06:46:05+00:00",
       "source_id": "white-minutes",
       "status": "REACHABLE",
       "title": "White County Board Minutes",
