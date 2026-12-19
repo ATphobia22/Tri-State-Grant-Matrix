@@ -2,3 +2,6 @@
 .wrangler/
 node_modules/
 generated/
+.dev.vars
+.dev.vars.*
+!.dev.vars.example

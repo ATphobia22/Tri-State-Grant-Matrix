@@ -2,8 +2,15 @@
   "$schema": "https://json.schemastore.org/wrangler.json",
   "name": "tri-state-grants-api",
   "main": "src/index.mjs",
+  // Kept at the live Worker's date for this drop-in. Bump deliberately,
+  // with tests, as scheduled maintenance — not silently in a deploy.
   "compatibility_date": "2026-11-20",
   "workers_dev": true,
+  "observability": {
+    "enabled": true,
+    "logs": { "enabled": true, "head_sampling_rate": 1 },
+    "traces": { "enabled": true, "head_sampling_rate": 0.01 }
+  },
   "vars": {
     "PUBLIC_ORIGIN": "https://atphobia22.github.io"
   },
@@ -11,13 +18,15 @@
     {
       "binding": "GRANTS_DB",
       "database_name": "tri-state-grant-matrix",
+      // Non-secret resource ID, already public in the repo. Do not
+      // recreate the production database or change this UUID.
       "database_id": "ab4f178b-9d87-42cd-bb70-c871ea909700",
       "migrations_dir": "migrations"
     }
   ],
   "triggers": {
     "crons": [
-      "30 15 * * *"
+      "15 */6 * * *"
     ]
   }
 }
