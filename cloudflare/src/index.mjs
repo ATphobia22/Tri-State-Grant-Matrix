@@ -4,9 +4,14 @@
 // snapshots. No private drafts, no eligibility determinations.
 import catalog from "../../site/data/catalog.json" with { type: "json" };
 import archive from "../../site/data/public-record-sources.json" with { type: "json" };
-import { createHandler } from "./handler.mjs";
+import { createHandler, importPublishedAudits } from "./handler.mjs";
 
 const handler = createHandler({ catalog, archive });
+
+// Back-compat exports for the existing test suite (tests/api.test.mjs),
+// which imports { handle, importPublishedAudits } from this module.
+export const handle = (request, env, ctx) => handler.fetch(request, env, ctx);
+export { importPublishedAudits };
 
 export default {
   fetch(request, env, ctx) {
