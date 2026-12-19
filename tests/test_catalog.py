@@ -32,4 +32,6 @@ class SiteContract(unittest.TestCase):
         self.assertEqual(p["FEMA-FMA-2026"]["deadline"],"2027-02-26")
         self.assertEqual(p["KY-DLG-CDBG-ED"]["deadline"],"2027-01-30")  # safe date; DLG pages conflict (checked 2026-12-19)
         self.assertEqual(p["KY-DLG-CDBG-HR"]["deadline"],"2027-01-30")  # safe date; DLG pages conflict (checked 2026-12-19)
+        self.assertEqual(p["KY-DLG-CDBG-PF"]["deadline"],"2026-09-01")  # closed; DLG overview conflicts Sep 2 (checked 2026-12-19)
+        self.assertEqual(p["KY-DLG-CDBG-CP"]["deadline"],"2026-09-01")  # closed; DLG overview conflicts Sep 2 (checked 2026-12-19)
 if __name__=="__main__":unittest.main()
