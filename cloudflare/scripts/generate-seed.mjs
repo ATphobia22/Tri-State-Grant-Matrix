@@ -32,6 +32,12 @@ for(const p of catalog.programs){
  if(programIds.has(p.id))throw Error("Duplicate program: "+p.id);
  programIds.add(p.id);
  if(!["IN","IL","KY","FED"].includes(p.scope))throw Error("Unexpected jurisdiction");
+ // applicant_types: reviewed array in the controlled vocabulary, or null
+ // (not yet reviewed). Anything else must not reach D1.
+ const applicantVocab=["county","city","town","village","township","special_district","nonprofit","tribal","state_agency","individual","business"];
+ if(p.applicant_types!=null&&(!Array.isArray(p.applicant_types)||!p.applicant_types.length||
+   p.applicant_types.some(x=>!applicantVocab.includes(x))||!p.applicant_types_reviewed))
+  throw Error("Invalid applicant_types for "+p.id);
  const json=JSON.stringify(p);
  const sha=createHash("sha256").update(json).digest("hex");
  sql+=statement("programs",["id","name","scope","sector","status","deadline","official_url",

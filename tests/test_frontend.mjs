@@ -15,6 +15,9 @@ const commandCss = readFileSync(resolve(root, "site/command-center.css"), "utf8"
 const recordRegistry = JSON.parse(readFileSync(resolve(root, "site/data/public-record-sources.json"), "utf8"));
 const recordAudit = JSON.parse(readFileSync(resolve(root, "site/data/public-records-audit.json"), "utf8"));
 const recordSource = readFileSync(resolve(root, "site/public-records.js"), "utf8");
+const jurisdictionSource = readFileSync(resolve(root, "site/jurisdictions.js"), "utf8");
+const jurisdictionsData = JSON.parse(readFileSync(resolve(root, "site/data/jurisdictions.json"), "utf8"));
+new vm.Script(jurisdictionSource, { filename: "site/jurisdictions.js" });
 new vm.Script(recordSource, { filename: "site/public-records.js" });
 new vm.Script(commandSource, { filename: "site/command-center.js" });
 const source = page.match(/<script>([\s\S]*?)<\/script>/)?.[1];
@@ -102,10 +105,11 @@ async function createApp() {
     setItem: (key, value) => stored.set(key, value),
     getItem: key => stored.get(key) || null
   };
-  const window = { print: () => { window.printed = true; }, confirm: () => true, localStorage };
+  const window = { print: () => { window.printed = true; }, confirm: () => true, localStorage, document };
   const fetch = async url => {
     requests.push(url);
     if (url === "./data/catalog.json") return { ok: true, json: async () => catalog };
+    if (url === "./data/jurisdictions.json") return { ok: true, json: async () => jurisdictionsData };
     if (url === "./data/public-record-sources.json") return {ok: true, json: async () => recordRegistry};
     if (url === "./data/public-records-audit.json") return {ok: true, json: async () => recordAudit};
     if (url.startsWith("./data/audit.json")) return { ok: true, json: async () => audit };
@@ -125,6 +129,7 @@ async function createApp() {
   });
   vm.runInContext(commandSource, context, { timeout: 5000 });
   vm.runInContext(recordSource, context, { timeout: 5000 });
+  vm.runInContext(jurisdictionSource, context, { timeout: 5000 });
   vm.runInContext(source, context, { timeout: 5000 });
   await new Promise(done => setImmediate(done));
   await new Promise(done => setImmediate(done));
@@ -142,6 +147,9 @@ test("catalog, static links and scripts have safe basic structure", () => {
   }
   for (const resource of catalog.resources) assert.equal(new URL(resource.url).protocol, "https:");
   assert.match(serviceWorker, /\.\/data\/catalog\.json/);
+  assert.match(serviceWorker, /\.\/jurisdictions\.js/);
+  assert.match(serviceWorker, /\.\/data\/jurisdictions\.json/);
+  assert.equal(jurisdictionsData.jurisdictions.length, 120);
   assert.match(serviceWorker, /\.\/data\/audit\.json/);
   assert.match(serviceWorker, /command-center\.js/);
   assert.match(commandCss, /prefers-reduced-motion/);
@@ -380,7 +388,7 @@ test("grant and county archive links navigate same-tab with visible source addre
         "show archive URL for copying when embedded browser blocks a source");
     }
   }
-  assert.match(serviceWorker, /cloudflare-v9/);
+  assert.match(serviceWorker, /cloudflare-v10/);
 });
 
 test("backend integration preserves public offline fallback without browser Grants.gov POST", () => {
@@ -400,4 +408,39 @@ test("backend integration preserves public offline fallback without browser Gran
   assert.match(client,/\/v1\/discover/);
   assert.match(serviceWorker,/backend-client\.js/);
   assert.match(serviceWorker,/backend\.json/);
+});
+
+test("jurisdiction picker: county -> grouped unit -> honest applicant-type filter", async () => {
+  const app = await createApp();
+  const el = id => app.elements.get(id);
+  await app.context.window.GrantJurisdictions.ready;
+  assert.equal(el("jur-county").children.length, 9, "9 counties appended by picker");
+  // Kentucky: cities + county only, no township group, note explains why.
+  el("jur-county").value = "21101";
+  el("jur-county").dispatch("change");
+  assert.equal(el("county").value, "21101", "picker and county filter stay in sync");
+  const kyGroups = el("jur-unit").children.map(c => c.label).filter(Boolean);
+  assert.ok(kyGroups.includes("Cities") && kyGroups.includes("County government"));
+  assert.ok(!kyGroups.includes("Townships"), "Kentucky has no civil townships");
+  assert.match(el("jur-note").textContent, /no civil townships/);
+  el("jur-unit").value = "ky-henderson-city-henderson";
+  el("jur-unit").dispatch("change");
+  assert.match(el("jur-note").textContent, /not eligibility/);
+  assert.match(el("search-summary").textContent, /type match is not eligibility/);
+  assert.ok(el("card-list").children.length > 0);
+  // Posey County, IN: townships group present, OCRA routing note shown.
+  el("jur-county").value = "18129";
+  el("jur-county").dispatch("change");
+  const poseyGroups = el("jur-unit").children.map(c => c.label).filter(Boolean);
+  assert.ok(poseyGroups.includes("Townships") && poseyGroups.includes("Towns"));
+  el("jur-unit").value = "in-posey-township-point";
+  el("jur-unit").dispatch("change");
+  assert.match(el("jur-note").textContent, /apply through the county/);
+  assert.match(el("search-summary").textContent, /accept this applicant type/);
+  // Reset clears the picker too.
+  el("reset").dispatch("click");
+  assert.equal(el("jur-county").value, "");
+  assert.equal(app.context.window.GrantJurisdictions.selected, null);
+  assert.match(el("search-summary").textContent, /programs match your filters/);
+  assert.equal(app.errors.length, 0);
 });

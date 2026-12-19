@@ -1,0 +1,2247 @@
+{
+  "schema": "tristate.grants.jurisdictions.v1",
+  "as_of": "2026-12-17",
+  "honesty_note": "Jurisdiction-type match is a search filter, never an eligibility determination. Population is null where no cited authoritative figure was loaded; verify thresholds in the current NOFO. Kentucky has no civil townships; Wabash County IL has precincts, not townships.",
+  "counties": [
+    {
+      "name": "Posey",
+      "state": "IN",
+      "county_fips": "18129",
+      "note": "",
+      "precincts": [],
+      "counts": {
+        "township": 10,
+        "city": 1,
+        "town": 4,
+        "village": 0
+      },
+      "sources": [
+        "https://www.in.gov/dlgf/files/2025-reports/POSEY-2024-NARRATIVE.pdf",
+        "https://data.census.gov/profile?g=060XX00US1812911584"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "name": "Vanderburgh",
+      "state": "IN",
+      "county_fips": "18163",
+      "note": "",
+      "precincts": [],
+      "counts": {
+        "township": 8,
+        "city": 1,
+        "town": 1,
+        "village": 0
+      },
+      "sources": [
+        "https://www.in.gov/dlgf/files/2026-reports/2026-budget-orders/Vanderburgh-251230-2026-Budget-Order.pdf",
+        "https://www.stats.indiana.edu/profiles/profiles.asp?scope_choice=a&county_changer=18163"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "name": "Warrick",
+      "state": "IN",
+      "county_fips": "18173",
+      "note": "",
+      "precincts": [],
+      "counts": {
+        "township": 10,
+        "city": 1,
+        "town": 6,
+        "village": 0
+      },
+      "sources": [
+        "https://www.in.gov/dlgf/files/2026-reports/2026-budget-orders/Warrick-260114-2026-Budget-Order.pdf",
+        "https://data.census.gov/profile/Warrick_County,_India..?g=0500000US18173"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "name": "Gibson",
+      "state": "IN",
+      "county_fips": "18051",
+      "note": "Buckskin and Johnson are CDPs, not incorporated.",
+      "precincts": [],
+      "counts": {
+        "township": 10,
+        "city": 2,
+        "town": 8,
+        "village": 0
+      },
+      "sources": [
+        "https://www.in.gov/dA/9f63b6a799/Gibson-260114-2026-Budget-Order.pdf?language_id=1",
+        "http://www.hoosierdata.in.gov/profiles.asp?scope_choice=a&county_changer=18051&button1=Get+Profile&id=2&page_path=Area+Profiles&path_id=11&menu_level=smenu1&panel_number=1"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "name": "Henderson",
+      "state": "KY",
+      "county_fips": "21101",
+      "note": "Kentucky has no civil townships. Census county divisions are statistical only, not governments; magisterial districts are fiscal-court election districts, not grant applicants. Unincorporated-area projects apply through the county fiscal court.",
+      "precincts": [],
+      "counts": {
+        "township": 0,
+        "city": 3,
+        "town": 0,
+        "village": 0
+      },
+      "sources": [
+        "https://dlg.ky.gov/grants/federal/cdbg/Pages/default.aspx",
+        "https://www.sos.ky.gov/land/cities/pages/faqs.aspx",
+        "https://data.census.gov/profile?g=050XX00US21101"
+      ],
+      "as_of": "2026-12-17",
+      "townships": []
+    },
+    {
+      "name": "Union",
+      "state": "KY",
+      "county_fips": "21225",
+      "note": "Kentucky has no civil townships. Census county divisions are statistical only, not governments; magisterial districts are fiscal-court election districts, not grant applicants. Unincorporated-area projects apply through the county fiscal court.",
+      "precincts": [],
+      "counts": {
+        "township": 0,
+        "city": 4,
+        "town": 0,
+        "village": 0
+      },
+      "sources": [
+        "https://www.sos.ky.gov/land/cities/pages/faqs.aspx",
+        "http://kyola.org/index.php/county-city-links"
+      ],
+      "as_of": "2026-12-17",
+      "townships": []
+    },
+    {
+      "name": "White",
+      "state": "IL",
+      "county_fips": "17193",
+      "note": "",
+      "precincts": [],
+      "counts": {
+        "township": 10,
+        "city": 2,
+        "town": 0,
+        "village": 9
+      },
+      "sources": [
+        "https://apps.ilsos.gov/isa/localGovNameIndexSearch.do?county=WHITE",
+        "https://www.ilsos.gov/departments/archives/irad/white.html"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "name": "Wabash",
+      "state": "IL",
+      "county_fips": "17185",
+      "note": "Wabash County has never adopted township government; it is divided into precincts, which are not civil townships or grant applicants. Unincorporated-area projects apply through the county.",
+      "precincts": [
+        "Bellmont",
+        "Coffee",
+        "Compton",
+        "Friendsville",
+        "Lancaster",
+        "Lick Prairie",
+        "Mt. Carmel",
+        "Wabash"
+      ],
+      "counts": {
+        "township": 0,
+        "city": 1,
+        "town": 0,
+        "village": 3
+      },
+      "sources": [
+        "https://apps.ilsos.gov/isa/localGovNameIndexSearch.do?county=WABASH",
+        "https://www.ilsos.gov/departments/archives/irad/wabash.html"
+      ],
+      "as_of": "2026-12-17",
+      "townships": []
+    },
+    {
+      "name": "Gallatin",
+      "state": "IL",
+      "county_fips": "17059",
+      "note": "",
+      "precincts": [],
+      "counts": {
+        "township": 10,
+        "city": 1,
+        "town": 0,
+        "village": 6
+      },
+      "sources": [
+        "https://apps.ilsos.gov/isa/localGovNameIndexSearch.do?county=GALLATIN",
+        "https://www.ilsos.gov/departments/archives/irad/gallatin.html",
+        "https://gallatinco.illinois.gov/wp-content/uploads/2025/03/Notice-of-Election-April-1-2025-Consolidated.pdf"
+      ],
+      "as_of": "2026-12-17"
+    }
+  ],
+  "jurisdictions": [
+    {
+      "id": "in-posey-county",
+      "name": "Posey County",
+      "type": "county",
+      "county": "Posey",
+      "county_fips": "18129",
+      "state": "IN",
+      "geoid": "18129",
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://www.in.gov/dlgf/files/2025-reports/POSEY-2024-NARRATIVE.pdf",
+        "https://data.census.gov/profile?g=060XX00US1812911584"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-posey-township-bethel",
+      "name": "Bethel Township",
+      "type": "township",
+      "county": "Posey",
+      "county_fips": "18129",
+      "state": "IN",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://www.in.gov/dlgf/files/2025-reports/POSEY-2024-NARRATIVE.pdf",
+        "https://data.census.gov/profile?g=060XX00US1812911584"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-posey-township-black",
+      "name": "Black Township",
+      "type": "township",
+      "county": "Posey",
+      "county_fips": "18129",
+      "state": "IN",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://www.in.gov/dlgf/files/2025-reports/POSEY-2024-NARRATIVE.pdf",
+        "https://data.census.gov/profile?g=060XX00US1812911584"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-posey-township-center",
+      "name": "Center Township",
+      "type": "township",
+      "county": "Posey",
+      "county_fips": "18129",
+      "state": "IN",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://www.in.gov/dlgf/files/2025-reports/POSEY-2024-NARRATIVE.pdf",
+        "https://data.census.gov/profile?g=060XX00US1812911584"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-posey-township-harmony",
+      "name": "Harmony Township",
+      "type": "township",
+      "county": "Posey",
+      "county_fips": "18129",
+      "state": "IN",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://www.in.gov/dlgf/files/2025-reports/POSEY-2024-NARRATIVE.pdf",
+        "https://data.census.gov/profile?g=060XX00US1812911584"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-posey-township-lynn",
+      "name": "Lynn Township",
+      "type": "township",
+      "county": "Posey",
+      "county_fips": "18129",
+      "state": "IN",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://www.in.gov/dlgf/files/2025-reports/POSEY-2024-NARRATIVE.pdf",
+        "https://data.census.gov/profile?g=060XX00US1812911584"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-posey-township-marrs",
+      "name": "Marrs Township",
+      "type": "township",
+      "county": "Posey",
+      "county_fips": "18129",
+      "state": "IN",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://www.in.gov/dlgf/files/2025-reports/POSEY-2024-NARRATIVE.pdf",
+        "https://data.census.gov/profile?g=060XX00US1812911584"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-posey-township-point",
+      "name": "Point Township",
+      "type": "township",
+      "county": "Posey",
+      "county_fips": "18129",
+      "state": "IN",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://www.in.gov/dlgf/files/2025-reports/POSEY-2024-NARRATIVE.pdf",
+        "https://data.census.gov/profile?g=060XX00US1812911584"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-posey-township-robb",
+      "name": "Robb Township",
+      "type": "township",
+      "county": "Posey",
+      "county_fips": "18129",
+      "state": "IN",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://www.in.gov/dlgf/files/2025-reports/POSEY-2024-NARRATIVE.pdf",
+        "https://data.census.gov/profile?g=060XX00US1812911584"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-posey-township-robinson",
+      "name": "Robinson Township",
+      "type": "township",
+      "county": "Posey",
+      "county_fips": "18129",
+      "state": "IN",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://www.in.gov/dlgf/files/2025-reports/POSEY-2024-NARRATIVE.pdf",
+        "https://data.census.gov/profile?g=060XX00US1812911584"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-posey-township-smith",
+      "name": "Smith Township",
+      "type": "township",
+      "county": "Posey",
+      "county_fips": "18129",
+      "state": "IN",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://www.in.gov/dlgf/files/2025-reports/POSEY-2024-NARRATIVE.pdf",
+        "https://data.census.gov/profile?g=060XX00US1812911584"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-posey-city-mount-vernon",
+      "name": "Mount Vernon",
+      "type": "city",
+      "county": "Posey",
+      "county_fips": "18129",
+      "state": "IN",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "county seat",
+      "sources": [
+        "https://www.in.gov/dlgf/files/2025-reports/POSEY-2024-NARRATIVE.pdf",
+        "https://data.census.gov/profile?g=060XX00US1812911584"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-posey-town-cynthiana",
+      "name": "Cynthiana",
+      "type": "town",
+      "county": "Posey",
+      "county_fips": "18129",
+      "state": "IN",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://www.in.gov/dlgf/files/2025-reports/POSEY-2024-NARRATIVE.pdf",
+        "https://data.census.gov/profile?g=060XX00US1812911584"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-posey-town-griffin",
+      "name": "Griffin",
+      "type": "town",
+      "county": "Posey",
+      "county_fips": "18129",
+      "state": "IN",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://www.in.gov/dlgf/files/2025-reports/POSEY-2024-NARRATIVE.pdf",
+        "https://data.census.gov/profile?g=060XX00US1812911584"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-posey-town-new-harmony",
+      "name": "New Harmony",
+      "type": "town",
+      "county": "Posey",
+      "county_fips": "18129",
+      "state": "IN",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://www.in.gov/dlgf/files/2025-reports/POSEY-2024-NARRATIVE.pdf",
+        "https://data.census.gov/profile?g=060XX00US1812911584"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-posey-town-poseyville",
+      "name": "Poseyville",
+      "type": "town",
+      "county": "Posey",
+      "county_fips": "18129",
+      "state": "IN",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://www.in.gov/dlgf/files/2025-reports/POSEY-2024-NARRATIVE.pdf",
+        "https://data.census.gov/profile?g=060XX00US1812911584"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-vanderburgh-county",
+      "name": "Vanderburgh County",
+      "type": "county",
+      "county": "Vanderburgh",
+      "county_fips": "18163",
+      "state": "IN",
+      "geoid": "18163",
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://www.in.gov/dlgf/files/2026-reports/2026-budget-orders/Vanderburgh-251230-2026-Budget-Order.pdf",
+        "https://www.stats.indiana.edu/profiles/profiles.asp?scope_choice=a&county_changer=18163"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-vanderburgh-township-armstrong",
+      "name": "Armstrong Township",
+      "type": "township",
+      "county": "Vanderburgh",
+      "county_fips": "18163",
+      "state": "IN",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://www.in.gov/dlgf/files/2026-reports/2026-budget-orders/Vanderburgh-251230-2026-Budget-Order.pdf",
+        "https://www.stats.indiana.edu/profiles/profiles.asp?scope_choice=a&county_changer=18163"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-vanderburgh-township-center",
+      "name": "Center Township",
+      "type": "township",
+      "county": "Vanderburgh",
+      "county_fips": "18163",
+      "state": "IN",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://www.in.gov/dlgf/files/2026-reports/2026-budget-orders/Vanderburgh-251230-2026-Budget-Order.pdf",
+        "https://www.stats.indiana.edu/profiles/profiles.asp?scope_choice=a&county_changer=18163"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-vanderburgh-township-german",
+      "name": "German Township",
+      "type": "township",
+      "county": "Vanderburgh",
+      "county_fips": "18163",
+      "state": "IN",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://www.in.gov/dlgf/files/2026-reports/2026-budget-orders/Vanderburgh-251230-2026-Budget-Order.pdf",
+        "https://www.stats.indiana.edu/profiles/profiles.asp?scope_choice=a&county_changer=18163"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-vanderburgh-township-knight",
+      "name": "Knight Township",
+      "type": "township",
+      "county": "Vanderburgh",
+      "county_fips": "18163",
+      "state": "IN",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://www.in.gov/dlgf/files/2026-reports/2026-budget-orders/Vanderburgh-251230-2026-Budget-Order.pdf",
+        "https://www.stats.indiana.edu/profiles/profiles.asp?scope_choice=a&county_changer=18163"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-vanderburgh-township-perry",
+      "name": "Perry Township",
+      "type": "township",
+      "county": "Vanderburgh",
+      "county_fips": "18163",
+      "state": "IN",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://www.in.gov/dlgf/files/2026-reports/2026-budget-orders/Vanderburgh-251230-2026-Budget-Order.pdf",
+        "https://www.stats.indiana.edu/profiles/profiles.asp?scope_choice=a&county_changer=18163"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-vanderburgh-township-pigeon",
+      "name": "Pigeon Township",
+      "type": "township",
+      "county": "Vanderburgh",
+      "county_fips": "18163",
+      "state": "IN",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://www.in.gov/dlgf/files/2026-reports/2026-budget-orders/Vanderburgh-251230-2026-Budget-Order.pdf",
+        "https://www.stats.indiana.edu/profiles/profiles.asp?scope_choice=a&county_changer=18163"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-vanderburgh-township-scott",
+      "name": "Scott Township",
+      "type": "township",
+      "county": "Vanderburgh",
+      "county_fips": "18163",
+      "state": "IN",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://www.in.gov/dlgf/files/2026-reports/2026-budget-orders/Vanderburgh-251230-2026-Budget-Order.pdf",
+        "https://www.stats.indiana.edu/profiles/profiles.asp?scope_choice=a&county_changer=18163"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-vanderburgh-township-union",
+      "name": "Union Township",
+      "type": "township",
+      "county": "Vanderburgh",
+      "county_fips": "18163",
+      "state": "IN",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://www.in.gov/dlgf/files/2026-reports/2026-budget-orders/Vanderburgh-251230-2026-Budget-Order.pdf",
+        "https://www.stats.indiana.edu/profiles/profiles.asp?scope_choice=a&county_changer=18163"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-vanderburgh-city-evansville",
+      "name": "Evansville",
+      "type": "city",
+      "county": "Vanderburgh",
+      "county_fips": "18163",
+      "state": "IN",
+      "geoid": "1822000",
+      "population": null,
+      "multi_county": false,
+      "note": "county seat; wholly in Vanderburgh County",
+      "sources": [
+        "https://www.in.gov/dlgf/files/2026-reports/2026-budget-orders/Vanderburgh-251230-2026-Budget-Order.pdf",
+        "https://www.stats.indiana.edu/profiles/profiles.asp?scope_choice=a&county_changer=18163"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-vanderburgh-town-darmstadt",
+      "name": "Darmstadt",
+      "type": "town",
+      "county": "Vanderburgh",
+      "county_fips": "18163",
+      "state": "IN",
+      "geoid": "1816858",
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://www.in.gov/dlgf/files/2026-reports/2026-budget-orders/Vanderburgh-251230-2026-Budget-Order.pdf",
+        "https://www.stats.indiana.edu/profiles/profiles.asp?scope_choice=a&county_changer=18163"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-warrick-county",
+      "name": "Warrick County",
+      "type": "county",
+      "county": "Warrick",
+      "county_fips": "18173",
+      "state": "IN",
+      "geoid": "18173",
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://www.in.gov/dlgf/files/2026-reports/2026-budget-orders/Warrick-260114-2026-Budget-Order.pdf",
+        "https://data.census.gov/profile/Warrick_County,_India..?g=0500000US18173"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-warrick-township-anderson",
+      "name": "Anderson Township",
+      "type": "township",
+      "county": "Warrick",
+      "county_fips": "18173",
+      "state": "IN",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://www.in.gov/dlgf/files/2026-reports/2026-budget-orders/Warrick-260114-2026-Budget-Order.pdf",
+        "https://data.census.gov/profile/Warrick_County,_India..?g=0500000US18173"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-warrick-township-boon",
+      "name": "Boon Township",
+      "type": "township",
+      "county": "Warrick",
+      "county_fips": "18173",
+      "state": "IN",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://www.in.gov/dlgf/files/2026-reports/2026-budget-orders/Warrick-260114-2026-Budget-Order.pdf",
+        "https://data.census.gov/profile/Warrick_County,_India..?g=0500000US18173"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-warrick-township-campbell",
+      "name": "Campbell Township",
+      "type": "township",
+      "county": "Warrick",
+      "county_fips": "18173",
+      "state": "IN",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://www.in.gov/dlgf/files/2026-reports/2026-budget-orders/Warrick-260114-2026-Budget-Order.pdf",
+        "https://data.census.gov/profile/Warrick_County,_India..?g=0500000US18173"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-warrick-township-greer",
+      "name": "Greer Township",
+      "type": "township",
+      "county": "Warrick",
+      "county_fips": "18173",
+      "state": "IN",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://www.in.gov/dlgf/files/2026-reports/2026-budget-orders/Warrick-260114-2026-Budget-Order.pdf",
+        "https://data.census.gov/profile/Warrick_County,_India..?g=0500000US18173"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-warrick-township-hart",
+      "name": "Hart Township",
+      "type": "township",
+      "county": "Warrick",
+      "county_fips": "18173",
+      "state": "IN",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://www.in.gov/dlgf/files/2026-reports/2026-budget-orders/Warrick-260114-2026-Budget-Order.pdf",
+        "https://data.census.gov/profile/Warrick_County,_India..?g=0500000US18173"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-warrick-township-lane",
+      "name": "Lane Township",
+      "type": "township",
+      "county": "Warrick",
+      "county_fips": "18173",
+      "state": "IN",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://www.in.gov/dlgf/files/2026-reports/2026-budget-orders/Warrick-260114-2026-Budget-Order.pdf",
+        "https://data.census.gov/profile/Warrick_County,_India..?g=0500000US18173"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-warrick-township-ohio",
+      "name": "Ohio Township",
+      "type": "township",
+      "county": "Warrick",
+      "county_fips": "18173",
+      "state": "IN",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://www.in.gov/dlgf/files/2026-reports/2026-budget-orders/Warrick-260114-2026-Budget-Order.pdf",
+        "https://data.census.gov/profile/Warrick_County,_India..?g=0500000US18173"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-warrick-township-owen",
+      "name": "Owen Township",
+      "type": "township",
+      "county": "Warrick",
+      "county_fips": "18173",
+      "state": "IN",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://www.in.gov/dlgf/files/2026-reports/2026-budget-orders/Warrick-260114-2026-Budget-Order.pdf",
+        "https://data.census.gov/profile/Warrick_County,_India..?g=0500000US18173"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-warrick-township-pigeon",
+      "name": "Pigeon Township",
+      "type": "township",
+      "county": "Warrick",
+      "county_fips": "18173",
+      "state": "IN",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://www.in.gov/dlgf/files/2026-reports/2026-budget-orders/Warrick-260114-2026-Budget-Order.pdf",
+        "https://data.census.gov/profile/Warrick_County,_India..?g=0500000US18173"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-warrick-township-skelton",
+      "name": "Skelton Township",
+      "type": "township",
+      "county": "Warrick",
+      "county_fips": "18173",
+      "state": "IN",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://www.in.gov/dlgf/files/2026-reports/2026-budget-orders/Warrick-260114-2026-Budget-Order.pdf",
+        "https://data.census.gov/profile/Warrick_County,_India..?g=0500000US18173"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-warrick-city-boonville",
+      "name": "Boonville",
+      "type": "city",
+      "county": "Warrick",
+      "county_fips": "18173",
+      "state": "IN",
+      "geoid": "1806616",
+      "population": null,
+      "multi_county": false,
+      "note": "county seat",
+      "sources": [
+        "https://www.in.gov/dlgf/files/2026-reports/2026-budget-orders/Warrick-260114-2026-Budget-Order.pdf",
+        "https://data.census.gov/profile/Warrick_County,_India..?g=0500000US18173"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-warrick-town-chandler",
+      "name": "Chandler",
+      "type": "town",
+      "county": "Warrick",
+      "county_fips": "18173",
+      "state": "IN",
+      "geoid": "1812034",
+      "population": null,
+      "multi_county": false,
+      "note": "straddles Ohio and Boon townships",
+      "sources": [
+        "https://www.in.gov/dlgf/files/2026-reports/2026-budget-orders/Warrick-260114-2026-Budget-Order.pdf",
+        "https://data.census.gov/profile/Warrick_County,_India..?g=0500000US18173"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-warrick-town-elberfeld",
+      "name": "Elberfeld",
+      "type": "town",
+      "county": "Warrick",
+      "county_fips": "18173",
+      "state": "IN",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://www.in.gov/dlgf/files/2026-reports/2026-budget-orders/Warrick-260114-2026-Budget-Order.pdf",
+        "https://data.census.gov/profile/Warrick_County,_India..?g=0500000US18173"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-warrick-town-lynnville",
+      "name": "Lynnville",
+      "type": "town",
+      "county": "Warrick",
+      "county_fips": "18173",
+      "state": "IN",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://www.in.gov/dlgf/files/2026-reports/2026-budget-orders/Warrick-260114-2026-Budget-Order.pdf",
+        "https://data.census.gov/profile/Warrick_County,_India..?g=0500000US18173"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-warrick-town-newburgh",
+      "name": "Newburgh",
+      "type": "town",
+      "county": "Warrick",
+      "county_fips": "18173",
+      "state": "IN",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://www.in.gov/dlgf/files/2026-reports/2026-budget-orders/Warrick-260114-2026-Budget-Order.pdf",
+        "https://data.census.gov/profile/Warrick_County,_India..?g=0500000US18173"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-warrick-town-tennyson",
+      "name": "Tennyson",
+      "type": "town",
+      "county": "Warrick",
+      "county_fips": "18173",
+      "state": "IN",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://www.in.gov/dlgf/files/2026-reports/2026-budget-orders/Warrick-260114-2026-Budget-Order.pdf",
+        "https://data.census.gov/profile/Warrick_County,_India..?g=0500000US18173"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-warrick-town-victoria-woods",
+      "name": "Victoria Woods",
+      "type": "town",
+      "county": "Warrick",
+      "county_fips": "18173",
+      "state": "IN",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "incorporated 2023; in DLGF 2026 budget order, absent from Census estimates place list; GEOID unverified",
+      "sources": [
+        "https://www.in.gov/dlgf/files/2026-reports/2026-budget-orders/Warrick-260114-2026-Budget-Order.pdf",
+        "https://data.census.gov/profile/Warrick_County,_India..?g=0500000US18173"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-gibson-county",
+      "name": "Gibson County",
+      "type": "county",
+      "county": "Gibson",
+      "county_fips": "18051",
+      "state": "IN",
+      "geoid": "18051",
+      "population": null,
+      "multi_county": false,
+      "note": "Buckskin and Johnson are CDPs, not incorporated.",
+      "sources": [
+        "https://www.in.gov/dA/9f63b6a799/Gibson-260114-2026-Budget-Order.pdf?language_id=1",
+        "http://www.hoosierdata.in.gov/profiles.asp?scope_choice=a&county_changer=18051&button1=Get+Profile&id=2&page_path=Area+Profiles&path_id=11&menu_level=smenu1&panel_number=1"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-gibson-township-barton",
+      "name": "Barton Township",
+      "type": "township",
+      "county": "Gibson",
+      "county_fips": "18051",
+      "state": "IN",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://www.in.gov/dA/9f63b6a799/Gibson-260114-2026-Budget-Order.pdf?language_id=1",
+        "http://www.hoosierdata.in.gov/profiles.asp?scope_choice=a&county_changer=18051&button1=Get+Profile&id=2&page_path=Area+Profiles&path_id=11&menu_level=smenu1&panel_number=1"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-gibson-township-center",
+      "name": "Center Township",
+      "type": "township",
+      "county": "Gibson",
+      "county_fips": "18051",
+      "state": "IN",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://www.in.gov/dA/9f63b6a799/Gibson-260114-2026-Budget-Order.pdf?language_id=1",
+        "http://www.hoosierdata.in.gov/profiles.asp?scope_choice=a&county_changer=18051&button1=Get+Profile&id=2&page_path=Area+Profiles&path_id=11&menu_level=smenu1&panel_number=1"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-gibson-township-columbia",
+      "name": "Columbia Township",
+      "type": "township",
+      "county": "Gibson",
+      "county_fips": "18051",
+      "state": "IN",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://www.in.gov/dA/9f63b6a799/Gibson-260114-2026-Budget-Order.pdf?language_id=1",
+        "http://www.hoosierdata.in.gov/profiles.asp?scope_choice=a&county_changer=18051&button1=Get+Profile&id=2&page_path=Area+Profiles&path_id=11&menu_level=smenu1&panel_number=1"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-gibson-township-johnson",
+      "name": "Johnson Township",
+      "type": "township",
+      "county": "Gibson",
+      "county_fips": "18051",
+      "state": "IN",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://www.in.gov/dA/9f63b6a799/Gibson-260114-2026-Budget-Order.pdf?language_id=1",
+        "http://www.hoosierdata.in.gov/profiles.asp?scope_choice=a&county_changer=18051&button1=Get+Profile&id=2&page_path=Area+Profiles&path_id=11&menu_level=smenu1&panel_number=1"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-gibson-township-montgomery",
+      "name": "Montgomery Township",
+      "type": "township",
+      "county": "Gibson",
+      "county_fips": "18051",
+      "state": "IN",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://www.in.gov/dA/9f63b6a799/Gibson-260114-2026-Budget-Order.pdf?language_id=1",
+        "http://www.hoosierdata.in.gov/profiles.asp?scope_choice=a&county_changer=18051&button1=Get+Profile&id=2&page_path=Area+Profiles&path_id=11&menu_level=smenu1&panel_number=1"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-gibson-township-patoka",
+      "name": "Patoka Township",
+      "type": "township",
+      "county": "Gibson",
+      "county_fips": "18051",
+      "state": "IN",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://www.in.gov/dA/9f63b6a799/Gibson-260114-2026-Budget-Order.pdf?language_id=1",
+        "http://www.hoosierdata.in.gov/profiles.asp?scope_choice=a&county_changer=18051&button1=Get+Profile&id=2&page_path=Area+Profiles&path_id=11&menu_level=smenu1&panel_number=1"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-gibson-township-union",
+      "name": "Union Township",
+      "type": "township",
+      "county": "Gibson",
+      "county_fips": "18051",
+      "state": "IN",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://www.in.gov/dA/9f63b6a799/Gibson-260114-2026-Budget-Order.pdf?language_id=1",
+        "http://www.hoosierdata.in.gov/profiles.asp?scope_choice=a&county_changer=18051&button1=Get+Profile&id=2&page_path=Area+Profiles&path_id=11&menu_level=smenu1&panel_number=1"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-gibson-township-wabash",
+      "name": "Wabash Township",
+      "type": "township",
+      "county": "Gibson",
+      "county_fips": "18051",
+      "state": "IN",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://www.in.gov/dA/9f63b6a799/Gibson-260114-2026-Budget-Order.pdf?language_id=1",
+        "http://www.hoosierdata.in.gov/profiles.asp?scope_choice=a&county_changer=18051&button1=Get+Profile&id=2&page_path=Area+Profiles&path_id=11&menu_level=smenu1&panel_number=1"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-gibson-township-washington",
+      "name": "Washington Township",
+      "type": "township",
+      "county": "Gibson",
+      "county_fips": "18051",
+      "state": "IN",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://www.in.gov/dA/9f63b6a799/Gibson-260114-2026-Budget-Order.pdf?language_id=1",
+        "http://www.hoosierdata.in.gov/profiles.asp?scope_choice=a&county_changer=18051&button1=Get+Profile&id=2&page_path=Area+Profiles&path_id=11&menu_level=smenu1&panel_number=1"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-gibson-township-white-river",
+      "name": "White River Township",
+      "type": "township",
+      "county": "Gibson",
+      "county_fips": "18051",
+      "state": "IN",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://www.in.gov/dA/9f63b6a799/Gibson-260114-2026-Budget-Order.pdf?language_id=1",
+        "http://www.hoosierdata.in.gov/profiles.asp?scope_choice=a&county_changer=18051&button1=Get+Profile&id=2&page_path=Area+Profiles&path_id=11&menu_level=smenu1&panel_number=1"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-gibson-city-princeton",
+      "name": "Princeton",
+      "type": "city",
+      "county": "Gibson",
+      "county_fips": "18051",
+      "state": "IN",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "county seat",
+      "sources": [
+        "https://www.in.gov/dA/9f63b6a799/Gibson-260114-2026-Budget-Order.pdf?language_id=1",
+        "http://www.hoosierdata.in.gov/profiles.asp?scope_choice=a&county_changer=18051&button1=Get+Profile&id=2&page_path=Area+Profiles&path_id=11&menu_level=smenu1&panel_number=1"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-gibson-city-oakland-city",
+      "name": "Oakland City",
+      "type": "city",
+      "county": "Gibson",
+      "county_fips": "18051",
+      "state": "IN",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://www.in.gov/dA/9f63b6a799/Gibson-260114-2026-Budget-Order.pdf?language_id=1",
+        "http://www.hoosierdata.in.gov/profiles.asp?scope_choice=a&county_changer=18051&button1=Get+Profile&id=2&page_path=Area+Profiles&path_id=11&menu_level=smenu1&panel_number=1"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-gibson-town-fort-branch",
+      "name": "Fort Branch",
+      "type": "town",
+      "county": "Gibson",
+      "county_fips": "18051",
+      "state": "IN",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://www.in.gov/dA/9f63b6a799/Gibson-260114-2026-Budget-Order.pdf?language_id=1",
+        "http://www.hoosierdata.in.gov/profiles.asp?scope_choice=a&county_changer=18051&button1=Get+Profile&id=2&page_path=Area+Profiles&path_id=11&menu_level=smenu1&panel_number=1"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-gibson-town-francisco",
+      "name": "Francisco",
+      "type": "town",
+      "county": "Gibson",
+      "county_fips": "18051",
+      "state": "IN",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://www.in.gov/dA/9f63b6a799/Gibson-260114-2026-Budget-Order.pdf?language_id=1",
+        "http://www.hoosierdata.in.gov/profiles.asp?scope_choice=a&county_changer=18051&button1=Get+Profile&id=2&page_path=Area+Profiles&path_id=11&menu_level=smenu1&panel_number=1"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-gibson-town-haubstadt",
+      "name": "Haubstadt",
+      "type": "town",
+      "county": "Gibson",
+      "county_fips": "18051",
+      "state": "IN",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://www.in.gov/dA/9f63b6a799/Gibson-260114-2026-Budget-Order.pdf?language_id=1",
+        "http://www.hoosierdata.in.gov/profiles.asp?scope_choice=a&county_changer=18051&button1=Get+Profile&id=2&page_path=Area+Profiles&path_id=11&menu_level=smenu1&panel_number=1"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-gibson-town-hazleton",
+      "name": "Hazleton",
+      "type": "town",
+      "county": "Gibson",
+      "county_fips": "18051",
+      "state": "IN",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://www.in.gov/dA/9f63b6a799/Gibson-260114-2026-Budget-Order.pdf?language_id=1",
+        "http://www.hoosierdata.in.gov/profiles.asp?scope_choice=a&county_changer=18051&button1=Get+Profile&id=2&page_path=Area+Profiles&path_id=11&menu_level=smenu1&panel_number=1"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-gibson-town-mackey",
+      "name": "Mackey",
+      "type": "town",
+      "county": "Gibson",
+      "county_fips": "18051",
+      "state": "IN",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://www.in.gov/dA/9f63b6a799/Gibson-260114-2026-Budget-Order.pdf?language_id=1",
+        "http://www.hoosierdata.in.gov/profiles.asp?scope_choice=a&county_changer=18051&button1=Get+Profile&id=2&page_path=Area+Profiles&path_id=11&menu_level=smenu1&panel_number=1"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-gibson-town-owensville",
+      "name": "Owensville",
+      "type": "town",
+      "county": "Gibson",
+      "county_fips": "18051",
+      "state": "IN",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://www.in.gov/dA/9f63b6a799/Gibson-260114-2026-Budget-Order.pdf?language_id=1",
+        "http://www.hoosierdata.in.gov/profiles.asp?scope_choice=a&county_changer=18051&button1=Get+Profile&id=2&page_path=Area+Profiles&path_id=11&menu_level=smenu1&panel_number=1"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-gibson-town-patoka",
+      "name": "Patoka",
+      "type": "town",
+      "county": "Gibson",
+      "county_fips": "18051",
+      "state": "IN",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "distinct from Patoka Township",
+      "sources": [
+        "https://www.in.gov/dA/9f63b6a799/Gibson-260114-2026-Budget-Order.pdf?language_id=1",
+        "http://www.hoosierdata.in.gov/profiles.asp?scope_choice=a&county_changer=18051&button1=Get+Profile&id=2&page_path=Area+Profiles&path_id=11&menu_level=smenu1&panel_number=1"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "in-gibson-town-somerville",
+      "name": "Somerville",
+      "type": "town",
+      "county": "Gibson",
+      "county_fips": "18051",
+      "state": "IN",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://www.in.gov/dA/9f63b6a799/Gibson-260114-2026-Budget-Order.pdf?language_id=1",
+        "http://www.hoosierdata.in.gov/profiles.asp?scope_choice=a&county_changer=18051&button1=Get+Profile&id=2&page_path=Area+Profiles&path_id=11&menu_level=smenu1&panel_number=1"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "ky-henderson-county",
+      "name": "Henderson County",
+      "type": "county",
+      "county": "Henderson",
+      "county_fips": "21101",
+      "state": "KY",
+      "geoid": "21101",
+      "population": null,
+      "multi_county": false,
+      "note": "Kentucky has no civil townships. Census county divisions are statistical only, not governments; magisterial districts are fiscal-court election districts, not grant applicants. Unincorporated-area projects apply through the county fiscal court.",
+      "sources": [
+        "https://dlg.ky.gov/grants/federal/cdbg/Pages/default.aspx",
+        "https://www.sos.ky.gov/land/cities/pages/faqs.aspx",
+        "https://data.census.gov/profile?g=050XX00US21101"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "ky-henderson-city-henderson",
+      "name": "Henderson",
+      "type": "city",
+      "county": "Henderson",
+      "county_fips": "21101",
+      "state": "KY",
+      "geoid": "2135866",
+      "population": null,
+      "multi_county": false,
+      "note": "county seat; Home Rule class; HUD CDBG entitlement community excluded from Kentucky state CDBG",
+      "sources": [
+        "https://dlg.ky.gov/grants/federal/cdbg/Pages/default.aspx",
+        "https://www.sos.ky.gov/land/cities/pages/faqs.aspx",
+        "https://data.census.gov/profile?g=050XX00US21101"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "ky-henderson-city-corydon",
+      "name": "Corydon",
+      "type": "city",
+      "county": "Henderson",
+      "county_fips": "21101",
+      "state": "KY",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "Home Rule class",
+      "sources": [
+        "https://dlg.ky.gov/grants/federal/cdbg/Pages/default.aspx",
+        "https://www.sos.ky.gov/land/cities/pages/faqs.aspx",
+        "https://data.census.gov/profile?g=050XX00US21101"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "ky-henderson-city-robards",
+      "name": "Robards",
+      "type": "city",
+      "county": "Henderson",
+      "county_fips": "21101",
+      "state": "KY",
+      "geoid": "2165874",
+      "population": null,
+      "multi_county": false,
+      "note": "Home Rule class",
+      "sources": [
+        "https://dlg.ky.gov/grants/federal/cdbg/Pages/default.aspx",
+        "https://www.sos.ky.gov/land/cities/pages/faqs.aspx",
+        "https://data.census.gov/profile?g=050XX00US21101"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "ky-union-county",
+      "name": "Union County",
+      "type": "county",
+      "county": "Union",
+      "county_fips": "21225",
+      "state": "KY",
+      "geoid": "21225",
+      "population": null,
+      "multi_county": false,
+      "note": "Kentucky has no civil townships. Census county divisions are statistical only, not governments; magisterial districts are fiscal-court election districts, not grant applicants. Unincorporated-area projects apply through the county fiscal court.",
+      "sources": [
+        "https://www.sos.ky.gov/land/cities/pages/faqs.aspx",
+        "http://kyola.org/index.php/county-city-links"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "ky-union-city-morganfield",
+      "name": "Morganfield",
+      "type": "city",
+      "county": "Union",
+      "county_fips": "21225",
+      "state": "KY",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "county seat; Home Rule class",
+      "sources": [
+        "https://www.sos.ky.gov/land/cities/pages/faqs.aspx",
+        "http://kyola.org/index.php/county-city-links"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "ky-union-city-sturgis",
+      "name": "Sturgis",
+      "type": "city",
+      "county": "Union",
+      "county_fips": "21225",
+      "state": "KY",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "Home Rule class",
+      "sources": [
+        "https://www.sos.ky.gov/land/cities/pages/faqs.aspx",
+        "http://kyola.org/index.php/county-city-links"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "ky-union-city-uniontown",
+      "name": "Uniontown",
+      "type": "city",
+      "county": "Union",
+      "county_fips": "21225",
+      "state": "KY",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "Home Rule class",
+      "sources": [
+        "https://www.sos.ky.gov/land/cities/pages/faqs.aspx",
+        "http://kyola.org/index.php/county-city-links"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "ky-union-city-waverly",
+      "name": "Waverly",
+      "type": "city",
+      "county": "Union",
+      "county_fips": "21225",
+      "state": "KY",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "Home Rule class",
+      "sources": [
+        "https://www.sos.ky.gov/land/cities/pages/faqs.aspx",
+        "http://kyola.org/index.php/county-city-links"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "il-white-county",
+      "name": "White County",
+      "type": "county",
+      "county": "White",
+      "county_fips": "17193",
+      "state": "IL",
+      "geoid": "17193",
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://apps.ilsos.gov/isa/localGovNameIndexSearch.do?county=WHITE",
+        "https://www.ilsos.gov/departments/archives/irad/white.html"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "il-white-township-burnt-prairie",
+      "name": "Burnt Prairie Township",
+      "type": "township",
+      "county": "White",
+      "county_fips": "17193",
+      "state": "IL",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://apps.ilsos.gov/isa/localGovNameIndexSearch.do?county=WHITE",
+        "https://www.ilsos.gov/departments/archives/irad/white.html"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "il-white-township-carmi",
+      "name": "Carmi Township",
+      "type": "township",
+      "county": "White",
+      "county_fips": "17193",
+      "state": "IL",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://apps.ilsos.gov/isa/localGovNameIndexSearch.do?county=WHITE",
+        "https://www.ilsos.gov/departments/archives/irad/white.html"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "il-white-township-emma",
+      "name": "Emma Township",
+      "type": "township",
+      "county": "White",
+      "county_fips": "17193",
+      "state": "IL",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://apps.ilsos.gov/isa/localGovNameIndexSearch.do?county=WHITE",
+        "https://www.ilsos.gov/departments/archives/irad/white.html"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "il-white-township-enfield",
+      "name": "Enfield Township",
+      "type": "township",
+      "county": "White",
+      "county_fips": "17193",
+      "state": "IL",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://apps.ilsos.gov/isa/localGovNameIndexSearch.do?county=WHITE",
+        "https://www.ilsos.gov/departments/archives/irad/white.html"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "il-white-township-gray",
+      "name": "Gray Township",
+      "type": "township",
+      "county": "White",
+      "county_fips": "17193",
+      "state": "IL",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://apps.ilsos.gov/isa/localGovNameIndexSearch.do?county=WHITE",
+        "https://www.ilsos.gov/departments/archives/irad/white.html"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "il-white-township-hawthorne",
+      "name": "Hawthorne Township",
+      "type": "township",
+      "county": "White",
+      "county_fips": "17193",
+      "state": "IL",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://apps.ilsos.gov/isa/localGovNameIndexSearch.do?county=WHITE",
+        "https://www.ilsos.gov/departments/archives/irad/white.html"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "il-white-township-heralds-prairie",
+      "name": "Heralds Prairie Township",
+      "type": "township",
+      "county": "White",
+      "county_fips": "17193",
+      "state": "IL",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://apps.ilsos.gov/isa/localGovNameIndexSearch.do?county=WHITE",
+        "https://www.ilsos.gov/departments/archives/irad/white.html"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "il-white-township-indian-creek",
+      "name": "Indian Creek Township",
+      "type": "township",
+      "county": "White",
+      "county_fips": "17193",
+      "state": "IL",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://apps.ilsos.gov/isa/localGovNameIndexSearch.do?county=WHITE",
+        "https://www.ilsos.gov/departments/archives/irad/white.html"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "il-white-township-mill-shoals",
+      "name": "Mill Shoals Township",
+      "type": "township",
+      "county": "White",
+      "county_fips": "17193",
+      "state": "IL",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://apps.ilsos.gov/isa/localGovNameIndexSearch.do?county=WHITE",
+        "https://www.ilsos.gov/departments/archives/irad/white.html"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "il-white-township-phillips",
+      "name": "Phillips Township",
+      "type": "township",
+      "county": "White",
+      "county_fips": "17193",
+      "state": "IL",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://apps.ilsos.gov/isa/localGovNameIndexSearch.do?county=WHITE",
+        "https://www.ilsos.gov/departments/archives/irad/white.html"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "il-white-city-carmi",
+      "name": "Carmi",
+      "type": "city",
+      "county": "White",
+      "county_fips": "17193",
+      "state": "IL",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "county seat",
+      "sources": [
+        "https://apps.ilsos.gov/isa/localGovNameIndexSearch.do?county=WHITE",
+        "https://www.ilsos.gov/departments/archives/irad/white.html"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "il-white-city-grayville",
+      "name": "Grayville",
+      "type": "city",
+      "county": "White",
+      "county_fips": "17193",
+      "state": "IL",
+      "geoid": "1731165",
+      "population": null,
+      "multi_county": true,
+      "note": "also in Edwards County",
+      "sources": [
+        "https://apps.ilsos.gov/isa/localGovNameIndexSearch.do?county=WHITE",
+        "https://www.ilsos.gov/departments/archives/irad/white.html"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "il-white-village-burnt-prairie",
+      "name": "Burnt Prairie",
+      "type": "village",
+      "county": "White",
+      "county_fips": "17193",
+      "state": "IL",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://apps.ilsos.gov/isa/localGovNameIndexSearch.do?county=WHITE",
+        "https://www.ilsos.gov/departments/archives/irad/white.html"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "il-white-village-crossville",
+      "name": "Crossville",
+      "type": "village",
+      "county": "White",
+      "county_fips": "17193",
+      "state": "IL",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://apps.ilsos.gov/isa/localGovNameIndexSearch.do?county=WHITE",
+        "https://www.ilsos.gov/departments/archives/irad/white.html"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "il-white-village-enfield",
+      "name": "Enfield",
+      "type": "village",
+      "county": "White",
+      "county_fips": "17193",
+      "state": "IL",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://apps.ilsos.gov/isa/localGovNameIndexSearch.do?county=WHITE",
+        "https://www.ilsos.gov/departments/archives/irad/white.html"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "il-white-village-maunie",
+      "name": "Maunie",
+      "type": "village",
+      "county": "White",
+      "county_fips": "17193",
+      "state": "IL",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://apps.ilsos.gov/isa/localGovNameIndexSearch.do?county=WHITE",
+        "https://www.ilsos.gov/departments/archives/irad/white.html"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "il-white-village-mill-shoals",
+      "name": "Mill Shoals",
+      "type": "village",
+      "county": "White",
+      "county_fips": "17193",
+      "state": "IL",
+      "geoid": "1749347",
+      "population": null,
+      "multi_county": true,
+      "note": "also in Wayne County",
+      "sources": [
+        "https://apps.ilsos.gov/isa/localGovNameIndexSearch.do?county=WHITE",
+        "https://www.ilsos.gov/departments/archives/irad/white.html"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "il-white-village-new-haven",
+      "name": "New Haven",
+      "type": "village",
+      "county": "White",
+      "county_fips": "17193",
+      "state": "IL",
+      "geoid": "1752506",
+      "population": null,
+      "multi_county": true,
+      "note": "primary county Gallatin; small White County portion",
+      "sources": [
+        "https://apps.ilsos.gov/isa/localGovNameIndexSearch.do?county=WHITE",
+        "https://www.ilsos.gov/departments/archives/irad/white.html"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "il-white-village-norris-city",
+      "name": "Norris City",
+      "type": "village",
+      "county": "White",
+      "county_fips": "17193",
+      "state": "IL",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "village despite the name",
+      "sources": [
+        "https://apps.ilsos.gov/isa/localGovNameIndexSearch.do?county=WHITE",
+        "https://www.ilsos.gov/departments/archives/irad/white.html"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "il-white-village-phillipstown",
+      "name": "Phillipstown",
+      "type": "village",
+      "county": "White",
+      "county_fips": "17193",
+      "state": "IL",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://apps.ilsos.gov/isa/localGovNameIndexSearch.do?county=WHITE",
+        "https://www.ilsos.gov/departments/archives/irad/white.html"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "il-white-village-springerton",
+      "name": "Springerton",
+      "type": "village",
+      "county": "White",
+      "county_fips": "17193",
+      "state": "IL",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://apps.ilsos.gov/isa/localGovNameIndexSearch.do?county=WHITE",
+        "https://www.ilsos.gov/departments/archives/irad/white.html"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "il-wabash-county",
+      "name": "Wabash County",
+      "type": "county",
+      "county": "Wabash",
+      "county_fips": "17185",
+      "state": "IL",
+      "geoid": "17185",
+      "population": null,
+      "multi_county": false,
+      "note": "Wabash County has never adopted township government; it is divided into precincts, which are not civil townships or grant applicants. Unincorporated-area projects apply through the county.",
+      "sources": [
+        "https://apps.ilsos.gov/isa/localGovNameIndexSearch.do?county=WABASH",
+        "https://www.ilsos.gov/departments/archives/irad/wabash.html"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "il-wabash-city-mount-carmel",
+      "name": "Mount Carmel",
+      "type": "city",
+      "county": "Wabash",
+      "county_fips": "17185",
+      "state": "IL",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "county seat",
+      "sources": [
+        "https://apps.ilsos.gov/isa/localGovNameIndexSearch.do?county=WABASH",
+        "https://www.ilsos.gov/departments/archives/irad/wabash.html"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "il-wabash-village-allendale",
+      "name": "Allendale",
+      "type": "village",
+      "county": "Wabash",
+      "county_fips": "17185",
+      "state": "IL",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://apps.ilsos.gov/isa/localGovNameIndexSearch.do?county=WABASH",
+        "https://www.ilsos.gov/departments/archives/irad/wabash.html"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "il-wabash-village-bellmont",
+      "name": "Bellmont",
+      "type": "village",
+      "county": "Wabash",
+      "county_fips": "17185",
+      "state": "IL",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://apps.ilsos.gov/isa/localGovNameIndexSearch.do?county=WABASH",
+        "https://www.ilsos.gov/departments/archives/irad/wabash.html"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "il-wabash-village-keensburg",
+      "name": "Keensburg",
+      "type": "village",
+      "county": "Wabash",
+      "county_fips": "17185",
+      "state": "IL",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://apps.ilsos.gov/isa/localGovNameIndexSearch.do?county=WABASH",
+        "https://www.ilsos.gov/departments/archives/irad/wabash.html"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "il-gallatin-county",
+      "name": "Gallatin County",
+      "type": "county",
+      "county": "Gallatin",
+      "county_fips": "17059",
+      "state": "IL",
+      "geoid": "17059",
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://apps.ilsos.gov/isa/localGovNameIndexSearch.do?county=GALLATIN",
+        "https://www.ilsos.gov/departments/archives/irad/gallatin.html",
+        "https://gallatinco.illinois.gov/wp-content/uploads/2025/03/Notice-of-Election-April-1-2025-Consolidated.pdf"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "il-gallatin-township-asbury",
+      "name": "Asbury Township",
+      "type": "township",
+      "county": "Gallatin",
+      "county_fips": "17059",
+      "state": "IL",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://apps.ilsos.gov/isa/localGovNameIndexSearch.do?county=GALLATIN",
+        "https://www.ilsos.gov/departments/archives/irad/gallatin.html",
+        "https://gallatinco.illinois.gov/wp-content/uploads/2025/03/Notice-of-Election-April-1-2025-Consolidated.pdf"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "il-gallatin-township-bowlesville",
+      "name": "Bowlesville Township",
+      "type": "township",
+      "county": "Gallatin",
+      "county_fips": "17059",
+      "state": "IL",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://apps.ilsos.gov/isa/localGovNameIndexSearch.do?county=GALLATIN",
+        "https://www.ilsos.gov/departments/archives/irad/gallatin.html",
+        "https://gallatinco.illinois.gov/wp-content/uploads/2025/03/Notice-of-Election-April-1-2025-Consolidated.pdf"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "il-gallatin-township-eagle-creek",
+      "name": "Eagle Creek Township",
+      "type": "township",
+      "county": "Gallatin",
+      "county_fips": "17059",
+      "state": "IL",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://apps.ilsos.gov/isa/localGovNameIndexSearch.do?county=GALLATIN",
+        "https://www.ilsos.gov/departments/archives/irad/gallatin.html",
+        "https://gallatinco.illinois.gov/wp-content/uploads/2025/03/Notice-of-Election-April-1-2025-Consolidated.pdf"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "il-gallatin-township-equality",
+      "name": "Equality Township",
+      "type": "township",
+      "county": "Gallatin",
+      "county_fips": "17059",
+      "state": "IL",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://apps.ilsos.gov/isa/localGovNameIndexSearch.do?county=GALLATIN",
+        "https://www.ilsos.gov/departments/archives/irad/gallatin.html",
+        "https://gallatinco.illinois.gov/wp-content/uploads/2025/03/Notice-of-Election-April-1-2025-Consolidated.pdf"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "il-gallatin-township-gold-hill",
+      "name": "Gold Hill Township",
+      "type": "township",
+      "county": "Gallatin",
+      "county_fips": "17059",
+      "state": "IL",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://apps.ilsos.gov/isa/localGovNameIndexSearch.do?county=GALLATIN",
+        "https://www.ilsos.gov/departments/archives/irad/gallatin.html",
+        "https://gallatinco.illinois.gov/wp-content/uploads/2025/03/Notice-of-Election-April-1-2025-Consolidated.pdf"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "il-gallatin-township-new-haven",
+      "name": "New Haven Township",
+      "type": "township",
+      "county": "Gallatin",
+      "county_fips": "17059",
+      "state": "IL",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://apps.ilsos.gov/isa/localGovNameIndexSearch.do?county=GALLATIN",
+        "https://www.ilsos.gov/departments/archives/irad/gallatin.html",
+        "https://gallatinco.illinois.gov/wp-content/uploads/2025/03/Notice-of-Election-April-1-2025-Consolidated.pdf"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "il-gallatin-township-north-fork",
+      "name": "North Fork Township",
+      "type": "township",
+      "county": "Gallatin",
+      "county_fips": "17059",
+      "state": "IL",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://apps.ilsos.gov/isa/localGovNameIndexSearch.do?county=GALLATIN",
+        "https://www.ilsos.gov/departments/archives/irad/gallatin.html",
+        "https://gallatinco.illinois.gov/wp-content/uploads/2025/03/Notice-of-Election-April-1-2025-Consolidated.pdf"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "il-gallatin-township-omaha",
+      "name": "Omaha Township",
+      "type": "township",
+      "county": "Gallatin",
+      "county_fips": "17059",
+      "state": "IL",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://apps.ilsos.gov/isa/localGovNameIndexSearch.do?county=GALLATIN",
+        "https://www.ilsos.gov/departments/archives/irad/gallatin.html",
+        "https://gallatinco.illinois.gov/wp-content/uploads/2025/03/Notice-of-Election-April-1-2025-Consolidated.pdf"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "il-gallatin-township-ridgway",
+      "name": "Ridgway Township",
+      "type": "township",
+      "county": "Gallatin",
+      "county_fips": "17059",
+      "state": "IL",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://apps.ilsos.gov/isa/localGovNameIndexSearch.do?county=GALLATIN",
+        "https://www.ilsos.gov/departments/archives/irad/gallatin.html",
+        "https://gallatinco.illinois.gov/wp-content/uploads/2025/03/Notice-of-Election-April-1-2025-Consolidated.pdf"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "il-gallatin-township-shawnee",
+      "name": "Shawnee Township",
+      "type": "township",
+      "county": "Gallatin",
+      "county_fips": "17059",
+      "state": "IL",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://apps.ilsos.gov/isa/localGovNameIndexSearch.do?county=GALLATIN",
+        "https://www.ilsos.gov/departments/archives/irad/gallatin.html",
+        "https://gallatinco.illinois.gov/wp-content/uploads/2025/03/Notice-of-Election-April-1-2025-Consolidated.pdf"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "il-gallatin-city-shawneetown",
+      "name": "Shawneetown",
+      "type": "city",
+      "county": "Gallatin",
+      "county_fips": "17059",
+      "state": "IL",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "county seat",
+      "sources": [
+        "https://apps.ilsos.gov/isa/localGovNameIndexSearch.do?county=GALLATIN",
+        "https://www.ilsos.gov/departments/archives/irad/gallatin.html",
+        "https://gallatinco.illinois.gov/wp-content/uploads/2025/03/Notice-of-Election-April-1-2025-Consolidated.pdf"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "il-gallatin-village-equality",
+      "name": "Equality",
+      "type": "village",
+      "county": "Gallatin",
+      "county_fips": "17059",
+      "state": "IL",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://apps.ilsos.gov/isa/localGovNameIndexSearch.do?county=GALLATIN",
+        "https://www.ilsos.gov/departments/archives/irad/gallatin.html",
+        "https://gallatinco.illinois.gov/wp-content/uploads/2025/03/Notice-of-Election-April-1-2025-Consolidated.pdf"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "il-gallatin-village-junction",
+      "name": "Junction",
+      "type": "village",
+      "county": "Gallatin",
+      "county_fips": "17059",
+      "state": "IL",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://apps.ilsos.gov/isa/localGovNameIndexSearch.do?county=GALLATIN",
+        "https://www.ilsos.gov/departments/archives/irad/gallatin.html",
+        "https://gallatinco.illinois.gov/wp-content/uploads/2025/03/Notice-of-Election-April-1-2025-Consolidated.pdf"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "il-gallatin-village-new-haven",
+      "name": "New Haven",
+      "type": "village",
+      "county": "Gallatin",
+      "county_fips": "17059",
+      "state": "IL",
+      "geoid": "1752506",
+      "population": null,
+      "multi_county": true,
+      "note": "also small portion in White County",
+      "sources": [
+        "https://apps.ilsos.gov/isa/localGovNameIndexSearch.do?county=GALLATIN",
+        "https://www.ilsos.gov/departments/archives/irad/gallatin.html",
+        "https://gallatinco.illinois.gov/wp-content/uploads/2025/03/Notice-of-Election-April-1-2025-Consolidated.pdf"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "il-gallatin-village-old-shawneetown",
+      "name": "Old Shawneetown",
+      "type": "village",
+      "county": "Gallatin",
+      "county_fips": "17059",
+      "state": "IL",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "distinct from Shawneetown city",
+      "sources": [
+        "https://apps.ilsos.gov/isa/localGovNameIndexSearch.do?county=GALLATIN",
+        "https://www.ilsos.gov/departments/archives/irad/gallatin.html",
+        "https://gallatinco.illinois.gov/wp-content/uploads/2025/03/Notice-of-Election-April-1-2025-Consolidated.pdf"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "il-gallatin-village-omaha",
+      "name": "Omaha",
+      "type": "village",
+      "county": "Gallatin",
+      "county_fips": "17059",
+      "state": "IL",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://apps.ilsos.gov/isa/localGovNameIndexSearch.do?county=GALLATIN",
+        "https://www.ilsos.gov/departments/archives/irad/gallatin.html",
+        "https://gallatinco.illinois.gov/wp-content/uploads/2025/03/Notice-of-Election-April-1-2025-Consolidated.pdf"
+      ],
+      "as_of": "2026-12-17"
+    },
+    {
+      "id": "il-gallatin-village-ridgway",
+      "name": "Ridgway",
+      "type": "village",
+      "county": "Gallatin",
+      "county_fips": "17059",
+      "state": "IL",
+      "geoid": null,
+      "population": null,
+      "multi_county": false,
+      "note": "",
+      "sources": [
+        "https://apps.ilsos.gov/isa/localGovNameIndexSearch.do?county=GALLATIN",
+        "https://www.ilsos.gov/departments/archives/irad/gallatin.html",
+        "https://gallatinco.illinois.gov/wp-content/uploads/2025/03/Notice-of-Election-April-1-2025-Consolidated.pdf"
+      ],
+      "as_of": "2026-12-17"
+    }
+  ]
+}

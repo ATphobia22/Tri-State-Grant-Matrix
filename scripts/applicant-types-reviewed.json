@@ -1,0 +1,175 @@
+{
+  "as_of": "2026-12-19",
+  "deadline_bearing_not_yet_reviewed": {},
+  "honesty_note": "Reviewed applicant-type assignments only. A type match is a search filter, never an eligibility determination; verify in the current NOFO. Programs not listed here stay applicant_types: null (not yet reviewed) — never guess. Basis: applicant-mapping.md orientation checked 2026-12-17 plus each catalog record's own notes; re-verify against the live NOFO before relying on any row.",
+  "reviewed": {
+    "FEMA-FMA-2026": {
+      "applicant_notes": "Subapplicant via the state only; must be NFIP-participating with a FEMA-approved hazard mitigation plan. Individuals, businesses and nonprofits cannot apply directly. State deadline precedes FEMA's. Verify in NOFO.",
+      "applicant_types": [
+        "county",
+        "city",
+        "town",
+        "village",
+        "township",
+        "special_district"
+      ],
+      "applicant_types_reviewed": "2026-12-17"
+    },
+    "IL-OSFM-SEG27": {
+      "applicant_notes": "Applicant is the fire organization — fire departments, fire protection districts and eligible nonprofit ambulance services per the catalog record — not a township or city general fund. GATA registration required. Verify in NOFO.",
+      "applicant_types": [
+        "special_district",
+        "nonprofit"
+      ],
+      "applicant_types_reviewed": "2026-12-17"
+    },
+    "IN-OCRA-CDBG-2026-R2": {
+      "applicant_notes": "IN OCRA CDBG eligible units are counties, cities and incorporated towns; townships are not eligible — unincorporated areas apply through the county. Non-entitlement and population limits apply. Verify in NOFO.",
+      "applicant_types": [
+        "county",
+        "city",
+        "town"
+      ],
+      "applicant_types_reviewed": "2026-12-17"
+    },
+    "KY-DLG-CDBG-CERF": {
+      "applicant_notes": "Kentucky has no civil townships; unincorporated areas apply through the county. Only projects responding to qualifying emergencies. Verify in NOFO.",
+      "applicant_types": [
+        "county",
+        "city"
+      ],
+      "applicant_types_reviewed": "2026-12-17"
+    },
+    "KY-DLG-CDBG-ED": {
+      "applicant_notes": "Kentucky has no civil townships; unincorporated areas apply through the county. City of Henderson is a HUD entitlement community excluded from Kentucky state CDBG; Corydon, Robards and Henderson County remain the state route. Verify in NOFO.",
+      "applicant_types": [
+        "county",
+        "city"
+      ],
+      "applicant_types_reviewed": "2026-12-17"
+    },
+    "KY-DLG-CDBG-HR": {
+      "applicant_notes": "Kentucky has no civil townships; unincorporated areas apply through the county. Non-entitlement and local-benefit constraints apply; City of Henderson entitlement status excludes it from state CDBG. Verify in NOFO.",
+      "applicant_types": [
+        "county",
+        "city"
+      ],
+      "applicant_types_reviewed": "2026-12-17"
+    },
+    "KY-KIA-A": {
+      "applicant_notes": "Applicant is the utility-owning unit or district; small systems often partner with a regional district. Kentucky has no civil townships. Verify in NOFO / KIA priority-list rules.",
+      "applicant_types": [
+        "county",
+        "city",
+        "special_district"
+      ],
+      "applicant_types_reviewed": "2026-12-17"
+    },
+    "KY-KIA-F": {
+      "applicant_notes": "Applicant is the utility-owning unit or district; small systems often partner with a regional district. Kentucky has no civil townships. Verify in NOFO / KIA priority-list rules.",
+      "applicant_types": [
+        "county",
+        "city",
+        "special_district"
+      ],
+      "applicant_types_reviewed": "2026-12-17"
+    },
+    "EPA-BF-2027-ASSESS": {
+      "applicant_types": [
+        "county",
+        "city",
+        "town",
+        "village",
+        "township",
+        "special_district",
+        "nonprofit",
+        "tribal",
+        "state_agency"
+      ],
+      "applicant_notes": "General-purpose local governments expressly incl. townships; states/Tribes/redevelopment authorities/501(c)(3)s. No cost share. Verified vs EPA FY2027 ARC page 2026-12-19; verify in NOFO.",
+      "applicant_types_reviewed": "2026-12-19"
+    },
+    "EPA-BF-2027-CLEAN": {
+      "applicant_types": [
+        "county",
+        "city",
+        "town",
+        "village",
+        "township",
+        "special_district",
+        "nonprofit",
+        "tribal",
+        "state_agency"
+      ],
+      "applicant_notes": "As Assessment; 20% cost share, site ownership, Jan 7 notification / Jan 14 meeting. Verified 2026-12-19; verify in NOFO.",
+      "applicant_types_reviewed": "2026-12-19"
+    },
+    "EPA-BF-2027-RLF": {
+      "applicant_types": [
+        "county",
+        "city",
+        "town",
+        "village",
+        "township",
+        "special_district",
+        "nonprofit",
+        "tribal",
+        "state_agency"
+      ],
+      "applicant_notes": "As Assessment; 20% cost share, legal authority to operate RLF. Verified 2026-12-19; verify in NOFO.",
+      "applicant_types_reviewed": "2026-12-19"
+    },
+    "IN-DNR-LARE": {
+      "applicant_types": [
+        "county",
+        "city",
+        "town",
+        "village",
+        "nonprofit"
+      ],
+      "applicant_notes": "Nonprofits and county/municipal/local government sponsors; no individuals; >=20% match. Verified vs DNR LARE manual 2026-12-19; verify in guidelines.",
+      "applicant_types_reviewed": "2026-12-19"
+    },
+    "IN-INDOT-FED": {
+      "applicant_types": [
+        "county",
+        "city",
+        "town"
+      ],
+      "applicant_notes": "Certified Local Public Agencies only via certified ERC in ITAP; rural only, MPO urbanized areas ineligible. Verified vs INDOT 2026 NOFA 2026-12-19.",
+      "applicant_types_reviewed": "2026-12-19"
+    },
+    "IN-IDHS-SWIFT26": {
+      "applicant_types": [
+        "county",
+        "city",
+        "town",
+        "village",
+        "township"
+      ],
+      "applicant_notes": "IN local governments as subapplicants via IDHS; NFIP RL/SRL/substantially damaged structures only. Verified 2026-12-19.",
+      "applicant_types_reviewed": "2026-12-19"
+    },
+    "KY-DLG-CDBG-RKY": {
+      "applicant_types": [
+        "nonprofit"
+      ],
+      "applicant_notes": "Existing Recovery Kentucky substance-abuse centers only — not general city/county applicants. Verified vs DLG RKY page 2026-12-19.",
+      "applicant_types_reviewed": "2026-12-19"
+    }
+  },
+  "schema": "tristate.grants.applicant-types-reviewed.v1",
+  "vocabulary": [
+    "county",
+    "city",
+    "town",
+    "village",
+    "township",
+    "special_district",
+    "nonprofit",
+    "tribal",
+    "state_agency",
+    "individual",
+    "business"
+  ]
+}

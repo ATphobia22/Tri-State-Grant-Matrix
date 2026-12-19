@@ -16,8 +16,16 @@
 //
 // No AI agent can publish awards, applicant eligibility, or private
 // drafts through this API. It is anonymous and read-only.
+//
+// v2.2 adds the jurisdiction breakdown: GET /v1/jurisdictions serves the
+// bundled site/data/jurisdictions.json (120 units: 9 counties, cities,
+// towns, villages, townships; Kentucky cities + county only — Kentucky
+// has no civil townships), and GET /v1/programs gains a
+// jurisdiction_type applicant-type filter. A type match is a search
+// filter, never an eligibility determination; unreviewed programs
+// (applicant_types: null) are counted and reported, never guessed.
 
-export const SOURCE_VERSION = "2.1.0";
+export const SOURCE_VERSION = "2.2.0";
 
 const SITE = "https://atphobia22.github.io/Tri-State-Grant-Matrix/";
 const ORIGIN = "https://atphobia22.github.io";
@@ -26,6 +34,26 @@ const ACCEPTED = new Set(["REACHABLE", "CHANGED", "BLOCKED", "MISSING", "UNAVAIL
 const AUDIT_ORIGINS = new Set(["grant_links", "county_archives"]);
 const MAX_SNAPSHOT_BYTES = 1024 * 1024;
 const MIN_PROGRAMS = 101;
+export const JURISDICTION_TYPES = ["county", "city", "town", "village", "township"];
+export const APPLICANT_TYPES = [
+  "county", "city", "town", "village", "township",
+  "special_district", "nonprofit", "tribal", "state_agency",
+  "individual", "business",
+];
+
+// Group one county's jurisdiction units by type. Every type key is
+// present (possibly empty) so Kentucky / Wabash County, IL return an
+// explicit townships: [] instead of a silently missing group.
+export function groupJurisdictions(jurisdictions, countyFips, type = "") {
+  const groups = { county: [], city: [], town: [], village: [], township: [] };
+  for (const unit of jurisdictions?.jurisdictions || []) {
+    if (unit.county_fips !== countyFips) continue;
+    if (type && unit.type !== type) continue;
+    if (groups[unit.type]) groups[unit.type].push(unit);
+  }
+  for (const t of JURISDICTION_TYPES) groups[t].sort((a, b) => a.name.localeCompare(b.name));
+  return groups;
+}
 
 function log(event, fields = {}) {
   console.log(JSON.stringify({ event, source_version: SOURCE_VERSION, ...fields }));
@@ -336,7 +364,7 @@ export async function runScheduledImports(env, fetcher = fetch) {
 
 // ---- HTTP handler --------------------------------------------------------
 
-export function createHandler({ catalog, archive, fetcher = fetch }) {
+export function createHandler({ catalog, archive, jurisdictions = null, fetcher = fetch }) {
   async function handle(request, env, ctx) {
     const path = new URL(request.url);
     if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: corsHeaders(request, env) });
@@ -377,7 +405,9 @@ export function createHandler({ catalog, archive, fetcher = fetch }) {
         const a = await first(db, "SELECT max(imported_at) AS last_import FROM audit_runs");
         const o = await first(db, "SELECT count(*) AS n FROM opportunities");
         const ready = c?.n === 9 && p?.n >= MIN_PROGRAMS;
+        const jurisdictionCount = jurisdictions?.jurisdictions?.length || 0;
         const warnings = [];
+        if (!jurisdictionCount) warnings.push("jurisdictions data not bundled");
         if (!a?.last_import) warnings.push("no audit import recorded");
         else if (Date.now() - Date.parse(a.last_import.replace(" ", "T") + "Z") > 48 * 60 * 60 * 1000)
           warnings.push("audit import older than 48 hours");
@@ -389,6 +419,8 @@ export function createHandler({ catalog, archive, fetcher = fetch }) {
             status: ready ? "ready" : "unseeded",
             counties: c?.n || 0,
             programs: p?.n || 0,
+            jurisdictions: jurisdictionCount,
+            jurisdictions_as_of: jurisdictions?.as_of || null,
             opportunities: o?.n || 0,
             last_audit_import: a?.last_import || null,
             catalog_as_of: catalog.as_of,
@@ -402,6 +434,45 @@ export function createHandler({ catalog, archive, fetcher = fetch }) {
       if (pathname === "/v1/counties") {
         const c = await all(db, "SELECT fips,name,state,communities FROM counties ORDER BY fips");
         return response(request, env, { counties: c, eligibility_verified: false });
+      }
+
+      if (pathname === "/v1/jurisdictions") {
+        if (!jurisdictions?.jurisdictions?.length)
+          return problem(request, env, 503, "Jurisdictions data not bundled in this deployment");
+        const fips = path.searchParams.get("county") || "";
+        const type = path.searchParams.get("type") || "";
+        if (type && !JURISDICTION_TYPES.includes(type))
+          return problem(request, env, 400, "Invalid jurisdiction type");
+        const honesty = {
+          eligibility_verified: false,
+          jurisdiction_match_is_eligibility_decision: false,
+          note: "Programs that accept this type of applicant. A type match is not eligibility — verify eligibility in the NOFO.",
+        };
+        if (!fips) {
+          return response(request, env, {
+            schema: jurisdictions.schema,
+            as_of: jurisdictions.as_of,
+            total: jurisdictions.jurisdictions.length,
+            counties: jurisdictions.counties,
+            ...honesty,
+          });
+        }
+        if (!safeFips(fips)) return problem(request, env, 404, "County outside nine-county coverage");
+        const meta = (jurisdictions.counties || []).find((c) => c.county_fips === fips);
+        if (!meta) return problem(request, env, 404, "Unknown county");
+        const groups = groupJurisdictions(jurisdictions, fips, type);
+        return response(request, env, {
+          schema: jurisdictions.schema,
+          as_of: jurisdictions.as_of,
+          county: meta,
+          county_government: groups.county,
+          cities: groups.city,
+          towns: groups.town,
+          villages: groups.village,
+          townships: groups.township,
+          total: JURISDICTION_TYPES.reduce((n, t) => n + groups[t].length, 0),
+          ...honesty,
+        });
       }
 
       if (pathname === "/v1/catalog") {
@@ -432,8 +503,11 @@ export function createHandler({ catalog, archive, fetcher = fetch }) {
         const scope = path.searchParams.get("scope") || "";
         const sector = path.searchParams.get("sector") || "";
         const q = (path.searchParams.get("q") || "").trim();
+        const jurisdictionType = path.searchParams.get("jurisdiction_type") || "";
         if (!safeFips(fips)) return problem(request, env, 404, "County outside nine-county coverage");
         if (scope && !["FED", "IN", "IL", "KY"].includes(scope)) return problem(request, env, 400, "Invalid scope");
+        if (jurisdictionType && !APPLICANT_TYPES.includes(jurisdictionType))
+          return problem(request, env, 400, "Invalid jurisdiction_type");
         if (!validQuery(sector, 100) || !validQuery(q, 140)) return problem(request, env, 400, "Search too long");
         const clauses = [], args = [];
         if (scope) { clauses.push("scope=?"); args.push(scope); }
@@ -448,6 +522,27 @@ export function createHandler({ catalog, archive, fetcher = fetch }) {
           clauses.push("(instr(lower(name),lower(?))>0 OR instr(lower(sector),lower(?))>0 OR instr(lower(status),lower(?))>0)");
           args.push(q, q, q);
         }
+        // Applicant-type filter over the seeded record_json. Programs
+        // with applicant_types: null (not yet reviewed) never match a
+        // type filter and are never guessed; their count within the
+        // same scope/county/sector/search is reported alongside so a
+        // short match list is not mistaken for "nothing exists".
+        let unreviewed = null;
+        if (jurisdictionType) {
+          const baseWhere = clauses.length ? " WHERE " + clauses.join(" AND ") : "";
+          const unreviewedRow = await first(
+            db,
+            "SELECT count(*) AS n FROM programs" + baseWhere +
+              (baseWhere ? " AND" : " WHERE") +
+              " json_extract(record_json,'$.applicant_types') IS NULL",
+            args,
+          );
+          unreviewed = unreviewedRow?.n ?? null;
+          clauses.push(
+            "EXISTS (SELECT 1 FROM json_each(record_json,'$.applicant_types') WHERE value=?)",
+          );
+          args.push(jurisdictionType);
+        }
         const where = clauses.length ? " WHERE " + clauses.join(" AND ") : "";
         const count = await first(db, "SELECT count(*) AS n FROM programs" + where, args);
         const rows = await all(
@@ -459,6 +554,15 @@ export function createHandler({ catalog, archive, fetcher = fetch }) {
           total: count.n,
           items: rows.map(details),
           county_filter_is_eligibility_decision: false,
+          eligibility_verified: false,
+          jurisdiction_match_is_eligibility_decision: false,
+          ...(jurisdictionType
+            ? {
+                jurisdiction_type: jurisdictionType,
+                applicant_types_unreviewed_in_scope: unreviewed,
+                note: "Programs that accept this type of applicant. A type match is not eligibility — verify eligibility in the NOFO.",
+              }
+            : {}),
         });
       }
 
