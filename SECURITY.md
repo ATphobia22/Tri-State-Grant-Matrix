@@ -20,3 +20,24 @@ rotated, not just deleted.
 - A funding-pathway listing is not an eligibility determination.
 - Link reachability checks do not verify deadlines or eligibility.
 - The awarding agency's notice controls.
+
+## Worker credentials: federated bindings only
+
+The Cloudflare Worker (`tri-state-grants-api`) currently holds zero
+external credentials: it reads public snapshot files and uses only its
+D1 binding. Keep it that way.
+
+Standing rule for any future integration with an external provider
+(AWS, GCP, Anthropic, OpenAI, or similar): use Cloudflare federated
+credential bindings (beta, announced 2026-12-16:
+https://developers.cloudflare.com/changelog/post/2026-12-16-federated-credential-bindings/).
+Call the provider through the binding — `env.<BINDING>.fetch()` — so
+no extractable token or API key ever exists in Worker code, Worker
+secrets, or this repository. For providers without a native binding,
+use the `oidc_tokens` gateway Worker pattern from the same
+announcement (dedicated gateway Worker with `workers_dev = false`,
+reached over a Service binding) rather than storing a long-lived key.
+
+No GitHub token, Cloudflare API token, or provider API key belongs in
+the Worker. If a proposed change needs one, it needs a redesign, not
+a secret.
