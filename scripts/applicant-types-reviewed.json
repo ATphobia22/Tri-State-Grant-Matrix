@@ -156,6 +156,22 @@
       ],
       "applicant_notes": "Existing Recovery Kentucky substance-abuse centers only — not general city/county applicants. Verified vs DLG RKY page 2026-12-19.",
       "applicant_types_reviewed": "2026-12-19"
+    },
+    "KY-DLG-CDBG-PF": {
+      "applicant_notes": "Kentucky has no civil townships; unincorporated areas apply through the county. City of Henderson is a HUD entitlement community excluded from Kentucky state CDBG; Corydon, Robards and Henderson County remain the state route. Classified 2026-12-19 matching KY-DLG-CDBG-ED/HR per DLG CDBG guidelines (deadline_source in record). Verify in NOFO.",
+      "applicant_types": [
+        "county",
+        "city"
+      ],
+      "applicant_types_reviewed": "2026-12-19"
+    },
+    "KY-DLG-CDBG-CP": {
+      "applicant_notes": "Kentucky has no civil townships; unincorporated areas apply through the county. City of Henderson is a HUD entitlement community excluded from Kentucky state CDBG; Corydon, Robards and Henderson County remain the state route. Classified 2026-12-19 matching KY-DLG-CDBG-ED/HR per DLG CDBG guidelines (deadline_source in record). Verify in NOFO.",
+      "applicant_types": [
+        "county",
+        "city"
+      ],
+      "applicant_types_reviewed": "2026-12-19"
     }
   },
   "schema": "tristate.grants.applicant-types-reviewed.v1",
