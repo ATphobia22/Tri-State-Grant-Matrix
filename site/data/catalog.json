@@ -1136,12 +1136,15 @@
       "deadline": "2026-09-01",
       "status": "Closed — 2026 cycle applications accepted Apr 1–Sep 1, 2026 (DLG guidelines/program page); DLG overview page conflicts (Sep 2)",
       "funding_type": "See agency requirements",
-      "applicants": "Check applicant types in the agency notice.",
+      "applicants": "KY cities and counties except HUD entitlement communities (incl. Henderson)",
       "reviewed": "2026-12-19",
       "notes": "2026 cycle CLOSED. DLG 2026 Program Guidelines and Public Facilities page: applications accepted April 1, 2026–September 1, 2026. DLG Federal Grants overview conflicts (September 2, 2026); guidelines/program page treated as controlling. No submission time published. Contact Jennifer.peters@ky.gov. Verified 2026-12-19.",
-      "applicant_types": null,
-      "applicant_notes": null,
-      "applicant_types_reviewed": null,
+      "applicant_types": [
+        "county",
+        "city"
+      ],
+      "applicant_notes": "Kentucky has no civil townships; unincorporated areas apply through the county. City of Henderson is a HUD entitlement community excluded from Kentucky state CDBG; Corydon, Robards and Henderson County remain the state route. Classified 2026-12-19 matching KY-DLG-CDBG-ED/HR per DLG CDBG guidelines (deadline_source in record). Verify in NOFO.",
+      "applicant_types_reviewed": "2026-12-19",
       "deadline_source": "https://dlg.ky.gov/DLG%20Documents/2026%20HUD%20CDBG%20Guidelines.pdf",
       "deadline_checked": "2026-12-19"
     },
@@ -1155,12 +1158,15 @@
       "deadline": "2026-09-01",
       "status": "Closed — 2026 cycle applications accepted Apr 1–Sep 1, 2026 (DLG guidelines/program page); DLG overview page conflicts (Sep 2)",
       "funding_type": "See agency requirements",
-      "applicants": "Check applicant types in the agency notice.",
+      "applicants": "KY cities and counties except HUD entitlement communities (incl. Henderson)",
       "reviewed": "2026-12-19",
       "notes": "2026 cycle CLOSED. DLG 2026 Program Guidelines and Community Projects page: applications accepted April 1, 2026–September 1, 2026. DLG Federal Grants overview conflicts (September 2, 2026); guidelines/program page treated as controlling. No submission time published. Contact travis.weber@ky.gov. Verified 2026-12-19.",
-      "applicant_types": null,
-      "applicant_notes": null,
-      "applicant_types_reviewed": null,
+      "applicant_types": [
+        "county",
+        "city"
+      ],
+      "applicant_notes": "Kentucky has no civil townships; unincorporated areas apply through the county. City of Henderson is a HUD entitlement community excluded from Kentucky state CDBG; Corydon, Robards and Henderson County remain the state route. Classified 2026-12-19 matching KY-DLG-CDBG-ED/HR per DLG CDBG guidelines (deadline_source in record). Verify in NOFO.",
+      "applicant_types_reviewed": "2026-12-19",
       "deadline_source": "https://dlg.ky.gov/DLG%20Documents/2026%20HUD%20CDBG%20Guidelines.pdf",
       "deadline_checked": "2026-12-19"
     },
