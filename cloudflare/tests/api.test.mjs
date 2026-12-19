@@ -133,9 +133,12 @@ test("daily ingestion uses only committed audit URLs and keeps dates, errors, so
  assert.deepEqual(b,{successful:2,failed:0,observed:2});
  assert.equal(env.sqlite.prepare("SELECT count(*) n FROM source_checks").get().n,2);
  assert.equal(env.sqlite.prepare("SELECT count(*) n FROM audit_runs").get().n,2);
+ // v2.1: audits are origin-separated; default is grant_links only.
  const checks=(await query(env,"/v1/audits/latest")).body.checks;
- assert.ok(checks.some(x=>x.state==="ACCESS_RESTRICTED"&&x.http_status===403));
  assert.ok(checks.some(x=>x.content_sha256==="a".repeat(64)&&x.changed===1));
+ assert.ok(!checks.some(x=>x.state==="ACCESS_RESTRICTED"));
+ const countyChecks=(await query(env,"/v1/audits/latest?origin=county_archives")).body.checks;
+ assert.ok(countyChecks.some(x=>x.state==="ACCESS_RESTRICTED"&&x.http_status===403));
  assert.equal((await query(env,"/v1/audits/latest")).body.last_run.completed_at,stamp);
  env.sqlite.close();
 });
