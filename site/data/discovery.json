@@ -1,6 +1,6 @@
 {
   "flood mitigation": {
-    "checked": "2026-12-18T18:07:43.920438+00:00",
+    "checked": "2026-12-19T10:55:14.035734+00:00",
     "hits": [
       {
         "id": "364124",
@@ -155,7 +155,7 @@
     ]
   },
   "water infrastructure": {
-    "checked": "2026-12-18T18:07:44.332639+00:00",
+    "checked": "2026-12-19T10:55:14.346674+00:00",
     "hits": [
       {
         "id": "364346",
@@ -290,6 +290,12 @@
         "closeDate": "12/15/2076"
       },
       {
+        "id": "364322",
+        "title": "FY 2027 National Infrastructure Investments",
+        "agency": "Office of the Secretary - Policy",
+        "closeDate": "02/28/2027"
+      },
+      {
         "id": "364263",
         "title": "Fiscal Year 2026 Great American Digital Corridors (GADC) Program",
         "agency": "DOT Federal Highway Administration ",
@@ -300,17 +306,11 @@
         "title": "Solid Waste Management Grant Program",
         "agency": "Rural Utilities Service",
         "closeDate": "12/31/2026"
-      },
-      {
-        "id": "364322",
-        "title": "FY 2027 National Infrastructure Investments",
-        "agency": "Office of the Secretary - Policy",
-        "closeDate": "02/28/2027"
       }
     ]
   },
   "community facilities": {
-    "checked": "2026-12-18T18:07:44.791069+00:00",
+    "checked": "2026-12-19T10:55:14.701290+00:00",
     "hits": [
       {
         "id": "359701",
@@ -465,7 +465,7 @@
     ]
   },
   "rural broadband": {
-    "checked": "2026-12-18T18:07:45.115115+00:00",
+    "checked": "2026-12-19T10:55:14.967731+00:00",
     "hits": [
       {
         "id": "364018",
@@ -546,12 +546,6 @@
         "closeDate": "03/02/2027"
       },
       {
-        "id": "364440",
-        "title": "Fire Science Innovations through Research and Education (FIRE)",
-        "agency": "U.S. National Science Foundation",
-        "closeDate": ""
-      },
-      {
         "id": "346815",
         "title": "FY 2025 EDA Public Works and Economic Adjustment Assistance Programs",
         "agency": "Economic Development Administration",
@@ -616,6 +610,12 @@
         "title": "National Estuarine Research Reserve System (NERRS) Land Acquisition and Construction Program for Fiscal Year 2027",
         "agency": "DOC NOAA - ERA Production",
         "closeDate": "02/12/2027"
+      },
+      {
+        "id": "364424",
+        "title": "Fiscal Year 2027 NOAA B-WET Program Competition for Multiple Regions",
+        "agency": "DOC NOAA - ERA Production",
+        "closeDate": "03/01/2027"
       }
     ]
   }
