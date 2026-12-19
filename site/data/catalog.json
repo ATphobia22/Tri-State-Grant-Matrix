@@ -1,6 +1,6 @@
 {
   "schema": "tristate.grants.v2",
-  "as_of": "2026-11-22",
+  "as_of": "2026-12-19",
   "counties": [
     {
       "fips": "18129",
@@ -66,13 +66,20 @@
       "official": "https://www.in.gov/ocra/cdbg/cdbg-construction-grants/",
       "documents": "https://www.in.gov/ocra/cdbg/Construction%20Instructions-R2-2026.pdf",
       "deadline": "2026-12-13",
-      "status": "Final applications only — proposal gate closed",
+      "status": "Closed — final applications were due Dec 13, 2026, 11:59 p.m. ET",
       "funding_type": "Grant",
-      "applicants": "Check applicant types in the agency notice.",
-      "reviewed": "2026-11-22",
-      "notes": "Round 2 required an October 4 proposal. Preapproval items are due December 4. Final applications are due December 13 at 11:59 p.m. ET.",
+      "applicants": "Non-entitlement IN counties, cities, incorporated towns (unincorporated areas via county)",
+      "reviewed": "2026-12-19",
+      "notes": "Round 2 required an October 4 proposal. Preapproval items are due December 4. Final applications are due December 13 at 11:59 p.m. ET. Verified 2026-12-19 on OCRA construction-grants page; round now closed.",
       "deadline_source": "https://www.in.gov/ocra/cdbg/Construction%20Instructions-R2-2026.pdf",
-      "deadline_checked": "2026-11-22"
+      "deadline_checked": "2026-12-19",
+      "applicant_types": [
+        "county",
+        "city",
+        "town"
+      ],
+      "applicant_notes": "IN OCRA CDBG eligible units are counties, cities and incorporated towns; townships are not eligible — unincorporated areas apply through the county. Non-entitlement and population limits apply. Verify in NOFO.",
+      "applicant_types_reviewed": "2026-12-17"
     },
     {
       "id": "IN-INDOT-CCMG-FY27",
@@ -86,7 +93,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "IN-IFA-CWSRF-2027",
@@ -100,7 +110,10 @@
       "funding_type": "Loan / subsidy",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "IN-IFA-DWSRF-2027",
@@ -114,7 +127,10 @@
       "funding_type": "Loan / subsidy",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "USDA-CF-2026",
@@ -128,7 +144,10 @@
       "funding_type": "Loan / grant",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Rural service area population limit generally 20,000; requires eligibility assessment; not every county or city automatically qualifies."
+      "notes": "Rural service area population limit generally 20,000; requires eligibility assessment; not every county or city automatically qualifies.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "USDA-WEP-2026",
@@ -142,7 +161,10 @@
       "funding_type": "Loan / grant",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Rural service area population limit generally 10,000; loans plus possible grant component."
+      "notes": "Rural service area population limit generally 10,000; loans plus possible grant component.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "EPA-BF-2027-ASSESS",
@@ -154,11 +176,24 @@
       "deadline": "2027-01-21",
       "status": "Open — federal deadline",
       "funding_type": "Grant",
-      "applicants": "Check applicant types in the agency notice.",
-      "reviewed": "2026-11-22",
-      "notes": "EPA FY2027 ARC program. Assessment, Cleanup and RLF have different eligibility thresholds, site ownership and community consultation requirements.",
+      "applicants": "Cities, towns, townships, counties and other general-purpose local governments; states, Tribes, redevelopment authorities, 501(c)(3)s (see NOFO)",
+      "reviewed": "2026-12-19",
+      "notes": "FY2027 ARC. No cost share for Assessment. Community-wide/coalition tracks; states-and-Tribes track not open to local governments. Verified 2026-12-19.",
       "deadline_source": "https://www.epa.gov/brownfields/fy-2027-brownfields-assessment-revolving-loan-fund-and-cleanup-grant-competition",
-      "deadline_checked": "2026-11-22"
+      "deadline_checked": "2026-12-19",
+      "applicant_types": [
+        "county",
+        "city",
+        "town",
+        "village",
+        "township",
+        "special_district",
+        "nonprofit",
+        "tribal",
+        "state_agency"
+      ],
+      "applicant_notes": "General-purpose local governments expressly incl. townships; states/Tribes/redevelopment authorities/501(c)(3)s. No cost share. Verified vs EPA FY2027 ARC page 2026-12-19; verify in NOFO.",
+      "applicant_types_reviewed": "2026-12-19"
     },
     {
       "id": "EPA-BF-2027-CLEAN",
@@ -170,11 +205,24 @@
       "deadline": "2027-01-21",
       "status": "Open — federal deadline",
       "funding_type": "Grant",
-      "applicants": "Check applicant types in the agency notice.",
-      "reviewed": "2026-11-22",
-      "notes": "EPA FY2027 ARC program. Assessment, Cleanup and RLF have different eligibility thresholds, site ownership and community consultation requirements.",
+      "applicants": "Cities, towns, townships, counties and other general-purpose local governments; states, Tribes, redevelopment authorities, 501(c)(3)s (see NOFO)",
+      "reviewed": "2026-12-19",
+      "notes": "FY2027 ARC. 20% cost share; applicant must own the site; community notification by Jan 7, 2027 and public meeting by Jan 14, 2027. Cleanup or RLF, not both. Verified 2026-12-19.",
       "deadline_source": "https://www.epa.gov/brownfields/fy-2027-brownfields-assessment-revolving-loan-fund-and-cleanup-grant-competition",
-      "deadline_checked": "2026-11-22"
+      "deadline_checked": "2026-12-19",
+      "applicant_types": [
+        "county",
+        "city",
+        "town",
+        "village",
+        "township",
+        "special_district",
+        "nonprofit",
+        "tribal",
+        "state_agency"
+      ],
+      "applicant_notes": "As Assessment; 20% cost share, site ownership, Jan 7 notification / Jan 14 meeting. Verified 2026-12-19; verify in NOFO.",
+      "applicant_types_reviewed": "2026-12-19"
     },
     {
       "id": "IN-IBO-BEAD",
@@ -188,7 +236,10 @@
       "funding_type": "Provider-led",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "IN-DNR-ITP",
@@ -202,7 +253,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "IN-DNR-LWCF",
@@ -216,7 +270,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "USDOJ-COPS-CHP-2026",
@@ -230,7 +287,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "IEDC-STOI-RTC",
@@ -244,7 +304,10 @@
       "funding_type": "Tax credit",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "USACE-PAS",
@@ -258,7 +321,10 @@
       "funding_type": "Technical assistance",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "USACE-FPMS",
@@ -272,7 +338,10 @@
       "funding_type": "Technical assistance",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "FEMA-AFG",
@@ -286,7 +355,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "FEMA-SAFER",
@@ -300,7 +372,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "HRSA-RHC-OUTREACH",
@@ -314,7 +389,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "EPA-BF-2027-RLF",
@@ -326,11 +404,24 @@
       "deadline": "2027-01-21",
       "status": "Open — federal deadline",
       "funding_type": "Grant",
-      "applicants": "Check applicant types in the agency notice.",
-      "reviewed": "2026-11-22",
-      "notes": "EPA FY2027 ARC program. Assessment, Cleanup and RLF have different eligibility thresholds, site ownership and community consultation requirements.",
+      "applicants": "Cities, towns, townships, counties and other general-purpose local governments; states, Tribes, redevelopment authorities, 501(c)(3)s (see NOFO)",
+      "reviewed": "2026-12-19",
+      "notes": "FY2027 ARC. 20% cost share; must show legal authority to operate an RLF; open RLF agreements disqualify. Cleanup or RLF, not both. Verified 2026-12-19.",
       "deadline_source": "https://www.epa.gov/brownfields/fy-2027-brownfields-assessment-revolving-loan-fund-and-cleanup-grant-competition",
-      "deadline_checked": "2026-11-22"
+      "deadline_checked": "2026-12-19",
+      "applicant_types": [
+        "county",
+        "city",
+        "town",
+        "village",
+        "township",
+        "special_district",
+        "nonprofit",
+        "tribal",
+        "state_agency"
+      ],
+      "applicant_notes": "As Assessment; 20% cost share, legal authority to operate RLF. Verified 2026-12-19; verify in NOFO.",
+      "applicant_types_reviewed": "2026-12-19"
     },
     {
       "id": "IN-IBO-ICP",
@@ -344,7 +435,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "USDA-RD-504",
@@ -358,7 +452,10 @@
       "funding_type": "Individual homeowner assistance",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "FEMA-HMGP",
@@ -372,7 +469,10 @@
       "funding_type": "Disaster grant",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "FEMA-NSGP",
@@ -386,7 +486,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "EDA-PWEAA",
@@ -400,7 +503,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "USDOT-RURAL",
@@ -414,7 +520,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "USDOT-BIP",
@@ -428,7 +537,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "MARAD-PIDP",
@@ -442,7 +554,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "USDA-BI",
@@ -456,7 +571,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "USDA-RBDG",
@@ -470,7 +588,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "IN-DNR-LARE",
@@ -480,13 +601,22 @@
       "official": "https://www.in.gov/dnr/fish-and-wildlife/wildlife-resources/lake-and-river-enhancement/lare-program-manual",
       "documents": "https://www.in.gov/dnr/fish-and-wildlife/wildlife-resources/lake-and-river-enhancement/lare-program-manual",
       "deadline": "2026-12-31",
-      "status": "2027 cycle — confirm program manual",
+      "status": "Open — 2027 cycle; deadline moved up from Jan 15, 2027",
       "funding_type": "Grant",
-      "applicants": "Check applicant types in the agency notice.",
-      "reviewed": "2026-11-22",
-      "notes": "State LARE cycle deadline December 31, 2026; eligible sediment nutrient and watershed projects.",
+      "applicants": "IN nonprofits and county/municipal/local government sponsors; no individuals",
+      "reviewed": "2026-12-19",
+      "notes": "DNR states the 2027 LARE due date was changed from Jan. 15, 2027 to Dec. 31, 2026. ≥20% local match. Verified 2026-12-19.",
       "deadline_source": "https://www.in.gov/dnr/fish-and-wildlife/wildlife-resources/lake-and-river-enhancement/lare-program-manual",
-      "deadline_checked": "2026-11-22"
+      "deadline_checked": "2026-12-19",
+      "applicant_types": [
+        "county",
+        "city",
+        "town",
+        "village",
+        "nonprofit"
+      ],
+      "applicant_notes": "Nonprofits and county/municipal/local government sponsors; no individuals; >=20% match. Verified vs DNR LARE manual 2026-12-19; verify in guidelines.",
+      "applicant_types_reviewed": "2026-12-19"
     },
     {
       "id": "FEMA-FMA-2026",
@@ -496,13 +626,23 @@
       "official": "https://www.fema.gov/grants/mitigation/learn/flood-mitigation-assistance",
       "documents": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/355308",
       "deadline": "2027-02-26",
-      "status": "Open — federal deadline; confirm state subapplicant deadline",
+      "status": "Open — federal deadline Feb 26, 2027, 3 p.m.; Indiana IDHS pre-application gate Jan 8, 2027, 4 p.m. ET",
       "funding_type": "Grant",
-      "applicants": "Check applicant types in the agency notice.",
-      "reviewed": "2026-11-22",
-      "notes": "Federal FMA FY2026 competition DHS-26-MT-029-000-98, $400 million; local entities apply via state with NFIP, current approved mitigation plan, BCA and EHP checks.",
+      "applicants": "Local governments as subapplicants through their state (IN: IDHS Mitigation); NFIP-participating, approved mitigation plan required",
+      "reviewed": "2026-12-19",
+      "notes": "FY2026 FMA, $400M, NOFO published Oct 22, 2026; federal applications due Feb 26, 2027, 3 p.m. Indiana communities must submit IDHS pre-application by Jan 8, 2027, 4 p.m. ET. Confirm IL/KY state gates separately. Verified 2026-12-19.",
       "deadline_source": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/355308",
-      "deadline_checked": "2026-11-22"
+      "deadline_checked": "2026-12-19",
+      "applicant_types": [
+        "county",
+        "city",
+        "town",
+        "village",
+        "township",
+        "special_district"
+      ],
+      "applicant_notes": "Subapplicant via the state only; must be NFIP-participating with a FEMA-approved hazard mitigation plan. Individuals, businesses and nonprofits cannot apply directly. State deadline precedes FEMA's. Verify in NOFO.",
+      "applicant_types_reviewed": "2026-12-17"
     },
     {
       "id": "IEDC-READI",
@@ -516,7 +656,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "IN-OCRA-PLAN",
@@ -530,7 +673,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "IN-OCRA-OOR",
@@ -544,7 +690,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "IN-IDEM-319",
@@ -558,7 +707,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "IN-IDEM-205J",
@@ -572,7 +724,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "IN-IDHS-SHSP",
@@ -586,7 +741,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "IN-IDHS-HMEP",
@@ -600,7 +758,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "IN-DNR-HPF",
@@ -614,7 +775,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "IN-IHCDA-HTF",
@@ -628,7 +792,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "IN-INDOT-FED",
@@ -638,13 +805,20 @@
       "official": "https://www.in.gov/indot/doing-business-with-indot/local-public-agency-programs/federal-grant-opportunities/",
       "documents": "https://www.in.gov/indot/files/NOFA%20for%202026%20-%20Posted%20October%202026.pdf",
       "deadline": "2026-12-04",
-      "status": "2026 local public agency NOFA — deadline noon ET",
+      "status": "Closed — 2026 LPA NOFA closed Dec 4, 2026, noon EST; awards ~end of Jan 2027",
       "funding_type": "Grant",
-      "applicants": "Check applicant types in the agency notice.",
-      "reviewed": "2026-11-22",
-      "notes": "Rural projects only. Within metropolitan planning areas, INDOT requested submission by November 20 for MPO review. Urbanized-area projects are ineligible. The certified LPA representative needs existing ITAP access. Final submission closes at noon EST December 4.",
+      "applicants": "Certified IN Local Public Agencies (city/town/county) via certified ERC in ITAP; rural only",
+      "reviewed": "2026-12-19",
+      "notes": "Rural projects only. Within metropolitan planning areas, INDOT requested submission by November 20 for MPO review. Urbanized-area projects are ineligible. The certified LPA representative needs existing ITAP access. Final submission closes at noon EST December 4. Verified 2026-12-19 against INDOT 2026 NOFA (Oct 21, 2026).",
       "deadline_source": "https://www.in.gov/indot/files/NOFA%20for%202026%20-%20Posted%20October%202026.pdf",
-      "deadline_checked": "2026-11-22"
+      "deadline_checked": "2026-12-19",
+      "applicant_types": [
+        "county",
+        "city",
+        "town"
+      ],
+      "applicant_notes": "Certified Local Public Agencies only via certified ERC in ITAP; rural only, MPO urbanized areas ineligible. Verified vs INDOT 2026 NOFA 2026-12-19.",
+      "applicant_types_reviewed": "2026-12-19"
     },
     {
       "id": "IN-DNR-LWCF-ALT",
@@ -658,7 +832,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "IL-DCEO-CDBG-PI",
@@ -672,7 +849,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "IL-DCEO-CDBG-HR",
@@ -686,7 +866,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "IL-DCEO-CDBG-CR",
@@ -700,7 +883,10 @@
       "funding_type": "Grant",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": "2026-11-22",
-      "notes": "Non-entitlement eligible local governments; approximately $13m statewide allocation, award range $250k to $2m. GATA and HUD objectives required."
+      "notes": "Non-entitlement eligible local governments; approximately $13m statewide allocation, award range $250k to $2m. GATA and HUD objectives required.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "IL-DCEO-CDBG-DR",
@@ -714,7 +900,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "IL-DCEO-FGSP",
@@ -728,7 +917,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "IL-DCEO-ETC",
@@ -742,7 +934,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "IL-DNR-OSLAD",
@@ -756,7 +951,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "IL-DNR-LWCF",
@@ -770,7 +968,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "IL-DNR-HPF",
@@ -784,7 +985,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "IL-IEPA-WPCLP",
@@ -798,7 +1002,10 @@
       "funding_type": "Loan / subsidy",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "IL-IEPA-PWSLP",
@@ -812,7 +1019,10 @@
       "funding_type": "Loan / subsidy",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "IL-IEPA-LEAD",
@@ -826,7 +1036,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "IL-IEPA-319",
@@ -840,7 +1053,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "IL-IDOT-ITEP",
@@ -854,7 +1070,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "IL-IEMA-HMA",
@@ -868,7 +1087,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "IL-DNR-FLOOD",
@@ -882,7 +1104,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "IL-IEPA-GRANTS",
@@ -896,7 +1121,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "KY-DLG-CDBG-PF",
@@ -910,7 +1138,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "KY-DLG-CDBG-CP",
@@ -924,7 +1155,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "KY-DLG-CDBG-ED",
@@ -933,14 +1167,20 @@
       "sector": "Economic development",
       "official": "https://dlg.ky.gov/grants/federal/cdbg/Pages/Economic-Development.aspx",
       "documents": "https://dlg.ky.gov/grants/federal/cdbg/Pages/CDBG-Guidelines-and-Applications.aspx",
-      "deadline": "2027-03-01",
-      "status": "State CDBG track — check entitlement eligibility",
+      "deadline": "2027-01-30",
+      "status": "CONFLICT — DLG pages disagree; safe date shown",
       "funding_type": "Grant",
-      "applicants": "Check applicant types in the agency notice.",
-      "reviewed": "2026-11-22",
-      "notes": "Official Kentucky DLG Economic Development program page states March 1, 2027. City of Henderson is a direct HUD entitlement grantee; do not assume state CDBG eligibility.",
-      "deadline_source": "https://dlg.ky.gov/grants/federal/cdbg/Pages/Economic-Development.aspx",
-      "deadline_checked": "2026-11-22"
+      "applicants": "KY cities and counties except HUD entitlement communities (incl. Henderson)",
+      "reviewed": "2026-12-19",
+      "notes": "DLG conflict checked 2026-12-19: Economic Development program page says applications accepted Apr 1, 2026–Mar 1, 2027 (dlg.ky.gov/grants/federal/cdbg/Pages/Economic-Development.aspx) but DLG Federal Grants page says Apr 1, 2026–Jan 30, 2027 (dlg.ky.gov/grants/federal/Pages/default.aspx). Safe date 2027-01-30 shown; file by Jan 29 and confirm with DLG Office of Federal Grants. City of Henderson is a direct HUD entitlement grantee — not eligible for state CDBG.",
+      "deadline_source": "https://dlg.ky.gov/grants/federal/Pages/default.aspx",
+      "deadline_checked": "2026-12-19",
+      "applicant_types": [
+        "county",
+        "city"
+      ],
+      "applicant_notes": "Kentucky has no civil townships; unincorporated areas apply through the county. City of Henderson is a HUD entitlement community excluded from Kentucky state CDBG; Corydon, Robards and Henderson County remain the state route. Verify in NOFO.",
+      "applicant_types_reviewed": "2026-12-17"
     },
     {
       "id": "KY-DLG-CDBG-HR",
@@ -949,14 +1189,20 @@
       "sector": "Housing",
       "official": "https://dlg.ky.gov/grants/federal/cdbg/Pages/Housing-Program.aspx",
       "documents": "https://dlg.ky.gov/grants/federal/cdbg/Pages/CDBG-Guidelines-and-Applications.aspx",
-      "deadline": "2027-02-01",
-      "status": "State CDBG track — check entitlement eligibility",
+      "deadline": "2027-01-30",
+      "status": "CONFLICT — DLG pages disagree; safe date shown",
       "funding_type": "Grant",
-      "applicants": "Check applicant types in the agency notice.",
-      "reviewed": "2026-11-22",
-      "notes": "Official Kentucky DLG Housing program page states February 1, 2027. Non-entitlement and local benefit constraints apply.",
-      "deadline_source": "https://dlg.ky.gov/grants/federal/cdbg/Pages/Housing-Program.aspx",
-      "deadline_checked": "2026-11-22"
+      "applicants": "KY cities and counties except HUD entitlement communities (incl. Henderson)",
+      "reviewed": "2026-12-19",
+      "notes": "DLG conflict checked 2026-12-19: Housing program page says Apr 1, 2026–Feb 1, 2027 (dlg.ky.gov/grants/federal/cdbg/Pages/Housing-Program.aspx) but DLG Federal Grants page says Apr 1, 2026–Jan 30, 2027 (dlg.ky.gov/grants/federal/Pages/default.aspx). Safe date 2027-01-30 shown; file by Jan 29 and confirm with DLG Office of Federal Grants. Non-entitlement and LMI-benefit constraints apply.",
+      "deadline_source": "https://dlg.ky.gov/grants/federal/Pages/default.aspx",
+      "deadline_checked": "2026-12-19",
+      "applicant_types": [
+        "county",
+        "city"
+      ],
+      "applicant_notes": "Kentucky has no civil townships; unincorporated areas apply through the county. Non-entitlement and local-benefit constraints apply; City of Henderson entitlement status excludes it from state CDBG. Verify in NOFO.",
+      "applicant_types_reviewed": "2026-12-17"
     },
     {
       "id": "KY-DLG-CDBG-CERF",
@@ -966,13 +1212,19 @@
       "official": "https://dlg.ky.gov/grants/federal/cdbg/Pages/Community-Emergency-Relief-Fund.aspx",
       "documents": "https://dlg.ky.gov/grants/federal/cdbg/Pages/CDBG-Guidelines-and-Applications.aspx",
       "deadline": "2027-01-31",
-      "status": "Emergency-specific state CDBG intake",
+      "status": "CONFLICT — DLG page vs guidelines PDF; earlier date shown. Emergency-specific intake",
       "funding_type": "Grant",
-      "applicants": "Check applicant types in the agency notice.",
-      "reviewed": "2026-11-22",
-      "notes": "Only projects responding to qualifying emergencies; state page lists January 31, 2027.",
+      "applicants": "KY cities/counties with a Governor's emergency declaration only",
+      "reviewed": "2026-12-19",
+      "notes": "DLG conflict checked 2026-12-19: CERF program page says Apr 1, 2026–Jan 31, 2027 (dlg.ky.gov/grants/federal/cdbg/Pages/Community-Emergency-Relief-Fund.aspx) but the 2026 CERF Guidelines PDF says applications accepted through Feb 1, 2027. Earlier date 2027-01-31 shown; confirm with DLG. Requires Governor's emergency declaration; max $100,000/project.",
       "deadline_source": "https://dlg.ky.gov/grants/federal/cdbg/Pages/Community-Emergency-Relief-Fund.aspx",
-      "deadline_checked": "2026-11-22"
+      "deadline_checked": "2026-12-19",
+      "applicant_types": [
+        "county",
+        "city"
+      ],
+      "applicant_notes": "Kentucky has no civil townships; unincorporated areas apply through the county. Only projects responding to qualifying emergencies. Verify in NOFO.",
+      "applicant_types_reviewed": "2026-12-17"
     },
     {
       "id": "KY-KIA-A",
@@ -982,13 +1234,20 @@
       "official": "https://kia.ky.gov/FinancialAssistance/Pages/Fund-A---Wastewater.aspx",
       "documents": "https://kia.ky.gov/FinancialAssistance/Pages/Call-For-Projects.aspx",
       "deadline": "2026-12-15",
-      "status": "FY2028 project call — verify WRIS profile",
+      "status": "Closed — FY2028 Call for Projects closed Dec 15, 2026",
       "funding_type": "Loan / subsidy",
-      "applicants": "Check applicant types in the agency notice.",
-      "reviewed": "2026-11-22",
-      "notes": "2028 KIA state revolving fund call for project profiles through WRIS; priority list and loan terms govern.",
-      "deadline_source": "https://kia.ky.gov/Pages/index.aspx",
-      "deadline_checked": "2026-11-22"
+      "applicants": "KY city/county governments, water & sewer/sanitation districts, water associations/commissions; WRIS profile + AWMC approval required",
+      "reviewed": "2026-12-19",
+      "notes": "FY2028 SRF Call for Projects Sep 21–Dec 15, 2026 (KIA + Division of Water). Project Profile in WRIS via ADD; AWMC approval required for Priority List. Verified 2026-12-19; call now closed.",
+      "deadline_source": "https://kia.ky.gov/Documents/KY_SRF_Call_For_Projects_FY2028.pdf",
+      "deadline_checked": "2026-12-19",
+      "applicant_types": [
+        "county",
+        "city",
+        "special_district"
+      ],
+      "applicant_notes": "Applicant is the utility-owning unit or district; small systems often partner with a regional district. Kentucky has no civil townships. Verify in NOFO / KIA priority-list rules.",
+      "applicant_types_reviewed": "2026-12-17"
     },
     {
       "id": "KY-KIA-F",
@@ -998,13 +1257,20 @@
       "official": "https://kia.ky.gov/FinancialAssistance/Pages/Fund-F---Drinking-Water.aspx",
       "documents": "https://kia.ky.gov/FinancialAssistance/Pages/Call-For-Projects.aspx",
       "deadline": "2026-12-15",
-      "status": "FY2028 project call — verify WRIS profile",
+      "status": "Closed — FY2028 Call for Projects closed Dec 15, 2026",
       "funding_type": "Loan / subsidy",
-      "applicants": "Check applicant types in the agency notice.",
-      "reviewed": "2026-11-22",
-      "notes": "2028 KIA state revolving fund call for project profiles through WRIS; priority list and loan terms govern.",
-      "deadline_source": "https://kia.ky.gov/Pages/index.aspx",
-      "deadline_checked": "2026-11-22"
+      "applicants": "KY city/county governments, water & sewer/sanitation districts, water associations/commissions; WRIS profile + AWMC approval required",
+      "reviewed": "2026-12-19",
+      "notes": "FY2028 SRF Call for Projects Sep 21–Dec 15, 2026 (KIA + Division of Water). Project Profile in WRIS via ADD; AWMC approval required for Priority List. Verified 2026-12-19; call now closed.",
+      "deadline_source": "https://kia.ky.gov/Documents/KY_SRF_Call_For_Projects_FY2028.pdf",
+      "deadline_checked": "2026-12-19",
+      "applicant_types": [
+        "county",
+        "city",
+        "special_district"
+      ],
+      "applicant_notes": "Applicant is the utility-owning unit or district; small systems often partner with a regional district. Kentucky has no civil townships. Verify in NOFO / KIA priority-list rules.",
+      "applicant_types_reviewed": "2026-12-17"
     },
     {
       "id": "KY-DLG-LWCF",
@@ -1018,7 +1284,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "KY-DLG-DRA",
@@ -1032,7 +1301,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "KY-KYTC-TAP",
@@ -1046,7 +1318,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "KY-KYTC-ROAD",
@@ -1060,7 +1335,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "KY-KYTC-BRIDGE",
@@ -1074,7 +1352,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "KY-EEC-319",
@@ -1088,7 +1369,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "KY-EEC-ENV",
@@ -1102,7 +1386,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "KY-EEC-WASTETIRE",
@@ -1116,7 +1403,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "KY-KOHS-SHSP",
@@ -1130,7 +1420,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "KY-KYEM-HMA",
@@ -1144,7 +1437,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "KY-KYTC-5311",
@@ -1158,7 +1454,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "KY-DLG-LGEDF",
@@ -1172,7 +1471,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "FED-DOT-BUILD",
@@ -1186,7 +1488,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "FED-DOT-SS4A",
@@ -1200,7 +1505,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "FED-DOT-RAIL",
@@ -1214,7 +1522,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Verified agency overview link updated 2026-11-22; no current grant competition or eligibility is implied."
+      "notes": "Verified agency overview link updated 2026-11-22; no current grant competition or eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "FED-USDA-EQIP",
@@ -1228,7 +1539,10 @@
       "funding_type": "Producer assistance",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "FY2027 first cutoff December 18, 2026 for Indiana and Illinois; Kentucky first cutoff has passed. Not general municipal grant."
+      "notes": "FY2027 first cutoff December 18, 2026 for Indiana and Illinois; Kentucky first cutoff has passed. Not general municipal grant.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "FED-USDA-WFPO",
@@ -1242,7 +1556,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "FED-USDA-REAP",
@@ -1256,7 +1573,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "FED-USDA-REDLG",
@@ -1270,7 +1590,10 @@
       "funding_type": "Loan / grant via rural utility",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "FED-DOJ-BYRN",
@@ -1284,7 +1607,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "FED-DHS-PA",
@@ -1298,7 +1624,10 @@
       "funding_type": "Disaster reimbursement",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "FED-DHS-BRIC",
@@ -1312,7 +1641,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "FED-FEMA-FPS",
@@ -1326,7 +1658,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "FED-DOE-EECBG",
@@ -1340,7 +1675,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Verified agency overview link updated 2026-11-22; no current grant competition or eligibility is implied."
+      "notes": "Verified agency overview link updated 2026-11-22; no current grant competition or eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "FED-EPA-EC",
@@ -1354,7 +1692,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "FED-HUD-CDBG-DR",
@@ -1368,7 +1709,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "FED-USACE-CAP205",
@@ -1382,7 +1726,10 @@
       "funding_type": "Civil works partnership",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "FED-FTA-5310",
@@ -1396,7 +1743,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "FED-EDA-PLANNING",
@@ -1410,7 +1760,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "FED-NOAA-RESTORE",
@@ -1424,7 +1777,10 @@
       "funding_type": "See agency requirements",
       "applicants": "Check applicant types in the agency notice.",
       "reviewed": null,
-      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied."
+      "notes": "Official program or administering-agency reference; no current award or local eligibility is implied.",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "IL-OSFM-SEG27",
@@ -1433,14 +1789,20 @@
       "sector": "Public safety",
       "official": "https://sfm.illinois.gov/currentfocus/fy-27-small-equipment-grant-.html",
       "deadline": "2026-11-30",
-      "status": "Open — 11:59pm state deadline",
+      "status": "Closed — applications were due Nov 30, 2026, 11:59 p.m.",
       "funding_type": "Grant",
       "documents": "https://sfm.illinois.gov/iam/firedepartment/grants-and-loans.html",
-      "notes": "Fire departments, districts and eligible nonprofit ambulance services; awards up to $50,000; GATA registration required.",
-      "reviewed": "2026-11-22",
-      "applicants": "Agency-specific",
+      "notes": "Fire departments, districts and eligible nonprofit ambulance services; awards up to $50,000; GATA registration required. Verified 2026-12-19 on OSFM FY27 page.",
+      "reviewed": "2026-12-19",
+      "applicants": "IL fire departments, fire protection districts, township fire departments, not-for-profit ambulance services",
       "deadline_source": "https://sfm.illinois.gov/currentfocus/fy-27-small-equipment-grant-.html",
-      "deadline_checked": "2026-11-22"
+      "deadline_checked": "2026-12-19",
+      "applicant_types": [
+        "special_district",
+        "nonprofit"
+      ],
+      "applicant_notes": "Applicant is the fire organization — fire departments, fire protection districts and eligible nonprofit ambulance services per the catalog record — not a township or city general fund. GATA registration required. Verify in NOFO.",
+      "applicant_types_reviewed": "2026-12-17"
     },
     {
       "id": "IN-IDHS-SWIFT26",
@@ -1452,11 +1814,20 @@
       "status": "Closed — Indiana preapplication",
       "funding_type": "Federal pass-through",
       "documents": "https://www.in.gov/dhs/files/2026%20FMA%20Swift%20Current%20program%20info.pdf",
-      "notes": "Indiana state preapplication deadline passed November 20; does not close competitive FY2026 FMA.",
-      "reviewed": "2026-11-22",
-      "applicants": "Agency-specific",
+      "notes": "IDHS accepted FY2026 Swift Current pre-applications until Nov 20, 2026, 4 p.m. ET (IDHS update 11/4/2026; page has since rolled to the competitive FMA notice with a Jan 8, 2027 Indiana gate — see FEMA-FMA-2026). Does not close competitive FY2026 FMA. Verified 2026-12-19.",
+      "reviewed": "2026-12-19",
+      "applicants": "IN local governments via IDHS; NFIP-insured RL/SRL/substantially damaged structures only",
       "deadline_source": "https://www.in.gov/dhs/emergency-management-and-preparedness/mitigation-and-recovery/",
-      "deadline_checked": "2026-11-22"
+      "deadline_checked": "2026-12-19",
+      "applicant_types": [
+        "county",
+        "city",
+        "town",
+        "village",
+        "township"
+      ],
+      "applicant_notes": "IN local governments as subapplicants via IDHS; NFIP RL/SRL/substantially damaged structures only. Verified 2026-12-19.",
+      "applicant_types_reviewed": "2026-12-19"
     },
     {
       "id": "KY-DLG-FLOOD-MATCH",
@@ -1470,7 +1841,10 @@
       "documents": "https://dlg.ky.gov/document-library/Pages/default.aspx",
       "notes": "State match opportunity for qualifying flood-control local sponsors, not an unconditional open cash grant.",
       "reviewed": "2026-11-22",
-      "applicants": "Agency-specific"
+      "applicants": "Agency-specific",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "FED-FMA-SWIFT",
@@ -1484,7 +1858,10 @@
       "documents": "https://www.grants.gov/search-results-detail/363151",
       "notes": "Eligible NFIP-insured properties require an activated flood-related declaration and state subapplicant intake.",
       "reviewed": "2026-11-22",
-      "applicants": "Agency-specific"
+      "applicants": "Agency-specific",
+      "applicant_types": null,
+      "applicant_notes": null,
+      "applicant_types_reviewed": null
     },
     {
       "id": "KY-DLG-CDBG-RKY",
@@ -1492,15 +1869,20 @@
       "scope": "KY",
       "sector": "Health",
       "official": "https://dlg.ky.gov/grants/federal/cdbg/RKY/Pages/default.aspx",
-      "deadline": "2027-02-01",
-      "status": "Restricted program — verify eligibility",
+      "deadline": "2027-01-30",
+      "status": "CONFLICT — DLG pages disagree; safe date shown. Restricted program",
       "funding_type": "Grant",
       "documents": "https://dlg.ky.gov/grants/federal/cdbg/Pages/CDBG-Guidelines-and-Applications.aspx",
-      "notes": "Existing Recovery Kentucky substance-use recovery centers, not general municipal public services.",
-      "reviewed": "2026-11-22",
-      "applicants": "Agency-specific",
-      "deadline_source": "https://dlg.ky.gov/grants/federal/cdbg/RKY/Pages/default.aspx",
-      "deadline_checked": "2026-11-22"
+      "notes": "DLG conflict checked 2026-12-19: RKY page says Apr 1, 2026–Feb 1, 2027 (dlg.ky.gov/grants/federal/cdbg/RKY/Pages/default.aspx) but DLG Federal Grants page lists Public Services Apr 1, 2026–Jan 30, 2027 (dlg.ky.gov/grants/federal/Pages/default.aspx). Safe date 2027-01-30 shown. Existing Recovery Kentucky centers only, not general municipal public services.",
+      "reviewed": "2026-12-19",
+      "applicants": "Existing Recovery Kentucky substance-abuse centers only — not general city/county applicants",
+      "deadline_source": "https://dlg.ky.gov/grants/federal/Pages/default.aspx",
+      "deadline_checked": "2026-12-19",
+      "applicant_types": [
+        "nonprofit"
+      ],
+      "applicant_notes": "Existing Recovery Kentucky substance-abuse centers only — not general city/county applicants. Verified vs DLG RKY page 2026-12-19.",
+      "applicant_types_reviewed": "2026-12-19"
     }
   ],
   "resources": [

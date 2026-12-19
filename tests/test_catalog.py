@@ -30,6 +30,6 @@ class SiteContract(unittest.TestCase):
     def test_corrected_deadlines(self):
         p={x["id"]:x for x in self.c["programs"]}
         self.assertEqual(p["FEMA-FMA-2026"]["deadline"],"2027-02-26")
-        self.assertEqual(p["KY-DLG-CDBG-ED"]["deadline"],"2027-03-01")
-        self.assertEqual(p["KY-DLG-CDBG-HR"]["deadline"],"2027-02-01")
+        self.assertEqual(p["KY-DLG-CDBG-ED"]["deadline"],"2027-01-30")  # safe date; DLG pages conflict (checked 2026-12-19)
+        self.assertEqual(p["KY-DLG-CDBG-HR"]["deadline"],"2027-01-30")  # safe date; DLG pages conflict (checked 2026-12-19)
 if __name__=="__main__":unittest.main()
