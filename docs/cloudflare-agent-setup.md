@@ -42,7 +42,7 @@ The official page **does not provide an in-chat ChatGPT plugin installation sequ
 
 ## What to do before migrating the grant system
 
-- Keep current [GitHub Pages](https://atphobia22.github.io/Tri-State-Grant-Matrix/) running during migration; it remains a free, no-login source of the 101 curated funding pathways.
+- Keep current [Cloudflare Pages](https://tri-state-grant-matrix.pages.dev/) running during migration; it remains a free, no-login source of the 101 curated funding pathways.
 - For a permanent $0-cost hosted API/database, evaluate Cloudflare Workers + D1 within actual free quotas. D1 is SQLite-compatible, **not PostgreSQL**. The existing `backend/` FastAPI/psycopg SQL cannot run unchanged on Workers; a carefully tested Worker/D1 adapter or a separately hosted PostgreSQL server is needed.
 - Keep all 9 FIPS counties and evidence records separate from any local personal grant pipeline data.
 - Create and deploy a Worker or D1 resource only from an authenticated account and after reviewing Cloudflare's current Free-plan quotas. Never enable paid usage automatically. The optional `cf` CLI is beta; the official setup page says to **ask before installing it**. It has not been installed as part of this setup.

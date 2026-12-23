@@ -4,7 +4,7 @@
 
 The Tri-State River Valley Grant Matrix is a free, public-interest grant research and project-planning application for the Ohio–Wabash River Valley region of **Indiana, Illinois, and Kentucky**. It brings a curated funding catalog, county-aware discovery, official government resource links, local project tracking, application-draft generation, cost-share arithmetic, public-meeting source indexes, and source-monitoring evidence into one browser-based workspace.
 
-- **Live application:** https://atphobia22.github.io/Tri-State-Grant-Matrix/
+- **Live application:** https://tri-state-grant-matrix.pages.dev/
 - **Public API readiness:** https://tri-state-grants-api.atphobia22.workers.dev/readyz
 - **Repository:** https://github.com/ATphobia22/Tri-State-Grant-Matrix
 - **Issues / corrections / source suggestions:** https://github.com/ATphobia22/Tri-State-Grant-Matrix/issues
@@ -84,7 +84,7 @@ The published project inventory has documented **101 funding pathways**, **23 go
 
 ## Getting started
 
-1. Open the **[live Grant Matrix](https://atphobia22.github.io/Tri-State-Grant-Matrix/)** in Safari, Chrome, Edge, or another modern browser.
+1. Open the **[live Grant Matrix](https://tri-state-grant-matrix.pages.dev/)** in Safari, Chrome, Edge, or another modern browser.
 2. Select **Find grants**.
 3. Choose one of the nine counties, or leave county unselected to search across the catalog's geographic scope.
 4. Enter a search phrase such as `water`, `wastewater`, `roads`, `flood`, `fire`, `broadband`, or a project/program name.
@@ -441,7 +441,7 @@ The GitHub Actions workflow **Deploy nine-county grant portal** runs on relevant
 
 - Workflow: [pages.yml](.github/workflows/pages.yml)
 - Actions: https://github.com/ATphobia22/Tri-State-Grant-Matrix/actions
-- Public root: https://atphobia22.github.io/Tri-State-Grant-Matrix/
+- Public root: https://tri-state-grant-matrix.pages.dev/
 
 For API/backend development, inspect the Worker and database migration files in the repository before changing routes or schema. Keep the browser adapter, Worker response contracts, D1 migrations, tests, and `site/data/backend.json` aligned. Never put credentials or private applicant records in the static frontend.
 
@@ -485,4 +485,4 @@ When in doubt, rely on the awarding agency's current notice, official program of
 
 **Project:** Tri-State River Valley Grant Matrix  
 **Geographic scope:** Posey, Vanderburgh, Gibson, Warrick (Indiana); White, Gallatin, Wabash (Illinois); Henderson, Union (Kentucky).  
-**Public application:** https://atphobia22.github.io/Tri-State-Grant-Matrix/
+**Public application:** https://tri-state-grant-matrix.pages.dev/

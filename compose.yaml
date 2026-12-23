@@ -28,7 +28,7 @@ services:
       PGPASSWORD: ${POSTGRES_PASSWORD:?Set a strong POSTGRES_PASSWORD in .env}
       PGDATABASE: grantmatrix
       PGPORT: "5432"
-      PUBLIC_ORIGINS: https://atphobia22.github.io
+      PUBLIC_ORIGINS: https://tri-state-grant-matrix.pages.dev,https://atphobia22.github.io
       SYNC_ADMIN_TOKEN: ${SYNC_ADMIN_TOKEN:-}
       LLM_BASE_URL: ${LLM_BASE_URL:-}
       LLM_API_KEY: ${LLM_API_KEY:-}

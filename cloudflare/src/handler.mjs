@@ -25,10 +25,17 @@
 // filter, never an eligibility determination; unreviewed programs
 // (applicant_types: null) are counted and reported, never guessed.
 
-export const SOURCE_VERSION = "2.2.0";
+export const SOURCE_VERSION = "2.2.1";
 
-const SITE = "https://atphobia22.github.io/Tri-State-Grant-Matrix/";
-const ORIGIN = "https://atphobia22.github.io";
+// Frontend + published snapshots live on Cloudflare Pages (free tier).
+// The GitHub repo is private, so GitHub Pages no longer serves the site;
+// Cloudflare Pages deploys site/ from the private repo on every push to
+// main, including the daily monitor-workflow snapshot commits.
+const SITE = "https://tri-state-grant-matrix.pages.dev/";
+const ORIGIN = "https://tri-state-grant-matrix.pages.dev";
+// Legacy GitHub Pages origin stays authorized during the transition so
+// any cached copy of the old frontend keeps working.
+const LEGACY_ORIGIN = "https://atphobia22.github.io";
 const FIPS = ["18129", "18163", "18051", "18173", "17193", "17059", "17185", "21101", "21225"];
 const ACCEPTED = new Set(["REACHABLE", "CHANGED", "BLOCKED", "MISSING", "UNAVAILABLE", "REDIRECT", "PARTIAL", "ACCESS_RESTRICTED", "NOT_FOUND"]);
 const AUDIT_ORIGINS = new Set(["grant_links", "county_archives"]);
@@ -67,9 +74,11 @@ function corsHeaders(request, env) {
     "x-grant-matrix-source": SOURCE_VERSION,
   };
   const origin = request.headers.get("Origin");
-  const authorized = env.PUBLIC_ORIGIN || ORIGIN;
-  if (origin === authorized) {
-    headers["access-control-allow-origin"] = authorized;
+  // PUBLIC_ORIGIN may be a comma-separated allowlist.
+  const authorized = String(env.PUBLIC_ORIGIN || ORIGIN + "," + LEGACY_ORIGIN)
+    .split(",").map((o) => o.trim()).filter(Boolean);
+  if (origin && authorized.includes(origin)) {
+    headers["access-control-allow-origin"] = origin;
     headers["access-control-allow-methods"] = "GET, HEAD, OPTIONS";
     headers["access-control-allow-headers"] = "Content-Type";
     headers["vary"] = "Origin";
@@ -218,8 +227,13 @@ function mapAuditRows(origin, raw) {
   return rows;
 }
 
-async function fetchSnapshot(fetcher, path) {
-  const res = await fetcher(SITE + "data/" + path, { headers: { Accept: "application/json" } });
+function siteBase(env) {
+  const base = String(env?.PUBLIC_SITE_URL || SITE);
+  return base.endsWith("/") ? base : base + "/";
+}
+
+async function fetchSnapshot(fetcher, path, env) {
+  const res = await fetcher(siteBase(env) + "data/" + path, { headers: { Accept: "application/json" } });
   if (!res.ok) throw Error("Published snapshot unavailable: " + path);
   const length = Number(res.headers.get("content-length") || 0);
   if (length > MAX_SNAPSHOT_BYTES) throw Error("Published snapshot exceeds byte cap");
@@ -236,14 +250,14 @@ export async function importPublishedAudits(env, fetcher = fetch) {
     { origin: "county_archives", path: "public-records-audit.json" },
   ]) {
     try {
-      const data = await fetchSnapshot(fetcher, entry.path);
+      const data = await fetchSnapshot(fetcher, entry.path, env);
       if (!isValidStamp(data.last_run)) throw Error("Published audit has no dated run");
       const rows = mapAuditRows(entry.origin, data);
       if (!rows.length) throw Error("Empty published source observations");
       const d = env.GRANTS_DB;
       await d
         .prepare("INSERT OR IGNORE INTO audit_runs(origin,observed_at,source_url,entries) VALUES(?,?,?,?)")
-        .bind(entry.origin, data.last_run, SITE + "data/" + entry.path, rows.length)
+        .bind(entry.origin, data.last_run, siteBase(env) + "data/" + entry.path, rows.length)
         .run();
       for (let i = 0; i < rows.length; i += 20) {
         await d.batch(
@@ -269,7 +283,7 @@ export async function importPublishedAudits(env, fetcher = fetch) {
 
 export async function importDiscoverySnapshot(env, fetcher = fetch, now = new Date()) {
   if (!env.GRANTS_DB) throw Error("D1 binding not configured");
-  const snapshot = await fetchSnapshot(fetcher, "discovery.json");
+  const snapshot = await fetchSnapshot(fetcher, "discovery.json", env);
   const rows = filterDiscoverySnapshot(snapshot, now);
   if (!rows.length) throw Error("Discovery snapshot produced no usable opportunities");
   const d = env.GRANTS_DB;
@@ -313,8 +327,9 @@ export async function importDiscoverySnapshot(env, fetcher = fetch, now = new Da
 // re-import of the published snapshots starts via ctx.waitUntil and
 // the current data is served immediately (stale-while-revalidate), so
 // visitors never wait on upstream fetches. No credential is involved:
-// the snapshots are public files on the Pages site, and the GitHub
-// monitor workflows (not this Worker) are what refresh those files.
+// the snapshots are public files on the Cloudflare Pages site, and the
+// GitHub monitor workflows (not this Worker) refresh those files by
+// committing to the private repo, which Pages then redeploys.
 // A per-isolate attempt guard stops visitor stampedes.
 export const REFRESH_AFTER_MS = 6 * 60 * 60 * 1000;
 const REFRESH_ATTEMPT_GUARD_MS = 15 * 60 * 1000;

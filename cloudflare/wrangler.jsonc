@@ -10,7 +10,8 @@
     "traces": { "enabled": true, "head_sampling_rate": 0.01 }
   },
   "vars": {
-    "PUBLIC_ORIGIN": "https://atphobia22.github.io"
+    "PUBLIC_ORIGIN": "https://tri-state-grant-matrix.pages.dev,https://atphobia22.github.io",
+    "PUBLIC_SITE_URL": "https://tri-state-grant-matrix.pages.dev/"
   },
   "d1_databases": [
     {
