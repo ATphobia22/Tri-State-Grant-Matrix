@@ -13,11 +13,6 @@
     {
       "note": "Source text changed. No grant fields auto-modified.",
       "type": "CONTENT_CHANGED_REVIEW_REQUIRED",
-      "url": "https://dceo.illinois.gov/aboutdceo/grantopportunities/grants.html"
-    },
-    {
-      "note": "Source text changed. No grant fields auto-modified.",
-      "type": "CONTENT_CHANGED_REVIEW_REQUIRED",
       "url": "https://dlg.ky.gov/document-library/Pages/default.aspx"
     },
     {
@@ -98,6 +93,11 @@
     {
       "note": "Source text changed. No grant fields auto-modified.",
       "type": "CONTENT_CHANGED_REVIEW_REQUIRED",
+      "url": "https://go.fema.gov/"
+    },
+    {
+      "note": "Source text changed. No grant fields auto-modified.",
+      "type": "CONTENT_CHANGED_REVIEW_REQUIRED",
       "url": "https://homelandsecurity.ky.gov/Pages/Grants.aspx"
     },
     {
@@ -163,6 +163,26 @@
     {
       "note": "Source text changed. No grant fields auto-modified.",
       "type": "CONTENT_CHANGED_REVIEW_REQUIRED",
+      "url": "https://www.epa.gov/brownfields/brownfields-revolving-loan-fund-rlf-grants"
+    },
+    {
+      "note": "Source text changed. No grant fields auto-modified.",
+      "type": "CONTENT_CHANGED_REVIEW_REQUIRED",
+      "url": "https://www.epa.gov/brownfields/fy-2027-brownfields-assessment-revolving-loan-fund-and-cleanup-grant-competition"
+    },
+    {
+      "note": "Source text changed. No grant fields auto-modified.",
+      "type": "CONTENT_CHANGED_REVIEW_REQUIRED",
+      "url": "https://www.epa.gov/brownfields/marc-grant-application-resources"
+    },
+    {
+      "note": "Source text changed. No grant fields auto-modified.",
+      "type": "CONTENT_CHANGED_REVIEW_REQUIRED",
+      "url": "https://www.epa.gov/dwsrf"
+    },
+    {
+      "note": "Source text changed. No grant fields auto-modified.",
+      "type": "CONTENT_CHANGED_REVIEW_REQUIRED",
       "url": "https://www.fema.gov/assistance/public"
     },
     {
@@ -198,12 +218,7 @@
     {
       "note": "Source text changed. No grant fields auto-modified.",
       "type": "CONTENT_CHANGED_REVIEW_REQUIRED",
-      "url": "https://www.fisheries.noaa.gov/grant/coastal-habitat-restoration-and-resilience-grants"
-    },
-    {
-      "note": "Source text changed. No grant fields auto-modified.",
-      "type": "CONTENT_CHANGED_REVIEW_REQUIRED",
-      "url": "https://www.in.gov/ocra/cdbg/cdbg-construction-grants/"
+      "url": "https://www.in.gov/ocra/cdbg/planning-grants/"
     },
     {
       "note": "Source text changed. No grant fields auto-modified.",
@@ -266,852 +281,852 @@
       "url": "https://www.usace.army.mil/Missions/Civil-Works/Technical-Assistance/"
     }
   ],
-  "last_run": "2026-12-22T19:54:43+00:00",
+  "last_run": "2026-12-23T19:35:44+00:00",
   "links": {
     "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/355308": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/355308",
       "fingerprint": "9149eca8a2e20734e5688130a8c79678318886a5d177b539e46812a264397524",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://bja.ojp.gov/program/jag/overview": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://bja.ojp.gov/program/jag/overview",
-      "fingerprint": "6dc52d2da7360237d8947416ecf38911c67f8007a400f6d27a3b49b778f38baf",
+      "fingerprint": "9c635671edd4f78d909d24b14370b81230777feba83c980aed4527af757ddc5f",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://catalog.data.gov/dataset/low-to-moderate-income-population-by-block-group": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://catalog.data.gov/dataset/low-to-moderate-income-population-by-block-group",
       "fingerprint": "1ec8c5008881561369205690cc2bb15df58223a917615bce97770d3d971b1ae7",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://cops.usdoj.gov/chp": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://cops.usdoj.gov/chp",
-      "fingerprint": "b5db4807e774ceb0a75706df07c8b80b06eb08da9ee83ea0b9b18160564557bb",
+      "fingerprint": "55e0b6104a4acb7974545f21e98f8372d84a992927a032a1788e0a05fdd91209",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://dceo.illinois.gov/aboutdceo/grantopportunities/4025-4300.html": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://dceo.illinois.gov/aboutdceo/grantopportunities/4025-4300.html",
       "fingerprint": "e3aaad8d8594e5380e1af69e1c6108b3d406aab7fca40a8377fc0a66f60003bf",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://dceo.illinois.gov/aboutdceo/grantopportunities/grants.html": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://dceo.illinois.gov/aboutdceo/grantopportunities/grants.html",
       "fingerprint": "3326decea5312f9a0aa1020c382c167d04115bc517c633f0bac83d86b8aa0052",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://dceo.illinois.gov/communitydevelopment/cdbg_programs.html": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://dceo.illinois.gov/communitydevelopment/cdbg_programs.html",
       "fingerprint": "51944ffdca667fddb8cc2e1d19eb265d1091246436357da5e4c5c14aece8e1a1",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://dlg.ky.gov/DLG%20Documents/2026%20HUD%20CDBG%20Guidelines.pdf": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://dlg.ky.gov/DLG%20Documents/2026%20HUD%20CDBG%20Guidelines.pdf",
       "fingerprint": "60a4454d3270090260b9beb0367ec9d6b662e6475ac8305e261c0a500afac04a",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://dlg.ky.gov/document-library/Pages/default.aspx": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://dlg.ky.gov/document-library/Pages/default.aspx",
-      "fingerprint": "0cfde4e280e11e88d33959bd3e1301401cac719b124bd6e607515eea7e7e344b",
+      "fingerprint": "80f13c4d03d825db42acc357e46e59a3b7f3994b948b8a355fb5258094a74c69",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://dlg.ky.gov/grants/federal/Pages/default.aspx": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://dlg.ky.gov/grants/federal/Pages/default.aspx",
-      "fingerprint": "80fc1c053dcdcefdc9cb08d95682ce1b024f624ced96ed48485cced363ae563a",
+      "fingerprint": "34ed3be60b32f19798345471055841909a667bf6d404a454225f56710dd0bfb7",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://dlg.ky.gov/grants/federal/cdbg/Pages/CDBG-Guidelines-and-Applications.aspx": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://dlg.ky.gov/grants/federal/cdbg/Pages/CDBG-Guidelines-and-Applications.aspx",
-      "fingerprint": "d4aecbd94e9e249f532d04aaa843221942746f46122f7e9f17fa9d55efacdfe0",
+      "fingerprint": "310b41a7d62457ff280668c6d692fdbe8f8d98a603851900e606c0a33513d597",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://dlg.ky.gov/grants/federal/cdbg/Pages/Community-Emergency-Relief-Fund.aspx": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://dlg.ky.gov/grants/federal/cdbg/Pages/Community-Emergency-Relief-Fund.aspx",
-      "fingerprint": "af7dafd8e6e3c7398b171e7d3f0222d84f286d08016755552eaca6a3d2bb67d3",
+      "fingerprint": "af3b4fe78d7dc0220b6c49ee407a28319da6cad8b777192870b248a058fc327e",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://dlg.ky.gov/grants/federal/cdbg/Pages/Community-Projects.aspx": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://dlg.ky.gov/grants/federal/cdbg/Pages/Community-Projects.aspx",
-      "fingerprint": "0ad70e45b11136b3a3daa18f6d938b750768647733eb0db00795c0a17a58aa4b",
+      "fingerprint": "5373f80e8443a8d8e75d147f61327fdeee1793dabea416a4d3760cf001d35cd9",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://dlg.ky.gov/grants/federal/cdbg/Pages/Economic-Development.aspx": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://dlg.ky.gov/grants/federal/cdbg/Pages/Economic-Development.aspx",
-      "fingerprint": "58d6e9e8966c791b5825e2dcaa90de23925adde6916d7d7a7f9072bc4690b276",
+      "fingerprint": "7e0c92012666bbeecebd216584acd74ce2ad629ff14491278d205bce59b11b4f",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://dlg.ky.gov/grants/federal/cdbg/Pages/Housing-Program.aspx": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://dlg.ky.gov/grants/federal/cdbg/Pages/Housing-Program.aspx",
-      "fingerprint": "86d15a475189123fc2bdf16d414cf48c251f6067a98a70f078fb08686ae70455",
+      "fingerprint": "c8b195cce5b92a5064599c9f2a20373f5ebd4214dfd78105a27dc132454ff316",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://dlg.ky.gov/grants/federal/cdbg/Pages/Public-Facilities.aspx": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://dlg.ky.gov/grants/federal/cdbg/Pages/Public-Facilities.aspx",
-      "fingerprint": "00a62e5766218e0928dc784c9f0a683e6043b8ff42177ebcebfc1307e6d28329",
+      "fingerprint": "f712a76257b7655e9eda411d61e9b29acd4ce75d73d1d6afc92607b53bd3f73e",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://dlg.ky.gov/grants/federal/cdbg/RKY/Pages/default.aspx": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://dlg.ky.gov/grants/federal/cdbg/RKY/Pages/default.aspx",
-      "fingerprint": "bb677c801377022b15995ff31eb334eb01af177f35ec69290f6a761745fd0b1a",
+      "fingerprint": "f66fdebc291792a7ec8dee788df6b7ea36bb4e1fbfd1bf6fd53bc4156023d122",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://dlg.ky.gov/grants/federal/dra/Pages/default.aspx": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://dlg.ky.gov/grants/federal/dra/Pages/default.aspx",
-      "fingerprint": "39cca231f8c0c89b7a0afdfaf7e52179386a72532726c9f37c5d76bcdeb25472",
+      "fingerprint": "47f169a9a612a50a49bdf128ee3c5cfa1b46a1d79c0d4ea5f77fcda31d87f64b",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://dlg.ky.gov/grants/federal/lwcf/Pages/default.aspx": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://dlg.ky.gov/grants/federal/lwcf/Pages/default.aspx",
-      "fingerprint": "819ad28c70f94a6fdecdce7c0c1d4cb5f8939cb9126afe0187ee3332dd8c1baf",
+      "fingerprint": "f123b6530b6c2dc8398c36d01d0da1a47ebecdff1237aea0b1405173ffed4108",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://dlg.ky.gov/grants/state/Pages/default.aspx": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://dlg.ky.gov/grants/state/Pages/default.aspx",
-      "fingerprint": "523512e5f4fd2df8bd77dbffe777e7d4507292fcba266e43bfae235cf9fc2e7a",
+      "fingerprint": "f34f2f140dd78d103701ad01dac4835fbffc85633479f624ef5cb4c2a3157452",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://dnr.illinois.gov/grants.html": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://dnr.illinois.gov/grants.html",
       "fingerprint": "08b9690709cf77a7acb0433d835a7b3a23fc0bec99ae285e5526c1f0e29851f4",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://dnr.illinois.gov/waterresources/mitigation.html": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://dnr.illinois.gov/waterresources/mitigation.html",
       "fingerprint": "1424d028d3f4f1b128b2aa56f216238d15f80f7d8276cfe3f1b8dd81197f8d0d",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://echo.epa.gov/": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://echo.epa.gov/",
-      "fingerprint": "f3f444fb195be7fc2f37b57f48d8cd034fc6e550c5893e9a637452409e5e6a85",
+      "fingerprint": "982fc679edd7661249f71d919fd9ac00210c89fd8c3b5ab9b503802a5df9af23",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://eec.ky.gov/Environmental-Protection/Water/Protection/Pages/Section-319%28h%29-Grant-Program-Funding.aspx": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://eec.ky.gov/Environmental-Protection/Water/Protection/Pages/Section-319%28h%29-Grant-Program-Funding.aspx",
-      "fingerprint": "553c019ba59e03bf1c6b8dbeeb5113725ec7166e33b5e06bdf75bb3b30050262",
+      "fingerprint": "276a0d6e98b0ca8c3ceb6f9601139f76e55ebc0550e3a4d2752c3cfe775a4b41",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://eec.ky.gov/Environmental-Protection/resources/Pages/grants-and-loans.aspx": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://eec.ky.gov/Environmental-Protection/resources/Pages/grants-and-loans.aspx",
-      "fingerprint": "99d2b11fe27efc4a70b38ab35207b9127779733d164cc272ab82ed7713979eb5",
+      "fingerprint": "72dc5ec2f680c3ab487f73d5c58eea2c604763df736f72797afb3740cf7051ab",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://eec.ky.gov/Natural-Resources/Conservation/Pages/Environmental-Grants.aspx": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://eec.ky.gov/Natural-Resources/Conservation/Pages/Environmental-Grants.aspx",
-      "fingerprint": "2efd8e775cc337b96f25d13f72d1674ede42e30da5792d3de6fb0da80fc702d2",
+      "fingerprint": "a3f65f53e0ee2f84f55158a403d9ccefc797f37380429e9f97a44680801304c2",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://eligibility.sc.egov.usda.gov/eligibility/": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://eligibility.sc.egov.usda.gov/eligibility/",
       "fingerprint": "6f683dfdaeda132c408e919374852346a87e249205017bee017f892095d53d5a",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://epa.illinois.gov/topics/drinking-water/public-water-users/lsli-grant-opportunity.html": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://epa.illinois.gov/topics/drinking-water/public-water-users/lsli-grant-opportunity.html",
       "fingerprint": "8bce97890993325d0cac53360ad7061738888030820a9e6c4f650e93f397b9bd",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://epa.illinois.gov/topics/grants-loans.html": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://epa.illinois.gov/topics/grants-loans.html",
       "fingerprint": "21d57474d0a2d5d2bf8265a404c8a6e046157a682297662285bc9c902c212dc7",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://epa.illinois.gov/topics/grants-loans/state-revolving-fund": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://epa.illinois.gov/topics/grants-loans/state-revolving-fund",
       "fingerprint": "6a20ebe0cea2404dc1c94a719be753f2715078903545b37054cfbf4273a24584",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://epa.illinois.gov/topics/grants-loans/water-financial-assistance.html": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://epa.illinois.gov/topics/grants-loans/water-financial-assistance.html",
       "fingerprint": "cb763f7c42d4153e9fcc79325bde5531a2786d76e584b4d01df1fc08027d8b9d",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://epa.illinois.gov/topics/water-quality/watershed-management/nonpoint-sources/grants.html": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://epa.illinois.gov/topics/water-quality/watershed-management/nonpoint-sources/grants.html",
       "fingerprint": "5177c2d0425930f51c0065da2e022296d0bdf8621fbc6ba6119221638a540dac",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://gata.illinois.gov/grantee.html": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://gata.illinois.gov/grantee.html",
       "fingerprint": "286ece2276ad96e73f5b8a62c96a32e6d357afbbe7c521fab230861898f6235b",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://gata.illinois.gov/grants/csfa.html": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://gata.illinois.gov/grants/csfa.html",
       "fingerprint": "07a7b056ffc00d0ed9913bce36cb4f88860205f2187468606bb030ca05721704",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://go.fema.gov/": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://go.fema.gov/",
-      "fingerprint": "fed9f08517a0618731173f5ba7fb1408825f1a72af62ca3bc3e6675728654ac5",
+      "fingerprint": "434de0d4cbf1a74bb02ba98b9f4241396bd672bda7d332584c1022c779732622",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://homelandsecurity.ky.gov/Pages/Grants.aspx": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://homelandsecurity.ky.gov/Pages/Grants.aspx",
-      "fingerprint": "b7a20aaeb1952e801f45397ae4674d7a02a38b7e37cb424e0155df99b5d093e8",
+      "fingerprint": "98976ad966a899aa8392514caf4bf56e3dd07def8b849a74e6a2511afe6c92dd",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://idot.illinois.gov/programs-and-projects/trails-and-active-transportation/itep.html": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://idot.illinois.gov/programs-and-projects/trails-and-active-transportation/itep.html",
       "fingerprint": "5d8d3ad34a6d425d476b027bac20e36318e0547cd7743faba7141e2eec5916c5",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://iedc.in.gov/indiana-advantages/investments/redevelopment-tax-credit/eligibility": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://iedc.in.gov/indiana-advantages/investments/redevelopment-tax-credit/eligibility",
-      "fingerprint": "b173e1b5285325ca43b107519f41086e0faa0db914c1bfe844ad0ad6fa336e3d",
+      "fingerprint": "16acf45a0ef31fd9ac6cc00b43bfbf38594ba383f58efc532740aef366ac688b",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://indianareadi.com/about": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.indianareadi.com/about",
-      "fingerprint": "850da497b1298765c32d840cb810b37468d74a4c7c06502f36079bd8f4cc0111",
+      "fingerprint": "ff1cf2bd08ca0f90ebf67b0455ad9e6f92718cda031e943cb8adf989b67289bb",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://kia.ky.gov/Documents/KY_SRF_Call_For_Projects_FY2028.pdf": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://kia.ky.gov/Documents/KY_SRF_Call_For_Projects_FY2028.pdf",
       "fingerprint": "e9e832ec60089c323d7166855c0a6e774d1b3833c335d6e27e12a08f82086ce7",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://kia.ky.gov/FinancialAssistance/Pages/Call-For-Projects.aspx": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://kia.ky.gov/FinancialAssistance/Pages/Call-For-Projects.aspx",
-      "fingerprint": "d24bfc7857861c7092fc948300aa787d5b5cbd25caf8362bc8c644a5fb092451",
+      "fingerprint": "668c0a280b385f73f72c1a0be7b160edf0201b9a96a57114b2b6d37afe59f28b",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://kia.ky.gov/FinancialAssistance/Pages/Fund-A---Wastewater.aspx": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://kia.ky.gov/FinancialAssistance/Pages/Fund-A---Wastewater.aspx",
-      "fingerprint": "d0ca30163ff4dd8b4d9a1b48d7ebcbac4c3411f86f956b75fa1fdc434675135f",
+      "fingerprint": "3d58a4f6379fe212786a2509a3da8a6a0e9e97a8aa8bf9aca95a2a84a0c9fc62",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://kia.ky.gov/FinancialAssistance/Pages/Fund-F---Drinking-Water.aspx": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://kia.ky.gov/FinancialAssistance/Pages/Fund-F---Drinking-Water.aspx",
-      "fingerprint": "f89cb3c4a6f66a17b0b6da293736d3b214940ca2fea4d31cedac9c168a375b61",
+      "fingerprint": "d44b5b15571a57f594186ff8a3ae8a4e73709138f729e7db186296fac9b23c18",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://kia.ky.gov/Pages/index.aspx": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://kia.ky.gov/Pages/index.aspx",
-      "fingerprint": "36d0577e3d6714250fd2cee40f1150033df91a7e90b4f5d5c870c9ca3d898658",
+      "fingerprint": "14cb2f81a0babff9a907a817d2e57ba37aeee453b8242202391fbdbf6f2d7331",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://msc.fema.gov/portal/home": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://msc.fema.gov/portal/home",
       "fingerprint": "3cfd38fd39152ca3f2ad652efd4d86a462f4246e04d5e9279e74ec1487bc2dcf",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://omb.illinois.gov/public/gata/csfa/OpportunityList.aspx": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://omb.illinois.gov/public/gata/csfa/OpportunityList.aspx",
-      "fingerprint": "2ad8ceef1597c48da3d1d5a55098bba78fd466e42dc7fe17c619d0c12ec01b7f",
+      "fingerprint": "72d0920ead318f870afdc08c9d82dd103d821457de8c7e8a2a51cc1ffb9f1de4",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://railroads.dot.gov/grants-loans/consolidated-rail-infrastructure-and-safety-improvements-crisi-program": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://railroads.dot.gov/grants-loans/consolidated-rail-infrastructure-and-safety-improvements-crisi-program",
       "fingerprint": "7c3ba5ff3c9387676b2f4146d52eee9e267de9b9a6220ee8cf3ec9a40d995020",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://ready.illinois.gov/": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://ready.illinois.gov/",
       "fingerprint": "c4452c71f5a07de9b6240002b38fe4f115369d17779a3088a1bd3ffa8f416db6",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://sam.gov/": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://sam.gov/",
-      "fingerprint": "8d94308c41a0b170d8d155db33b07fa65f7167bc87a89e2d9da2b396e4838a4d",
+      "fingerprint": "c0fcb73aeca800cca51190b50990c0ee3734f704da677f8d4edc57875cc6fa64",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://sam.gov/content/assistance-listings": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://sam.gov/assistance-listings",
-      "fingerprint": "c33506c4d93550180526565277f7902d594566cd44d1f42c9a082944b9611767",
+      "fingerprint": "6f32439034dfb7e262fba51e91b2ebf907d205969cfd74ebb21aee88130ee9a7",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://secure.in.gov/ifa/srf/applications-guidance-and-documents/": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://secure.in.gov/ifa/srf/applications-guidance-and-documents/",
       "fingerprint": "07f5261af7c82b8fc16c154279e7bac8b435d9715a76e98e21fe450abca91c39",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://secure.in.gov/ifa/srf/reports-and-ppls/": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://secure.in.gov/ifa/srf/reports-and-ppls/",
       "fingerprint": "287b514248e92387719f21da421a51e087c76e73b5238942442d1932e6f30a10",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://sfm.illinois.gov/currentfocus/fy-27-small-equipment-grant-.html": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://sfm.illinois.gov/currentfocus/fy-27-small-equipment-grant-.html",
       "fingerprint": "edc8e75580a5e6d1d136bb32d4c71a51dd2d77265392b829624b49461ae5ae01",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://sfm.illinois.gov/iam/firedepartment/grants-and-loans.html": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://sfm.illinois.gov/iam/firedepartment/grants-and-loans.html",
       "fingerprint": "c2004ef423fbe74bc594e87c9dfe6c7732a76c9af65b295b692f54148b30f0c8",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://simpler.grants.gov/search": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://simpler.grants.gov/search",
-      "fingerprint": "5f4370c6fa689f31775965a5f506442ec9badab4e84549902710572c67689896",
+      "fingerprint": "cd3d86b3fad0dd5dc99b102ebbbfd959bbb15fa425de9b8978c4a4755f987aa8",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://transportation.ky.gov/LocalPrograms/Pages/TAP.aspx": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://transportation.ky.gov/LocalPrograms/Pages/TAP.aspx",
       "fingerprint": "f889959ca42400d922a85cb10f6d2f9448b643a605a7ea8c1de78487eefb70b3",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://transportation.ky.gov/RuralandMunicipalAid/Pages/default.aspx": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://transportation.ky.gov/RuralandMunicipalAid/Pages/default.aspx",
       "fingerprint": "9854c4633b9f92d9a494a2eec86faad411dc6861d88b404f325282085fc25222",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://transportation.ky.gov/TransportationDelivery/Pages/5311-Nonurbanized-%28Rural%29-Area-Program.aspx": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://transportation.ky.gov/TransportationDelivery/Pages/5311-Nonurbanized-%28Rural%29-Area-Program.aspx",
-      "fingerprint": "7b92e4fb893b1e5c35b6d0ad5fe17dd9ba1702b160becd05304fe32cbbdc5274",
+      "fingerprint": "3e49d76aa172b04b5882a0384675a3c539b436fa16ac4eb1603e77b926f17114",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://waterdata.usgs.gov/": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://waterdata.usgs.gov/",
       "fingerprint": null,
       "http_status": 403,
       "status": "BLOCKED"
     },
     "https://www.eda.gov/funding/programs": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.eda.gov/funding/programs",
       "fingerprint": null,
       "http_status": 403,
       "status": "BLOCKED"
     },
     "https://www.eda.gov/funding/programs/planning": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.eda.gov/funding/programs/planning",
       "fingerprint": null,
       "http_status": 403,
       "status": "BLOCKED"
     },
     "https://www.energy.gov/cmei/scep/office-state-and-community-energy-programs": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.energy.gov/cmei/scep/office-state-and-community-energy-programs",
-      "fingerprint": "d629e0aeeeee10e28f7d78d203fc709e05e984307b7c6105c92998af73df75a3",
+      "fingerprint": "94a95f07218d11845eb6e5a477c71a49899209d719b7d27c053d150463daef99",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://www.epa.gov/brownfields/brownfields-revolving-loan-fund-rlf-grants": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.epa.gov/brownfields/brownfields-revolving-loan-fund-rlf-grants",
-      "fingerprint": "f436cd0288e20c9fd5c38622671f831e8258f6fd2af22a300807c72e133d4ab4",
+      "fingerprint": "54d319c3cf00b9896b7824b242a3bf9cc2d432171a0593b4799cbeae99052cdf",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://www.epa.gov/brownfields/fy-2027-brownfields-assessment-revolving-loan-fund-and-cleanup-grant-competition": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.epa.gov/brownfields/fy-2027-brownfields-assessment-revolving-loan-fund-and-cleanup-grant-competition",
-      "fingerprint": "94b98f20d717dc9eea83229320bbbeb5e0144d78beea40d9b27d39f76a0b8f33",
+      "fingerprint": "783919b051993fe0aa843411468893ba683243686e407f5c13999c7fc5b11745",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://www.epa.gov/brownfields/marc-grant-application-resources": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.epa.gov/brownfields/marc-grant-application-resources",
-      "fingerprint": "e7cabb98ad9bb75132cc102704df9b98e2f40918589221c8d5f8888c73a5595d",
+      "fingerprint": "b57abdbae6897a8c9e278bd31944eb741742bea07a631fe5596a6a3c21a57699",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://www.epa.gov/dwsrf": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.epa.gov/dwsrf",
-      "fingerprint": "9cfc3d5234084386a269acf50f91e20c897ac557885d49826fb2692560a02596",
+      "fingerprint": "747e9bbf79c8ba379f899a6c11d01aaabf89a5276f395739ac53324a4c42f6c5",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://www.fema.gov/assistance/public": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.fema.gov/assistance/public",
-      "fingerprint": "5c1e1665f4a5df265600e7434daa148a71a12926a017dd4a5418c9c4995942af",
+      "fingerprint": "c1ab190b14c1b7d961a49f3027641335cc0317d8ea58eb391b24ac471a125049",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://www.fema.gov/grants/mitigation/learn/building-resilient-infrastructure-communities": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.fema.gov/grants/mitigation/learn/building-resilient-infrastructure-communities",
-      "fingerprint": "07cddfb5ccbb1c4d4bafd63ba2ef66a51cd19b5144fc61ee784461f81768d53c",
+      "fingerprint": "7b8ad412dd3412d2540102ac0d9e13d900d95779982d117e4b9581e6d5f5c371",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://www.fema.gov/grants/mitigation/learn/flood-mitigation-assistance": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.fema.gov/grants/mitigation/learn/flood-mitigation-assistance",
-      "fingerprint": "3ecccfd253eca86ba12e65ebb07fd8882d1ba791943c54b535e8a5788677ca61",
+      "fingerprint": "a2499b27c72934c74cba431d2a28848e8248d6f4b1f10a63f51af6d4d4688948",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://www.fema.gov/grants/mitigation/learn/flood-mitigation-assistance/swift-current": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.fema.gov/grants/mitigation/learn/flood-mitigation-assistance/swift-current",
-      "fingerprint": "be3d1d445c67c2732fbbdd53eac063d03f3f37daaf4bf8658ca462c388f32997",
+      "fingerprint": "5b4821f37268759fce5f94ebc2350fa0ee12bc30cb8bde7c074f94ab86fbe41c",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://www.fema.gov/grants/mitigation/learn/hazard-mitigation": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.fema.gov/grants/mitigation/learn/hazard-mitigation",
-      "fingerprint": "abf03f7262e37eb947cf61d4d27f771a26b2a53c5c6029bdb2868cb68c58ec26",
+      "fingerprint": "e71a7c0cf19b3e0f97d74e0e80062c374ebf03cbc488718c34aeebbb2719c7d4",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://www.fema.gov/grants/preparedness/firefighters": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.fema.gov/grants/preparedness/firefighters",
-      "fingerprint": "bfef3438f7c40e02b1ac4b6b9714d4941d124de49691369d0a5a19572d29e488",
+      "fingerprint": "074677ee01343898086967943fb187570c947d296b4b21f5eb558fb1afc0e109",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://www.fema.gov/grants/preparedness/nonprofit-security": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.fema.gov/grants/preparedness/nonprofit-security",
-      "fingerprint": "0f468efe01b8aae726a75005425d83952336f4d24cbb4ec07fe17416109679e3",
+      "fingerprint": "0a4b066abfc6ed088cceceb7cf5beb661709faea9cd5a6c4d020aa0cda782504",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://www.fisheries.noaa.gov/grant/coastal-habitat-restoration-and-resilience-grants": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.fisheries.noaa.gov/grant/transformational-habitat-restoration-and-coastal-resilience-grants",
       "fingerprint": "5fc65c7040924ec39dc97528afc276663e5348b5403ef4d9606ff9ba2ddf8f7a",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://www.grants.gov/forms/forms-repository/sf-424-family": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.grants.gov/forms/forms-repository/sf-424-family",
       "fingerprint": "51b51c5b24ee07d5638a9a37c5a8b7d721f6010af518397f655ecffff359c360",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://www.grants.gov/help/manage-workspaces/fill-out-webforms": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.grants.gov/help/manage-workspaces/fill-out-webforms",
       "fingerprint": "8d137af46b1121597182071ddc0f0c7fb3763120fc0da90b686ead58ad9dba93",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://www.grants.gov/search-grants": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.grants.gov/search-grants",
       "fingerprint": "4470e800519e6fb88576b8bd7e52ba55b30faed862c8913ec6064702851b2480",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://www.grants.gov/search-results-detail/363151": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.grants.gov/search-results-detail/363151",
       "fingerprint": "4e95e44d704dc8ec50b14baf393e62f5acbe9965e1a9a6cb044d72b542f8f0b4",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://www.hrsa.gov/rural-health/grants/rural-community": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.hrsa.gov/rural-health/grants/rural-community",
       "fingerprint": "c0da04d83623b59680d14d6d3baa0629cdb7ee9517018efe3e9c2d9f60877a57",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://www.hud.gov/program_offices/comm_planning/cdbg-dr": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.hud.gov/hud-partners/community-cdbg-dr",
       "fingerprint": "892690a749ec49c5fb275705addf7cf4a5feea1359123c0267c008632fa2ec6d",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://www.in.gov/dhs/emergency-management-and-preparedness/mitigation-and-recovery/": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.in.gov/dhs/emergency-management-and-preparedness/mitigation-and-recovery/",
       "fingerprint": "9ea4e23ed85e581cba825a41af340d7eb9fe1f9b7d91f7e17fe24c035289229f",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://www.in.gov/dhs/files/2026%20FMA%20Swift%20Current%20program%20info.pdf": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.in.gov/dhs/files/2026%20FMA%20Swift%20Current%20program%20info.pdf",
       "fingerprint": "9437269d07cc1ac6286fa21f870f55d1e955cd0a7e7fac275061d973e59632b9",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://www.in.gov/dhs/grants-management/": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.in.gov/dhs/grants-management/",
       "fingerprint": "64d906f3d876c85e0bc37ec8f0d297c7ceec49196071efc4e7da91f329d1a97c",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://www.in.gov/dhs/grants-management/state-homeland-security-program/": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.in.gov/dhs/grants-management/state-homeland-security-program/",
       "fingerprint": "82d93f0ecceede9c756c0d73d31572dcfa1ed3c0ec7b9261f1e220c12a61ab77",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://www.in.gov/dnr/fish-and-wildlife/wildlife-resources/lake-and-river-enhancement/lare-program-manual": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.in.gov/dnr/fish-and-wildlife/wildlife-resources/lake-and-river-enhancement/lare-program-manual",
       "fingerprint": "6e62b2167322db4629ec0aa43438ec7dc4c5177e0a5d3eae5702c588b5fb9d28",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://www.in.gov/dnr/historic-preservation/financial-assistance/grants/": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.in.gov/dnr/historic-preservation/financial-assistance/grants/",
       "fingerprint": "29fa07dc3221c9a3a4035ef4bd5398b91caca9b04dc5ed8e9bd67c365f3a4dda",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://www.in.gov/dnr/state-parks/recreation/grants/": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.in.gov/dnr/state-parks/recreation/grants/",
       "fingerprint": "ecabef35e3ad875ae93053ccef8ca359b87461b645dbc173dc6b71f378cca441",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://www.in.gov/dnr/state-parks/recreation/grants/indiana-trails-program/": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.in.gov/dnr/state-parks/recreation/grants/indiana-trails-program/",
       "fingerprint": "ede784c78a0fb7c3fe3f64a2d8cae946af1b8a094bc5fa709824b5e71c30f0c0",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://www.in.gov/dnr/state-parks/recreation/grants/land-and-water-conservation-fund/": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.in.gov/dnr/state-parks/recreation/grants/land-and-water-conservation-fund/",
       "fingerprint": "05fd0a7e2066c03ee908fc6ea2a25cf95c89488649149a3f7704adc62acf5ad9",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://www.in.gov/idem/nps/funding/": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.in.gov/idem/nps/funding/",
       "fingerprint": "0b8f317ff4fdb0dee371ecf1c780f31a339baf0b0a228bbba62d5b301830c751",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://www.in.gov/idem/resources/funding/": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.in.gov/idem/resources/funding/",
       "fingerprint": "134c7078af5cf2aa38a8c45f2d84b79f5c4194649d5a8444aed419facb46987b",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://www.in.gov/ihcda/": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.in.gov/ihcda/",
       "fingerprint": "66e24ac0fbcdee14fd8ce2a604792799c87f24ec00ceee0b39c0318bfddd85a5",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://www.in.gov/indianabroadband/bead/bead-final-proposal/": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.in.gov/indianabroadband/bead/bead-final-proposal/",
       "fingerprint": "de91607294b520d5934e25e515ed5664a4b500c77f587873d8a6b5ae6e6ea02b",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://www.in.gov/indianabroadband/indiana-connectivity-program/": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.in.gov/indianabroadband/indiana-connectivity-program/",
       "fingerprint": "27d7d493f91e52e1991511efd7f40572a8952111d5332b67bf6b2c10e7d1ab62",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://www.in.gov/indot/doing-business-with-indot/local-public-agency-programs/community-crossing-matching-grant-program/": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.in.gov/indot/doing-business-with-indot/local-public-agency-programs/community-crossing-matching-grant-program/",
       "fingerprint": "032f3b5129e2b053b2a3c6120a739bd79e6a8bb26ea43cefad7b30420109ca60",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://www.in.gov/indot/doing-business-with-indot/local-public-agency-programs/federal-grant-opportunities/": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.in.gov/indot/doing-business-with-indot/local-public-agency-programs/federal-grant-opportunities/",
       "fingerprint": "44fbc37f5e8fc5780b14985f9b6f3039ba485cefe7e9c45e6506428e6ee40790",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://www.in.gov/indot/files/NOFA%20for%202026%20-%20Posted%20October%202026.pdf": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.in.gov/indot/files/NOFA%20for%202026%20-%20Posted%20October%202026.pdf",
       "fingerprint": "e3f8945504f48e0168443d99f152ce0de5f2e465166c0e59c3c86576b8e1403c",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://www.in.gov/ocra/cdbg/Construction%20Instructions-R2-2026.pdf": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.in.gov/ocra/cdbg/Construction%20Instructions-R2-2026.pdf",
       "fingerprint": "cbf54a8624b316c6244595fec9ece425ff2b67dfea77c322bca3653c1c3652e1",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://www.in.gov/ocra/cdbg/cdbg-construction-grants/": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.in.gov/ocra/cdbg/cdbg-construction-grants/",
       "fingerprint": "1a00f39be3bf4b6d2725ce6447c5540f60b021e5b2481ea9969ec0f05a851497",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://www.in.gov/ocra/cdbg/cdbg-resources/": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.in.gov/ocra/cdbg/cdbg-resources/",
       "fingerprint": "d751ee32e9fb6f94d557da1b009dce8dd0f6f7ee57e1f72d0cd85b9b7f89c0e5",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://www.in.gov/ocra/cdbg/owner-occupied-rehabilitation-program/": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.in.gov/ocra/cdbg/owner-occupied-rehabilitation-program/",
       "fingerprint": "00b61cc66c0447116037d41a7efcd50c459aa9bf30a029928d161a5f3d9e6caa",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://www.in.gov/ocra/cdbg/planning-grants/": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.in.gov/ocra/cdbg/planning-grants/",
-      "fingerprint": "489f6226ad23c1e8bbd27013af8f4c19e0240bd77c79b678fed50d3ce529733d",
+      "fingerprint": "174f1d1aac8a55bf31816fa3820e8646f0624bb149d830c0896fb921dd7c620d",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://www.in.gov/sba/grants/state-agency-grant-opportunities/": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.in.gov/sba/grants/state-agency-grant-opportunities/",
       "fingerprint": "89d0a3bd4767859cc99245ba0a28c8ac9f61ff4a1087783041638dbff104abb2",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://www.kyem.ky.gov/recover-mitigate": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.kyem.ky.gov/recover-mitigate",
-      "fingerprint": "093a37980ef587c9fa1ec77dc6ae10c7b10452cf7979e6a7b191f80eeb05c859",
+      "fingerprint": "425e9b73ef01c47a57c3c110f0aab52ea7f31a4fd5bb3b93565e7f4ea3490c75",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://www.maritime.dot.gov/PIDPgrants": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.maritime.dot.gov/PIDPgrants",
       "fingerprint": "7f32e0c19c61b8e4c30084a5fbf6a5c0b43268ce3e988cb514ae5b7b0f2017f8",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://www.nrcs.usda.gov/programs-initiatives/eqip-environmental-quality-incentives": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.nrcs.usda.gov/programs-initiatives/environmental-quality-incentives-program",
-      "fingerprint": "4d10c810ab6af958d8b5f91b80382b4df7d322918803f6ee38fe1784d4605f5c",
+      "fingerprint": "767b61756d8eefac42cf4126417adec66e00ffb6abe8ed0268f80c4530d29c92",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://www.nrcs.usda.gov/programs-initiatives/watershed-and-flood-prevention-operations-wfpo-program": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.nrcs.usda.gov/programs-initiatives/watershed-protection-and-flood-prevention-operations-program",
-      "fingerprint": "91a4d252ad2cf33cb413df9e38732d8ab513ceca7bc7bacf0509f239ee0ac57f",
+      "fingerprint": "e35f88ac5b4b2ba688fe1b847020e7788b52d9ee9018e1f3b08408ee37d554d8",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://www.rd.usda.gov/programs-services/business-industry-loan-guarantees": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.rd.usda.gov/programs-services/business-programs/business-and-industry-guaranteed-loan",
-      "fingerprint": "bbc570501d625fe88ee78e7648e055c927d318cceef0fab261fb72d53f70b7dc",
+      "fingerprint": "c0d040242e304f17268fd084e2dfdd11da743fee01f0c88552f08d3b64097a9b",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://www.rd.usda.gov/programs-services/business-programs/rural-business-development-grants": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.rd.usda.gov/programs-services/business-programs/rural-business-development-grants",
-      "fingerprint": "82b91891e2e4ff612db77b9ad1cea422ccb4f67114fd852641984c6ce79bea5d",
+      "fingerprint": "7e42883ef65e23a1131bcb75ecdfa407e1a97781a39f6f9e075852394f3cfea6",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://www.rd.usda.gov/programs-services/business-programs/rural-economic-development-loan-grant-programs": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.rd.usda.gov/programs-services/business-programs/rural-economic-development-loan-grant-programs",
-      "fingerprint": "ea41e1e7960e484cf10611974462d407ea1f174193bbf3fcb9bf6975868b7117",
+      "fingerprint": "ba22e46d11c7569dad834df0f60d7fea2b5cdeb72c13ab4e5e80e7598c32ca76",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://www.rd.usda.gov/programs-services/community-facilities/community-facilities-direct-loan-grant-program": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.rd.usda.gov/programs-services/community-facilities/community-facilities-direct-loan-grant-program",
-      "fingerprint": "22418e0690e1c207f26c1e00a415b4ed6d34977979cf48eb27e5c644c2b79bd9",
+      "fingerprint": "7ddcaabcc74b50af605cfe27c2c57610da5e5640280c7490413b4beb889e3af5",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://www.rd.usda.gov/programs-services/energy-programs/rural-energy-america-program-renewable-energy-systems-energy-efficiency-improvement-guaranteed-loans": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.rd.usda.gov/programs-services/energy-programs/rural-energy-america-program-renewable-energy-systems-energy-efficiency-improvement-guaranteed-loans",
-      "fingerprint": "30142d99026631402c69143e7880d0694bff599a5ae933df50a8b14aaae9de18",
+      "fingerprint": "5c8862df249749781b14e225f5c8c49e2e8ada72609bc661527177ff1ddc10af",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://www.rd.usda.gov/programs-services/single-family-housing-programs/single-family-housing-repair-loans-grants": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.rd.usda.gov/programs-services/single-family-housing-programs/single-family-housing-repair-loans-grants",
-      "fingerprint": "44b42fd8a9f4e69566f7e1a7701064ca4893b36c409a7c82859613dfd82666e1",
+      "fingerprint": "303a3bee062f6bba9ed22d409ed62bd023d8d8af8a40d28f673247c51c9e02ad",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://www.rd.usda.gov/programs-services/water-environmental-programs": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.rd.usda.gov/programs-services/water-environmental-programs",
       "fingerprint": "7e8de938fe3889adffaad13f21f7d34c4f049a121de8d712e9e40c0361dcd0b9",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://www.transit.dot.gov/funding/grants/enhanced-mobility-seniors-individuals-disabilities-section-5310": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.transit.dot.gov/funding/grants/enhanced-mobility-seniors-individuals-disabilities-section-5310",
       "fingerprint": "9884c06f9ebd7ae7d62921eae08691c8d9d320cd3ed5f9bbd036e087d3d61584",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://www.transportation.gov/grants": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.transportation.gov/grants",
       "fingerprint": "2b31cf974916fcf7aa1697f5c4c8d5f14c1ee7166343b27f6cf66fb2bdabb711",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://www.transportation.gov/grants/SS4A": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.transportation.gov/grants/SS4A",
       "fingerprint": "0505496ec5f13468f5f61b2842eb8d068517a4ced242e2da3068d259fcae3b3f",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://www.transportation.gov/grants/mpdg-how-apply": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.transportation.gov/grants/mpdg-how-apply",
       "fingerprint": "0eff4dd97eff0d8b838855d50957a77ff88472ac1d3c76049cd38d543087031b",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://www.transportation.gov/rural/grant-toolkit/bridge-investment-program": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.transportation.gov/rural/grant-toolkit/bridge-investment-program",
-      "fingerprint": "99829d361996d81ba2af3c900d60567f2eb1e037690455acda3107637575c702",
+      "fingerprint": "899a72c74e9dc9a5e758e61b8910964e743f7a7bd69cae19b2a788c14c27055a",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://www.usace.army.mil/Missions/Civil-Works/Project-Planning/Continuing-Authorities-Program/": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.usace.army.mil/Who-We-Are/Civil-Works/Project-Planning/Continuing-Authorities-Program/",
-      "fingerprint": "7f28eef0e00403008ee0e7b65850d9526f2c85fbf0d763c517e3e332f50b8261",
+      "fingerprint": "6bbae35210da1c19ae44e6b169d8557b2d4120486d54ac4bee6fa38a4c6cf043",
       "http_status": 200,
       "status": "REACHABLE"
     },
     "https://www.usace.army.mil/Missions/Civil-Works/Technical-Assistance/": {
-      "checked_at": "2026-12-22T19:54:43+00:00",
+      "checked_at": "2026-12-23T19:35:44+00:00",
       "final_url": "https://www.usace.army.mil/Missions/Technical-Assistance/",
-      "fingerprint": "ca418cafd96f16155c0a02189c3648020ed98ce55442adf24ac9bc1e4dd177fc",
+      "fingerprint": "3a465c61943770c77d372200cd41563c9f2ef1e505aa3c8c79c1f194779aad26",
       "http_status": 200,
       "status": "REACHABLE"
     }

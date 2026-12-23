@@ -1,6 +1,6 @@
 {
   "flood mitigation": {
-    "checked": "2026-12-22T19:55:01.157331+00:00",
+    "checked": "2026-12-23T19:36:05.101623+00:00",
     "hits": [
       {
         "id": "364124",
@@ -155,8 +155,14 @@
     ]
   },
   "water infrastructure": {
-    "checked": "2026-12-22T19:55:01.378488+00:00",
+    "checked": "2026-12-23T19:36:05.275231+00:00",
     "hits": [
+      {
+        "id": "364474",
+        "title": "FY27 Tribal Grant Directed Announcement for the Abandoned Hardrock Mine Reclamation Program",
+        "agency": "Interior Business Center",
+        "closeDate": "04/15/2027"
+      },
       {
         "id": "364346",
         "title": "Advancing Real-Time Control and Optimization in Small- and Medium- Size Water Treatment Systems Using Super Intelligence",
@@ -300,17 +306,11 @@
         "title": "FY 2027 National Infrastructure Investments",
         "agency": "Office of the Secretary - Policy",
         "closeDate": "02/28/2027"
-      },
-      {
-        "id": "364263",
-        "title": "Fiscal Year 2026 Great American Digital Corridors (GADC) Program",
-        "agency": "DOT Federal Highway Administration ",
-        "closeDate": "01/25/2027"
       }
     ]
   },
   "community facilities": {
-    "checked": "2026-12-22T19:55:01.621402+00:00",
+    "checked": "2026-12-23T19:36:05.436301+00:00",
     "hits": [
       {
         "id": "359701",
@@ -365,12 +365,6 @@
         "title": "Solid Waste Management Grant Program",
         "agency": "Rural Utilities Service",
         "closeDate": "12/31/2026"
-      },
-      {
-        "id": "363961",
-        "title": "OJJDP FY 2026 Second Chance Act Youth Reentry Program",
-        "agency": "Office of Juvenile Justice Delinquency Prevention ",
-        "closeDate": "12/22/2026"
       },
       {
         "id": "358859",
@@ -461,11 +455,17 @@
         "title": "NEI Center Core Grant for Vision Research (P30 Clinical Trial Not Allowed)",
         "agency": "National Institutes of Health",
         "closeDate": "09/25/2029"
+      },
+      {
+        "id": "364383",
+        "title": "National Estuarine Research Reserve System (NERRS) Land Acquisition and Construction Program for Fiscal Year 2027",
+        "agency": "DOC NOAA - ERA Production",
+        "closeDate": "02/12/2027"
       }
     ]
   },
   "rural broadband": {
-    "checked": "2026-12-22T19:55:01.824752+00:00",
+    "checked": "2026-12-23T19:36:05.541715+00:00",
     "hits": [
       {
         "id": "364018",
@@ -564,6 +564,36 @@
         "closeDate": ""
       },
       {
+        "id": "364198",
+        "title": "FY27 Guidelines for Brownfield Assessment Grants (Community-wide Assessment Grants)",
+        "agency": "Environmental Protection Agency",
+        "closeDate": "01/28/2027"
+      },
+      {
+        "id": "364200",
+        "title": "FY27 Guidelines for Brownfield Assessment Grants (Community-wide Assessment Grants for States and Tribes)",
+        "agency": "Environmental Protection Agency",
+        "closeDate": "01/28/2027"
+      },
+      {
+        "id": "364199",
+        "title": "FY27 Guidelines for Brownfield Assessment Grants (Assessment Coalition Grants)",
+        "agency": "Environmental Protection Agency",
+        "closeDate": "01/28/2027"
+      },
+      {
+        "id": "364201",
+        "title": "FY27 Guidelines for Brownfield Revolving Loan Fund Grants",
+        "agency": "Environmental Protection Agency",
+        "closeDate": "01/28/2027"
+      },
+      {
+        "id": "364202",
+        "title": "FY27 Guidelines for Brownfield Cleanup Grants",
+        "agency": "Environmental Protection Agency",
+        "closeDate": "01/28/2027"
+      },
+      {
         "id": "352741",
         "title": "NRL Long Range Broad Agency Announcement (BAA) for Basic and Applied Research",
         "agency": "Naval Research Laboratory",
@@ -586,36 +616,6 @@
         "title": "SEFSC Bluefin Tuna Research Program",
         "agency": "DOC NOAA - ERA Production",
         "closeDate": "01/13/2027"
-      },
-      {
-        "id": "364130",
-        "title": "FY 2027 - 2029 Broad Agency Announcement (BAA), Oceanic and Atmospheric Research (OAR)",
-        "agency": "DOC NOAA - ERA Production",
-        "closeDate": "09/30/2029"
-      },
-      {
-        "id": "364099",
-        "title": "FY 2027 &ndash; 2029 Broad Agency Announcement (BAA), National Marine Fisheries Service",
-        "agency": "DOC NOAA - ERA Production",
-        "closeDate": "09/30/2028"
-      },
-      {
-        "id": "359225",
-        "title": "EDA FY25 Disaster Supplemental",
-        "agency": "Economic Development Administration",
-        "closeDate": ""
-      },
-      {
-        "id": "364383",
-        "title": "National Estuarine Research Reserve System (NERRS) Land Acquisition and Construction Program for Fiscal Year 2027",
-        "agency": "DOC NOAA - ERA Production",
-        "closeDate": "02/12/2027"
-      },
-      {
-        "id": "364424",
-        "title": "Fiscal Year 2027 NOAA B-WET Program Competition for Multiple Regions",
-        "agency": "DOC NOAA - ERA Production",
-        "closeDate": "03/01/2027"
       }
     ]
   }
