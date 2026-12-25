@@ -1,0 +1,30 @@
+{
+  "schema": "tristate.connector-registry.v1",
+  "manifest_type": "federal_source",
+  "generated_at": "2026-12-25T23:09:37Z",
+  "as_of": "2026-12-25",
+  "honesty": "Catalog/API/search success is not proof of verified facilities, coverage, or eligibility. Confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on any source. evidence_label reflects registry verification only (connected=OBSERVED, listed=DERIVED, unavailable=UNAVAILABLE); missing sources stay UNAVAILABLE and are never invented.",
+  "source_id": "us-fed-data-gov",
+  "jurisdiction_code": "US",
+  "jurisdiction_fips": "00",
+  "category": "open_data",
+  "name": "Data.gov / Catalog.data.gov",
+  "base_url": "https://catalog.data.gov/",
+  "registry_url": "https://catalog.data.gov/",
+  "auth_type": "none",
+  "env_key_name": null,
+  "refresh_hours": 168,
+  "target_tables": [
+    "SourceEvidence"
+  ],
+  "connector": "manual_review",
+  "verification_level": "listed",
+  "evidence_label": "DERIVED",
+  "connection_status": "manual_review",
+  "supplemental": false,
+  "official": true,
+  "discovered_via": "browser.search (catalog.data.gov)",
+  "verified_live_date": null,
+  "notes": "No verified no-auth API known for this source; manual review of the official page. Listing is not proof of coverage or eligibility.",
+  "registry_notes": "Opportunity: resource lighthouse — federal open-data catalog for datasets/APIs that support grant research, mapping and evidence. Coverage: nationwide across agencies; dataset presence/quality varies and must be checked at the source agency. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it."
+}

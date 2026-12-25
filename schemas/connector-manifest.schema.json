@@ -1,0 +1,641 @@
+{
+  "$defs": {
+    "federalManifest": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/source"
+        }
+      ],
+      "description": "data/registry/federal/<slug>.json: wrapper fields plus one flat source object.",
+      "properties": {
+        "as_of": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "generated_at": {
+          "type": "string"
+        },
+        "honesty": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "jurisdiction_code": {
+          "const": "US"
+        },
+        "manifest_type": {
+          "const": "federal_source"
+        },
+        "schema": {
+          "const": "tristate.connector-registry.v1"
+        }
+      },
+      "required": [
+        "schema",
+        "manifest_type",
+        "generated_at",
+        "as_of",
+        "honesty"
+      ],
+      "type": "object"
+    },
+    "registryIndex": {
+      "additionalProperties": false,
+      "description": "data/registry/index.json",
+      "properties": {
+        "as_of": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "by_connection_status": {
+          "additionalProperties": {
+            "minimum": 0,
+            "type": "integer"
+          },
+          "type": "object"
+        },
+        "by_connector": {
+          "additionalProperties": {
+            "minimum": 0,
+            "type": "integer"
+          },
+          "type": "object"
+        },
+        "by_evidence_label": {
+          "additionalProperties": {
+            "minimum": 0,
+            "type": "integer"
+          },
+          "type": "object"
+        },
+        "by_verification_level": {
+          "additionalProperties": {
+            "minimum": 0,
+            "type": "integer"
+          },
+          "type": "object"
+        },
+        "counts": {
+          "additionalProperties": false,
+          "properties": {
+            "federal_registered": {
+              "minimum": 0,
+              "type": "integer"
+            },
+            "federal_sources": {
+              "minimum": 0,
+              "type": "integer"
+            },
+            "federal_unavailable": {
+              "minimum": 0,
+              "type": "integer"
+            },
+            "state_registered": {
+              "minimum": 0,
+              "type": "integer"
+            },
+            "state_registry_entries": {
+              "minimum": 0,
+              "type": "integer"
+            },
+            "state_sources_total": {
+              "minimum": 0,
+              "type": "integer"
+            },
+            "state_unavailable": {
+              "minimum": 0,
+              "type": "integer"
+            },
+            "states": {
+              "minimum": 0,
+              "type": "integer"
+            },
+            "supplemental_sources": {
+              "minimum": 0,
+              "type": "integer"
+            },
+            "total_sources": {
+              "minimum": 0,
+              "type": "integer"
+            }
+          },
+          "required": [
+            "states",
+            "state_registry_entries",
+            "state_registered",
+            "state_unavailable",
+            "supplemental_sources",
+            "state_sources_total",
+            "federal_sources",
+            "federal_registered",
+            "federal_unavailable",
+            "total_sources"
+          ],
+          "type": "object"
+        },
+        "dedupe_report": {
+          "additionalProperties": false,
+          "properties": {
+            "duplicate_source_ids": {
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            },
+            "duplicates_removed": {
+              "minimum": 0,
+              "type": "integer"
+            },
+            "note": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "shared_url_groups": {
+              "items": {
+                "additionalProperties": false,
+                "properties": {
+                  "disposition": {
+                    "minLength": 1,
+                    "type": "string"
+                  },
+                  "registry_url": {
+                    "format": "uri",
+                    "type": "string"
+                  },
+                  "source_ids": {
+                    "items": {
+                      "type": "string"
+                    },
+                    "minItems": 2,
+                    "type": "array"
+                  }
+                },
+                "required": [
+                  "registry_url",
+                  "source_ids",
+                  "disposition"
+                ],
+                "type": "object"
+              },
+              "type": "array"
+            }
+          },
+          "required": [
+            "duplicate_source_ids",
+            "shared_url_groups",
+            "duplicates_removed",
+            "note"
+          ],
+          "type": "object"
+        },
+        "files": {
+          "additionalProperties": false,
+          "properties": {
+            "federal": {
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            },
+            "states": {
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            }
+          },
+          "required": [
+            "federal",
+            "states"
+          ],
+          "type": "object"
+        },
+        "generated_at": {
+          "type": "string"
+        },
+        "honesty": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "manifest_type": {
+          "const": "registry_index"
+        },
+        "notes": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "provenance": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "schema": {
+          "const": "tristate.connector-registry.v1"
+        },
+        "supplemental_sources": {
+          "items": {
+            "additionalProperties": false,
+            "properties": {
+              "base_url": {
+                "format": "uri",
+                "type": "string"
+              },
+              "jurisdiction_code": {
+                "pattern": "^[A-Z]{2}$",
+                "type": "string"
+              },
+              "name": {
+                "type": "string"
+              },
+              "source_id": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "source_id",
+              "jurisdiction_code",
+              "name",
+              "base_url"
+            ],
+            "type": "object"
+          },
+          "type": "array"
+        }
+      },
+      "required": [
+        "schema",
+        "manifest_type",
+        "generated_at",
+        "as_of",
+        "honesty",
+        "provenance",
+        "counts",
+        "by_connector",
+        "by_evidence_label",
+        "by_verification_level",
+        "by_connection_status",
+        "dedupe_report",
+        "supplemental_sources",
+        "files",
+        "notes"
+      ],
+      "type": "object"
+    },
+    "source": {
+      "allOf": [
+        {
+          "description": "UNAVAILABLE sources assert no URL and no machine connector.",
+          "if": {
+            "properties": {
+              "evidence_label": {
+                "const": "UNAVAILABLE"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "base_url": {
+                "const": null
+              },
+              "connection_status": {
+                "const": "unavailable"
+              },
+              "connector": {
+                "const": "manual_review"
+              },
+              "env_key_name": {
+                "const": null
+              },
+              "verification_level": {
+                "const": "unavailable"
+              }
+            }
+          }
+        },
+        {
+          "description": "Key-gated sources must name the env var (name only) and be not_connected until a key exists.",
+          "if": {
+            "properties": {
+              "auth_type": {
+                "enum": [
+                  "api_key",
+                  "oauth2"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "connection_status": {
+                "const": "not_connected"
+              },
+              "env_key_name": {
+                "pattern": "^[A-Z][A-Z0-9_]*$",
+                "type": "string"
+              }
+            }
+          }
+        },
+        {
+          "description": "No-auth sources carry no env var name.",
+          "if": {
+            "properties": {
+              "auth_type": {
+                "const": "none"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "env_key_name": {
+                "const": null
+              }
+            }
+          }
+        }
+      ],
+      "properties": {
+        "auth_type": {
+          "enum": [
+            "none",
+            "api_key",
+            "oauth2"
+          ],
+          "type": "string"
+        },
+        "base_url": {
+          "format": "uri",
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "category": {
+          "enum": [
+            "grants_spoc",
+            "emergency_management",
+            "housing_community",
+            "transportation",
+            "environment_water",
+            "agriculture",
+            "education",
+            "health_human_services",
+            "economic_development",
+            "library_archives",
+            "energy",
+            "broadband",
+            "governor_legislature",
+            "open_data"
+          ],
+          "type": "string"
+        },
+        "connection_status": {
+          "enum": [
+            "ready_no_auth",
+            "not_connected",
+            "manual_review",
+            "unavailable"
+          ],
+          "type": "string"
+        },
+        "connector": {
+          "enum": [
+            "grants_gov",
+            "openfema",
+            "usaspending",
+            "census",
+            "generic_rest",
+            "generic_csv",
+            "generic_rss",
+            "manual_review"
+          ],
+          "type": "string"
+        },
+        "discovered_via": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "env_key_name": {
+          "description": "Environment-variable NAME only. Never a secret value.",
+          "pattern": "^[A-Z][A-Z0-9_]*$",
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "evidence_label": {
+          "enum": [
+            "OBSERVED",
+            "DERIVED",
+            "UNAVAILABLE"
+          ],
+          "type": "string"
+        },
+        "jurisdiction_code": {
+          "pattern": "^[A-Z]{2}$",
+          "type": "string"
+        },
+        "jurisdiction_fips": {
+          "pattern": "^[0-9]{2}$",
+          "type": "string"
+        },
+        "name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "notes": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "official": {
+          "type": "boolean"
+        },
+        "refresh_hours": {
+          "minimum": 1,
+          "type": "integer"
+        },
+        "registry_notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "registry_url": {
+          "format": "uri",
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source_id": {
+          "pattern": "^us-[a-z]{2,3}-[a-z0-9-]+$",
+          "type": "string"
+        },
+        "supplemental": {
+          "type": "boolean"
+        },
+        "target_tables": {
+          "items": {
+            "enum": [
+              "FundingOpportunity",
+              "AwardRecord",
+              "ProgramCatalog",
+              "JurisdictionReference",
+              "SourceEvidence"
+            ],
+            "type": "string"
+          },
+          "minItems": 1,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "verification_level": {
+          "enum": [
+            "connected",
+            "listed",
+            "unavailable"
+          ],
+          "type": "string"
+        },
+        "verified_live_date": {
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "source_id",
+        "jurisdiction_code",
+        "jurisdiction_fips",
+        "category",
+        "name",
+        "base_url",
+        "registry_url",
+        "auth_type",
+        "env_key_name",
+        "refresh_hours",
+        "target_tables",
+        "connector",
+        "verification_level",
+        "evidence_label",
+        "connection_status",
+        "supplemental",
+        "official",
+        "discovered_via",
+        "verified_live_date",
+        "notes",
+        "registry_notes"
+      ],
+      "type": "object",
+      "description": "One connector source. Federal manifests merge these fields flat with wrapper fields (schema/manifest_type/generated_at/as_of/honesty); exact key set enforced by test_build_registry_manifests.py."
+    },
+    "stateManifest": {
+      "additionalProperties": false,
+      "description": "data/registry/states/<STATE>.json",
+      "properties": {
+        "as_of": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "counts": {
+          "additionalProperties": false,
+          "properties": {
+            "registered": {
+              "minimum": 0,
+              "type": "integer"
+            },
+            "registry_entries": {
+              "minimum": 0,
+              "type": "integer"
+            },
+            "sources": {
+              "minimum": 0,
+              "type": "integer"
+            },
+            "supplemental": {
+              "minimum": 0,
+              "type": "integer"
+            },
+            "unavailable": {
+              "minimum": 0,
+              "type": "integer"
+            }
+          },
+          "required": [
+            "registry_entries",
+            "supplemental",
+            "sources",
+            "registered",
+            "unavailable"
+          ],
+          "type": "object"
+        },
+        "generated_at": {
+          "type": "string"
+        },
+        "honesty": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "jurisdiction_code": {
+          "pattern": "^[A-Z]{2}$",
+          "type": "string"
+        },
+        "jurisdiction_fips": {
+          "pattern": "^[0-9]{2}$",
+          "type": "string"
+        },
+        "manifest_type": {
+          "const": "state_sources"
+        },
+        "schema": {
+          "const": "tristate.connector-registry.v1"
+        },
+        "sources": {
+          "items": {
+            "$ref": "#/$defs/source"
+          },
+          "minItems": 1,
+          "type": "array"
+        }
+      },
+      "required": [
+        "schema",
+        "manifest_type",
+        "jurisdiction_code",
+        "jurisdiction_fips",
+        "generated_at",
+        "as_of",
+        "honesty",
+        "counts",
+        "sources"
+      ],
+      "type": "object"
+    }
+  },
+  "$id": "tristate.connector-registry.v1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "description": "Schema for data/registry/federal/*.json (one federal source per file), data/registry/states/<STATE>.json (sources array per state), and data/registry/index.json. Honesty: a catalog listing or successful API/search response is not proof of verified facilities, coverage, or eligibility. env_key_name carries an environment-variable NAME only, never a secret value.",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/federalManifest"
+    },
+    {
+      "$ref": "#/$defs/stateManifest"
+    },
+    {
+      "$ref": "#/$defs/registryIndex"
+    }
+  ],
+  "title": "Grant Matrix connector registry manifests"
+}
