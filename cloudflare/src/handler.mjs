@@ -24,8 +24,26 @@
 // jurisdiction_type applicant-type filter. A type match is a search
 // filter, never an eligibility determination; unreviewed programs
 // (applicant_types: null) are counted and reported, never guessed.
+//
+// v2.3 adds connector architecture (src/connectors.mjs): anonymous
+// read-only USA aggregation GET /v1/usa/{state}/overview|opportunities|
+// sources (alias /api/usa/...) joining the national source-registry
+// shards with the bundled catalog, plus the single non-GET route
+// POST /v1/sync/{source_id} (admin-token gated, fails closed with
+// 503 until SYNC_ADMIN_TOKEN is set) running the no-auth Grants.gov /
+// OpenFEMA connectors into D1 source_evidence. Cron also refreshes
+// those connectors behind a 6-hour stampede guard. All v2.2 routes
+// and semantics are preserved unchanged.
 
-export const SOURCE_VERSION = "2.2.1";
+import {
+  handleSync,
+  handleUsaOpportunities,
+  handleUsaOverview,
+  handleUsaSources,
+  maybeRefreshConnectors,
+} from "./connectors.mjs";
+
+export const SOURCE_VERSION = "2.3.0";
 
 // Frontend + published snapshots live on Cloudflare Pages (free tier).
 // The GitHub repo is private, so GitHub Pages no longer serves the site;
@@ -79,8 +97,8 @@ function corsHeaders(request, env) {
     .split(",").map((o) => o.trim()).filter(Boolean);
   if (origin && authorized.includes(origin)) {
     headers["access-control-allow-origin"] = origin;
-    headers["access-control-allow-methods"] = "GET, HEAD, OPTIONS";
-    headers["access-control-allow-headers"] = "Content-Type";
+    headers["access-control-allow-methods"] = "GET, HEAD, POST, OPTIONS";
+    headers["access-control-allow-headers"] = "Content-Type, Authorization";
     headers["vary"] = "Origin";
   }
   return headers;
@@ -118,6 +136,14 @@ async function first(db, sql, params = []) {
 
 function details(row) {
   return JSON.parse(row.record_json);
+}
+
+function safeDecode(value) {
+  try {
+    return decodeURIComponent(value);
+  } catch {
+    return value; // malformed encoding: downstream validation 404s it
+  }
 }
 
 function validQuery(value, max) {
@@ -383,7 +409,42 @@ export function createHandler({ catalog, archive, jurisdictions = null, fetcher 
   async function handle(request, env, ctx) {
     const path = new URL(request.url);
     if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: corsHeaders(request, env) });
+    // v2.3: the only non-GET route. Admin-token gated inside
+    // handleSync (503 UNAVAILABLE until SYNC_ADMIN_TOKEN is set,
+    // 401 without a matching Bearer token). Every other non-GET/HEAD
+    // request keeps the v2.2 read-only 405.
+    const syncMatch = path.pathname.match(/^\/v1\/sync\/([^/]+)$/);
+    if (syncMatch) {
+      if (request.method !== "POST") return problem(request, env, 405, "Sync requires POST");
+      const sync = await handleSync({
+        sourceId: safeDecode(syncMatch[1]),
+        request,
+        env,
+        fetcher,
+      });
+      return response(request, env, sync.body, sync.status);
+    }
     if (!["GET", "HEAD"].includes(request.method)) return problem(request, env, 405, "Read-only public API");
+    // v2.3 USA aggregation: registry shards (Pages) + bundled
+    // catalog, no D1 required, fail-open per shard. /api/usa/... is
+    // an alias of /v1/usa/... with identical payloads.
+    const usaMatch = path.pathname.match(/^\/(?:v1|api)\/usa\/([^/]+)\/(overview|opportunities|sources)$/);
+    if (usaMatch) {
+      const args = {
+        state: safeDecode(usaMatch[1]),
+        env,
+        fetcher,
+        catalog,
+        params: path.searchParams,
+      };
+      const usa =
+        usaMatch[2] === "overview"
+          ? await handleUsaOverview(args)
+          : usaMatch[2] === "opportunities"
+            ? await handleUsaOpportunities(args)
+            : await handleUsaSources(args);
+      return response(request, env, usa.body, usa.status);
+    }
     if (!env.GRANTS_DB) return problem(request, env, 503, "D1 database binding not configured");
     const db = env.GRANTS_DB;
     try {
@@ -688,7 +749,21 @@ export function createHandler({ catalog, archive, jurisdictions = null, fetcher 
       return handle(request, env, ctx);
     },
     scheduled(_controller, env, ctx) {
-      ctx.waitUntil(runScheduledImports(env));
+      // Existing snapshot imports, plus the v2.3 no-auth connector
+      // refresh (Grants.gov / OpenFEMA -> source_evidence) behind its
+      // own 6-hour stampede guard. allSettled: one failing leg never
+      // blocks the other, and failures are logged, never silent.
+      ctx.waitUntil(
+        Promise.allSettled([
+          runScheduledImports(env),
+          maybeRefreshConnectors(env, ctx, fetcher, { inline: true }),
+        ]).then((results) => {
+          for (const r of results) {
+            if (r.status === "rejected")
+              console.error(JSON.stringify({ event: "scheduled_leg_failed", error: r.reason?.name || "Error" }));
+          }
+        }),
+      );
     },
     handle,
   };
