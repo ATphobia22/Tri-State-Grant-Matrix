@@ -1,7 +1,7 @@
-# i-CARE USA Dashboard
+# i-CARE GODFirst Edition Dashboard
 
 `site/dashboard.html` implements Anthony's 2026-12-25 reference design
-("i-CARE USA — National Community Care & Grant Development Platform") as a
+("i-CARE GODFirst Edition — National Community Care & Grant Development Platform") as a
 complete working page wired to live registry data. No mock data, no stubs.
 
 ## Design mapping (reference → implementation)

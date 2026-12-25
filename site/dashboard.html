@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>i-CARE USA Dashboard — National Community Care &amp; Grant Development Platform</title>
+<title>i-CARE GODFirst Edition Dashboard — National Community Care &amp; Grant Development Platform</title>
 <meta name="description" content="Care resources, beacons, and active grant opportunities for every state, DC, and Puerto Rico. Listed/connected sources with honest verification levels — verify eligibility in the agency notice.">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'self' https://tri-state-grants-api.atphobia22.workers.dev; img-src 'self' data:">
 <style>
@@ -44,7 +44,7 @@ footer{max-width:1280px;margin:auto;padding:0 14px 40px;color:var(--mut);font-si
 </style></head><body>
 <a class="skip" href="#main">Skip to dashboard</a>
 <header class="top"><div class="wrap">
-<div class="brand">i-CARE USA<small>Love • Grace • Mercy &nbsp;|&nbsp; People • Place • Purpose</small></div>
+<div class="brand">i-CARE GODFirst Edition<small>Love • Grace • Mercy &nbsp;|&nbsp; People • Place • Purpose</small></div>
 <div class="headline"><h1>National Community Care &amp; Grant Development Platform</h1>
 <p>Crisis Care • Beacons • Grant Matrix • Project Pipeline • All 50 States + DC + Puerto Rico</p>
 <p><a href="./" style="color:#ffe9a8">Grant Matrix</a> · <a href="./lighthouses.html" style="color:#ffe9a8">Lighthouses</a></p></div>
@@ -148,7 +148,7 @@ with the selected state's emergency-management and health beacons in the Beacons
 </main></div>
 
 <footer>
-<p><strong>i-CARE USA</strong> — free, open-source, zero-dollar. Data: U.S. Census Bureau Gazetteer geography; official state/federal source registry;
+<p><strong>i-CARE GODFirst Edition</strong> — free, open-source, zero-dollar. Data: U.S. Census Bureau Gazetteer geography; official state/federal source registry;
 Grants.gov discovery snapshot; Tri-State catalog (IN/KY/IL + federal). Missing data is UNAVAILABLE, never invented.
 A visualization is never evidence. Human authority remains final.</p>
 </footer>
@@ -248,7 +248,7 @@ function renderDeadlines(code){
 async function loadState(rec){
   current=rec;
   $("stateName").textContent=rec.name;
-  $("ovH").textContent=`${rec.name} (${rec.usps}) — i-CARE State Dashboard`;
+  $("ovH").textContent=`${rec.name} (${rec.usps}) — i-CARE GODFirst Edition State Dashboard`;
   const cov=(INDEX&&INDEX.coverage&&INDEX.coverage[rec.usps])||{};
   const reg=Object.values(cov).filter(v=>v!=="unavailable").length;
   $("stateMeta").textContent=`FIPS ${rec.fips} · ${reg}/14 beacon categories registered · registry as of ${INDEX?INDEX.as_of:"UNAVAILABLE"}`;
