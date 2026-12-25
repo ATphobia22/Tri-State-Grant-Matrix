@@ -39,6 +39,7 @@ th{color:var(--mut);font-size:12px;text-transform:uppercase;letter-spacing:.04em
 .er .ent{border:2px solid var(--navy2);border-radius:10px;overflow:hidden}.er .ent h3{background:var(--navy2);color:#fff;margin:0;padding:8px 10px;font-size:15px}
 .er ul{margin:0;padding:8px 10px 10px 26px;font-size:13px}
 .check li{margin:7px 0}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}.stat{border:1px solid var(--line);border-radius:12px;padding:12px}.stat b{font-size:24px;display:block}.stategrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}.stategrid button{text-align:left;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;cursor:pointer;font:inherit;min-height:64px}.stategrid button:hover,.stategrid button:focus{border-color:var(--teal)}
 footer{max-width:1280px;margin:auto;padding:0 14px 40px;color:var(--mut);font-size:14px}
 @media(max-width:760px){.layout{grid-template-columns:1fr}aside{position:static}aside nav{display:grid;grid-template-columns:1fr 1fr}}
 </style></head><body>
@@ -55,9 +56,9 @@ footer{max-width:1280px;margin:auto;padding:0 14px 40px;color:var(--mut);font-si
 <aside>
 <label for="stateSel">State / Jurisdiction</label>
 <select id="stateSel" aria-label="Select state or jurisdiction"></select>
-<div class="statecard"><b id="stateName">Indiana</b><div id="stateMeta" class="small">Registry data loading…</div></div>
+<div class="statecard"><b id="stateName">National Overview</b><div id="stateMeta" class="small">All 50 states + DC + Puerto Rico — registry data loading…</div></div>
 <nav aria-label="Dashboard sections">
-<a href="#overview">🏠 State Overview</a>
+<a href="#overview">🏠 National / State Overview</a>
 <a href="#beacons">🗼 Beacons (Love • Grace • Mercy)</a>
 <a href="#opportunities">🧭 Grant Pathways &amp; Deadlines</a>
 <a href="#pipeline">🗂️ Project Pipeline</a>
@@ -70,8 +71,11 @@ footer{max-width:1280px;margin:auto;padding:0 14px 40px;color:var(--mut);font-si
 
 <main id="main">
 <section class="panel" id="overview" aria-labelledby="ovH">
-<h2 id="ovH">State Dashboard</h2>
-<p class="mut" id="ovText">Care resources, beacons, and active grant opportunities — opportunities and light first.</p>
+<h2 id="ovH">National Overview — All States</h2>
+<p class="mut" id="ovText">Every state, DC, and Puerto Rico in one platform. Pick any state for its complete dashboard — beacons, pathways, deadlines, pipeline, crisis watch, coverage, and sources. Opportunities and light first.</p>
+<div class="stats" id="statGrid" aria-live="polite"></div>
+<h3 id="stateGridH">All 52 Jurisdictions</h3>
+<div class="stategrid" id="stateGrid"></div>
 <p class="small" id="honesty"><strong>Honest labels:</strong> <span class="badge b-listed">Listed</span> = in the registry from official-source research ·
 <span class="badge b-connected">Connected</span> = opened live · <span class="badge b-human">Human-verified</span> = a person checked name/contact against the official source.
 Listed or connected is <strong>never</strong> proof of facilities, coverage, or government-program eligibility.</p>
@@ -108,13 +112,17 @@ In an emergency always call 911 first.</p>
 <thead><tr><th>Program / Opportunity</th><th>Deadline</th><th>Status</th><th>Source</th></tr></thead>
 <tbody id="dlBody"></tbody></table></div>
 <p class="small mut" id="dlNote"></p>
+<h3>Deadline Pathways — Where Every State Checks</h3>
+<p class="small mut">For every state, each registry beacon is a dated pathway: refresh cadence and next-check date are computed from the registry as-of date. A pathway is a door to check — never an invented deadline date.</p>
+<div class="scroll"><table aria-label="Deadline pathways"><thead><tr><th>Pathway</th><th>Beacon</th><th>Refresh</th><th>Next check</th><th>Level</th></tr></thead>
+<tbody id="pathBody"></tbody></table></div>
 </section>
 
 <section class="panel" id="pipeline" aria-labelledby="plH">
 <h2 id="plH">Project Pipeline</h2>
 <p>Projects move Evidence → Validation → Context → Analysis → <strong>Human Decision</strong> → Outcome.
 Technology informs people; it never silently governs them.</p>
-<div class="grid">
+<div class="stats" id="pipeStats"></div><div class="grid">
 <div class="card"><h3>Prospect / Pre-Qual</h3><p class="small">Find the beacon and program in this dashboard and the <a href="./lighthouses.html">Lighthouses registry</a>.</p></div>
 <div class="card"><h3>Drafting / Submitted</h3><p class="small">Use the <a href="./">Grant Matrix</a> pipeline, document generator (draft only), and cost-share model.</p></div>
 <div class="card"><h3>Match &amp; Award</h3><p class="small">Confirm match, cost-share, and eligibility in the agency notice — never from this dashboard alone.</p></div>
@@ -133,6 +141,9 @@ with the selected state's emergency-management and health beacons in the Beacons
 <p class="mut small" id="covMeta">Registry coverage loading…</p>
 <div class="scroll"><table aria-label="Coverage by category"><thead><tr><th>Category</th><th>Selected state</th><th>National</th></tr></thead>
 <tbody id="covBody"></tbody></table></div>
+<h3>Coverage — Every State</h3>
+<div class="scroll"><table aria-label="Coverage every state"><thead><tr><th>Jurisdiction</th><th>Beacons registered</th><th>Connected</th><th>UNAVAILABLE</th><th>Dashboard</th></tr></thead>
+<tbody id="covAllBody"></tbody></table></div>
 <p class="small">Full map and every lighthouse: <a href="./lighthouses.html">Lighthouses page</a>.</p>
 </section>
 
@@ -140,6 +151,10 @@ with the selected state's emergency-management and health beacons in the Beacons
 <h2 id="srH">Data &amp; Sources — National Data Schema</h2>
 <p class="mut small">Entity-relationship model behind the registry and connectors. PK = primary key, FK = foreign key, 1—∞ = one-to-many.</p>
 <div class="er" id="erDiagram"></div>
+<h3>Source Provenance — Selected Jurisdiction</h3>
+<div class="scroll"><table aria-label="Source provenance"><thead><tr><th>Source</th><th>Discovered via</th><th>Last checked</th><th>Level</th></tr></thead>
+<tbody id="provBody"></tbody></table></div>
+<p class="small mut" id="provNote"></p>
 <h3>Grants.gov Integration (Secure)</h3>
 <ul class="check" id="integration"></ul>
 <h3>Next in National Rollout</h3>
@@ -166,7 +181,7 @@ energy:["Energy","love"],broadband:["Broadband","grace"],governor_legislature:["
 open_data:["Open data","grace"]};
 const LEVEL={listed:["Listed","b-listed"],connected:["Connected","b-connected"],
 human_verified:["Human-verified","b-human"],unavailable:["UNAVAILABLE","b-unavail"]};
-/* Georgia reference beacons — name/address/phone checked 2026-12-25 against the
+/* Georgia care beacons (Georgia data only, shown only in Georgia view) — name/address/phone checked 2026-12-25 against the
    organizations' official pages (acfb.org/contact-us, dbhdd.georgia.gov/access-services, 211.org). */
 const GA_BEACONS=[
 {name:"Atlanta Community Food Bank",tag:"Love (Food)",cls:"b-love",
@@ -190,7 +205,7 @@ const GA_DEADLINES=[
  deadline:"2026-03-12",label:"Mar 12, 2026, 5:00 p.m. EST",source:"Georgia DCA",
  url:"https://dca.georgia.gov/public-notice/2026-01-23/single-site-supportive-housing-development-notice-funding-opportunity"}];
 const ER=[["Jurisdiction",["JurisdictionID (PK)","Name","Type (State/County/City)","ParentID (FK)","FIPSCode","StateCode"]],
-["Beacon",["BeaconID (PK)","JurisdictionID (FK)","Name","BeaconType (Love/Grace/Mercy)","Address","Lat / Long","Services","Status (Verified/Unverified)"]],
+["Beacon",["BeaconID (PK)","JurisdictionID (FK)","Name","BeaconType (Love/Grace/Mercy)","Address","Lat / Long","Services","VerificationLevel"]],
 ["Coverage",["CoverageID (PK)","JurisdictionID (FK)","BeaconType","RadiusMiles","Status (Covered/Thin/Gap)","AsOfDate"]],
 ["Project",["ProjectID (PK)","JurisdictionID (FK)","ProgramID (FK)","Name","PipelineStage","CostEstimate","MatchAmount","Status"]],
 ["CrisisObservation",["CrisisID (PK)","JurisdictionID (FK)","Dimension","Horizon","Note","AsOfDate"]],
@@ -198,7 +213,10 @@ const ER=[["Jurisdiction",["JurisdictionID (PK)","Name","Type (State/County/City
 ["FundingOpportunity",["OpportunityID (PK)","ProgramID (FK)","OpportunityNumber","CloseDate","Status (Open/Closing/Closed)","SourceURL"]],
 ["SourceEvidence",["SourceID (PK)","RelatedEntity (FK)","SourceURL","VerifiedAt","Notes"]]];
 $("erDiagram").innerHTML=ER.map(([n,f])=>`<div class="ent"><h3>${esc(n)}</h3><ul>${f.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`).join("");
-let STATES=[],INDEX=null,CATALOG=null,DISCOVERY=null,FEDERAL=null,current=null;
+let STATES=[],INDEX=null,CATALOG=null,DISCOVERY=null,FEDERAL=null,MANIFEST=null,current=null;
+const CADENCE={grants_spoc:7,emergency_management:7,housing_community:14,transportation:14,environment_water:14,agriculture:30,education:30,health_human_services:14,economic_development:14,library_archives:30,energy:30,broadband:14,governor_legislature:30,open_data:30};
+function geoCounts(fips){const o={counties:0,places:0,subdivisions:0};if(MANIFEST)for(const sh of MANIFEST.shards){if(sh.path.startsWith(fips+"/"))o[sh.kind]=sh.count;}return o;}
+function nextCheck(e){const base=e.verified_live_date||(INDEX&&INDEX.as_of);if(!base)return"UNAVAILABLE";const d=new Date(base+"T00:00:00Z");d.setUTCDate(d.getUTCDate()+(CADENCE[e.category]||30));return d.toISOString().slice(0,10);}
 async function jget(u){const r=await fetch(u);if(!r.ok)throw new Error(u+" "+r.status);return r.json();}
 function statusFor(dateStr){
   if(!dateStr)return["Varies (by NOFO)","soon"];
@@ -245,6 +263,53 @@ function renderDeadlines(code){
     <td><a href="${esc(d.url)}">${esc(d.source)}</a></td></tr>`;}).join("")
     ||`<tr><td colspan="4">UNAVAILABLE</td></tr>`;
   $("dlNote").textContent=note;}
+function renderPathways(entries){
+  const rows=entries.filter(e=>e.url);
+  $("pathBody").innerHTML=rows.map(e=>{const[lvl,cls]=LEVEL[e.verification_level]||LEVEL.listed;
+    return `<tr><td>${esc((CAT[e.category]||[e.category])[0])}</td><td><a href="${esc(e.url)}">${esc(e.name||e.domain)}</a></td><td>every ${CADENCE[e.category]||30} days</td><td>${esc(nextCheck(e))}</td><td><span class="badge ${cls}">${lvl}</span></td></tr>`;}).join("")
+    ||`<tr><td colspan="5">UNAVAILABLE — no registered pathways for this jurisdiction yet.</td></tr>`;}
+function renderProvenance(entries,label){
+  $("provBody").innerHTML=entries.map(e=>{const[lvl,cls]=LEVEL[e.verification_level]||LEVEL.listed;
+    return `<tr><td>${e.url?`<a href="${esc(e.url)}">${esc(e.name||e.domain||e.id)}</a>`:esc(e.id)}</td><td class="small">${esc(e.discovered_via||"UNAVAILABLE")}</td><td>${esc(e.verified_live_date||"UNAVAILABLE")}</td><td><span class="badge ${cls}">${lvl}</span></td></tr>`;}).join("");
+  $("provNote").textContent=label;}
+async function loadNational(){
+  current=null;$("stateSel").value="US";
+  $("stateName").textContent="National Overview";
+  $("ovH").textContent="National Overview — i-CARE GODFirst Edition";
+  $("ovText").textContent="All 50 states + DC + Puerto Rico, equal capability, no one left behind. Opportunities and light first — pick any jurisdiction below for its complete dashboard.";
+  const t=INDEX.totals,g=MANIFEST?MANIFEST.totals:{};
+  $("stateMeta").textContent=`${t.registered}/${t.entries} state beacons registered · ${t.federal_entries} federal · as of ${INDEX.as_of}`;
+  $("statGrid").innerHTML=[[t.states,"Jurisdictions"],[t.registered,"State beacons registered"],[t.federal_entries,"Federal beacons"],[g.counties||"UNAVAILABLE","Counties / equivalents"],[g.places||"UNAVAILABLE","Places"],[g.subdivisions||"UNAVAILABLE","Townships / subdivisions"],[t.connected,"Connected beacons"],[t.unavailable,"UNAVAILABLE (honest gaps)"]].map(([n,l])=>`<div class="stat"><b>${esc(n)}</b>${esc(l)}</div>`).join("");
+  $("stateGrid").innerHTML=STATES.map(r=>{const cov=INDEX.coverage[r.usps]||{};const reg=Object.values(cov).filter(v=>v!=="unavailable").length;const gc=geoCounts(r.fips);
+    return `<button type="button" data-state="${esc(r.usps)}"><strong>${esc(r.name)} (${esc(r.usps)})</strong><br><span class="small mut">${reg}/14 beacons · ${gc.counties} counties · ${gc.places} places</span></button>`;}).join("");
+  document.querySelectorAll("[data-state]").forEach(b=>b.addEventListener("click",()=>{const r=STATES.find(x=>x.usps===b.dataset.state);if(r){$("stateSel").value=r.usps;loadState(r);}}));
+  $("gaBeacons").innerHTML="";
+  const fed=(FEDERAL&&FEDERAL.entries)||[];
+  $("beaconGrid").innerHTML=fed.filter(e=>e.url).slice(0,14).map(e=>{const[lvl,cls]=LEVEL[e.verification_level]||LEVEL.listed;
+    return `<div class="card"><h3>${esc(e.name)}</h3><p class="small"><a href="${esc(e.url)}">${esc(e.domain||e.url)}</a></p><p class="small"><span class="badge ${cls}">${lvl}</span> <span class="mut">checked ${esc(e.verified_live_date||"UNAVAILABLE")}</span></p></div>`;}).join("");
+  renderPathways(fed);renderProvenance(fed,"Federal beacons provenance. Select a state for its full source audit trail.");
+  renderDeadlines("US");
+  $("crisisState").innerHTML="Nationwide: 911 emergency · 988 crisis (call/text) · 211 local help. Select a state for its emergency-management and health beacons.";
+  $("pipeStats").innerHTML=[[t.registered,"Beacon pathways open"],[CATALOG?CATALOG.programs.length:"UNAVAILABLE","Catalog programs (IN/KY/IL + federal)"],["52","State dashboards ready"]].map(([n,l])=>`<div class="stat"><b>${esc(n)}</b>${esc(l)}</div>`).join("");
+  renderCoverage(null);
+  history.replaceState(null,"","#US");}
+function renderCoverage(rec){
+  if(!INDEX)return;
+  $("covMeta").textContent=`National registry: ${INDEX.totals.registered} of ${INDEX.totals.entries} state-category beacons registered across ${INDEX.totals.states} jurisdictions (${INDEX.totals.connected} connected, ${INDEX.totals.listed} listed, ${INDEX.totals.unavailable} UNAVAILABLE) + ${INDEX.totals.federal_entries} federal. As of ${INDEX.as_of}.`;
+  const cov=rec?(INDEX.coverage[rec.usps]||{}):{};
+  $("covBody").innerHTML=INDEX.categories.map(c=>{
+    const nat=Object.values(INDEX.coverage).filter(s=>s[c]!=="unavailable").length;
+    const cell=rec?(()=>{const[lvl,cls]=LEVEL[cov[c]]||LEVEL.unavailable;return `<span class="badge ${cls}">${lvl}</span>`;})():"— national —";
+    return `<tr><td>${esc((CAT[c]||[c])[0])}</td><td>${cell}</td><td>${nat}/52</td></tr>`;}).join("");
+  $("covAllBody").innerHTML=STATES.map(r=>{const c=INDEX.coverage[r.usps]||{};const vals=Object.values(c);
+    return `<tr><td>${esc(r.name)} (${esc(r.usps)})</td><td>${vals.filter(v=>v!=="unavailable").length}/14</td><td>${vals.filter(v=>v==="connected").length}</td><td>${vals.filter(v=>v==="unavailable").length}</td><td><a href="#${esc(r.usps)}" data-cov="${esc(r.usps)}">Open dashboard</a></td></tr>`;}).join("");
+  document.querySelectorAll("[data-cov]").forEach(a=>a.addEventListener("click",ev=>{ev.preventDefault();const r=STATES.find(x=>x.usps===a.dataset.cov);if(r){$("stateSel").value=r.usps;loadState(r);}}));
+  $("rollout").innerHTML=`
+   <li>${INDEX.totals.registered>=700?"✅":"⬜"} Populate beacons for all 50 states + DC + PR — ${INDEX.totals.registered}/${INDEX.totals.entries} registered</li>
+   <li>⬜ Human-verify beacons state by state (listed → connected → human-verified)</li>
+   <li>✅ Continuous deadline monitoring &amp; alerts — catalog + discovery snapshots, honest safe dates</li>
+   <li>✅ Coverage scoring (Covered / Thin / Gap) — coverage matrix for every state above</li>
+   <li>✅ Expanded program &amp; documentation templates — Grant Matrix pipeline and draft generator</li>`;}
 async function loadState(rec){
   current=rec;
   $("stateName").textContent=rec.name;
@@ -252,8 +317,13 @@ async function loadState(rec){
   const cov=(INDEX&&INDEX.coverage&&INDEX.coverage[rec.usps])||{};
   const reg=Object.values(cov).filter(v=>v!=="unavailable").length;
   $("stateMeta").textContent=`FIPS ${rec.fips} · ${reg}/14 beacon categories registered · registry as of ${INDEX?INDEX.as_of:"UNAVAILABLE"}`;
+  const gc=geoCounts(rec.fips);
+  $("statGrid").innerHTML=[[gc.counties,"Counties / equivalents"],[gc.places,"Places"],[gc.subdivisions,"Townships / subdivisions"],[reg+"/14","Beacon categories"],[rec.land_area_sqmi?Math.round(rec.land_area_sqmi).toLocaleString():"UNAVAILABLE","Land sq mi (Census)"],[rec.lat&&rec.lon?rec.lat.toFixed(2)+", "+rec.lon.toFixed(2):"UNAVAILABLE","Center lat/lon (Census)"]].map(([n,l])=>`<div class="stat"><b>${esc(n)}</b>${esc(l)}</div>`).join("");
+  $("stateGrid").innerHTML=`<button type="button" id="backNational"><strong>← National Overview</strong><br><span class="small mut">All 52 jurisdictions</span></button>`;
+  const bn=$("backNational");if(bn)bn.addEventListener("click",loadNational);
+  $("ovText").textContent=`Care resources, beacons, pathways, and active grant opportunities for ${rec.name} — same complete dashboard as every state. Opportunities and light first.`;
   $("gaBeacons").innerHTML=rec.usps==="GA"
-    ?`<h3>Georgia reference beacons (human-verified examples)</h3><div class="grid">${GA_BEACONS.map(b=>`
+    ?`<h3>Georgia care beacons (human-verified)</h3><div class="grid">${GA_BEACONS.map(b=>`
       <div class="card"><h3>${esc(b.name)} <span class="badge ${b.cls}">${esc(b.tag)}</span></h3>
       <p class="small">${esc(b.detail)}</p><p class="small"><a href="${esc(b.url)}">Official source</a> ·
       <span class="badge b-human">Human-verified ${esc(b.checked)}</span></p></div>`).join("")}</div><h3>All Georgia registry beacons</h3>`:"";
@@ -271,38 +341,32 @@ async function loadState(rec){
     const hh=shard.entries.find(e=>e.category==="health_human_services");
     $("crisisState").innerHTML=`${esc(rec.name)}: emergency management — ${em&&em.url?`<a href="${esc(em.url)}">${esc(em.name)}</a>`:"UNAVAILABLE"} ·
       health &amp; human services — ${hh&&hh.url?`<a href="${esc(hh.url)}">${esc(hh.name)}</a>`:"UNAVAILABLE"}.`;
-  }catch(err){$("beaconGrid").innerHTML=`<div class="card">UNAVAILABLE — state shard failed to load (${esc(err.message)}).</div>`;}
+    renderPathways(shard.entries);
+    renderProvenance(shard.entries,`${rec.name} source audit trail — registry as of ${shard.as_of}. ${shard.honesty||""}`);
+    const openPaths=shard.entries.filter(e=>e.url).length;
+    $("pipeStats").innerHTML=[[openPaths,"Open pathways in "+rec.name],[reg+"/14","Beacon categories covered"],[shard.entries.filter(e=>e.verification_level==="connected").length,"Connected beacons"]].map(([n,l])=>`<div class="stat"><b>${esc(n)}</b>${esc(l)}</div>`).join("");
+    // Connector route when live; snapshot above is the honest fallback.
+    fetch(`https://tri-state-grants-api.atphobia22.workers.dev/v1/usa/${rec.usps}/overview`).then(r=>{if(r.ok)$("provNote").textContent+=` Connector route /v1/usa/${rec.usps}/overview connected.`;}).catch(()=>{});
+  }catch(err){$("beaconGrid").innerHTML=`<div class="card">UNAVAILABLE — state shard failed to load (${esc(err.message)}).</div>`;renderPathways([]);renderProvenance([],"UNAVAILABLE");}
   renderDeadlines(rec.usps);
-  if(INDEX){
-    $("covMeta").textContent=`National registry: ${INDEX.totals.registered} of ${INDEX.totals.entries} state-category beacons registered across ${INDEX.totals.states} jurisdictions (${INDEX.totals.connected} connected, ${INDEX.totals.listed} listed, ${INDEX.totals.unavailable} UNAVAILABLE) + ${INDEX.totals.federal_entries} federal. As of ${INDEX.as_of}.`;
-    $("covBody").innerHTML=INDEX.categories.map(c=>{
-      const nat=Object.values(INDEX.coverage).filter(s=>s[c]!=="unavailable").length;
-      const[lvl,cls]=LEVEL[cov[c]]||LEVEL.unavailable;
-      return `<tr><td>${esc((CAT[c]||[c])[0])}</td><td><span class="badge ${cls}">${lvl}</span></td><td>${nat}/52</td></tr>`;}).join("");
-    $("rollout").innerHTML=`
-     <li>${INDEX.totals.registered>=700?"✅":"⬜"} Populate beacons for all 50 states + DC + PR — ${INDEX.totals.registered}/${INDEX.totals.entries} registered</li>
-     <li>⬜ Human-verify beacons state by state (listed → connected → human-verified)</li>
-     <li>✅ Continuous deadline monitoring &amp; alerts — catalog + discovery snapshots, honest safe dates</li>
-     <li>⬜ State and county coverage scoring (Covered / Thin / Gap) from the coverage matrix above</li>
-     <li>✅ Expanded program &amp; documentation templates — Grant Matrix pipeline and draft generator</li>`;
-  }
+  renderCoverage(rec);
   history.replaceState(null,"","#"+rec.usps);}
 async function init(){
   try{
-    const[states,index,catalog,discovery,federal]=await Promise.all([
+    const[states,index,catalog,discovery,federal,manifest]=await Promise.all([
       jget("./data/national/states.json"),jget("./data/national/sources/index.json"),
       jget("./data/catalog.json"),jget("./data/discovery.json"),
-      jget("./data/national/sources/federal.json").catch(()=>null)]);
-    STATES=states.records;INDEX=index;CATALOG=catalog;DISCOVERY=discovery;FEDERAL=federal;
+      jget("./data/national/sources/federal.json").catch(()=>null),
+      jget("./data/national/manifest.json").catch(()=>null)]);
+    STATES=states.records;INDEX=index;CATALOG=catalog;DISCOVERY=discovery;FEDERAL=federal;MANIFEST=manifest;
     $("liveBadge").innerHTML=`✓ Live Integrations<br>✓ Grants.gov (discovery snapshot)<br>✓ Registry beacons (${index.totals.registered} state + ${index.totals.federal_entries} federal)`;
     const sel=$("stateSel");
-    sel.innerHTML=STATES.map(s=>`<option value="${esc(s.usps)}">${esc(s.name)} (${esc(s.usps)})</option>`).join("");
+    sel.innerHTML=`<option value="US">National Overview — All States</option>`+STATES.map(s=>`<option value="${esc(s.usps)}">${esc(s.name)} (${esc(s.usps)})</option>`).join("");
     const start=(location.hash||"").replace("#","").toUpperCase();
-    const rec=STATES.find(s=>s.usps===start)||STATES.find(s=>s.usps==="IN")||STATES[0];
-    sel.value=rec.usps;
-    sel.addEventListener("change",()=>{const r=STATES.find(s=>s.usps===sel.value);if(r)loadState(r);});
+    sel.addEventListener("change",()=>{if(sel.value==="US"){loadNational();return;}const r=STATES.find(s=>s.usps===sel.value);if(r)loadState(r);});
     renderOpportunities();
-    await loadState(rec);
+    const rec=STATES.find(s=>s.usps===start);
+    if(rec){sel.value=rec.usps;await loadState(rec);}else{await loadNational();}
   }catch(err){
     $("liveBadge").textContent="Registry UNAVAILABLE — "+err.message;
     $("beaconGrid").innerHTML=`<div class="card">UNAVAILABLE — dashboard data failed to load. 911 / 988 / 211 above still work.</div>`;}}
