@@ -25,7 +25,7 @@
 // filter, never an eligibility determination; unreviewed programs
 // (applicant_types: null) are counted and reported, never guessed.
 //
-// v2.3 adds connector architecture (src/connectors.mjs): anonymous
+// i-CARE GODFirst Edition v2.3 adds connector architecture (src/connectors.mjs): anonymous
 // read-only USA aggregation GET /v1/usa/{state}/overview|opportunities|
 // sources (alias /api/usa/...) joining the national source-registry
 // shards with the bundled catalog, plus the single non-GET route
