@@ -1,0 +1,341 @@
+openapi: 3.1.0
+info:
+  title: Tri-State Grant Matrix API
+  version: 2.2.1
+  description: |
+    Read-only API for the Tri-State Grant Matrix (Worker v2.2.1 as of
+    2026-12-24): 101 programs, 120 jurisdictions, 9 counties across
+    IN/KY/IL, catalog as_of 2026-12-19. Zero-dollar, open, equal capability
+    for every state/county/township/city.
+
+    ELIGIBILITY SEMANTICS: `eligibility_verified: false` means the catalog
+    records that a program may apply to a jurisdiction type. It is NOT an
+    eligibility determination. Only the funding agency determines
+    eligibility. Consumers must not present results as eligibility
+    decisions. See AI-GOVERNANCE.md section 4.
+
+    PROVENANCE: facts carry OBSERVED / DERIVED / SCENARIO / UNAVAILABLE
+    labels; missing data is UNAVAILABLE, never zero or invented.
+  contact:
+    name: Tri-State Grant Matrix (owner @ATphobia22)
+  license:
+    name: See repository LICENSE
+servers:
+  - url: https://tri-state-grant-matrix.pages.dev
+    description: Production (Cloudflare Pages + Worker)
+paths:
+  /version:
+    get:
+      operationId: getVersion
+      summary: Worker and catalog version
+      responses:
+        '200':
+          description: Version information
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Version'
+  /readyz:
+    get:
+      operationId: getReadiness
+      summary: Readiness probe
+      responses:
+        '200':
+          description: Service ready
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Readiness'
+        '503':
+          description: Service not ready (e.g., database unavailable)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /v1/catalog:
+    get:
+      operationId: getCatalog
+      summary: Catalog metadata and summary counts
+      responses:
+        '200':
+          description: Catalog metadata
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Catalog'
+  /v1/programs:
+    get:
+      operationId: listPrograms
+      summary: List grant programs, optionally filtered
+      parameters:
+        - name: county
+          in: query
+          required: false
+          description: County name or identifier to filter programs relevant to that county.
+          schema:
+            type: string
+        - name: jurisdiction_type
+          in: query
+          required: false
+          description: Jurisdiction type filter (e.g., county, township, city, town, village, special district). Exact enum follows the catalog; unknown values return an empty list or 400.
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Programs matching the filters
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ProgramList'
+        '400':
+          description: Invalid filter value
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /v1/jurisdictions:
+    get:
+      operationId: listJurisdictions
+      summary: List jurisdictions in coverage (every county/township/city is listed, even with zero current program matches)
+      responses:
+        '200':
+          description: Jurisdictions
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/JurisdictionList'
+  /v1/discover:
+    get:
+      operationId: discover
+      summary: Discover programs relevant to a jurisdiction (transparent criteria; not an eligibility determination)
+      parameters:
+        - name: county
+          in: query
+          required: false
+          schema:
+            type: string
+        - name: jurisdiction_type
+          in: query
+          required: false
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Discovery results with eligibility_verified false semantics
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ProgramList'
+  /v1/opportunities:
+    get:
+      operationId: listOpportunities
+      summary: List current opportunities (open or upcoming program cycles)
+      responses:
+        '200':
+          description: Opportunities
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/OpportunityList'
+  /v1/audits/latest:
+    get:
+      operationId: getLatestAudit
+      summary: Latest catalog freshness/quality audit
+      parameters:
+        - name: origin
+          in: query
+          required: false
+          description: Origin identifier the audit was run against/for, where supported.
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Latest audit
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Audit'
+        '404':
+          description: No audit available yet
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+components:
+  schemas:
+    Version:
+      type: object
+      properties:
+        version:
+          type: string
+          example: 2.2.1
+        catalog_as_of:
+          type: string
+          format: date
+          example: '2026-12-19'
+      additionalProperties: true
+    Readiness:
+      type: object
+      properties:
+        ready:
+          type: boolean
+        checks:
+          type: object
+          additionalProperties: true
+      additionalProperties: true
+    Catalog:
+      type: object
+      properties:
+        as_of:
+          type: string
+          format: date
+          example: '2026-12-19'
+        program_count:
+          type: integer
+          example: 101
+        jurisdiction_count:
+          type: integer
+          example: 120
+        opportunity_count:
+          type: integer
+          example: 74
+        warnings:
+          type: array
+          items:
+            type: string
+          example: []
+      additionalProperties: true
+    Provenance:
+      type: string
+      enum: [OBSERVED, DERIVED, SCENARIO, UNAVAILABLE]
+      description: OBSERVED = seen at authoritative source; DERIVED = computed from observed by a stated method; SCENARIO = illustrative; UNAVAILABLE = not published or not verified.
+    Program:
+      type: object
+      properties:
+        id:
+          type: string
+        name:
+          type: string
+        agency:
+          type: string
+        level:
+          type: string
+          enum: [federal, state, local]
+        jurisdiction_types:
+          type: array
+          items:
+            type: string
+        counties:
+          type: array
+          items:
+            type: string
+        deadline:
+          type: [string, 'null']
+          description: ISO date/datetime as stated by the source, or null when UNAVAILABLE or rolling. Never invented.
+        source_url:
+          type: string
+          format: uri
+        eligibility_verified:
+          type: boolean
+          const: false
+          description: Always false. The catalog records possible applicability by jurisdiction type; only the funding agency determines eligibility.
+        provenance:
+          $ref: '#/components/schemas/Provenance'
+        as_of:
+          type: string
+          format: date
+      additionalProperties: true
+    ProgramList:
+      type: object
+      properties:
+        programs:
+          type: array
+          items:
+            $ref: '#/components/schemas/Program'
+        as_of:
+          type: string
+          format: date
+      additionalProperties: true
+    Jurisdiction:
+      type: object
+      properties:
+        id:
+          type: string
+        name:
+          type: string
+        type:
+          type: string
+          description: e.g., county, township, city, town, village
+        county:
+          type: string
+        state:
+          type: string
+          description: Two-letter state code (currently IN, KY, IL)
+      additionalProperties: true
+    JurisdictionList:
+      type: object
+      properties:
+        jurisdictions:
+          type: array
+          items:
+            $ref: '#/components/schemas/Jurisdiction'
+        as_of:
+          type: string
+          format: date
+      additionalProperties: true
+    Opportunity:
+      type: object
+      properties:
+        id:
+          type: string
+        program_id:
+          type: string
+        title:
+          type: string
+        deadline:
+          type: [string, 'null']
+        source_url:
+          type: string
+          format: uri
+        eligibility_verified:
+          type: boolean
+          const: false
+        provenance:
+          $ref: '#/components/schemas/Provenance'
+      additionalProperties: true
+    OpportunityList:
+      type: object
+      properties:
+        opportunities:
+          type: array
+          items:
+            $ref: '#/components/schemas/Opportunity'
+        as_of:
+          type: string
+          format: date
+      additionalProperties: true
+    Audit:
+      type: object
+      properties:
+        as_of:
+          type: string
+          format: date
+        warnings:
+          type: array
+          items:
+            type: string
+        program_count:
+          type: integer
+        jurisdiction_count:
+          type: integer
+        opportunity_count:
+          type: integer
+      additionalProperties: true
+    Error:
+      type: object
+      properties:
+        error:
+          type: string
+        message:
+          type: string
+      additionalProperties: true

@@ -1,0 +1,1115 @@
+{
+  "schema_version": "v3-national",
+  "as_of": "2026-12-25",
+  "source": "U.S. Census Bureau 2024 Gazetteer Files",
+  "source_url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/",
+  "status": "AVAILABLE",
+  "disclaimer": "Geography/routing registry only. Type match is not eligibility. Places have county_assignment UNAVAILABLE (Gazetteer assigns no county). Island Areas absent from Gazetteer source.",
+  "totals": {
+    "states": 52,
+    "counties": 3222,
+    "places": 32333,
+    "subdivisions": 36421
+  },
+  "shards": [
+    {
+      "path": "01/counties.json",
+      "kind": "counties",
+      "count": 67,
+      "bytes": 22987,
+      "sha256": "9d507c0819d98ce806345879a06e35543dbb3baf707caf9ad35c85d77c442e0a"
+    },
+    {
+      "path": "01/places.json",
+      "kind": "places",
+      "count": 594,
+      "bytes": 226907,
+      "sha256": "5786ba95c32ab50ce98f992a07f33a29bf021a1eccd7d6c546ebc29472462d10"
+    },
+    {
+      "path": "01/subdivisions.json",
+      "kind": "subdivisions",
+      "count": 390,
+      "bytes": 144206,
+      "sha256": "70090485f55f7ebf7fe4276976d746446e4ba5eb132f520f09068f291c538fd4"
+    },
+    {
+      "path": "02/counties.json",
+      "kind": "counties",
+      "count": 30,
+      "bytes": 11049,
+      "sha256": "d6b5c890fec52e0315b0370ca5644fe60a52749b52368eff276968e7ad7f5714"
+    },
+    {
+      "path": "02/places.json",
+      "kind": "places",
+      "count": 355,
+      "bytes": 136570,
+      "sha256": "dd50d29dabf08603155eab3a1053f74b827dd66b3a222d98756776643f91ceb2"
+    },
+    {
+      "path": "02/subdivisions.json",
+      "kind": "subdivisions",
+      "count": 37,
+      "bytes": 14948,
+      "sha256": "3dd965f176ec51706d33b21ca789627bbd71e1795aca7442b8a367b3f034ebd8"
+    },
+    {
+      "path": "04/counties.json",
+      "kind": "counties",
+      "count": 15,
+      "bytes": 5688,
+      "sha256": "147435013510cb363cec9fe733cf5d01e5bb3df05c7e35a8ed15d730e36f04f1"
+    },
+    {
+      "path": "04/places.json",
+      "kind": "places",
+      "count": 467,
+      "bytes": 179150,
+      "sha256": "e7a4345aef0dbbe7e30152dc0917fd21d9633202fa00313eccf449fa0309810b"
+    },
+    {
+      "path": "04/subdivisions.json",
+      "kind": "subdivisions",
+      "count": 80,
+      "bytes": 30248,
+      "sha256": "805a24f81a00cd7a3e6bfd45e49f88749b6ab6406db975befda1f2540c87a02a"
+    },
+    {
+      "path": "05/counties.json",
+      "kind": "counties",
+      "count": 75,
+      "bytes": 25648,
+      "sha256": "55d5ddede08b6ab882651bf466ccc82ad0966e9ba6b51367d4f0ca398ed6e92b"
+    },
+    {
+      "path": "05/places.json",
+      "kind": "places",
+      "count": 625,
+      "bytes": 238031,
+      "sha256": "035666a3b0d6fd37cfa89b1c6e35ff5d899957b21f55ee3a20a7535ed7e43617"
+    },
+    {
+      "path": "05/subdivisions.json",
+      "kind": "subdivisions",
+      "count": 1095,
+      "bytes": 405971,
+      "sha256": "0bbef7a062f5b75092de83734a4887fe070055a957226e0fe2b1d121253e2c5c"
+    },
+    {
+      "path": "06/counties.json",
+      "kind": "counties",
+      "count": 58,
+      "bytes": 20150,
+      "sha256": "cbde8faf94a21e9a801d806e747468d7d03d0603e75be0e36d0e7fdc3f51dbd2"
+    },
+    {
+      "path": "06/places.json",
+      "kind": "places",
+      "count": 1618,
+      "bytes": 619167,
+      "sha256": "bf043f5187000afaf50cac667df84d0f058266fea1400da56cc03f08f0000a79"
+    },
+    {
+      "path": "06/subdivisions.json",
+      "kind": "subdivisions",
+      "count": 404,
+      "bytes": 150590,
+      "sha256": "7ae60c65d39b7e61c004038614693559fdd90d1a317edec85be7839c04251eed"
+    },
+    {
+      "path": "08/counties.json",
+      "kind": "counties",
+      "count": 64,
+      "bytes": 22067,
+      "sha256": "24e543593a743552e2b626a0db9d80cbd23e7f8603994afd188b2e3a0c603778"
+    },
+    {
+      "path": "08/places.json",
+      "kind": "places",
+      "count": 482,
+      "bytes": 184361,
+      "sha256": "8a98e8618c37d871aea3ab651deb35a4c0ef7ce848e46b8a900b4e1dd871e51e"
+    },
+    {
+      "path": "08/subdivisions.json",
+      "kind": "subdivisions",
+      "count": 209,
+      "bytes": 77778,
+      "sha256": "6308845db8c165f67db3a47831379c2885a6c267200d10c931307938d489be4f"
+    },
+    {
+      "path": "09/counties.json",
+      "kind": "counties",
+      "count": 9,
+      "bytes": 3868,
+      "sha256": "16109833a5c167008034446eb374dfc183c29700c27b22e323e91f220b4c7ceb"
+    },
+    {
+      "path": "09/places.json",
+      "kind": "places",
+      "count": 215,
+      "bytes": 82944,
+      "sha256": "fc65d8d706ea65b47c1ff67e4b9203f167bdaa74086dce4ffe896ec639c9b092"
+    },
+    {
+      "path": "09/subdivisions.json",
+      "kind": "subdivisions",
+      "count": 174,
+      "bytes": 64615,
+      "sha256": "22b096ae98d8a40457f6b5249233dc53adfcad897663f29645681874c6a4d40a"
+    },
+    {
+      "path": "10/counties.json",
+      "kind": "counties",
+      "count": 3,
+      "bytes": 1670,
+      "sha256": "0ff2cc7bca85dfb2ab5c25fc030df0ba74363193ac8340d3abe0b0a15d8f9a0f"
+    },
+    {
+      "path": "10/places.json",
+      "kind": "places",
+      "count": 79,
+      "bytes": 30749,
+      "sha256": "f92af75a19d9b5ba75fbf8bfe1cd7d69d73b5d3e9f744a18aacbe52dc41a9abd"
+    },
+    {
+      "path": "10/subdivisions.json",
+      "kind": "subdivisions",
+      "count": 27,
+      "bytes": 10642,
+      "sha256": "26e4d902c750b5f06f29e6ecdfad24b7f26d4032ed9ce79f7270789b3637c0f6"
+    },
+    {
+      "path": "11/counties.json",
+      "kind": "counties",
+      "count": 1,
+      "bytes": 1007,
+      "sha256": "47fb8e167ab13c78632cd16c4177bf670e2d6f9f021068ab622e6d4b1c1f6bc1"
+    },
+    {
+      "path": "11/places.json",
+      "kind": "places",
+      "count": 1,
+      "bytes": 1048,
+      "sha256": "5d03cef26591ec05431c49a144d3af5ad848c6c22c25339a51bb985fe0be1be2"
+    },
+    {
+      "path": "11/subdivisions.json",
+      "kind": "subdivisions",
+      "count": 1,
+      "bytes": 1041,
+      "sha256": "4dbff1653fcc0b79a81fabfe082ec8454482647e9fc9f8e9be2319e6eb34b69c"
+    },
+    {
+      "path": "12/counties.json",
+      "kind": "counties",
+      "count": 67,
+      "bytes": 23060,
+      "sha256": "15f73c9e78473e87c5d45de0b8f9fcd77eed5fd42c846209326591fee026d570"
+    },
+    {
+      "path": "12/places.json",
+      "kind": "places",
+      "count": 956,
+      "bytes": 366912,
+      "sha256": "9b8dfd77fe576177af9d10d05f9f095244c2f8393d5323b904c8c333cddfe334"
+    },
+    {
+      "path": "12/subdivisions.json",
+      "kind": "subdivisions",
+      "count": 316,
+      "bytes": 117775,
+      "sha256": "54ad66404f5303990fb392757dd15135aca80687b31a0c1bc3486d71a2246df9"
+    },
+    {
+      "path": "13/counties.json",
+      "kind": "counties",
+      "count": 159,
+      "bytes": 53483,
+      "sha256": "b413cced2dcefb2ce9efd46b90896aad36ebbc38b700b8112c5c58c78de1edb5"
+    },
+    {
+      "path": "13/places.json",
+      "kind": "places",
+      "count": 675,
+      "bytes": 257892,
+      "sha256": "453633dc27857c7c9df5e73f10e4b55f5d8d53d783f244fc42af31ce6e4f1081"
+    },
+    {
+      "path": "13/subdivisions.json",
+      "kind": "subdivisions",
+      "count": 586,
+      "bytes": 215956,
+      "sha256": "f875f424d47f0be733519bb605151d05a30e52237784d3fba245672b553045ad"
+    },
+    {
+      "path": "15/counties.json",
+      "kind": "counties",
+      "count": 5,
+      "bytes": 2343,
+      "sha256": "059f9b74e61e08e7b3ef463ccf669b4ace6025591649a34b1a13c547bc1bb897"
+    },
+    {
+      "path": "15/places.json",
+      "kind": "places",
+      "count": 163,
+      "bytes": 62802,
+      "sha256": "967feb29e37d6a15aa43f2d3a0fff44e2f3cb797304014a8134a4421582d539e"
+    },
+    {
+      "path": "15/subdivisions.json",
+      "kind": "subdivisions",
+      "count": 44,
+      "bytes": 16947,
+      "sha256": "b0a34ea0634b7f79a58de4615784e9e2b4756976ba9ccfbd7d23ad343d41ef4a"
+    },
+    {
+      "path": "16/counties.json",
+      "kind": "counties",
+      "count": 44,
+      "bytes": 15381,
+      "sha256": "69fd76b0379b4cec580e9bb7cbd8e23217aeccee9c09c3a08be7cc168f4d8c0c"
+    },
+    {
+      "path": "16/places.json",
+      "kind": "places",
+      "count": 236,
+      "bytes": 90476,
+      "sha256": "7f708af36982139a30eeffd884269dbeada542101c95aaacca854bc924b916fc"
+    },
+    {
+      "path": "16/subdivisions.json",
+      "kind": "subdivisions",
+      "count": 170,
+      "bytes": 63297,
+      "sha256": "66a65e70a60ea9fe5d8a97279eb6fd56887ece288aa5223a1b65642e61f0cb4d"
+    },
+    {
+      "path": "17/counties.json",
+      "kind": "counties",
+      "count": 102,
+      "bytes": 34592,
+      "sha256": "292b9b34308524d6707098737a9be2bc1a5c2905641fca660f47a52dc8ae0a1c"
+    },
+    {
+      "path": "17/places.json",
+      "kind": "places",
+      "count": 1461,
+      "bytes": 559044,
+      "sha256": "b6c44ec12e079d26d825a8ca4f64249f3d3f94eb2e7cfedae41089cdf105628b"
+    },
+    {
+      "path": "17/subdivisions.json",
+      "kind": "subdivisions",
+      "count": 1696,
+      "bytes": 628898,
+      "sha256": "8288c6053ace3b725dcbe3b2d33129520318f9d3a66c1e10569b5c398fb3e411"
+    },
+    {
+      "path": "18/counties.json",
+      "kind": "counties",
+      "count": 92,
+      "bytes": 31240,
+      "sha256": "aa3a88fa4a30f788a0def96e860d387d0003cd54b6b3ff3c58551916c0c22ee0"
+    },
+    {
+      "path": "18/places.json",
+      "kind": "places",
+      "count": 976,
+      "bytes": 371638,
+      "sha256": "19877c2480bfd30e67aeaadd24300f2e825fa45a18945a52cade2a7b195fe431"
+    },
+    {
+      "path": "18/subdivisions.json",
+      "kind": "subdivisions",
+      "count": 1012,
+      "bytes": 374579,
+      "sha256": "df0e5bc76a0f615c72258456bf66f6d06a221e599f13e86cc9249b0ad8640748"
+    },
+    {
+      "path": "19/counties.json",
+      "kind": "counties",
+      "count": 99,
+      "bytes": 33583,
+      "sha256": "f994fb7fa2b581ed39dba70f36a832afa0f5780df4207cdea403297c153336d4"
+    },
+    {
+      "path": "19/places.json",
+      "kind": "places",
+      "count": 1026,
+      "bytes": 389666,
+      "sha256": "b8c324a9d301f395654b43d67e1f2ac663de9d842c2c32931f6e00775398fe03"
+    },
+    {
+      "path": "19/subdivisions.json",
+      "kind": "subdivisions",
+      "count": 1663,
+      "bytes": 614633,
+      "sha256": "bf4bb1565a3fb420c80a72b131381279a9c4e1c172db8019e89b75b1b3080c5e"
+    },
+    {
+      "path": "20/counties.json",
+      "kind": "counties",
+      "count": 105,
+      "bytes": 35587,
+      "sha256": "f1177ceb4a79c287eb4c795f5f268214485645d4d65982694468241c52260264"
+    },
+    {
+      "path": "20/places.json",
+      "kind": "places",
+      "count": 740,
+      "bytes": 281187,
+      "sha256": "61cf3b9ecf642888fa55cb959a9a78564af723730b079a624adcccf23e77d86b"
+    },
+    {
+      "path": "20/subdivisions.json",
+      "kind": "subdivisions",
+      "count": 1525,
+      "bytes": 564362,
+      "sha256": "38c76e01b2f3b9db2c048a144c015d4095b81479c21394aae29c7c528094bedb"
+    },
+    {
+      "path": "21/counties.json",
+      "kind": "counties",
+      "count": 120,
+      "bytes": 40547,
+      "sha256": "e9ddfaa527a22a7d362387052fc02f1824119d97df442504339b11ecc3c51896"
+    },
+    {
+      "path": "21/places.json",
+      "kind": "places",
+      "count": 555,
+      "bytes": 212376,
+      "sha256": "dc0fdae97aa385d56abafad90d817f7f36a5ad4cb74b3233e77c927240c4ceac"
+    },
+    {
+      "path": "21/subdivisions.json",
+      "kind": "subdivisions",
+      "count": 493,
+      "bytes": 182172,
+      "sha256": "e5292d9efefd4c9a870891988e8164a53de98e80454b3c25f4e80b4f3ef5fcba"
+    },
+    {
+      "path": "22/counties.json",
+      "kind": "counties",
+      "count": 64,
+      "bytes": 22159,
+      "sha256": "45bda29366f9093acea813776672f434be302a7130a39ca1bf2c8fe000c6bc76"
+    },
+    {
+      "path": "22/places.json",
+      "kind": "places",
+      "count": 489,
+      "bytes": 186851,
+      "sha256": "531ae136cbc542a8ed357e446a55638f4dac570a28b664b38b7fc770242e75b8"
+    },
+    {
+      "path": "22/subdivisions.json",
+      "kind": "subdivisions",
+      "count": 576,
+      "bytes": 210185,
+      "sha256": "31d74889d050965fc8b4a5015b091dcf4933936f9410d71ba58c39ea40200de8"
+    },
+    {
+      "path": "23/counties.json",
+      "kind": "counties",
+      "count": 16,
+      "bytes": 6042,
+      "sha256": "716e7971f3ab1a7a350c72774ef80b60153a4f1eeee2e2458f519a8dbfc21ab2"
+    },
+    {
+      "path": "23/places.json",
+      "kind": "places",
+      "count": 155,
+      "bytes": 59678,
+      "sha256": "b50c0ea2b5066ee112a8ee0d7c4333ea2bd419a823b99e482e271ad9287b8b85"
+    },
+    {
+      "path": "23/subdivisions.json",
+      "kind": "subdivisions",
+      "count": 529,
+      "bytes": 195133,
+      "sha256": "39fcd0ace5a7e43f47d30a2024be5048acead1bcf62e733d495ea0a5c29705ab"
+    },
+    {
+      "path": "24/counties.json",
+      "kind": "counties",
+      "count": 24,
+      "bytes": 8713,
+      "sha256": "8948d8fbc3e7b0b464c0c942ab0535302825a7984c8f95d9575261a5c4537062"
+    },
+    {
+      "path": "24/places.json",
+      "kind": "places",
+      "count": 536,
+      "bytes": 205250,
+      "sha256": "b149f425f8bdb93fb96cd68fe70089f9fa80bb1fe96602f4d07382b6cad32bc0"
+    },
+    {
+      "path": "24/subdivisions.json",
+      "kind": "subdivisions",
+      "count": 290,
+      "bytes": 109145,
+      "sha256": "97914ba656689fd8824a22a562f38f5e59efe98cb770566f6a31a25d86d24147"
+    },
+    {
+      "path": "25/counties.json",
+      "kind": "counties",
+      "count": 14,
+      "bytes": 5357,
+      "sha256": "ee50742f39e93682c1df0006e0b954a421542d7ff5fe13dcecbca2a824d20846"
+    },
+    {
+      "path": "25/places.json",
+      "kind": "places",
+      "count": 248,
+      "bytes": 95394,
+      "sha256": "86fe9e45a765b255fcfb45e8d2379f85ed01e64bdfda12b3a57a4d53fd5dad88"
+    },
+    {
+      "path": "25/subdivisions.json",
+      "kind": "subdivisions",
+      "count": 357,
+      "bytes": 131784,
+      "sha256": "93cb2a38bdb0ab975ac6c5008d3d378f895e0ea8a75393abef57592112f4ada5"
+    },
+    {
+      "path": "26/counties.json",
+      "kind": "counties",
+      "count": 83,
+      "bytes": 28419,
+      "sha256": "28fb6a03e50693afd9de8277091074da1c61de315d7186a3823ea0ee06f69403"
+    },
+    {
+      "path": "26/places.json",
+      "kind": "places",
+      "count": 745,
+      "bytes": 285114,
+      "sha256": "117530a0faeadd0a87f7ce831862e67737fdd985c03737fbd5872b3af8af9187"
+    },
+    {
+      "path": "26/subdivisions.json",
+      "kind": "subdivisions",
+      "count": 1580,
+      "bytes": 585663,
+      "sha256": "3db3a5103a2e1418bfbe7aa46321925d9776fa2be022ac1d68bef1dbb78c0936"
+    },
+    {
+      "path": "27/counties.json",
+      "kind": "counties",
+      "count": 87,
+      "bytes": 29705,
+      "sha256": "be3bcec9d856a31bd18b6690ef3e7b0545e86cde19e3f4d11f34efe84af88894"
+    },
+    {
+      "path": "27/places.json",
+      "kind": "places",
+      "count": 915,
+      "bytes": 348442,
+      "sha256": "2613d6173305fb5b8c8c71f59d1baaaf293b9ef2fe20a31c36ec5734053b9acf"
+    },
+    {
+      "path": "27/subdivisions.json",
+      "kind": "subdivisions",
+      "count": 2759,
+      "bytes": 1017391,
+      "sha256": "a9a0bc8b0ff458763131f2d13d6eeee8dc082e1cd36cb579681c0b81e4247b9d"
+    },
+    {
+      "path": "28/counties.json",
+      "kind": "counties",
+      "count": 82,
+      "bytes": 27966,
+      "sha256": "08b7e06150cb43a0fc8f8f41e4464d3fad8118252726194db9338dfa777d17dd"
+    },
+    {
+      "path": "28/places.json",
+      "kind": "places",
+      "count": 427,
+      "bytes": 162962,
+      "sha256": "737f3688011e3d3849b5a07c3c24f4b3c807980b119eaee9a439af31a6f5f7c5"
+    },
+    {
+      "path": "28/subdivisions.json",
+      "kind": "subdivisions",
+      "count": 410,
+      "bytes": 149975,
+      "sha256": "bce3d0ca45424fcdcf5bf4ffea15f13a3b4179afa430771b96671889ae1ba79d"
+    },
+    {
+      "path": "29/counties.json",
+      "kind": "counties",
+      "count": 115,
+      "bytes": 38916,
+      "sha256": "b1c0eaf0070af7fdc4f6d427b9bbd8cf178d228578c8ac31ad766e1392d66dfa"
+    },
+    {
+      "path": "29/places.json",
+      "kind": "places",
+      "count": 1082,
+      "bytes": 412923,
+      "sha256": "eca4b1949f4ad22f787a38836fec20ff3b9e151baecacb394849c5342a062ae6"
+    },
+    {
+      "path": "29/subdivisions.json",
+      "kind": "subdivisions",
+      "count": 1394,
+      "bytes": 517064,
+      "sha256": "2859ca9da098d59cfa37d9c741abc7497519ff2c25fe67dbbf448be93a4f0f68"
+    },
+    {
+      "path": "30/counties.json",
+      "kind": "counties",
+      "count": 56,
+      "bytes": 19479,
+      "sha256": "b73f164e8c3b9bc229595efbb9cbb7c0ba0881295b1c2ae3ebfe96618f3e3c6b"
+    },
+    {
+      "path": "30/places.json",
+      "kind": "places",
+      "count": 497,
+      "bytes": 190089,
+      "sha256": "740acab362f91b86076739f1e43633fa38793120d167b920bd163260f534bc3e"
+    },
+    {
+      "path": "30/subdivisions.json",
+      "kind": "subdivisions",
+      "count": 194,
+      "bytes": 72825,
+      "sha256": "3d1594fae7f547c1851580c49dd0a5370342c851d58190c7a80a06995a3accff"
+    },
+    {
+      "path": "31/counties.json",
+      "kind": "counties",
+      "count": 93,
+      "bytes": 31585,
+      "sha256": "c2aad384eee38b95b0c3a948e34419337dc20a26cf9011c942acf07cf0486fe4"
+    },
+    {
+      "path": "31/places.json",
+      "kind": "places",
+      "count": 593,
+      "bytes": 226287,
+      "sha256": "f8b66d8e48a505c5e244f4bb3b88b18a7e18f6db5b3b82c6c317ad411d7c31ac"
+    },
+    {
+      "path": "31/subdivisions.json",
+      "kind": "subdivisions",
+      "count": 1182,
+      "bytes": 437484,
+      "sha256": "592be894e17f96bc562eef0e3ce1174a7996da9669c3b8400fff9607cf0f42ac"
+    },
+    {
+      "path": "32/counties.json",
+      "kind": "counties",
+      "count": 17,
+      "bytes": 6357,
+      "sha256": "a430500cff3523c9fe69711e2861ad34cfa5112d190c6a215b9317beaa4569d0"
+    },
+    {
+      "path": "32/places.json",
+      "kind": "places",
+      "count": 132,
+      "bytes": 51006,
+      "sha256": "bf6410fbdb0938438bf79c0823256da76519f1af8d4468b5e12c9ea1bc6666f0"
+    },
+    {
+      "path": "32/subdivisions.json",
+      "kind": "subdivisions",
+      "count": 71,
+      "bytes": 26919,
+      "sha256": "bdb25ae9c28b56270373003f2b4072aa7493ac1a74987d2931a1654cda0ec1d4"
+    },
+    {
+      "path": "33/counties.json",
+      "kind": "counties",
+      "count": 10,
+      "bytes": 4016,
+      "sha256": "0b15df8a83c32d2d9737459b4f8ee0305195bf6475a8b8cf9990ea750b77b288"
+    },
+    {
+      "path": "33/places.json",
+      "kind": "places",
+      "count": 100,
+      "bytes": 38734,
+      "sha256": "fc6b85ebc0b3de8efbf22d17fe246aa08528e05fbc840400d076bdf6f734db86"
+    },
+    {
+      "path": "33/subdivisions.json",
+      "kind": "subdivisions",
+      "count": 260,
+      "bytes": 96083,
+      "sha256": "3ada08d41bd8879d80e69f97131d5cb6120b86180f43655684fed053b813b047"
+    },
+    {
+      "path": "34/counties.json",
+      "kind": "counties",
+      "count": 21,
+      "bytes": 7677,
+      "sha256": "b1f364dd6ef342bd8b4c85d1051d5eeff06fa138a428841af919cdd28a1872f7"
+    },
+    {
+      "path": "34/places.json",
+      "kind": "places",
+      "count": 700,
+      "bytes": 269191,
+      "sha256": "c767c17bacba98ebe8261ca256fc08d28d6c06c10e1cdb61740c2932a77193c5"
+    },
+    {
+      "path": "34/subdivisions.json",
+      "kind": "subdivisions",
+      "count": 569,
+      "bytes": 211522,
+      "sha256": "6a25558ded4ad90fa69dda5c4f95ef0a250ca3405b1693e1f72140b62f374775"
+    },
+    {
+      "path": "35/counties.json",
+      "kind": "counties",
+      "count": 33,
+      "bytes": 11713,
+      "sha256": "86667a2b61634888864612aba7cf8f04952be283762f3543315ebac40f8ceb4a"
+    },
+    {
+      "path": "35/places.json",
+      "kind": "places",
+      "count": 528,
+      "bytes": 202052,
+      "sha256": "b4453a1fcd1ea8ce2fb4786f8478fbc4bd10d178cadcab80542f512c2d7f74a2"
+    },
+    {
+      "path": "35/subdivisions.json",
+      "kind": "subdivisions",
+      "count": 130,
+      "bytes": 48776,
+      "sha256": "688b5670e76996ead471820619b71c854fd2619fdb1518ab8f53fc1936ac5c79"
+    },
+    {
+      "path": "36/counties.json",
+      "kind": "counties",
+      "count": 62,
+      "bytes": 21385,
+      "sha256": "560131aa01a2c479b8abd1cc3f6001e89fd169fed3afd9b569de7823bbe84ab6"
+    },
+    {
+      "path": "36/places.json",
+      "kind": "places",
+      "count": 1293,
+      "bytes": 495604,
+      "sha256": "5f10c1bebcf8d1774089845d7babe9812ee1b0eee759cea8b98ef4e628a8de2a"
+    },
+    {
+      "path": "36/subdivisions.json",
+      "kind": "subdivisions",
+      "count": 1023,
+      "bytes": 375885,
+      "sha256": "6638d21dadcbb8d841224d4ca92530706f199c1da6b9e9040a40dded01cbacce"
+    },
+    {
+      "path": "37/counties.json",
+      "kind": "counties",
+      "count": 100,
+      "bytes": 33963,
+      "sha256": "e50ba1837adeaf1dd14b21ef29dfac0501a2d49255ffed7df05115109898556e"
+    },
+    {
+      "path": "37/places.json",
+      "kind": "places",
+      "count": 776,
+      "bytes": 296271,
+      "sha256": "c167d2875ee5d8f9df3698c599561e1e0274cd823a4ebbe2530c1c5c0b370f72"
+    },
+    {
+      "path": "37/subdivisions.json",
+      "kind": "subdivisions",
+      "count": 1041,
+      "bytes": 387776,
+      "sha256": "1ea78bb8196df621c97d782419becf7682892fac3bdd6d87dac1dc549464defc"
+    },
+    {
+      "path": "38/counties.json",
+      "kind": "counties",
+      "count": 53,
+      "bytes": 18383,
+      "sha256": "4bf0801abdd4388bb91efeaa02191e287005aca886fcccb2df59aa10014eeada"
+    },
+    {
+      "path": "38/places.json",
+      "kind": "places",
+      "count": 406,
+      "bytes": 154524,
+      "sha256": "eb370a8fbab5ae418d2aae28154e589e20be0110fc783e382e444b84999ecd17"
+    },
+    {
+      "path": "38/subdivisions.json",
+      "kind": "subdivisions",
+      "count": 1761,
+      "bytes": 650388,
+      "sha256": "4fb68d578e3f4a81ec57c3ac2626aec81d3d88a23154430ec8dccbae2d1eafe6"
+    },
+    {
+      "path": "39/counties.json",
+      "kind": "counties",
+      "count": 88,
+      "bytes": 29934,
+      "sha256": "c24df4aef991e85ea3aa9aa72c76ce36694e79a97537dd33978fcf5e6f251eea"
+    },
+    {
+      "path": "39/places.json",
+      "kind": "places",
+      "count": 1265,
+      "bytes": 484944,
+      "sha256": "069356618cb67d7e2b8e7686ef38df0b659b406edaa60abdaf5566b7a6e01b69"
+    },
+    {
+      "path": "39/subdivisions.json",
+      "kind": "subdivisions",
+      "count": 1607,
+      "bytes": 594154,
+      "sha256": "2c58b8e85cb97fb6a95cb5a0888367a61562f43f089f5e39ee94f1981c7a1c0c"
+    },
+    {
+      "path": "40/counties.json",
+      "kind": "counties",
+      "count": 77,
+      "bytes": 26321,
+      "sha256": "64f4bb100ea15cc92f81ae334b52cf3843329b83de3ed260223d295e7c79c845"
+    },
+    {
+      "path": "40/places.json",
+      "kind": "places",
+      "count": 846,
+      "bytes": 321387,
+      "sha256": "e7af3606a2e4116233d2f5b3d5edab5fca23ca598dd67c3820c828d9b0eeee74"
+    },
+    {
+      "path": "40/subdivisions.json",
+      "kind": "subdivisions",
+      "count": 305,
+      "bytes": 113099,
+      "sha256": "1cf9f2975336c3e7a779f33214597a69c2f1b8a477c1b3639a79f81670dee7a7"
+    },
+    {
+      "path": "41/counties.json",
+      "kind": "counties",
+      "count": 36,
+      "bytes": 12724,
+      "sha256": "0e658334a3125a6f849c5afe0dde97087e7434fa95262b0a3f81508da2a672fe"
+    },
+    {
+      "path": "41/places.json",
+      "kind": "places",
+      "count": 426,
+      "bytes": 162858,
+      "sha256": "9ec6cce69a8d62a51d964a0d36910023d947d82d3992e66adc6654f714a01a5d"
+    },
+    {
+      "path": "41/subdivisions.json",
+      "kind": "subdivisions",
+      "count": 212,
+      "bytes": 78988,
+      "sha256": "7bf97653789641fd50f1c803e8ddebe52d5da0bed2b1e464087fa54908d8b035"
+    },
+    {
+      "path": "42/counties.json",
+      "kind": "counties",
+      "count": 67,
+      "bytes": 23003,
+      "sha256": "565ae50775bfced9e7608f0bbcb0de7dd2e93db9bf1b2c45b2e2bb0f736f9946"
+    },
+    {
+      "path": "42/places.json",
+      "kind": "places",
+      "count": 2002,
+      "bytes": 766209,
+      "sha256": "167c495b94d542c092e8acd8f2932476c2e3b5bad0ec8b277ba9ed32e0a44409"
+    },
+    {
+      "path": "42/subdivisions.json",
+      "kind": "subdivisions",
+      "count": 2573,
+      "bytes": 952645,
+      "sha256": "253886dbc539956a2c80110aef9175563d398e53ef01ebde3c649d0c0fb0dd1f"
+    },
+    {
+      "path": "44/counties.json",
+      "kind": "counties",
+      "count": 5,
+      "bytes": 2341,
+      "sha256": "f0c734e0d275add91f7a2887c08a1acf8451fb220d509e83f1b6ea9a48a176c4"
+    },
+    {
+      "path": "44/places.json",
+      "kind": "places",
+      "count": 36,
+      "bytes": 14424,
+      "sha256": "d6eb8f9ce5a1cc90acba41e52775287c1574fe03b589c38374faafc24ce28e94"
+    },
+    {
+      "path": "44/subdivisions.json",
+      "kind": "subdivisions",
+      "count": 40,
+      "bytes": 15437,
+      "sha256": "20c554472d40715156112ff05063f5dd4cfb4b16d0839c0b48ad3f7d19f57a08"
+    },
+    {
+      "path": "45/counties.json",
+      "kind": "counties",
+      "count": 46,
+      "bytes": 16043,
+      "sha256": "2668b2e8301db1112dbcbc24fcd90b7879b7cb08abafbb1320c20f7f7026ff35"
+    },
+    {
+      "path": "45/places.json",
+      "kind": "places",
+      "count": 475,
+      "bytes": 181374,
+      "sha256": "1efef31e12e64c821c2f2d253cfc910020fcf4c49c38d3b67ce7ce606d766f56"
+    },
+    {
+      "path": "45/subdivisions.json",
+      "kind": "subdivisions",
+      "count": 299,
+      "bytes": 110702,
+      "sha256": "314e57559e0aa0126c29d31353b94a3563258c9260f1b15ee12068e250901a3d"
+    },
+    {
+      "path": "46/counties.json",
+      "kind": "counties",
+      "count": 66,
+      "bytes": 22680,
+      "sha256": "2310563958220c6ddbf4db1847c56d93ebfb8a782e5fdfd3a14af800dcc9ab97"
+    },
+    {
+      "path": "46/places.json",
+      "kind": "places",
+      "count": 485,
+      "bytes": 185100,
+      "sha256": "4e5d9a9810bab163de7fca49edd957036d6b47ac215c09536ba7e29d1b6bec64"
+    },
+    {
+      "path": "46/subdivisions.json",
+      "kind": "subdivisions",
+      "count": 1328,
+      "bytes": 489933,
+      "sha256": "070cd88fe1eb58680bdfb760b41d4ae560fb35dee2a9419c92df5edc39b88be5"
+    },
+    {
+      "path": "47/counties.json",
+      "kind": "counties",
+      "count": 95,
+      "bytes": 32285,
+      "sha256": "9d058cfab330c5953b11680800514599def03312d356d4b45c99a7cea13ab1a3"
+    },
+    {
+      "path": "47/places.json",
+      "kind": "places",
+      "count": 504,
+      "bytes": 192433,
+      "sha256": "736e039a109fd9260c4f5e0a9174ec165941094e44c584d02c265efd0cdfeae6"
+    },
+    {
+      "path": "47/subdivisions.json",
+      "kind": "subdivisions",
+      "count": 844,
+      "bytes": 307201,
+      "sha256": "9044e34ba9ec45e13fb54b3123179d7b6d3fcbfd5438dcacc2e890ba0428adcc"
+    },
+    {
+      "path": "48/counties.json",
+      "kind": "counties",
+      "count": 254,
+      "bytes": 85309,
+      "sha256": "c4a8f29437dcfd87c549e829884c4c9835f47ed3012c7d70162398fb56d07a35"
+    },
+    {
+      "path": "48/places.json",
+      "kind": "places",
+      "count": 1863,
+      "bytes": 710171,
+      "sha256": "9e430c6fabd519d9935da4e048f6fad992279767f294b184e11a75d0b3df59f3"
+    },
+    {
+      "path": "48/subdivisions.json",
+      "kind": "subdivisions",
+      "count": 862,
+      "bytes": 318533,
+      "sha256": "42d2cc02a4f01812d61df4b959479f7cb99ed00ae2dc8edda088069c5943b332"
+    },
+    {
+      "path": "49/counties.json",
+      "kind": "counties",
+      "count": 29,
+      "bytes": 10363,
+      "sha256": "8f978c291285ec728e30660281934492f1e0082a8e72084d490e3f2723d347ce"
+    },
+    {
+      "path": "49/places.json",
+      "kind": "places",
+      "count": 334,
+      "bytes": 127942,
+      "sha256": "c4d8de4b59a2e6113884f9ca55f0611ffa58144cccb01df5a4d3ccbcf60dec6a"
+    },
+    {
+      "path": "49/subdivisions.json",
+      "kind": "subdivisions",
+      "count": 93,
+      "bytes": 35186,
+      "sha256": "ceb8e640cd73990acb654d15a46e57a10d7991adcf1a6f58fa3e5cdcf3def3e0"
+    },
+    {
+      "path": "50/counties.json",
+      "kind": "counties",
+      "count": 14,
+      "bytes": 5347,
+      "sha256": "8e04e47a71427b59004278bea9d2a8a3dca2f7a8e24ed653687536200b4d3e4a"
+    },
+    {
+      "path": "50/places.json",
+      "kind": "places",
+      "count": 180,
+      "bytes": 69481,
+      "sha256": "53c7a6e018f975be1ed6791b222e88a0cc2f0aeed11c940e555a420771a3705f"
+    },
+    {
+      "path": "50/subdivisions.json",
+      "kind": "subdivisions",
+      "count": 256,
+      "bytes": 94564,
+      "sha256": "274353bfcb482609b47e5cf06eefb0aa9cb67ad498e8358c69ef85909b39e56e"
+    },
+    {
+      "path": "51/counties.json",
+      "kind": "counties",
+      "count": 133,
+      "bytes": 45030,
+      "sha256": "4148ec639c0d48651649abc4204592f3504cd0b5d9b5e46ab917e8d04fbfadff"
+    },
+    {
+      "path": "51/places.json",
+      "kind": "places",
+      "count": 688,
+      "bytes": 263092,
+      "sha256": "43e590f981713cf51192f2f254c17af4bb58007b68ded1ea8fab58a1d62b5e1e"
+    },
+    {
+      "path": "51/subdivisions.json",
+      "kind": "subdivisions",
+      "count": 552,
+      "bytes": 204634,
+      "sha256": "61d1e3118f5a69d760d9f98eb44e3b97134123c12938e704f5aec717ea887900"
+    },
+    {
+      "path": "53/counties.json",
+      "kind": "counties",
+      "count": 39,
+      "bytes": 13759,
+      "sha256": "0628eda09c45fd4db3713fc3c8a1645ecf8bd82a79ce0539f921a3034c97e243"
+    },
+    {
+      "path": "53/places.json",
+      "kind": "places",
+      "count": 639,
+      "bytes": 244545,
+      "sha256": "1d8ed8a7f70151d1a6accb03022a645e8c348c1ac8521165e6050d687eb6bee3"
+    },
+    {
+      "path": "53/subdivisions.json",
+      "kind": "subdivisions",
+      "count": 242,
+      "bytes": 90469,
+      "sha256": "f8852c16d6689b81698f74c97471f22ba5b4f5f1b71cf3088bfdef0930e60e0f"
+    },
+    {
+      "path": "54/counties.json",
+      "kind": "counties",
+      "count": 55,
+      "bytes": 18938,
+      "sha256": "8a1afe2f04962f82afe701890d7a83c8931940f15d1964fe8164d7d7648b946c"
+    },
+    {
+      "path": "54/places.json",
+      "kind": "places",
+      "count": 439,
+      "bytes": 167573,
+      "sha256": "25c7340b9cfed0b2ec93e435e7a38a801d20ce82c1ee3986bfd773e1ddf8603e"
+    },
+    {
+      "path": "54/subdivisions.json",
+      "kind": "subdivisions",
+      "count": 225,
+      "bytes": 83747,
+      "sha256": "3dd6472b86c80c111757e8bf39a540545fd543f039d1e2e1778306dc12e35c71"
+    },
+    {
+      "path": "55/counties.json",
+      "kind": "counties",
+      "count": 72,
+      "bytes": 24696,
+      "sha256": "268e71f79f2347672086e51c8ea865f8cb92a4689a87cbdd3a1cdc6d7b42cc1e"
+    },
+    {
+      "path": "55/places.json",
+      "kind": "places",
+      "count": 808,
+      "bytes": 309313,
+      "sha256": "bc4f31a911dfe29979aae1d47db3f2e38baac1fa7658206b8ba7ed01dc6bf429"
+    },
+    {
+      "path": "55/subdivisions.json",
+      "kind": "subdivisions",
+      "count": 1925,
+      "bytes": 706735,
+      "sha256": "fee4614aff8ec203618ab818491eb0042c9496453cdd2b43b68fed06324cb36c"
+    },
+    {
+      "path": "56/counties.json",
+      "kind": "counties",
+      "count": 23,
+      "bytes": 8384,
+      "sha256": "93a987569ba2d1f78c2d99be3b48112ebe57c205863e35db2c5d57bbeaca094d"
+    },
+    {
+      "path": "56/places.json",
+      "kind": "places",
+      "count": 205,
+      "bytes": 78698,
+      "sha256": "e78632b590da1e77912a932ab15917f768dba230a4a76e32b14113b16fc62433"
+    },
+    {
+      "path": "56/subdivisions.json",
+      "kind": "subdivisions",
+      "count": 71,
+      "bytes": 27045,
+      "sha256": "8e62da05cd44fc220c02ba78f474e61cd1e3434702a5493994f4b72df7ee2d72"
+    },
+    {
+      "path": "72/counties.json",
+      "kind": "counties",
+      "count": 78,
+      "bytes": 26882,
+      "sha256": "e0a96c2dc7e0a5c00dcfbfce7745a3b75c2078d3c3573b3e8cbaa3a139e77117"
+    },
+    {
+      "path": "72/places.json",
+      "kind": "places",
+      "count": 292,
+      "bytes": 113544,
+      "sha256": "2fd9ba738b0e805bae3da980e953ac505cabc74bff3bd4d0716c35fef3338bab"
+    },
+    {
+      "path": "72/subdivisions.json",
+      "kind": "subdivisions",
+      "count": 939,
+      "bytes": 347292,
+      "sha256": "38c1bfe98b4a90775e36912260cc927e1d386af1fa956e13649f2242a40fe013"
+    },
+    {
+      "path": "states.json",
+      "kind": "states",
+      "count": 52,
+      "bytes": 19865,
+      "sha256": "2d3cbbed9f08a38f41d43e3005b4f68e0ab12737861de96e14d33b88d37de1ea"
+    }
+  ]
+}
