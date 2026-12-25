@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lighthouses — State &amp; Federal Grant Sources for Every Community</title>
+<meta name="description" content="Free registry of official state and federal grant sources and resources for every state, DC, and Puerto Rico. Listed/connected only — verify eligibility in the agency notice.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'self' https://tri-state-grants-api.atphobia22.workers.dev; img-src 'self' data:">
+<style>
+:root{--ink:#17332e;--teal:#103c39;--gold:#b8860b;--bg:#f7f5ee;--card:#fff;--mut:#476c62;--line:#d8e2da}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
+header{background:var(--teal);color:#fff;padding:22px 16px}header h1{margin:0 0 6px;font-size:clamp(22px,5vw,34px)}
+header p{margin:4px 0;max-width:70ch}.charter{color:#ffe9a8;font-weight:650}
+main{max-width:1100px;margin:0 auto;padding:16px 13px 60px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:14px 0}
+.controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+label{font-size:12px;font-weight:750;color:var(--mut);display:block}
+input,select{width:100%;margin-top:5px;border:1px solid #bbd3c8;border-radius:9px;padding:11px 12px;min-height:48px;font-size:16px;background:#fff;color:var(--ink)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px}
+.card{border:1px solid var(--line);border-radius:12px;padding:13px;background:#fff;overflow-wrap:anywhere}
+.card h3{margin:4px 0;font-size:16px}.small{font-size:13px;color:var(--mut)}
+.pill{display:inline-block;border:1px solid #c3d7f2;background:#eef6ff;color:#274b73;border-radius:999px;padding:1px 9px;font-size:12px;margin:2px 2px 2px 0}
+.pill.conn{background:#e7f6ec;border-color:#a9d8b8;color:#175c2e}.pill.unav{background:#f4f1ea;border-color:#ddd3bd;color:#6b5d3f}
+a{color:#0b5cad}button.action{min-height:48px;border-radius:9px;border:1px solid var(--teal);background:var(--teal);color:#fff;padding:10px 16px;font-weight:700;cursor:pointer}
+table{border-collapse:collapse;font-size:12px}th,td{border:1px solid var(--line);padding:4px 6px;text-align:center}th{background:#eef4f0}
+.scroll{overflow-x:auto}svg{width:100%;height:auto;background:#eaf2f5;border-radius:12px}
+.dot{fill:var(--gold);stroke:#7a5a00;cursor:pointer}.dot:hover,.dot:focus{fill:#ffd75e}
+.notice{background:#fff8e1;border:1px solid #ecd28a;border-radius:10px;padding:10px 12px}
+@media(max-width:680px){.grid{grid-template-columns:1fr}header{padding:16px 13px}}
+</style></head><body>
+<header>
+<h1>🗼 Lighthouses — where the light is</h1>
+<p>Official state &amp; federal grant sources and resources for <strong>every state, DC, and Puerto Rico</strong> — registered once, free for every community, so nobody has to search alone or duplicate work.</p>
+<p class="charter">God first. Stewardship, service, forgiveness, protect all — no one left behind, all are welcome, no matter what you call Him.</p>
+<p><a href="./" style="color:#ffe9a8">← Back to the Grant Matrix</a></p>
+</header>
+<main>
+<section class="panel" aria-labelledby="opp-h">
+<h2 id="opp-h">Opportunities shining now</h2>
+<p class="small">Open federal opportunities from the published Grants.gov discovery snapshot and the nine-county catalog — positive first. Deadlines are as published; the agency notice controls.</p>
+<div id="opportunities" class="grid" aria-live="polite"><p class="small">Loading opportunities…</p></div>
+</section>
+
+<section class="panel" aria-labelledby="map-h">
+<h2 id="map-h">Where the lighthouses are</h2>
+<p class="small">One light per state at its Census Gazetteer internal point (placement DERIVED from those coordinates; not a facility location). Tap a light to load that state's sources.</p>
+<svg id="map" viewBox="0 0 1000 560" role="img" aria-label="Map of state lighthouse points"></svg>
+<p class="small" id="map-note"></p>
+</section>
+
+<section class="panel" aria-labelledby="find-h">
+<h2 id="find-h">Find your lighthouse</h2>
+<div class="controls">
+<label>Search sources<input id="q" type="search" placeholder="housing, broadband, FEMA…"></label>
+<label>State / federal<select id="state"><option value="">All states + federal</option><option value="US">Federal lighthouses</option></select></label>
+<label>Category<select id="category"><option value="">All categories</option></select></label>
+<label>Verification<select id="level"><option value="">Any level</option><option value="connected">Connected (opened live)</option><option value="listed">Listed</option><option value="unavailable">Unavailable (honest gap)</option></select></label>
+</div>
+<p class="notice" role="status" aria-live="polite" id="summary">Loading registry…</p>
+<div id="results" class="grid"></div>
+<p><button class="action" id="more" hidden>Show more</button></p>
+</section>
+
+<section class="panel" aria-labelledby="cov-h">
+<h2 id="cov-h">Coverage matrix — registered once, for everyone</h2>
+<p class="small">● connected (opened live) · ○ listed · — unavailable (searched, no official source; never guessed). A catalog listing is not proof of verified facilities, coverage, or eligibility.</p>
+<div class="scroll"><table id="coverage" aria-label="State by category coverage"></table></div>
+</section>
+
+<section class="panel">
+<h2>How to use a lighthouse</h2>
+<ol>
+<li>Pick your state and category — that office is where your community asks first.</li>
+<li>Check the agency's own notice for eligibility, deadlines, and match. Type match is not eligibility.</li>
+<li>Found a moved page or a better official source? The registry improves in place — same ID, better light.</li>
+</ol>
+<p class="small">Registry data: <a href="./data/national/sources/index.json">coverage index</a> · <a href="./data/national/sources/manifest.json">SHA-256 manifest</a> · as of 2026-12-25. Free and open, zero-dollar, owned by the community it serves.</p>
+</section>
+</main>
+<script>
+"use strict";
+const $=s=>document.querySelector(s), esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const CAT={grants_spoc:"Grants / SPOC",emergency_management:"Emergency mgmt",housing_community:"Housing / CDBG",transportation:"Transportation",environment_water:"Environment / water",agriculture:"Agriculture",education:"Education",health_human_services:"Health / human services",economic_development:"Economic development",library_archives:"Library / archives",energy:"Energy",broadband:"Broadband",governor_legislature:"Governor / legislature",open_data:"Open data"};
+let index=null,states=[],shardCache={},shown=60,current=[];
+async function getJSON(u){const r=await fetch(u);if(!r.ok)throw new Error(u+" "+r.status);return r.json()}
+async function loadShard(fips){if(shardCache[fips])return shardCache[fips];
+ const path=fips==="00"?"./data/national/sources/federal.json":"./data/national/sources/"+fips+".json";
+ try{const d=await getJSON(path);shardCache[fips]=d.entries||[]}catch(e){shardCache[fips]=[]}
+ return shardCache[fips]}
+async function allEntries(){const out=[];
+ for(const s of states)out.push(...await loadShard(s.fips));
+ out.push(...await loadShard("00"));return out}
+function card(e){const lvl=e.verification_level;
+ const pill=lvl==="connected"?'<span class="pill conn">● connected</span>':lvl==="unavailable"?'<span class="pill unav">— unavailable</span>':'<span class="pill">○ listed</span>';
+ const link=e.url?'<p><a href="'+esc(e.url)+'" rel="noopener noreferrer">Official source ↗</a><br><span class="small">'+esc(e.domain||"")+'</span></p>':'<p class="small">No official source found yet — honest gap, not guessed.</p>';
+ return '<article class="card"><div>'+pill+'<span class="pill">'+esc(e.state)+'</span><span class="pill">'+esc(CAT[e.category]||e.category)+'</span></div><h3>'+esc(e.name)+'</h3>'+link+'<p class="small">'+esc(e.notes||"")+'</p><p class="small">Discovered via '+esc(e.discovered_via||"")+(e.verified_live_date?" · "+esc(e.verified_live_date):"")+'</p></article>'}
+async function render(){const q=$("#q").value.trim().toLowerCase(),st=$("#state").value,cat=$("#category").value,lvl=$("#level").value;
+ let entries;
+ if(st==="US")entries=await loadShard("00");
+ else if(st){const s=states.find(x=>x.usps===st);entries=s?await loadShard(s.fips):[]}
+ else entries=await allEntries();
+ current=entries.filter(e=>(!cat||e.category===cat)&&(!lvl||e.verification_level===lvl)&&
+  (!q||(e.name+" "+e.category+" "+e.state+" "+(e.notes||"")).toLowerCase().includes(q)))
+  .sort((a,b)=>(a.verification_level==="unavailable")-(b.verification_level==="unavailable")||a.state.localeCompare(b.state));
+ $("#results").innerHTML=current.slice(0,shown).map(card).join("")||'<p class="small">No sources match — try clearing a filter. The light is still there.</p>';
+ $("#more").hidden=current.length<=shown;
+ $("#summary").textContent=current.length+" lighthouses shown. Listed/connected only — not proof of verified facilities, coverage, or eligibility. The agency notice controls."}
+function drawMap(){const svg=$("#map");const pts=states.filter(s=>s.lon>-172&&s.lon<-60&&s.lat>15&&s.lat<72);
+ const xs=pts.map(s=>s.lon),ys=pts.map(s=>s.lat);
+ const x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys);
+ svg.innerHTML=pts.map(s=>{const cx=((s.lon-x0)/(x1-x0)*940+30).toFixed(1),cy=((y1-s.lat)/(y1-y0)*500+30).toFixed(1);
+  return '<circle class="dot" tabindex="0" role="button" aria-label="'+esc(s.name)+'" data-usps="'+esc(s.usps)+'" cx="'+cx+'" cy="'+cy+'" r="9"><title>'+esc(s.name)+'</title></circle><text x="'+cx+'" y="'+(+cy+3)+'" font-size="8" text-anchor="middle" pointer-events="none">'+esc(s.usps)+'</text>'}).join("");
+ $("#map-note").textContent=pts.length+" state lights plotted from Census Gazetteer internal points (DERIVED placement).";
+ svg.querySelectorAll(".dot").forEach(d=>{const go=()=>{$("#state").value=d.dataset.usps;shown=60;render();$("#find-h").scrollIntoView({behavior:"smooth"})};
+  d.addEventListener("click",go);d.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();go()}})})}
+function drawCoverage(){const cats=index.categories;
+ let h="<tr><th>State</th>"+cats.map(c=>"<th>"+esc((CAT[c]||c).split(" ")[0])+"</th>").join("")+"</tr>";
+ for(const st of Object.keys(index.coverage).sort()){h+="<tr><th>"+esc(st)+"</th>"+cats.map(c=>{const v=index.coverage[st][c];
+  return "<td>"+(v==="connected"?"●":v==="listed"?"○":"—")+"</td>"}).join("")+"</tr>"}
+ $("#coverage").innerHTML=h}
+async function opportunities(){const box=$("#opportunities");const cards=[];
+ try{const d=await getJSON("./data/discovery.json");const seen=new Set();
+  for(const topic of Object.values(d))for(const hit of (topic.hits||[])){
+   if(seen.has(hit.id))continue;seen.add(hit.id);
+   const close=hit.closeDate?new Date(hit.closeDate):null;
+   if(close&&close<new Date())continue;
+   cards.push({title:hit.title,agency:hit.agency,close:hit.closeDate,
+    url:"https://www.grants.gov/search-results-detail/"+hit.id});
+   if(cards.length>=9)break}
+ }catch(e){}
+ try{const c=await getJSON("./data/catalog.json");const today=new Date().toISOString().slice(0,10);
+  for(const p of c.programs.filter(p=>p.deadline&&p.deadline>=today).sort((a,b)=>a.deadline.localeCompare(b.deadline)).slice(0,6))
+   cards.push({title:p.name,agency:p.scope+" · "+p.sector,close:p.deadline,url:p.official});
+ }catch(e){}
+ box.innerHTML=cards.slice(0,12).map(o=>'<article class="card"><span class="pill conn">Open opportunity</span><h3>'+esc(o.title)+'</h3><p class="small">'+esc(o.agency||"")+(o.close?" · closes "+esc(o.close):"")+'</p><p><a href="'+esc(o.url)+'" rel="noopener noreferrer">Official notice ↗</a></p></article>').join("")
+  ||'<p class="small">Opportunity snapshot unavailable right now — the lighthouses below still shine.</p>'}
+async function init(){try{
+ index=await getJSON("./data/national/sources/index.json");
+ const sj=await getJSON("./data/national/states.json");states=sj.records||[];
+ const sel=$("#state");for(const s of [...states].sort((a,b)=>a.name.localeCompare(b.name))){
+  const o=document.createElement("option");o.value=s.usps;o.textContent=s.name;sel.appendChild(o)}
+ const cs=$("#category");for(const c of index.categories){const o=document.createElement("option");o.value=c;o.textContent=CAT[c]||c;cs.appendChild(o)}
+ drawMap();drawCoverage();opportunities();await render();
+ for(const id of ["q","state","category","level"])$( "#"+id).addEventListener(id==="q"?"input":"change",()=>{shown=60;render()});
+ $("#more").addEventListener("click",()=>{shown+=60;render()});
+}catch(e){$("#summary").textContent="Registry unavailable right now ("+e.message+"). Please reload — the data is also in the public repository."}}
+init();
+</script></body></html>

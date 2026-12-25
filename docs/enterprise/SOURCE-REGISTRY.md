@@ -62,3 +62,26 @@ Official entry points only; association directories (NEMA, NASDA,
 AASHTO, ECOS, NCSHA) are pointers to official pages, never the source of
 record. Island Areas beyond Puerto Rico are not in this registry yet.
 Spanish-language official pages are noted where they are the source.
+
+## Federal lighthouses + the map page (2026-12-25 expansion)
+
+Anthony, 2026-12-25: "Continue putting God First and help show where the
+lighthouses are and the state / federal grant sources and resources. Do
+not stop, no snippets, no placeholders, no stubs... look for
+opportunity's or info that out positives the negatives."
+
+- `site/data/national/sources/federal.json` — federal entry points
+  (Grants.gov, SAM.gov, USASpending, FEMA, HUD, USDA, DOT, EPA, EDA,
+  DOE, HHS/HRSA, Education, DOL, DOI, NTIA, FCC/USAC, SBA, NEA/NEH/IMLS,
+  regional commissions, CDFI, AmeriCorps, EO 12372 SPOC directory,
+  Census, data.gov), same schema and verification ladder.
+- `site/lighthouses.html` — full working page: opportunities first
+  (Grants.gov discovery snapshot + catalog deadlines), state map from
+  Census Gazetteer internal points (placement DERIVED, not facility
+  locations), search/filter by state/category/level, coverage matrix.
+  Mobile-first 375px, accessible, honest labels.
+- Skills/connectors used: web research (browser.search/open, varied
+  engines/routes per region), USA.gov + association directories as
+  pointers, Census Gazetteer data already in the registry, GitHub App
+  snapshot push, Cloudflare Pages/Workers live verification. No paid
+  services; zero-dollar throughout.

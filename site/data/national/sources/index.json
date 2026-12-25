@@ -25,7 +25,8 @@
   "unavailable": 26,
   "connected": 39,
   "listed": 663,
-  "duplicates_removed": 0
+  "duplicates_removed": 0,
+  "federal_entries": 34
  },
  "coverage": {
   "AL": {
@@ -888,5 +889,14 @@
   "us-wv-open-data",
   "us-wy-grants-spoc",
   "us-wy-open-data"
- ]
+ ],
+ "federal": {
+  "entries": 34,
+  "registered": 33,
+  "connected": 14,
+  "listed": 19,
+  "unavailable": [
+   "us-fed-great-lakes-authority"
+  ]
+ }
 }
