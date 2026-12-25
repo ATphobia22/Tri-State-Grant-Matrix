@@ -1,8 +1,8 @@
-# Tri-State River Valley Grant Matrix
+# i-CARE GODFirst Edition — National Community Care & Grant Development Platform
 
-**Find funding pathways. Research official sources. Organize a local project. Prepare an application draft.**
+**God First. Love · Grace · Mercy. Care for every community — every state, county, township, and city. Find funding pathways, research official sources, organize a local project, prepare an application draft.**
 
-The Tri-State River Valley Grant Matrix is a free, public-interest grant research and project-planning application for the Ohio–Wabash River Valley region of **Indiana, Illinois, and Kentucky**. It brings a curated funding catalog, county-aware discovery, official government resource links, local project tracking, application-draft generation, cost-share arithmetic, public-meeting source indexes, and source-monitoring evidence into one browser-based workspace.
+i-CARE GODFirst Edition is a free, public-interest national community care and grant development platform for **every state, county, township, and city** — 52 states/DC/Puerto Rico, 3,222 counties, 32,333 places, 36,421 townships/subdivisions, and 762 registered state and federal lighthouses (official sources). Its Grant Matrix module carries the 101-program catalog in depth for the nine-county Ohio–Wabash home region of **Indiana, Illinois, and Kentucky**, with federal pathways, a national dashboard, and USA source routes for everyone. (Repository name and URL remain Tri-State-Grant-Matrix.) It brings a curated funding catalog, county-aware discovery, official government resource links, local project tracking, application-draft generation, cost-share arithmetic, public-meeting source indexes, and source-monitoring evidence into one browser-based workspace.
 
 - **Live application:** https://tri-state-grant-matrix.pages.dev/
 - **Public API readiness:** https://tri-state-grants-api.atphobia22.workers.dev/readyz
