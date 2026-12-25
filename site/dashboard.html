@@ -47,8 +47,8 @@ footer{max-width:1280px;margin:auto;padding:0 14px 40px;color:var(--mut);font-si
 <header class="top"><div class="wrap">
 <div class="brand">i-CARE GODFirst Edition<small>Love • Grace • Mercy &nbsp;|&nbsp; People • Place • Purpose</small></div>
 <div class="headline"><h1>National Community Care &amp; Grant Development Platform</h1>
-<p>Crisis Care • Beacons • Grant Matrix • Project Pipeline • All 50 States + DC + Puerto Rico</p>
-<p><a href="./" style="color:#ffe9a8">Grant Matrix</a> · <a href="./lighthouses.html" style="color:#ffe9a8">Lighthouses</a></p></div>
+<p>Crisis Care • Beacons • United States Grant Matrix • Project Pipeline • All 50 States + DC + Puerto Rico</p>
+<p><a href="./us-grant-matrix.html" style="color:#ffe9a8">United States Grant Matrix</a> · <a href="./lighthouses.html" style="color:#ffe9a8">Lighthouses</a></p></div>
 <div class="live" id="liveBadge">Live registry loading…</div>
 </div></header>
 
@@ -124,7 +124,7 @@ In an emergency always call 911 first.</p>
 Technology informs people; it never silently governs them.</p>
 <div class="stats" id="pipeStats"></div><div class="grid">
 <div class="card"><h3>Prospect / Pre-Qual</h3><p class="small">Find the beacon and program in this dashboard and the <a href="./lighthouses.html">Lighthouses registry</a>.</p></div>
-<div class="card"><h3>Drafting / Submitted</h3><p class="small">Use the <a href="./">Grant Matrix</a> pipeline, document generator (draft only), and cost-share model.</p></div>
+<div class="card"><h3>Drafting / Submitted</h3><p class="small">Use the <a href="./">United States Grant Matrix</a> pipeline, document generator (draft only), and cost-share model.</p></div>
 <div class="card"><h3>Match &amp; Award</h3><p class="small">Confirm match, cost-share, and eligibility in the agency notice — never from this dashboard alone.</p></div>
 </div>
 </section>
@@ -252,7 +252,7 @@ function renderDeadlines(code){
   else if(CATALOG&&["IN","KY","IL"].includes(code)){
     rows=CATALOG.programs.filter(p=>p.scope===code&&p.deadline)
       .map(p=>({name:p.name,deadline:p.deadline,label:p.deadline,source:p.id,url:p.official||p.deadline_source||"#"}));
-    note=`Catalog as of ${CATALOG.as_of}, human-reviewed. Conflicts and safe dates are labeled in the Grant Matrix.`;}
+    note=`Catalog as of ${CATALOG.as_of}, human-reviewed. Conflicts and safe dates are labeled in the United States Grant Matrix.`;}
   else if(CATALOG){
     rows=CATALOG.programs.filter(p=>p.scope==="FED"&&p.deadline)
       .map(p=>({name:p.name+" (federal)",deadline:p.deadline,label:p.deadline,source:p.id,url:p.official||"#"}));
@@ -309,7 +309,7 @@ function renderCoverage(rec){
    <li>⬜ Human-verify beacons state by state (listed → connected → human-verified)</li>
    <li>✅ Continuous deadline monitoring &amp; alerts — catalog + discovery snapshots, honest safe dates</li>
    <li>✅ Coverage scoring (Covered / Thin / Gap) — coverage matrix for every state above</li>
-   <li>✅ Expanded program &amp; documentation templates — Grant Matrix pipeline and draft generator</li>`;}
+   <li>✅ Expanded program &amp; documentation templates — United States Grant Matrix pipeline and draft generator</li>`;}
 async function loadState(rec){
   current=rec;
   $("stateName").textContent=rec.name;
