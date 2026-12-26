@@ -1,6 +1,6 @@
 # i-CARE GODFirst Edition — National Community Care & Grant Development Platform
 
-<p align="center"><img src="site/icons/icon.svg" alt="i-CARE GODFirst Edition app icon — golden lighthouse beacon over the United States" width="160" height="160"></p>
+<p align="center"><img src="site/icons/icon-512.png" alt="i-CARE GODFirst Edition app icon — golden lighthouse beacon over the United States" width="160" height="160"></p>
 
 **God First. Love · Grace · Mercy. Care for every community — every state, county, township, and city. Find funding pathways, research official sources, organize a local project, prepare an application draft.**
 
