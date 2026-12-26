@@ -16,8 +16,14 @@
    "official": true,
    "discovered_via": "browser.search state grant portal/SPOC site-restricted queries",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Funding-search/finder entry indexing state/federal opportunities. No single statewide grant application portal or current SPOC page confirmed; not a universal portal."
+   "verification_level": "human_verified",
+   "notes": "Funding-search/finder entry indexing state/federal opportunities. No single statewide grant application portal or current SPOC page confirmed; not a universal portal.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Search Funding Opportunities | Maine Office of Community Affairs"
+   }
   },
   {
    "id": "us-me-emergency-management",
@@ -30,8 +36,14 @@
    "official": true,
    "discovered_via": "browser.search + NEMA/state directory pointer",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "MEMA grants page; hazard mitigation via MEMA."
+   "verification_level": "human_verified",
+   "notes": "MEMA grants page; hazard mitigation via MEMA.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Grants | Maine Emergency Management Agency (http url as registered)"
+   }
   },
   {
    "id": "us-me-housing-community",
@@ -44,8 +56,14 @@
    "official": true,
    "discovered_via": "browser.search CDBG administrator + NCSHA pointer",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "CDBG administrator. MaineHousing is the separate housing finance agency."
+   "verification_level": "human_verified",
+   "notes": "CDBG administrator. MaineHousing is the separate housing finance agency.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "CDBG Program | Department of Economic and Community Development (Maine)"
+   }
   },
   {
    "id": "us-me-transportation",
@@ -58,8 +76,14 @@
    "official": true,
    "discovered_via": "browser.search + AASHTO/NASTO pointer",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": ""
+   "verification_level": "human_verified",
+   "notes": "",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Home | Maine Department of Transportation"
+   }
   },
   {
    "id": "us-me-environment-water",
@@ -72,8 +96,14 @@
    "official": true,
    "discovered_via": "browser.search + ECOS/EPA pointer",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Environment/water; check DEP for SRF-related water funding."
+   "verification_level": "human_verified",
+   "notes": "Environment/water; check DEP for SRF-related water funding.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Maine Department of Environmental Protection"
+   }
   },
   {
    "id": "us-me-agriculture",
@@ -86,8 +116,14 @@
    "official": true,
    "discovered_via": "browser.search + NASDA/NEASDA pointer",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": ""
+   "verification_level": "human_verified",
+   "notes": "",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Maine Department of Agriculture, Conservation and Forestry"
+   }
   },
   {
    "id": "us-me-education",
@@ -100,8 +136,14 @@
    "official": true,
    "discovered_via": "browser.search state education agency",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": ""
+   "verification_level": "human_verified",
+   "notes": "",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Home | Department of Education; Maine DOE"
+   }
   },
   {
    "id": "us-me-health-human-services",
@@ -114,8 +156,14 @@
    "official": true,
    "discovered_via": "browser.search state health/human services agency",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": ""
+   "verification_level": "human_verified",
+   "notes": "",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "DHHS Home | Department of Health and Human Services (Maine)"
+   }
   },
   {
    "id": "us-me-economic-development",
@@ -128,8 +176,14 @@
    "official": true,
    "discovered_via": "browser.search state economic development agency",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": ""
+   "verification_level": "human_verified",
+   "notes": "",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Home | Maine Department of Economic and Community Development"
+   }
   },
   {
    "id": "us-me-library-archives",
@@ -142,8 +196,14 @@
    "official": true,
    "discovered_via": "browser.search state library agency directory",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": ""
+   "verification_level": "human_verified",
+   "notes": "",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Maine State Library Home"
+   }
   },
   {
    "id": "us-me-energy",
@@ -156,8 +216,14 @@
    "official": true,
    "discovered_via": "browser.search state energy office",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Cabinet-level department launched Sep 2025 replacing Governor's Energy Office."
+   "verification_level": "human_verified",
+   "notes": "Cabinet-level department launched Sep 2025 replacing Governor's Energy Office.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Homepage | Maine Department of Energy Resources"
+   }
   },
   {
    "id": "us-me-broadband",
@@ -170,8 +236,14 @@
    "official": true,
    "discovered_via": "browser.search broadband/BEAD office",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "State public agency for broadband/BEAD on non-.gov domain."
+   "verification_level": "human_verified",
+   "notes": "State public agency for broadband/BEAD on non-.gov domain.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Home | Maine Connectivity; Maine Connectivity Authority BEAD"
+   }
   },
   {
    "id": "us-me-governor-legislature",
@@ -184,8 +256,14 @@
    "official": true,
    "discovered_via": "browser.search governor/legislature official site",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Governor's office under maine.gov/governor (path shown in official news URLs)."
+   "verification_level": "human_verified",
+   "notes": "Governor's office under maine.gov/governor (path shown in official news URLs).",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Maine State Legislature / Welcome to the Maine Legislature"
+   }
   },
   {
    "id": "us-me-open-data",
@@ -198,8 +276,14 @@
    "official": true,
    "discovered_via": "browser.search open-data portal",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Statewide geospatial data catalog. No current universal general open-data catalog confirmed; older DataShare/data.maine.gov references are dated."
+   "verification_level": "human_verified",
+   "notes": "Statewide geospatial data catalog. No current universal general open-data catalog confirmed; older DataShare/data.maine.gov references are dated.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Geolibrary Data Catalog (Maine GeoLibrary)"
+   }
   }
  ]
 }

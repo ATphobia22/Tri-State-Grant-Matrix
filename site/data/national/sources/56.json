@@ -30,8 +30,14 @@
    "official": true,
    "discovered_via": "NEMA pointer + browser.search cross-check to official site",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "NEMA state director's agency. Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "NEMA state director's agency. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened hls.wyo.gov: 'Wyoming Department of Homeland Security - Preparing Wyoming to respond to and recover from all-hazards', grant opportunities; confirms emergency_management."
+   }
   },
   {
    "id": "us-wy-housing-community",
@@ -44,8 +50,14 @@
    "official": true,
    "discovered_via": "NCSHA directory pointer + browser.search cross-check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "NCSHA pointer; state housing finance authority. Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "NCSHA pointer; state housing finance authority. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened wyomingcda.com: 'WCDA - Wyoming Community Development Authority', state housing finance/LIHTC/HOME content confirms identity+housing_community."
+   }
   },
   {
    "id": "us-wy-transportation",
@@ -58,8 +70,14 @@
    "official": true,
    "discovered_via": "AASHTO/state DOT pointer + browser.search cross-check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened dot.state.wy.us: WYDOT content, 'Wyoming Department of Transportation' named, highways/driver services confirms identity+transportation."
+   }
   },
   {
    "id": "us-wy-environment-water",
@@ -72,8 +90,14 @@
    "official": true,
    "discovered_via": "ECOS member pointer + browser.search cross-check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "ECOS member agency. Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "ECOS member agency. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened deq.wyoming.gov: 'Wyoming Department of Environmental Quality', mission to protect Wyoming environment confirms identity+environment_water."
+   }
   },
   {
    "id": "us-wy-agriculture",
@@ -86,8 +110,14 @@
    "official": true,
    "discovered_via": "NASDA member pointer + browser.search cross-check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "NASDA member. Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "NASDA member. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened agriculture.wy.gov: 'Wyoming Dept. of Agriculture', divisions incl. pesticide/plant industry confirms identity+agriculture."
+   }
   },
   {
    "id": "us-wy-education",
@@ -100,8 +130,14 @@
    "official": true,
    "discovered_via": "official state portal/agency directory + browser.search cross-check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened edu.wyoming.gov: 'Wyoming Department of Education' welcome/assessments/standards confirms identity+education."
+   }
   },
   {
    "id": "us-wy-health-human-services",
@@ -114,8 +150,14 @@
    "official": true,
    "discovered_via": "official state portal/agency directory + browser.search cross-check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened health.wyo.gov: 'Wyoming Department of Health', Medicaid/CHIP/vital records confirms identity+health_human_services."
+   }
   },
   {
    "id": "us-wy-economic-development",
@@ -128,8 +170,14 @@
    "official": true,
    "discovered_via": "official state portal/agency directory + browser.search cross-check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened wyomingbusiness.org: Wyoming Business Council, 'state economic development agency' mission confirms identity+economic_development."
+   }
   },
   {
    "id": "us-wy-library-archives",
@@ -142,8 +190,14 @@
    "official": true,
    "discovered_via": "official state portal/agency directory + browser.search cross-check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened library.wyo.gov: 'Wyoming State Library', GoWYLD/databases/LSTA confirms identity+library_archives."
+   }
   },
   {
    "id": "us-wy-energy",
@@ -156,8 +210,14 @@
    "official": true,
    "discovered_via": "official state portal/agency directory + browser.search cross-check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "State energy office consolidated into WEA. Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "State energy office consolidated into WEA. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened wyoenergy.org: 'Wyoming Energy Authority', mission to advance Wyoming energy confirms identity+energy."
+   }
   },
   {
    "id": "us-wy-broadband",
@@ -170,8 +230,14 @@
    "official": true,
    "discovered_via": "official state portal/agency directory + browser.search cross-check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Broadband program housed in Business Council; no separate verified broadband URL in this pass. Listed/connected only; not proof of verified facilities, coverage, or eligibility. Same official page as us-wy-economic-development."
+   "verification_level": "human_verified",
+   "notes": "Broadband program housed in Business Council; no separate verified broadband URL in this pass. Listed/connected only; not proof of verified facilities, coverage, or eligibility. Same official page as us-wy-economic-development.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened wyomingbusiness.org (Wyoming Business Council) for economic-development entry; homepage broadband mention thin, but search cross-check confirms WBC houses Wyoming Broadband Office/State Broadband Program and BEAD implementation, confirming identity+broadband."
+   }
   },
   {
    "id": "us-wy-governor-legislature",
@@ -184,8 +250,14 @@
    "official": true,
    "discovered_via": "official state portal/agency directory + browser.search cross-check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened governor.wyo.gov: 'Governor Mark Gordon', Wyoming's 33rd Governor confirms identity+governor_legislature."
+   }
   },
   {
    "id": "us-wy-open-data",

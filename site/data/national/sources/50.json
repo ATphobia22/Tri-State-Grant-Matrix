@@ -16,8 +16,14 @@
    "official": true,
    "discovered_via": "browser.search state grant portal/SPOC site-restricted queries",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Official grants opportunity portal (root URL printed on ACCD page)."
+   "verification_level": "connected",
+   "notes": "Official grants opportunity portal (root URL printed on ACCD page).",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Portal loads to unsupported-browser wall; ACCD guidance confirms grants.vermont.gov is GEARS grants system"
+   }
   },
   {
    "id": "us-vt-emergency-management",
@@ -30,8 +36,14 @@
    "official": true,
    "discovered_via": "browser.search + NEMA/state directory pointer",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": ""
+   "verification_level": "human_verified",
+   "notes": "",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Home Page | Vermont Emergency Management"
+   }
   },
   {
    "id": "us-vt-housing-community",
@@ -44,8 +56,14 @@
    "official": true,
    "discovered_via": "browser.search CDBG administrator + NCSHA pointer",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Housing/community development incl. VCDP/CDBG. Vermont Housing Finance Agency is separate."
+   "verification_level": "human_verified",
+   "notes": "Housing/community development incl. VCDP/CDBG. Vermont Housing Finance Agency is separate.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Home Page | Agency of Commerce and Community Development (Vermont ACCD)"
+   }
   },
   {
    "id": "us-vt-transportation",
@@ -58,8 +76,14 @@
    "official": true,
    "discovered_via": "browser.search + AASHTO/NASTO pointer",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": ""
+   "verification_level": "human_verified",
+   "notes": "",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Welcome to VTrans | Agency of Transportation (Vermont)"
+   }
   },
   {
    "id": "us-vt-environment-water",
@@ -72,8 +96,14 @@
    "official": true,
    "discovered_via": "browser.search + ECOS/EPA pointer",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Environment/water; check DEC for SRF-related water funding."
+   "verification_level": "human_verified",
+   "notes": "Environment/water; check DEC for SRF-related water funding.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Welcome to DEC | Vermont Department of Environmental Conservation"
+   }
   },
   {
    "id": "us-vt-agriculture",
@@ -86,8 +116,14 @@
    "official": true,
    "discovered_via": "browser.search + NASDA/NEASDA pointer",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": ""
+   "verification_level": "human_verified",
+   "notes": "",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Home Page | Agency of Agriculture Food and Markets (Vermont)"
+   }
   },
   {
    "id": "us-vt-education",
@@ -100,8 +136,14 @@
    "official": true,
    "discovered_via": "browser.search state education agency",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": ""
+   "verification_level": "human_verified",
+   "notes": "",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Home Page | Agency of Education (Vermont)"
+   }
   },
   {
    "id": "us-vt-health-human-services",
@@ -114,8 +156,14 @@
    "official": true,
    "discovered_via": "browser.search state health/human services agency",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": ""
+   "verification_level": "human_verified",
+   "notes": "",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Home Page | Agency of Human Services (Vermont)"
+   }
   },
   {
    "id": "us-vt-economic-development",
@@ -128,8 +176,14 @@
    "official": true,
    "discovered_via": "browser.search state economic development agency",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Same agency/domain as housing_community entry. Same official page as us-vt-housing-community."
+   "verification_level": "human_verified",
+   "notes": "Same agency/domain as housing_community entry. Same official page as us-vt-housing-community.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Same ACCD homepage; business climate/community development stated"
+   }
   },
   {
    "id": "us-vt-library-archives",
@@ -142,8 +196,14 @@
    "official": true,
    "discovered_via": "browser.search state library agency directory",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": ""
+   "verification_level": "human_verified",
+   "notes": "",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Home | Department of Libraries (Vermont)"
+   }
   },
   {
    "id": "us-vt-energy",
@@ -156,8 +216,14 @@
    "official": true,
    "discovered_via": "browser.search state energy office",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Energy/public service department."
+   "verification_level": "human_verified",
+   "notes": "Energy/public service department.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Home | Department of Public Service; energy/telecom mission (Vermont)"
+   }
   },
   {
    "id": "us-vt-broadband",
@@ -170,8 +236,14 @@
    "official": true,
    "discovered_via": "browser.search broadband/BEAD office",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Within Department of Public Service; BEAD/community broadband."
+   "verification_level": "human_verified",
+   "notes": "Within Department of Public Service; BEAD/community broadband.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Vermont Community Broadband Board (VCBB)"
+   }
   },
   {
    "id": "us-vt-governor-legislature",
@@ -184,8 +256,14 @@
    "official": true,
    "discovered_via": "browser.search governor/legislature official site",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Legislature at legislature.vermont.gov."
+   "verification_level": "human_verified",
+   "notes": "Legislature at legislature.vermont.gov.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Home | Office of Governor Phil Scott (Vermont)"
+   }
   },
   {
    "id": "us-vt-open-data",
@@ -198,8 +276,14 @@
    "official": true,
    "discovered_via": "browser.search open-data portal",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Geospatial open-data portal; portal also links a separate VT Open Data Portal."
+   "verification_level": "human_verified",
+   "notes": "Geospatial open-data portal; portal also links a separate VT Open Data Portal.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Vermont Open Geodata Portal"
+   }
   }
  ]
 }

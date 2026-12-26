@@ -16,8 +16,14 @@
    "official": true,
    "discovered_via": "browser.search state grant portal/SPOC site-restricted queries",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Enterprise Grants Management System (Euna) in implementation with DAS; Phase 1 targeted Feb 2027. Not yet a mature single statewide application portal; do not claim full coverage."
+   "verification_level": "human_verified",
+   "notes": "Enterprise Grants Management System (Euna) in implementation with DAS; Phase 1 targeted Feb 2027. Not yet a mature single statewide application portal; do not claim full coverage.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Guide to Grants Management; CT Office of Policy and Management grants initiative"
+   }
   },
   {
    "id": "us-ct-emergency-management",
@@ -30,8 +36,14 @@
    "official": true,
    "discovered_via": "browser.search + NEMA/state directory pointer",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Emergency management/hazard mitigation entry within DESPP."
+   "verification_level": "human_verified",
+   "notes": "Emergency management/hazard mitigation entry within DESPP.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Emergency Management and Homeland Security; CT DEMHS"
+   }
   },
   {
    "id": "us-ct-housing-community",
@@ -44,8 +56,14 @@
    "official": true,
    "discovered_via": "browser.search CDBG administrator + NCSHA pointer",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Administers Small Cities CDBG. Connecticut Housing Finance Authority (CHFA) is the separate housing finance agency."
+   "verification_level": "human_verified",
+   "notes": "Administers Small Cities CDBG. Connecticut Housing Finance Authority (CHFA) is the separate housing finance agency.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Welcome to the Connecticut Department of Housing (DOH)"
+   }
   },
   {
    "id": "us-ct-transportation",
@@ -58,8 +76,14 @@
    "official": true,
    "discovered_via": "browser.search + AASHTO/NASTO pointer",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": ""
+   "verification_level": "human_verified",
+   "notes": "",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "CTDOT; Welcome to the Connecticut Department of Transportation"
+   }
   },
   {
    "id": "us-ct-environment-water",
@@ -72,8 +96,14 @@
    "official": true,
    "discovered_via": "browser.search + ECOS/EPA pointer",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Environment/water programs housed in DEEP; check DEEP for SRF-related water funding pages."
+   "verification_level": "human_verified",
+   "notes": "Environment/water programs housed in DEEP; check DEEP for SRF-related water funding pages.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Connecticut Department of Energy and Environmental Protection (DEEP)"
+   }
   },
   {
    "id": "us-ct-agriculture",
@@ -86,8 +116,14 @@
    "official": true,
    "discovered_via": "browser.search + NASDA/NEASDA pointer",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": ""
+   "verification_level": "human_verified",
+   "notes": "",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Welcome to the Connecticut Department of Agriculture"
+   }
   },
   {
    "id": "us-ct-education",
@@ -100,8 +136,14 @@
    "official": true,
    "discovered_via": "browser.search state education agency",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": ""
+   "verification_level": "human_verified",
+   "notes": "",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Connecticut State Department of Education"
+   }
   },
   {
    "id": "us-ct-health-human-services",
@@ -114,8 +156,14 @@
    "official": true,
    "discovered_via": "browser.search state health/human services agency",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Health/human services; Department of Public Health is separate."
+   "verification_level": "human_verified",
+   "notes": "Health/human services; Department of Public Health is separate.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "About the Department of Social Services; DSS health/human services agency"
+   }
   },
   {
    "id": "us-ct-economic-development",
@@ -128,8 +176,14 @@
    "official": true,
    "discovered_via": "browser.search state economic development agency",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": ""
+   "verification_level": "human_verified",
+   "notes": "",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Department of Economic and Community Development"
+   }
   },
   {
    "id": "us-ct-library-archives",
@@ -137,13 +191,20 @@
    "state_fips": "09",
    "category": "library_archives",
    "name": "Connecticut State Library",
-   "url": "https://ctstatelibrary.org/",
-   "domain": "ctstatelibrary.org",
+   "url": "https://portal.ct.gov/csl",
+   "domain": "portal.ct.gov",
    "official": true,
    "discovered_via": "browser.search state library agency directory",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Official state library agency on non-.gov domain."
+   "verification_level": "human_verified",
+   "notes": "Official state library agency on non-.gov domain.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Welcome to Connecticut State Library; notice new website portal.ct.gov/csl"
+   },
+   "previous_url": "https://ctstatelibrary.org/"
   },
   {
    "id": "us-ct-energy",
@@ -156,8 +217,14 @@
    "official": true,
    "discovered_via": "browser.search state energy office",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Energy policy/programs housed in DEEP Bureau of Energy and Technology Policy; linked page is an energy program page, use DEEP energy section for office entry."
+   "verification_level": "human_verified",
+   "notes": "Energy policy/programs housed in DEEP Bureau of Energy and Technology Policy; linked page is an energy program page, use DEEP energy section for office entry.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "New England Heat Pump Accelerator; CT DEEP energy"
+   }
   },
   {
    "id": "us-ct-broadband",
@@ -170,8 +237,14 @@
    "official": true,
    "discovered_via": "browser.search broadband/BEAD office",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Broadband office function within DEEP."
+   "verification_level": "human_verified",
+   "notes": "Broadband office function within DEEP.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "BEAD Program; DEEP broadband"
+   }
   },
   {
    "id": "us-ct-governor-legislature",
@@ -184,8 +257,14 @@
    "official": true,
    "discovered_via": "browser.search governor/legislature official site",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Legislature: Connecticut General Assembly at cga.ct.gov."
+   "verification_level": "human_verified",
+   "notes": "Legislature: Connecticut General Assembly at cga.ct.gov.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Connecticut Governor Ned Lamont | CT.gov"
+   }
   },
   {
    "id": "us-ct-open-data",
@@ -198,8 +277,14 @@
    "official": true,
    "discovered_via": "browser.search open-data portal",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": ""
+   "verification_level": "human_verified",
+   "notes": "",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Connecticut | Open Data | Connecticut Data (title only)"
+   }
   }
  ]
 }

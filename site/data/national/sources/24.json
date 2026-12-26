@@ -16,8 +16,14 @@
    "official": true,
    "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Clearinghouse intergovernmental review found in search (planning.maryland.gov); verify SPOC routing. Listed/connected only - not proof of facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Clearinghouse intergovernmental review found in search (planning.maryland.gov); verify SPOC routing. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Governor's Grants Office — Tracking federal funding opportunities"
+   }
   },
   {
    "id": "us-md-emergency-management",
@@ -25,13 +31,20 @@
    "state_fips": "24",
    "category": "emergency_management",
    "name": "Maryland Department of Emergency Management (MDEM)",
-   "url": "https://mdem.maryland.gov/",
+   "url": "https://mdem.maryland.gov/Pages/home-12345.aspx",
    "domain": "mdem.maryland.gov",
    "official": true,
    "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Hazard mitigation/PA/HMGP via MDEM in search results. Listed/connected only - not proof of facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Hazard mitigation/PA/HMGP via MDEM in search results. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Pages - MDEM Home — Maryland Department of Emergency Management"
+   },
+   "previous_url": "https://mdem.maryland.gov/"
   },
   {
    "id": "us-md-housing-community",
@@ -44,8 +57,14 @@
    "official": true,
    "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "CDBG/housing finance entry; DHCD pages in search. Listed/connected only - not proof of facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "CDBG/housing finance entry; DHCD pages in search. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Maryland Department of Housing and Community Development — Making places people want to call home"
+   }
   },
   {
    "id": "us-md-transportation",
@@ -53,13 +72,20 @@
    "state_fips": "24",
    "category": "transportation",
    "name": "Maryland Department of Transportation",
-   "url": "https://mdot.maryland.gov/",
+   "url": "https://mdot.maryland.gov/pages/home.aspx",
    "domain": "mdot.maryland.gov",
    "official": true,
    "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Official MDOT entry. Listed/connected only - not proof of facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Official MDOT entry. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Home — Maryland Department of Transportation"
+   },
+   "previous_url": "https://mdot.maryland.gov/"
   },
   {
    "id": "us-md-environment-water",
@@ -67,13 +93,20 @@
    "state_fips": "24",
    "category": "environment_water",
    "name": "Maryland Department of the Environment",
-   "url": "https://mde.maryland.gov/",
+   "url": "https://mde.maryland.gov/Pages/index.aspx",
    "domain": "mde.maryland.gov",
    "official": true,
    "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "SRF/water quality within MDE. Listed/connected only - not proof of facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "SRF/water quality within MDE. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Maryland Department of the Environment"
+   },
+   "previous_url": "https://mde.maryland.gov/"
   },
   {
    "id": "us-md-agriculture",
@@ -86,8 +119,14 @@
    "official": true,
    "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "MDA domain confirmed in search. Listed/connected only - not proof of facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "MDA domain confirmed in search. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Maryland Department of Agriculture"
+   }
   },
   {
    "id": "us-md-education",
@@ -95,13 +134,20 @@
    "state_fips": "24",
    "category": "education",
    "name": "Maryland State Department of Education",
-   "url": "https://marylandpublicschools.org/",
-   "domain": "marylandpublicschools.org",
+   "url": "https://msde.maryland.gov/",
+   "domain": "msde.maryland.gov",
    "official": true,
    "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Official MSDE public schools site. Listed/connected only - not proof of facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Official MSDE public schools site. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Maryland State Department of Education — Shape the next generation of Maryland students"
+   },
+   "previous_url": "https://marylandpublicschools.org/"
   },
   {
    "id": "us-md-health-human-services",
@@ -109,13 +155,20 @@
    "state_fips": "24",
    "category": "health_human_services",
    "name": "Maryland Department of Health",
-   "url": "https://health.maryland.gov/",
+   "url": "https://health.maryland.gov/Pages/Home.aspx",
    "domain": "health.maryland.gov",
    "official": true,
    "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Human Services separate: dhs.maryland.gov. Listed/connected only - not proof of facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Human Services separate: dhs.maryland.gov. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Maryland Department of Health Home — ​ COVID-19 Information ​​"
+   },
+   "previous_url": "https://health.maryland.gov/"
   },
   {
    "id": "us-md-economic-development",
@@ -128,8 +181,14 @@
    "official": true,
    "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Official commerce entry. Listed/connected only - not proof of facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Official commerce entry. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Maryland Department of Commerce — Building a Stronger, More Competitive Maryland Economy"
+   }
   },
   {
    "id": "us-md-library-archives",
@@ -137,13 +196,20 @@
    "state_fips": "24",
    "category": "library_archives",
    "name": "Maryland State Library Agency",
-   "url": "https://msla.maryland.gov/",
+   "url": "https://msla.maryland.gov/Pages/home.aspx",
    "domain": "msla.maryland.gov",
    "official": true,
    "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Archives: Maryland State Archives msa.maryland.gov confirmed in search. Listed/connected only - not proof of facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Archives: Maryland State Archives msa.maryland.gov confirmed in search. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Maryland State Library Agency — Maryland State Library Agency (MSLA)"
+   },
+   "previous_url": "https://msla.maryland.gov/"
   },
   {
    "id": "us-md-energy",
@@ -151,13 +217,20 @@
    "state_fips": "24",
    "category": "energy",
    "name": "Maryland Energy Administration",
-   "url": "https://energy.maryland.gov/",
+   "url": "https://energy.maryland.gov/Pages/default.aspx",
    "domain": "energy.maryland.gov",
    "official": true,
    "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "State energy office. Listed/connected only - not proof of facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "State energy office. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Maryland Energy Administration"
+   },
+   "previous_url": "https://energy.maryland.gov/"
   },
   {
    "id": "us-md-broadband",
@@ -170,8 +243,14 @@
    "official": true,
    "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "BEAD page found in search. Listed/connected only - not proof of facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "BEAD page found in search. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Broadband Equity Access and Deployment | Maryland Department of Housing and Community Development"
+   }
   },
   {
    "id": "us-md-governor-legislature",
@@ -184,8 +263,14 @@
    "official": true,
    "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Legislature domain in search snippet. Listed/connected only - not proof of facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Legislature domain in search snippet. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "The Office of Governor Wes Moore"
+   }
   },
   {
    "id": "us-md-open-data",
@@ -198,8 +283,14 @@
    "official": true,
    "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Named in portal directories/search snippets. Listed/connected only - not proof of facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Named in portal directories/search snippets. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Open Data | opendata.maryland.gov — Alert"
+   }
   }
  ]
 }

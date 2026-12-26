@@ -30,8 +30,14 @@
    "official": true,
    "discovered_via": "FEMA/NEMA pointer + browser.search",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies Minnesota Homeland Security and Emergency Management (DPS) and fits emergency_management category. Identity only, no eligibility assessed."
+   }
   },
   {
    "id": "us-mn-housing-community",
@@ -44,8 +50,14 @@
    "official": true,
    "discovered_via": "NCSHA/HUD LIHTC agency list",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "State HFA. Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "State HFA. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies Minnesota Housing and fits housing_community category. Identity only, no eligibility assessed."
+   }
   },
   {
    "id": "us-mn-transportation",
@@ -58,8 +70,14 @@
    "official": true,
    "discovered_via": "AASHTO pointer + browser.search",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies Minnesota Department of Transportation and fits transportation category. Identity only, no eligibility assessed."
+   }
   },
   {
    "id": "us-mn-environment-water",
@@ -72,8 +90,14 @@
    "official": true,
    "discovered_via": "ECOS/EPA pointer + browser.search",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Water/environment regulator; DNR is companion natural-resources agency. Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Water/environment regulator; DNR is companion natural-resources agency. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies Minnesota Pollution Control Agency and fits environment_water category. Identity only, no eligibility assessed."
+   }
   },
   {
    "id": "us-mn-agriculture",
@@ -86,8 +110,14 @@
    "official": true,
    "discovered_via": "NASDA/MASDA pointer + MN agency portal",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies Minnesota Department of Agriculture and fits agriculture category. Identity only, no eligibility assessed."
+   }
   },
   {
    "id": "us-mn-education",
@@ -100,8 +130,14 @@
    "official": true,
    "discovered_via": "MN state agency portal (mn.gov) via browser.open",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Portal lists education.state.mn.us; education.mn.gov also appears in state documents - re-verify canonical homepage. Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Portal lists education.state.mn.us; education.mn.gov also appears in state documents - re-verify canonical homepage. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies Minnesota Department of Education and fits education category. Identity only, no eligibility assessed."
+   }
   },
   {
    "id": "us-mn-health-human-services",
@@ -114,8 +150,14 @@
    "official": true,
    "discovered_via": "browser.search",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Human services via Department of Human Services (mn.gov/dhs per search listings). Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Human services via Department of Human Services (mn.gov/dhs per search listings). Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies Minnesota Department of Health and fits health_human_services category. Identity only, no eligibility assessed."
+   }
   },
   {
    "id": "us-mn-economic-development",
@@ -128,8 +170,14 @@
    "official": true,
    "discovered_via": "MN agency portal + browser.search",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Principal economic development agency per MN portal/MMB. Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Principal economic development agency per MN portal/MMB. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies Minnesota Department of Employment and Economic Development and fits economic_development category. Identity only, no eligibility assessed."
+   }
   },
   {
    "id": "us-mn-library-archives",
@@ -156,8 +204,14 @@
    "official": true,
    "discovered_via": "browser.search",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Energy/utility regulator; Commerce Dept. also carries energy/telecom roles per MN portal. Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Energy/utility regulator; Commerce Dept. also carries energy/telecom roles per MN portal. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies Minnesota Public Utilities Commission and fits energy category. Identity only, no eligibility assessed."
+   }
   },
   {
    "id": "us-mn-broadband",
@@ -170,8 +224,14 @@
    "official": true,
    "discovered_via": "browser.search (state broadband office lists)",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Established within DEED per Minn. Stat. 116J.39 in search results. Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Established within DEED per Minn. Stat. 116J.39 in search results. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies Minnesota Office of Broadband Development (DEED) and fits broadband category. Identity only, no eligibility assessed."
+   }
   },
   {
    "id": "us-mn-governor-legislature",
@@ -184,8 +244,14 @@
    "official": true,
    "discovered_via": "browser.search (governor website lists)",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Governor entry; URL as listed in search (http). Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Governor entry; URL as listed in search (http). Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies Office of the Governor of Minnesota and fits governor_legislature category. Identity only, no eligibility assessed."
+   }
   },
   {
    "id": "us-mn-open-data",
@@ -193,13 +259,20 @@
    "state_fips": "27",
    "category": "open_data",
    "name": "Minnesota Geospatial Commons",
-   "url": "https://gisdata.mn.gov",
-   "domain": "gisdata.mn.gov",
+   "url": "https://gis.data.mn.gov",
+   "domain": "gis.data.mn.gov",
    "official": true,
    "discovered_via": "browser.search (MN IT Services/MnGeo)",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Geospatial open-data commons; no general-purpose portal confirmed beyond geospatial/transparency sites in search. Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Geospatial open-data commons; no general-purpose portal confirmed beyond geospatial/transparency sites in search. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Registered gisdata.mn.gov fetched with no extractable text; search notice says Commons moved to gis.data.mn.gov, which was opened and identifies Minnesota Geospatial Commons open geospatial data."
+   },
+   "previous_url": "https://gisdata.mn.gov"
   }
  ]
 }

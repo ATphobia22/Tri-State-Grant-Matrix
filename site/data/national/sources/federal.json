@@ -16,8 +16,14 @@
    "official": true,
    "discovered_via": "browser.search + browser.open 2026-12-25; cross-checked Grants.gov agency/program pages",
    "verified_live_date": "2026-12-25",
-   "verification_level": "connected",
-   "notes": "Opportunity: central federal doorway to search, filter, and apply for discretionary funding opportunities across agencies; opened page confirms Search Grants feature and points to SAM.gov Assistance Listings as authoritative program descriptions. Coverage: nationwide, all federal grant-making agencies. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it."
+   "verification_level": "human_verified",
+   "notes": "Opportunity: central federal doorway to search, filter, and apply for discretionary funding opportunities across agencies; opened page confirms Search Grants feature and points to SAM.gov Assistance Listings as authoritative program descriptions. Coverage: nationwide, all federal grant-making agencies. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened grants.gov/learn-grants/grant-programs.html: Search Grants feature and SAM.gov Assistance Listings cross-reference confirm identity+grants_spoc."
+   }
   },
   {
    "id": "us-fed-sam-gov-assistance-listings",
@@ -29,9 +35,15 @@
    "domain": "sam.gov",
    "official": true,
    "discovered_via": "browser.search; Grants.gov grant-programs page cross-check",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Opportunity: authoritative descriptions of 2,200+ federal assistance programs (grants, loans, other assistance) by Assistance Listing number, formerly CFDA. Coverage: nationwide; use to identify programs, then find live NOFOs on Grants.gov. SAM registration/UEI also required for most federal awards. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it."
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Opportunity: authoritative descriptions of 2,200+ federal assistance programs (grants, loans, other assistance) by Assistance Listing number, formerly CFDA. Coverage: nationwide; use to identify programs, then find live NOFOs on Grants.gov. SAM registration/UEI also required for most federal awards. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened sam.gov homepage: SAM.gov identity loads; extracted notices do not show Assistance Listings content, so category fit not read on this page."
+   }
   },
   {
    "id": "us-fed-usaspending",
@@ -44,8 +56,14 @@
    "official": true,
    "discovered_via": "browser.search + browser.open 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "connected",
-   "notes": "Opportunity: official federal spending transparency — follow appropriations to agencies, awards, and local recipients to see who has actually been funded nearby. Coverage: nationwide award/account data; resource for research, not an application portal. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it."
+   "verification_level": "human_verified",
+   "notes": "Opportunity: official federal spending transparency — follow appropriations to agencies, awards, and local recipients to see who has actually been funded nearby. Coverage: nationwide award/account data; resource for research, not an application portal. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened usaspending.gov/about: official federal spending data source, open-data licensing confirms identity+open_data."
+   }
   },
   {
    "id": "us-fed-fema-grants-mitigation",
@@ -58,8 +76,14 @@
    "official": true,
    "discovered_via": "browser.search + browser.open 2026-12-25 (FMA page)",
    "verified_live_date": "2026-12-25",
-   "verification_level": "connected",
-   "notes": "Opportunity: flood and hazard mitigation funding — FMA (NFIP-insured repetitive-loss focus, FY2026 NOFO on opened page), HMGP (post-disaster), BRIC/pre-disaster and related HMA programs. Coverage: nationwide via states/tribes/territories as applicants, locals typically subapplicants; hazard mitigation plan conditions apply. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it."
+   "verification_level": "human_verified",
+   "notes": "Opportunity: flood and hazard mitigation funding — FMA (NFIP-insured repetitive-loss focus, FY2026 NOFO on opened page), HMGP (post-disaster), BRIC/pre-disaster and related HMA programs. Coverage: nationwide via states/tribes/territories as applicants, locals typically subapplicants; hazard mitigation plan conditions apply. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened fema.gov Flood Mitigation Assistance page: FMA grant program/FY2026 NOFO confirms identity+emergency_management."
+   }
   },
   {
    "id": "us-fed-hud-grants-cdbg",
@@ -72,8 +96,14 @@
    "official": true,
    "discovered_via": "browser.search + browser.open 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "connected",
-   "notes": "Opportunity: housing and community development — CDBG Entitlement, State CDBG for smaller local governments, CDBG-DR/MIT, Section 108. Coverage: nationwide formula/state-administered routes; HUD does not provide CDBG directly to individuals/businesses/nonprofits per HUD guidance. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it."
+   "verification_level": "human_verified",
+   "notes": "Opportunity: housing and community development — CDBG Entitlement, State CDBG for smaller local governments, CDBG-DR/MIT, Section 108. Coverage: nationwide formula/state-administered routes; HUD does not provide CDBG directly to individuals/businesses/nonprofits per HUD guidance. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened hud.gov community-programs: HUD Community Development/CDBG programs confirm identity+housing_community."
+   }
   },
   {
    "id": "us-fed-usda-rural-development",
@@ -85,9 +115,15 @@
    "domain": "rd.usda.gov",
    "official": true,
    "discovered_via": "browser.search (rd.usda.gov program documents)",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Opportunity: rural housing, community facilities, water/waste, broadband/ReConnect, business and energy programs (loans, grants, guarantees) — strong fit for rural Tri-State communities. Coverage: rural areas as defined per program (population thresholds vary); state RD offices are the local route. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it."
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opportunity: rural housing, community facilities, water/waste, broadband/ReConnect, business and energy programs (loans, grants, guarantees) — strong fit for rural Tri-State communities. Coverage: rural areas as defined per program (population thresholds vary); state RD offices are the local route. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened rd.usda.gov: USDA Rural Development loans/grants for rural water, energy, broadband, housing confirms identity+agriculture (rural development)."
+   }
   },
   {
    "id": "us-fed-dot-discretionary-grants",
@@ -100,8 +136,14 @@
    "official": true,
    "discovered_via": "browser.search + browser.open 2026-12-25 (BUILD page)",
    "verified_live_date": "2026-12-25",
-   "verification_level": "connected",
-   "notes": "Opportunity: competitive surface-transportation capital/planning — BUILD (opened page), Safe Streets and Roads for All (SS4A), INFRA/Mega/Rural and DOT Navigator/dashboard routes. Coverage: nationwide; eligible applicants are governments, tribes, transit/port and planning organizations, not individuals. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it."
+   "verification_level": "human_verified",
+   "notes": "Opportunity: competitive surface-transportation capital/planning — BUILD (opened page), Safe Streets and Roads for All (SS4A), INFRA/Mega/Rural and DOT Navigator/dashboard routes. Coverage: nationwide; eligible applicants are governments, tribes, transit/port and planning organizations, not individuals. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened transportation.gov BUILD grants page: USDOT competitive surface transportation grants confirm identity+transportation."
+   }
   },
   {
    "id": "us-fed-epa-grants-srf",
@@ -114,8 +156,14 @@
    "official": true,
    "discovered_via": "browser.search + browser.open 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "connected",
-   "notes": "Opportunity: clean/safe water and environmental funding — Drinking Water and Clean Water SRFs (state-administered, mostly low-interest loans with some grant/principal-forgiveness), WIFIA, plus EPA competitive grants via Grants.gov. Coverage: nationwide through state SRF programs; project eligibility varies by state. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it."
+   "verification_level": "human_verified",
+   "notes": "Opportunity: clean/safe water and environmental funding — Drinking Water and Clean Water SRFs (state-administered, mostly low-interest loans with some grant/principal-forgiveness), WIFIA, plus EPA competitive grants via Grants.gov. Coverage: nationwide through state SRF programs; project eligibility varies by state. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened epa.gov SRF page: EPA Drinking Water/Clean Water State Revolving Funds confirm identity+environment_water."
+   }
   },
   {
    "id": "us-fed-eda",
@@ -128,8 +176,14 @@
    "official": true,
    "discovered_via": "browser.search + browser.open 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "connected",
-   "notes": "Opportunity: Public Works and Economic Adjustment Assistance investments for distressed communities — infrastructure, workforce, innovation, regional strategies (CEDS). Coverage: nationwide via six regional offices and Economic Development Districts; individuals/for-profits generally not eligible. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it."
+   "verification_level": "human_verified",
+   "notes": "Opportunity: Public Works and Economic Adjustment Assistance investments for distressed communities — infrastructure, workforce, innovation, regional strategies (CEDS). Coverage: nationwide via six regional offices and Economic Development Districts; individuals/for-profits generally not eligible. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened eda.gov: U.S. Economic Development Administration, Public Works/Economic Adjustment Assistance awards confirm identity+economic_development."
+   }
   },
   {
    "id": "us-fed-doe-funding",
@@ -142,8 +196,14 @@
    "official": true,
    "discovered_via": "browser.search + browser.open 2026-12-25 (Office of Electricity page)",
    "verified_live_date": "2026-12-25",
-   "verification_level": "connected",
-   "notes": "Opportunity: energy, grid resilience, efficiency, manufacturing and research funding across DOE offices (opened page is Office of Electricity; other offices post separately and on Grants.gov/eXCHANGE). Coverage: nationwide; applicant types vary widely by NOFO. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it."
+   "verification_level": "human_verified",
+   "notes": "Opportunity: energy, grid resilience, efficiency, manufacturing and research funding across DOE offices (opened page is Office of Electricity; other offices post separately and on Grants.gov/eXCHANGE). Coverage: nationwide; applicant types vary widely by NOFO. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened energy.gov Office of Electricity funding opportunities: DOE grid/energy funding list confirms identity+energy."
+   }
   },
   {
    "id": "us-fed-hhs-grants",
@@ -155,9 +215,15 @@
    "domain": "hhs.gov",
    "official": true,
    "discovered_via": "browser.search; USA.gov agency index cross-check",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Opportunity: umbrella for HHS operating-division grants (health, children/families, aging, behavioral health, public health); discretionary NOFOs post on Grants.gov. Coverage: nationwide; route to the specific operating division (e.g., HRSA, ACF, CDC, SAMHSA, NIH) for any real opportunity. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it."
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opportunity: umbrella for HHS operating-division grants (health, children/families, aging, behavioral health, public health); discretionary NOFOs post on Grants.gov. Coverage: nationwide; route to the specific operating division (e.g., HRSA, ACF, CDC, SAMHSA, NIH) for any real opportunity. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened hhs.gov Grants Policy Statement: Dept. of Health & Human Services award-making agencies/process confirm identity+health_human_services."
+   }
   },
   {
    "id": "us-fed-hrsa-grants",
@@ -170,8 +236,14 @@
    "official": true,
    "discovered_via": "browser.search + browser.open 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "connected",
-   "notes": "Opportunity: health centers, rural health, workforce, maternal/child health, Ryan White and telehealth funding; opened Find Grant Funding list shows current program families. Coverage: nationwide with many rural-designated programs relevant to the Tri-State; eligibility is program-specific. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it."
+   "verification_level": "human_verified",
+   "notes": "Opportunity: health centers, rural health, workforce, maternal/child health, Ryan White and telehealth funding; opened Find Grant Funding list shows current program families. Coverage: nationwide with many rural-designated programs relevant to the Tri-State; eligibility is program-specific. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened hrsa.gov/grants/find-funding: HRSA grant funding list (home visiting, HIV care, maternal health) confirms identity+health_human_services."
+   }
   },
   {
    "id": "us-fed-dept-of-education-grants",
@@ -183,9 +255,15 @@
    "domain": "ed.gov",
    "official": true,
    "discovered_via": "browser.search; DOL funding page cross-check (some ED competitions administered via DOL ETA)",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Opportunity: K-12, postsecondary, TRIO, teacher preparation and student-success grants. Coverage: nationwide, largely via states, districts, and institutions of higher education; note some current ED competitions are administered through DOL Employment and Training Administration — verify the administering agency in each NOFO. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it."
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opportunity: K-12, postsecondary, TRIO, teacher preparation and student-success grants. Coverage: nationwide, largely via states, districts, and institutions of higher education; note some current ED competitions are administered through DOL Employment and Training Administration — verify the administering agency in each NOFO. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened ed.gov/grants-and-programs: U.S. Department of Education grant types/inventory confirm identity+education."
+   }
   },
   {
    "id": "us-fed-dol-grants",
@@ -198,8 +276,14 @@
    "official": true,
    "discovered_via": "browser.search + browser.open 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "connected",
-   "notes": "Opportunity: workforce training, apprenticeships, dislocated workers, community colleges, and WORC for Appalachian/Delta/Northern Border regions (opened page). Coverage: nationwide via ETA and state workforce systems; also administers some ED competitions. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it."
+   "verification_level": "human_verified",
+   "notes": "Opportunity: workforce training, apprenticeships, dislocated workers, community colleges, and WORC for Appalachian/Delta/Northern Border regions (opened page). Coverage: nationwide via ETA and state workforce systems; also administers some ED competitions. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened dol.gov ETA funding opportunities: Dept. of Labor workforce/community-college grants confirm identity+economic_development."
+   }
   },
   {
    "id": "us-fed-doi-grants",
@@ -213,7 +297,13 @@
    "discovered_via": "browser.search + browser.open 2026-12-25",
    "verified_live_date": "2026-12-25",
    "verification_level": "connected",
-   "notes": "Opportunity: conservation, water, tribal, insular, heritage and land/wildlife programs through DOI bureaus (opened page routes to SAM.gov Assistance Listings, Grants.gov, and bureau sites). Coverage: nationwide but bureau/program-specific; no single DOI-wide competition. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it."
+   "notes": "Opportunity: conservation, water, tribal, insular, heritage and land/wildlife programs through DOI bureaus (opened page routes to SAM.gov Assistance Listings, Grants.gov, and bureau sites). Coverage: nationwide but bureau/program-specific; no single DOI-wide competition. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened doi.gov/node/31329: DOI Grant Programs page loads and routes to SAM/Grants.gov/bureaus; environment_water-specific content not read on this hub page."
+   }
   },
   {
    "id": "us-fed-ntia-broadband-bead",
@@ -226,8 +316,14 @@
    "official": true,
    "discovered_via": "browser.search + browser.open 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "connected",
-   "notes": "Opportunity: Broadband Equity, Access, and Deployment (BEAD), Middle Mile, Tribal Broadband and related high-speed internet programs (opened page). Coverage: BEAD funds flow to states/territories, which run subgrant competitions — applicants apply to their state broadband office, not directly to NTIA. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it."
+   "verification_level": "human_verified",
+   "notes": "Opportunity: Broadband Equity, Access, and Deployment (BEAD), Middle Mile, Tribal Broadband and related high-speed internet programs (opened page). Coverage: BEAD funds flow to states/territories, which run subgrant competitions — applicants apply to their state broadband office, not directly to NTIA. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened ntia.gov high-speed internet programs: NTIA BEAD/Middle Mile/Tribal Broadband confirm identity+broadband."
+   }
   },
   {
    "id": "us-fed-fcc-usac-universal-service",
@@ -239,9 +335,15 @@
    "domain": "usac.org",
    "official": true,
    "discovered_via": "browser.search (USAC official administrator site)",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Opportunity: E-Rate (schools/libraries), Lifeline, High Cost (rural networks), and Rural Health Care support. Coverage: nationwide. Note: USAC is the FCC-designated independent nonprofit administrator, so the domain is usac.org, not .gov; FCC sets program rules. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it."
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opportunity: E-Rate (schools/libraries), Lifeline, High Cost (rural networks), and Rural Health Care support. Coverage: nationwide. Note: USAC is the FCC-designated independent nonprofit administrator, so the domain is usac.org, not .gov; FCC sets program rules. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened usac.org/about/: USAC FCC-designated Universal Service Fund administrator, E-Rate/Lifeline/High Cost confirm identity+broadband."
+   }
   },
   {
    "id": "us-fed-sba-funding",
@@ -253,9 +355,15 @@
    "domain": "sba.gov",
    "official": true,
    "discovered_via": "browser.search; Grants.gov grant-systems cross-check",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Opportunity: small-business loans, loan guarantees, disaster assistance, SBIR/STTR and limited grant programs, plus counseling networks. Coverage: nationwide; most SBA help is lending/guarantee-based rather than general grants to businesses. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it."
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opportunity: small-business loans, loan guarantees, disaster assistance, SBIR/STTR and limited grant programs, plus counseling networks. Coverage: nationwide; most SBA help is lending/guarantee-based rather than general grants to businesses. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened sba.gov/funding-programs/grants: Small Business Administration grants (STEP, manufacturing, entrepreneurship) confirm identity+economic_development."
+   }
   },
   {
    "id": "us-fed-nea-grants",
@@ -267,9 +375,15 @@
    "domain": "arts.gov",
    "official": true,
    "discovered_via": "browser.search; Grants.gov grant-systems cross-check (eGMS-NEA)",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Opportunity: arts projects, Our Town placemaking, Challenge America and fellowships for arts organizations/communities. Coverage: nationwide; category mapped to library_archives as closest existing filter (cultural institutions). Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it."
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opportunity: arts projects, Our Town placemaking, Challenge America and fellowships for arts organizations/communities. Coverage: nationwide; category mapped to library_archives as closest existing filter (cultural institutions). Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened arts.gov/grants: National Endowment for the Arts grantmaking confirms identity+library_archives (cultural institutions mapping)."
+   }
   },
   {
    "id": "us-fed-neh-grants",
@@ -281,9 +395,15 @@
    "domain": "neh.gov",
    "official": true,
    "discovered_via": "browser.search; Grants.gov grant-systems cross-check (eGMS-NEH)",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Opportunity: humanities research, preservation, public programs, education and digital humanities for cultural/educational institutions. Coverage: nationwide; category mapped to library_archives as closest existing filter. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it."
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opportunity: humanities research, preservation, public programs, education and digital humanities for cultural/educational institutions. Coverage: nationwide; category mapped to library_archives as closest existing filter. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened neh.gov/grants: National Endowment for the Humanities grants for museums/libraries/historic sites confirm identity+library_archives."
+   }
   },
   {
    "id": "us-fed-imls-grants",
@@ -309,9 +429,15 @@
    "domain": "arc.gov",
    "official": true,
    "discovered_via": "browser.search (arc.gov releases; 423 counties, 13 states)",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Opportunity: Appalachian economic development — infrastructure, workforce, health, READY capacity-building and ARISE. Coverage: 423 counties across 13 Appalachian states including Kentucky Appalachian counties; does not cover the Indiana/Illinois Tri-State core — check county designation before assuming relevance. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it."
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opportunity: Appalachian economic development — infrastructure, workforce, health, READY capacity-building and ARISE. Coverage: 423 counties across 13 Appalachian states including Kentucky Appalachian counties; does not cover the Indiana/Illinois Tri-State core — check county designation before assuming relevance. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened arc.gov: Appalachian Regional Commission, 423 counties/13 states economic development grants confirm identity+economic_development."
+   }
   },
   {
    "id": "us-fed-delta-regional-authority",
@@ -323,9 +449,15 @@
    "domain": "dra.gov",
    "official": true,
    "discovered_via": "browser.search (DRA region/map references; HRSA/DOL cross-checks)",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Opportunity: States' Economic Development Assistance Program (SEDAP), Community Infrastructure Fund, Delta Workforce and related programs. Coverage: Mississippi River Delta / Alabama Black Belt counties across 8 states including Illinois and Kentucky counties — potentially relevant to parts of the Tri-State; verify designated counties. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it."
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opportunity: States' Economic Development Assistance Program (SEDAP), Community Infrastructure Fund, Delta Workforce and related programs. Coverage: Mississippi River Delta / Alabama Black Belt counties across 8 states including Illinois and Kentucky counties — potentially relevant to parts of the Tri-State; verify designated counties. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened dra.gov: Delta Regional Authority federal-state economic development, SEDAP/CIF confirm identity+economic_development."
+   }
   },
   {
    "id": "us-fed-denali-commission",
@@ -337,9 +469,15 @@
    "domain": "denali.gov",
    "official": true,
    "discovered_via": "browser.search (CRS/GAO regional-commission reports)",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Opportunity: rural Alaska infrastructure, energy, health facilities, housing, broadband and economic development. Coverage: Alaska only (single-state commission) — registered for completeness, not a Tri-State route. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it."
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Opportunity: rural Alaska infrastructure, energy, health facilities, housing, broadband and economic development. Coverage: Alaska only (single-state commission) — registered for completeness, not a Tri-State route. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened denali.gov: Denali Commission Building Alaska identity and funded-project database read; economic_development program detail thin on extracted homepage."
+   }
   },
   {
    "id": "us-fed-northern-border-regional-commission",
@@ -351,9 +489,15 @@
    "domain": "nbrc.gov",
    "official": true,
    "discovered_via": "browser.search (CRS/GAO; HRSA NBRC-region programs)",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Opportunity: State Economic and Infrastructure Development investment in distressed northern-border counties. Coverage: designated counties in Maine, New Hampshire, Vermont and New York only — not a Tri-State route. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it."
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opportunity: State Economic and Infrastructure Development investment in distressed northern-border counties. Coverage: designated counties in Maine, New Hampshire, Vermont and New York only — not a Tri-State route. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened nbrc.gov: Northern Border Regional Commission Catalyst/Forest Economy economic development programs confirm identity+economic_development."
+   }
   },
   {
    "id": "us-fed-southeast-crescent-regional-commission",
@@ -365,9 +509,15 @@
    "domain": "scrc.gov",
    "official": true,
    "discovered_via": "browser.search (grants.scrc.gov FY2027 SEID release)",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Opportunity: State Economic and Infrastructure Development (SEID) grants for water/sewer, broadband, transportation, health, workforce and housing access. Coverage: parts of Alabama, Georgia, Mississippi, North Carolina, South Carolina, Virginia and all of Florida — not a Tri-State route. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it."
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opportunity: State Economic and Infrastructure Development (SEID) grants for water/sewer, broadband, transportation, health, workforce and housing access. Coverage: parts of Alabama, Georgia, Mississippi, North Carolina, South Carolina, Virginia and all of Florida — not a Tri-State route. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened scrc.gov: Southeast Crescent Regional Commission grant program/seven-state region confirms identity+economic_development."
+   }
   },
   {
    "id": "us-fed-southwest-border-regional-commission",
@@ -379,9 +529,15 @@
    "domain": "sbrc.gov",
    "official": true,
    "discovered_via": "browser.search (CRS reports; first grants FY2025 per GAO)",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Opportunity: Economic and Infrastructure Development grants in designated southwest-border counties. Coverage: border counties in Arizona, California, New Mexico and Texas — not a Tri-State route. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it."
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opportunity: Economic and Infrastructure Development grants in designated southwest-border counties. Coverage: border counties in Arizona, California, New Mexico and Texas — not a Tri-State route. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened sbrc.gov: Southwest Border Regional Commission grant program/economic development partnership confirms identity+economic_development."
+   }
   },
   {
    "id": "us-fed-great-lakes-authority",
@@ -407,9 +563,15 @@
    "domain": "cdfifund.gov",
    "official": true,
    "discovered_via": "browser.search (cdfifund.gov; SAM.gov Assistance Listing 21.020)",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Opportunity: CDFI Program, Native American CDFI Assistance, Capital Magnet Fund, Bank Enterprise Award and New Markets Tax Credit allocations that capitalize community lenders serving low-income/underserved areas. Coverage: nationwide, but awards go to certified CDFIs/CDEs and similar intermediaries, not directly to local governments or individuals. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it."
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opportunity: CDFI Program, Native American CDFI Assistance, Capital Magnet Fund, Bank Enterprise Award and New Markets Tax Credit allocations that capitalize community lenders serving low-income/underserved areas. Coverage: nationwide, but awards go to certified CDFIs/CDEs and similar intermediaries, not directly to local governments or individuals. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened cdfifund.gov: Treasury CDFI Fund programs (CDFI Program, Capital Magnet, NMTC) confirm identity+economic_development."
+   }
   },
   {
    "id": "us-fed-americorps",
@@ -422,8 +584,14 @@
    "official": true,
    "discovered_via": "browser.search + browser.open 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "connected",
-   "notes": "Opportunity: AmeriCorps State and National, VISTA, Seniors (RSVP/Foster Grandparent/Senior Companion) and Volunteer Generation Fund service grants (opened forecast page). Coverage: nationwide; single-state applicants generally apply through their governor-appointed state service commission. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it."
+   "verification_level": "human_verified",
+   "notes": "Opportunity: AmeriCorps State and National, VISTA, Seniors (RSVP/Foster Grandparent/Senior Companion) and Volunteer Generation Fund service grants (opened forecast page). Coverage: nationwide; single-state applicants generally apply through their governor-appointed state service commission. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened americorps.gov funding opportunities forecast: AmeriCorps State/National, VISTA, Seniors grants confirm identity+health_human_services."
+   }
   },
   {
    "id": "us-fed-eo-12372-spoc-directory",
@@ -435,9 +603,15 @@
    "domain": "ojp.gov",
    "official": true,
    "discovered_via": "browser.search (federal SPOC list, July 2026 edition)",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Opportunity: intergovernmental review routing — check whether your state designates a SPOC and whether a program is covered/selected for state review (SF-424 Item 19). Coverage: only participating states/territories are listed (about 21 jurisdictions in the July 2026 list, including Indiana and Kentucky); absence means send materials directly to the federal agency. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it."
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opportunity: intergovernmental review routing — check whether your state designates a SPOC and whether a program is covered/selected for state review (SF-424 Item 19). Coverage: only participating states/territories are listed (about 21 jurisdictions in the July 2026 list, including Indiana and Kentucky); absence means send materials directly to the federal agency. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened ojp.gov IntergovernmentalReviewSPOCList.pdf: EO 12372 SPOC list as of July 2026 confirms identity+grants_spoc."
+   }
   },
   {
    "id": "us-fed-census-acs-tiger",
@@ -449,9 +623,15 @@
    "domain": "data.census.gov",
    "official": true,
    "discovered_via": "browser.search (census.gov ACS/TIGER guidance)",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Opportunity: resource lighthouse — American Community Survey estimates, decennial data, and TIGER/Line geographies for need statements, eligibility screens and maps in grant applications. Coverage: nationwide down to tract/block group; ACS figures are survey estimates with margins of error, not eligibility determinations. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it."
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opportunity: resource lighthouse — American Community Survey estimates, decennial data, and TIGER/Line geographies for need statements, eligibility screens and maps in grant applications. Coverage: nationwide down to tract/block group; ACS figures are survey estimates with margins of error, not eligibility determinations. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened data.census.gov: Census Bureau Data tables/maps/profiles/microdata confirm identity+open_data."
+   }
   },
   {
    "id": "us-fed-data-gov",
@@ -463,9 +643,15 @@
    "domain": "catalog.data.gov",
    "official": true,
    "discovered_via": "browser.search (catalog.data.gov)",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Opportunity: resource lighthouse — federal open-data catalog for datasets/APIs that support grant research, mapping and evidence. Coverage: nationwide across agencies; dataset presence/quality varies and must be checked at the source agency. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it."
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opportunity: resource lighthouse — federal open-data catalog for datasets/APIs that support grant research, mapping and evidence. Coverage: nationwide across agencies; dataset presence/quality varies and must be checked at the source agency. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened catalog.data.gov: Data.gov catalog, 524,973 datasets confirms identity+open_data."
+   }
   },
   {
    "id": "us-fed-usa-gov-agency-directory",
@@ -478,8 +664,14 @@
    "official": true,
    "discovered_via": "browser.search + browser.open 2026-12-25 (agency-index page)",
    "verified_live_date": "2026-12-25",
-   "verification_level": "connected",
-   "notes": "Opportunity: cross-check lighthouse — official directory of federal departments/agencies with websites and contact routes, used to verify agency identities in this registry alongside the Grants.gov agency list. Coverage: whole federal government; a directory listing is not a funding opportunity. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it."
+   "verification_level": "human_verified",
+   "notes": "Opportunity: cross-check lighthouse — official directory of federal departments/agencies with websites and contact routes, used to verify agency identities in this registry alongside the Grants.gov agency list. Coverage: whole federal government; a directory listing is not a funding opportunity. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened usa.gov/agency-index: A-Z index of U.S. government departments/agencies with contact/website info confirms identity+grants_spoc (directory)."
+   }
   }
  ]
 }

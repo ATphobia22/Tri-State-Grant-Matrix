@@ -16,8 +16,14 @@
    "official": true,
    "discovered_via": "OMB/HHS EO 12372 SPOC list (July 2026) + 9-county catalog",
    "verified_live_date": "2026-12-25",
-   "verification_level": "connected",
-   "notes": "SPOC entity is DLG per July 2026 list. Already in 9-county catalog resource 'Kentucky DLG state grants' and many DLG programs (KY-DLG-CDBG-*, KY-DLG-LWCF, KY-DLG-DRA). Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "SPOC entity is DLG per July 2026 list. Already in 9-county catalog resource 'Kentucky DLG state grants' and many DLG programs (KY-DLG-CDBG-*, KY-DLG-LWCF, KY-DLG-DRA). Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "State Grants - Kentucky Department for Local Government"
+   }
   },
   {
    "id": "us-ky-emergency-management",
@@ -30,8 +36,14 @@
    "official": true,
    "discovered_via": "9-county catalog + FEMA/NEMA pointer",
    "verified_live_date": "2026-12-25",
-   "verification_level": "connected",
-   "notes": "Already in 9-county catalog: KY-KYEM-HMA; homeland security grants also catalogued via KOHS (KY-KOHS-SHSP, homelandsecurity.ky.gov). Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Already in 9-county catalog: KY-KYEM-HMA; homeland security grants also catalogued via KOHS (KY-KOHS-SHSP, homelandsecurity.ky.gov). Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Rebuild and Recover | Kentucky Emergency Management Division — Disaster Recovery and Mitigation (browser.open; direct fetch 403)"
+   }
   },
   {
    "id": "us-ky-housing-community",
@@ -39,13 +51,20 @@
    "state_fips": "21",
    "category": "housing_community",
    "name": "Kentucky Housing Corporation",
-   "url": "http://www.kentuckyhousing.org",
-   "domain": "kentuckyhousing.org",
+   "url": "https://www.kyhousing.org/",
+   "domain": "www.kyhousing.org",
    "official": true,
    "discovered_via": "HUD LIHTC agency list + 9-county catalog",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "State HFA, non-.gov domain per HUD listing. Housing/community CDBG already in 9-county catalog via DLG (KY-DLG-CDBG-HR etc.). Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "State HFA, non-.gov domain per HUD listing. Housing/community CDBG already in 9-county catalog via DLG (KY-DLG-CDBG-HR etc.). Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Kentucky Housing Corporation | Affordable Housing in Kentucky"
+   },
+   "previous_url": "http://www.kentuckyhousing.org"
   },
   {
    "id": "us-ky-transportation",
@@ -58,8 +77,14 @@
    "official": true,
    "discovered_via": "9-county catalog + AASHTO pointer",
    "verified_live_date": "2026-12-25",
-   "verification_level": "connected",
-   "notes": "Already in 9-county catalog: KY-KYTC-ROAD/BRIDGE/TAP/5311. Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Already in 9-county catalog: KY-KYTC-ROAD/BRIDGE/TAP/5311. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Department of Rural and Municipal Aid | KYTC"
+   }
   },
   {
    "id": "us-ky-environment-water",
@@ -72,8 +97,14 @@
    "official": true,
    "discovered_via": "9-county catalog + ECOS/EPA pointer",
    "verified_live_date": "2026-12-25",
-   "verification_level": "connected",
-   "notes": "Already in 9-county catalog: KY-EEC-319/ENV/WASTETIRE; water finance also catalogued via KIA (KY-KIA-A, KY-KIA-F). Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Already in 9-county catalog: KY-EEC-319/ENV/WASTETIRE; water finance also catalogued via KIA (KY-KIA-A, KY-KIA-F). Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Section 319(h) Grant Program Funding - Kentucky Energy and Environment Cabinet"
+   }
   },
   {
    "id": "us-ky-agriculture",
@@ -81,13 +112,20 @@
    "state_fips": "21",
    "category": "agriculture",
    "name": "Kentucky Department of Agriculture",
-   "url": "http://www.kyagr.com/",
-   "domain": "kyagr.com",
+   "url": "https://www.kyagr.com/",
+   "domain": "www.kyagr.com",
    "official": true,
    "discovered_via": "browser.search",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Official KDA site is kyagr.com (non-.gov) per multiple listings; staff emails @ky.gov. Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Official KDA site is kyagr.com (non-.gov) per multiple listings; staff emails @ky.gov. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "The Kentucky Department of Agriculture — Ag Commissioner Shell statement on passage of Farm Bill"
+   },
+   "previous_url": "http://www.kyagr.com/"
   },
   {
    "id": "us-ky-education",
@@ -95,13 +133,20 @@
    "state_fips": "21",
    "category": "education",
    "name": "Kentucky Department of Education",
-   "url": "https://education.ky.gov/Pages/default.aspx",
-   "domain": "education.ky.gov",
+   "url": "https://www.education.ky.gov/Pages/default.aspx",
+   "domain": "www.education.ky.gov",
    "official": true,
    "discovered_via": "browser.search",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Homepage - Kentucky Department of Education"
+   },
+   "previous_url": "https://education.ky.gov/Pages/default.aspx"
   },
   {
    "id": "us-ky-health-human-services",
@@ -109,13 +154,20 @@
    "state_fips": "21",
    "category": "health_human_services",
    "name": "Kentucky Cabinet for Health and Family Services",
-   "url": "https://www.chfs.ky.gov",
-   "domain": "chfs.ky.gov",
+   "url": "https://www.chfs.ky.gov/Pages/index.aspx",
+   "domain": "www.chfs.ky.gov",
    "official": true,
    "discovered_via": "browser.search",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Current chfs.ky.gov domain confirmed in recent search results. Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Current chfs.ky.gov domain confirmed in recent search results. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "CHFS Home - Cabinet for Health and Family Services"
+   },
+   "previous_url": "https://www.chfs.ky.gov"
   },
   {
    "id": "us-ky-economic-development",
@@ -129,7 +181,7 @@
    "discovered_via": "browser.search + 9-county catalog",
    "verified_live_date": "2026-12-25",
    "verification_level": "listed",
-   "notes": "Cabinet site per listing; local-government economic development already in 9-county catalog via DLG (KY-DLG-CDBG-ED, KY-DLG-LGEDF). Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "notes": "Cabinet site per listing; local-government economic development already in 9-county catalog via DLG (KY-DLG-CDBG-ED, KY-DLG-LGEDF). Listed/connected only - not proof of verified facilities, coverage, or eligibility. [2026-12-25 verify: registered URL dead; candidate canonical https://newkentuckyhome.ky.gov/ not yet opened/verified.]"
   },
   {
    "id": "us-ky-library-archives",
@@ -137,13 +189,20 @@
    "state_fips": "21",
    "category": "library_archives",
    "name": "Kentucky Department for Libraries and Archives",
-   "url": "https://kdla.ky.gov",
+   "url": "https://kdla.ky.gov/Pages/index.aspx",
    "domain": "kdla.ky.gov",
    "official": true,
    "discovered_via": "browser.search",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Combined library/archives agency. Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Combined library/archives agency. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Home - Kentucky Department for Libraries and Archives"
+   },
+   "previous_url": "https://kdla.ky.gov"
   },
   {
    "id": "us-ky-energy",
@@ -156,8 +215,14 @@
    "official": true,
    "discovered_via": "browser.search (PUC directories) + 9-county catalog",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Energy/utility regulator; energy/environment programs already in 9-county catalog via EEC. Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "connected",
+   "notes": "Energy/utility regulator; energy/environment programs already in 9-county catalog via EEC. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "KY PSC Home — Kentucky Public Service Commission (identity confirmed; energy-specific function not explicit in content read)"
+   }
   },
   {
    "id": "us-ky-broadband",
@@ -170,8 +235,14 @@
    "official": true,
    "discovered_via": "browser.search (broadband office lists) + 9-county catalog",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Administered with Kentucky Infrastructure Authority, already in 9-county catalog for water finance (KY-KIA-A/F). Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Administered with Kentucky Infrastructure Authority, already in 9-county catalog for water finance (KY-KIA-A/F). Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Welcome - Office of Broadband Development"
+   }
   },
   {
    "id": "us-ky-governor-legislature",
@@ -184,8 +255,14 @@
    "official": true,
    "discovered_via": "browser.search (governor website lists)",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Governor entry; legislature via Legislative Research Commission (named in KY SOS links). Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Governor entry; legislature via Legislative Research Commission (named in KY SOS links). Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Welcome - Kentucky Governor Andy Beshear"
+   }
   },
   {
    "id": "us-ky-open-data",

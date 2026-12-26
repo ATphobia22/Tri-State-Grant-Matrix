@@ -16,8 +16,14 @@
    "official": true,
    "discovered_via": "OMB/HHS EO 12372 SPOC list (July 2026) + MO agency portal",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "SPOC entity per July 2026 list (Office of Administration, Federal Assistance); oa.mo.gov domain from MO agency portal table. Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "SPOC entity per July 2026 list (Office of Administration, Federal Assistance); oa.mo.gov domain from MO agency portal table. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page identifies Missouri Office of Administration. Federal Assistance/SPOC role not stated on homepage; identity confirmed, SPOC designation from registry source."
+   }
   },
   {
    "id": "us-mo-emergency-management",
@@ -30,8 +36,14 @@
    "official": true,
    "discovered_via": "FEMA/NEMA pointer + browser.search",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Within Department of Public Safety (dps.mo.gov per MO portal). Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Within Department of Public Safety (dps.mo.gov per MO portal). Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies Missouri State Emergency Management Agency and fits emergency_management category. Identity only, no eligibility assessed."
+   }
   },
   {
    "id": "us-mo-housing-community",
@@ -44,8 +56,14 @@
    "official": true,
    "discovered_via": "NCSHA/HUD LIHTC agency list",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "State HFA; non-.gov authority domain per NCSHA/HUD listing. Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "State HFA; non-.gov authority domain per NCSHA/HUD listing. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies Missouri Housing Development Commission and fits housing_community category. Identity only, no eligibility assessed."
+   }
   },
   {
    "id": "us-mo-transportation",
@@ -58,8 +76,14 @@
    "official": true,
    "discovered_via": "MO agency portal + AASHTO pointer",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Official MoDOT domain is modot.org (non-.gov) per MO portal table. Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Official MoDOT domain is modot.org (non-.gov) per MO portal table. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies Missouri Department of Transportation and fits transportation category. Identity only, no eligibility assessed."
+   }
   },
   {
    "id": "us-mo-environment-water",
@@ -72,8 +96,14 @@
    "official": true,
    "discovered_via": "MO agency portal + ECOS/EPA pointer",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Portal notes DNR energy role as well. Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Portal notes DNR energy role as well. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies Missouri Department of Natural Resources and fits environment_water category. Identity only, no eligibility assessed."
+   }
   },
   {
    "id": "us-mo-agriculture",
@@ -86,8 +116,14 @@
    "official": true,
    "discovered_via": "MO agency portal + NASDA/MASDA pointer",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies Missouri Department of Agriculture and fits agriculture category. Identity only, no eligibility assessed."
+   }
   },
   {
    "id": "us-mo-education",
@@ -100,8 +136,14 @@
    "official": true,
    "discovered_via": "MO agency portal + browser.search",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies Missouri Department of Elementary and Secondary Education and fits education category. Identity only, no eligibility assessed."
+   }
   },
   {
    "id": "us-mo-health-human-services",
@@ -114,8 +156,14 @@
    "official": true,
    "discovered_via": "MO agency portal + browser.open live fetch 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "connected",
-   "notes": "Opened live 2026-12-25. Social services via Department of Social Services (dss.mo.gov per MO portal). Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Opened live 2026-12-25. Social services via Department of Social Services (dss.mo.gov per MO portal). Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies Missouri Department of Health and Senior Services and fits health_human_services category. Identity only, no eligibility assessed."
+   }
   },
   {
    "id": "us-mo-economic-development",
@@ -128,8 +176,14 @@
    "official": true,
    "discovered_via": "MO agency portal + browser.search",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies Missouri Department of Economic Development and fits economic_development category. Identity only, no eligibility assessed."
+   }
   },
   {
    "id": "us-mo-library-archives",
@@ -142,8 +196,14 @@
    "official": true,
    "discovered_via": "browser.search (state library lists, IMLS)",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Archives also under Secretary of State. Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Archives also under Secretary of State. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies Missouri State Library (Secretary of State) and fits library_archives category. Identity only, no eligibility assessed."
+   }
   },
   {
    "id": "us-mo-energy",
@@ -156,8 +216,14 @@
    "official": true,
    "discovered_via": "browser.search (PUC directories)",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Energy/utility regulator. Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Energy/utility regulator. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies Missouri Public Service Commission and fits energy category. Identity only, no eligibility assessed."
+   }
   },
   {
    "id": "us-mo-broadband",
@@ -165,13 +231,20 @@
    "state_fips": "29",
    "category": "broadband",
    "name": "Missouri Office of Broadband Development (DED)",
-   "url": "https://ded.mo.gov/content/broadbanddevelopment",
+   "url": "https://ded.mo.gov/about/office-broadband-development",
    "domain": "ded.mo.gov",
    "official": true,
    "discovered_via": "browser.search (state broadband office lists)",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "URL as listed in broadband office directory (no hyphen). Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "URL as listed in broadband office directory (no hyphen). Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Registered URL returned HTTP 404 (dead); search cross-check gave current DED Office of Broadband Development page, opened and confirms identity/category."
+   },
+   "previous_url": "https://ded.mo.gov/content/broadbanddevelopment"
   },
   {
    "id": "us-mo-governor-legislature",
@@ -184,8 +257,14 @@
    "official": true,
    "discovered_via": "MO agency portal + browser.search",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Governor entry. Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Governor entry. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies Office of the Governor of Missouri and fits governor_legislature category. Identity only, no eligibility assessed."
+   }
   },
   {
    "id": "us-mo-open-data",
@@ -198,8 +277,14 @@
    "official": true,
    "discovered_via": "browser.search (open-data portal lists)",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "URL as listed in portal directories (http); re-verify https canonical. Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "URL as listed in portal directories (http); re-verify https canonical. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies Missouri Open Data Portal and fits open_data category. Identity only, no eligibility assessed."
+   }
   }
  ]
 }

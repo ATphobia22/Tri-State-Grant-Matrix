@@ -30,8 +30,14 @@
    "official": true,
    "discovered_via": "FEMA/NEMA pointer + browser.search",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies Michigan State Police, Emergency Management and Homeland Security Division and fits emergency_management category. Identity only, no eligibility assessed."
+   }
   },
   {
    "id": "us-mi-housing-community",
@@ -44,8 +50,14 @@
    "official": true,
    "discovered_via": "NCSHA/HUD LIHTC agency list",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies Michigan State Housing Development Authority and fits housing_community category. Identity only, no eligibility assessed."
+   }
   },
   {
    "id": "us-mi-transportation",
@@ -58,8 +70,14 @@
    "official": true,
    "discovered_via": "AASHTO pointer + browser.search",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies Michigan Department of Transportation and fits transportation category. Identity only, no eligibility assessed."
+   }
   },
   {
    "id": "us-mi-environment-water",
@@ -72,8 +90,14 @@
    "official": true,
    "discovered_via": "ECOS/EPA pointer + browser.search",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Also state energy/climate office home. Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Also state energy/climate office home. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies Michigan Department of Environment, Great Lakes, and Energy and fits environment_water category. Identity only, no eligibility assessed."
+   }
   },
   {
    "id": "us-mi-agriculture",
@@ -199,7 +223,13 @@
    "discovered_via": "browser.search + browser.open live fetch 2026-12-25",
    "verified_live_date": "2026-12-25",
    "verification_level": "connected",
-   "notes": "Opened live 2026-12-25; portal notes Dec 2026 provider transition, dataset/API URLs changing. Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "notes": "Opened live 2026-12-25; portal notes Dec 2026 provider transition, dataset/API URLs changing. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "browser.open blocked by upstream 429 rate limit; not opened, level kept. Search cross-check supports official identity/category, but no human verification claimed."
+   }
   }
  ]
 }

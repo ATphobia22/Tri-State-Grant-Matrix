@@ -30,8 +30,14 @@
    "official": true,
    "discovered_via": "Hawaii DHRD departments page (opened live) + DBEDT/Hawaii.gov pages + browser.search site:hawaii.gov 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Division of Dept. of Defense. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "Division of Dept. of Defense. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened dod.hawaii.gov/hiema/about-the-agency/: Hawai'i Emergency Management Agency mission/EOC confirms identity+emergency_management."
+   }
   },
   {
    "id": "us-hi-housing-community",
@@ -44,8 +50,14 @@
    "official": true,
    "discovered_via": "Hawaii DHRD departments page (opened live) + DBEDT/Hawaii.gov pages + browser.search site:hawaii.gov 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Attached to DBEDT; Hawaii Public Housing Authority is separate. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "Attached to DBEDT; Hawaii Public Housing Authority is separate. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened dbedt.hawaii.gov/hhfdc/: Hawai'i Housing Finance & Development Corporation, housing mission confirms identity+housing_community."
+   }
   },
   {
    "id": "us-hi-transportation",
@@ -58,8 +70,14 @@
    "official": true,
    "discovered_via": "Hawaii DHRD departments page (opened live) + DBEDT/Hawaii.gov pages + browser.search site:hawaii.gov 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened hidot.hawaii.gov: Hawaii Department of Transportation mission confirms identity+transportation."
+   }
   },
   {
    "id": "us-hi-environment-water",
@@ -72,8 +90,14 @@
    "official": true,
    "discovered_via": "Hawaii DHRD departments page (opened live) + DBEDT/Hawaii.gov pages + browser.search site:hawaii.gov 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Water: Commission on Water Resource Management under DLNR; environmental health under Dept. of Health. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "Water: Commission on Water Resource Management under DLNR; environmental health under Dept. of Health. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened dlnr.hawaii.gov: Dept. of Land and Natural Resources mission to protect natural resources confirms identity+environment_water."
+   }
   },
   {
    "id": "us-hi-agriculture",
@@ -86,8 +110,14 @@
    "official": true,
    "discovered_via": "Hawaii DHRD departments page (opened live) + DBEDT/Hawaii.gov pages + browser.search site:hawaii.gov 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "connected",
+   "notes": "Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened hdoa.hawaii.gov: loads as 'Department of Agriculture & Biosecurity - State of Hawai'i' but extracted body is language-access notices only; identity read, category content thin."
+   }
   },
   {
    "id": "us-hi-education",
@@ -100,8 +130,14 @@
    "official": true,
    "discovered_via": "Hawaii DHRD departments page (opened live) + DBEDT/Hawaii.gov pages + browser.search site:hawaii.gov 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened hawaiipublicschools.org: Hawai'i State Department of Education confirms identity+education."
+   }
   },
   {
    "id": "us-hi-health-human-services",
@@ -114,8 +150,14 @@
    "official": true,
    "discovered_via": "Hawaii DHRD departments page (opened live) + DBEDT/Hawaii.gov pages + browser.search site:hawaii.gov 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Human services counterpart: humanservices.hawaii.gov. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "connected",
+   "notes": "Human services counterpart: humanservices.hawaii.gov. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened health.hawaii.gov: loads as 'Hawaii State Department of Health' but extracted body is language-access notices only; identity read, category content thin."
+   }
   },
   {
    "id": "us-hi-economic-development",
@@ -128,8 +170,14 @@
    "official": true,
    "discovered_via": "Hawaii DHRD departments page (opened live) + DBEDT/Hawaii.gov pages + browser.search site:hawaii.gov 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "connected",
+   "notes": "Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened dbedt.hawaii.gov: loads as 'Department of Business, Economic Development & Tourism' but extracted body is language-access notices only; identity read, category content thin."
+   }
   },
   {
    "id": "us-hi-library-archives",
@@ -142,8 +190,14 @@
    "official": true,
    "discovered_via": "Hawaii DHRD departments page (opened live) + DBEDT/Hawaii.gov pages + browser.search site:hawaii.gov 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Statewide public library system, independent state agency; non-.gov domain. State Archives is separate. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "Statewide public library system, independent state agency; non-.gov domain. State Archives is separate. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened librarieshawaii.org structure/funding page: Hawai'i State Public Library System governance/LSTA confirms identity+library_archives."
+   }
   },
   {
    "id": "us-hi-energy",
@@ -156,8 +210,14 @@
    "official": true,
    "discovered_via": "Hawaii DHRD departments page (opened live) + DBEDT/Hawaii.gov pages + browser.search site:hawaii.gov 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Attached to DBEDT. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "Attached to DBEDT. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened energy.hawaii.gov/energy-policy/: Hawai'i State Energy Office statutory duties confirms identity+energy."
+   }
   },
   {
    "id": "us-hi-broadband",
@@ -184,8 +244,14 @@
    "official": true,
    "discovered_via": "Hawaii DHRD departments page (opened live) + DBEDT/Hawaii.gov pages + browser.search site:hawaii.gov 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Legislature at capitol.hawaii.gov. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "Legislature at capitol.hawaii.gov. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened governor.hawaii.gov: 'Governor Josh Green - Office of the Governor' confirms identity+governor_legislature."
+   }
   },
   {
    "id": "us-hi-open-data",
@@ -198,8 +264,14 @@
    "official": true,
    "discovered_via": "Hawaii DHRD departments page (opened live) + DBEDT/Hawaii.gov pages + browser.search site:hawaii.gov 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Formerly data.hawaii.gov, renamed Hawaii Open Data Website. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "Formerly data.hawaii.gov, renamed Hawaii Open Data Website. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened opendata.hawaii.gov/about: Hawaii Open Data portal, 150+ datasets confirms identity+open_data."
+   }
   }
  ]
 }

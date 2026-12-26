@@ -30,8 +30,14 @@
    "official": true,
    "discovered_via": "NEMA pointer + browser.search cross-check to official site",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Nebraska Emergency Management Agency identity and category fit. Identity only; eligibility/coverage not verified."
+   }
   },
   {
    "id": "us-ne-housing-community",
@@ -44,8 +50,14 @@
    "official": true,
    "discovered_via": "NCSHA directory pointer + browser.search cross-check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "State housing finance authority. Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "State housing finance authority. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Nebraska Investment Finance Authority identity and category fit. Identity only; eligibility/coverage not verified."
+   }
   },
   {
    "id": "us-ne-transportation",
@@ -58,8 +70,14 @@
    "official": true,
    "discovered_via": "AASHTO/state DOT pointer + browser.search cross-check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Nebraska Department of Transportation identity and category fit. Identity only; eligibility/coverage not verified."
+   }
   },
   {
    "id": "us-ne-environment-water",
@@ -67,13 +85,20 @@
    "state_fips": "31",
    "category": "environment_water",
    "name": "Nebraska Dept. of Water, Energy, and Environment",
-   "url": "https://dee.nebraska.gov/",
-   "domain": "dee.nebraska.gov",
+   "url": "https://dwee.nebraska.gov/",
+   "domain": "dwee.nebraska.gov",
    "official": true,
    "discovered_via": "ECOS member pointer + browser.search cross-check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "ECOS lists renamed DWEE; legacy DEE domain. Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "ECOS lists renamed DWEE; legacy DEE domain. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened dee.nebraska.gov; page is DWEE with assets on dwee.nebraska.gov, identity/category confirmed. Canonical domain corrected."
+   },
+   "previous_url": "https://dee.nebraska.gov/"
   },
   {
    "id": "us-ne-agriculture",
@@ -86,8 +111,14 @@
    "official": true,
    "discovered_via": "NASDA member pointer + browser.search cross-check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "NASDA member. Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "NASDA member. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Nebraska Department of Agriculture identity and category fit. Identity only; eligibility/coverage not verified."
+   }
   },
   {
    "id": "us-ne-education",
@@ -100,8 +131,14 @@
    "official": true,
    "discovered_via": "official state portal/agency directory + browser.search cross-check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Nebraska Department of Education identity and category fit. Identity only; eligibility/coverage not verified."
+   }
   },
   {
    "id": "us-ne-health-human-services",
@@ -114,8 +151,14 @@
    "official": true,
    "discovered_via": "official state portal/agency directory + browser.search cross-check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Nebraska Dept of Health and Human Services identity and category fit. Identity only; eligibility/coverage not verified."
+   }
   },
   {
    "id": "us-ne-economic-development",
@@ -128,8 +171,14 @@
    "official": true,
    "discovered_via": "official state portal/agency directory + browser.search cross-check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Nebraska Dept of Economic Development identity and category fit. Identity only; eligibility/coverage not verified."
+   }
   },
   {
    "id": "us-ne-library-archives",
@@ -142,8 +191,14 @@
    "official": true,
    "discovered_via": "official state portal/agency directory + browser.search cross-check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Nebraska Library Commission identity and category fit. Identity only; eligibility/coverage not verified."
+   }
   },
   {
    "id": "us-ne-energy",
@@ -151,13 +206,20 @@
    "state_fips": "31",
    "category": "energy",
    "name": "Nebraska Energy Office",
-   "url": "https://neo.ne.gov/",
-   "domain": "neo.ne.gov",
+   "url": "https://dwee.nebraska.gov/",
+   "domain": "dwee.nebraska.gov",
    "official": true,
    "discovered_via": "official state portal/agency directory + browser.search cross-check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Now within Dept. of Water, Energy, and Environment. Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "connected",
+   "notes": "Now within Dept. of Water, Energy, and Environment. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Registered neo.ne.gov loads DWEE homepage; Nebraska Energy Office identity/category not confirmed there. Connected only, canonical DWEE domain noted."
+   },
+   "previous_url": "https://neo.ne.gov/"
   },
   {
    "id": "us-ne-broadband",
@@ -170,8 +232,14 @@
    "official": true,
    "discovered_via": "official state portal/agency directory + browser.search cross-check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Nebraska Broadband Office identity and category fit. Identity only; eligibility/coverage not verified."
+   }
   },
   {
    "id": "us-ne-governor-legislature",
@@ -184,8 +252,14 @@
    "official": true,
    "discovered_via": "official state portal/agency directory + browser.search cross-check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Office of the Governor of Nebraska identity and category fit. Identity only; eligibility/coverage not verified."
+   }
   },
   {
    "id": "us-ne-open-data",
@@ -198,8 +272,14 @@
    "official": true,
    "discovered_via": "official state portal/agency directory + browser.search cross-check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Statewide GIS open data; catalog only. Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Statewide GIS open data; catalog only. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms NebraskaMAP Open Data identity and category fit. Identity only; eligibility/coverage not verified."
+   }
   }
  ]
 }

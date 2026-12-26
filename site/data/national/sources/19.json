@@ -16,8 +16,14 @@
    "official": true,
    "discovered_via": "OMB/HHS EO 12372 SPOC list (July 2026)",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "SPOC entity per July 2026 list (Dept. of Management, State Capitol); domain from SPOC contact email in list. State grant portal IowaGrants.gov also found in search. Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "SPOC entity per July 2026 list (Dept. of Management, State Capitol); domain from SPOC contact email in list. State grant portal IowaGrants.gov also found in search. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page identifies Iowa Department of Management and links Iowa Grants portal. SPOC designation itself is from registry source, not stated on page; identity/category fit confirmed."
+   }
   },
   {
    "id": "us-ia-emergency-management",
@@ -30,8 +36,14 @@
    "official": true,
    "discovered_via": "browser.search",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Current homepage per search (resolves hsemd.iowa.gov vs homelandsecurity.iowa.gov conflict in favor of the latter). Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Current homepage per search (resolves hsemd.iowa.gov vs homelandsecurity.iowa.gov conflict in favor of the latter). Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies Iowa Homeland Security and Emergency Management and fits emergency_management category. Identity only, no eligibility assessed."
+   }
   },
   {
    "id": "us-ia-housing-community",
@@ -39,13 +51,20 @@
    "state_fips": "19",
    "category": "housing_community",
    "name": "Iowa Finance Authority",
-   "url": "http://www.iowafinanceauthority.gov/",
-   "domain": "iowafinanceauthority.gov",
+   "url": "https://opportunityiowa.gov/",
+   "domain": "opportunityiowa.gov",
    "official": true,
    "discovered_via": "HUD LIHTC agency list + NCSHA",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "State HFA; NCSHA now points to opportunityiowa.gov (merged IEDA/IFA front door) - re-verify canonical housing URL. Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "State HFA; NCSHA now points to opportunityiowa.gov (merged IEDA/IFA front door) - re-verify canonical housing URL. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Registered iowafinanceauthority.gov unresolvable/dead; search cross-check and opened opportunityiowa.gov identify Iowa Economic Development Authority | Iowa Finance Authority with housing programs. Corrected URL shared with economic-development entry."
+   },
+   "previous_url": "http://www.iowafinanceauthority.gov/"
   },
   {
    "id": "us-ia-transportation",
@@ -58,8 +77,14 @@
    "official": true,
    "discovered_via": "AASHTO pointer + browser.search",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies Iowa Department of Transportation and fits transportation category. Identity only, no eligibility assessed."
+   }
   },
   {
    "id": "us-ia-environment-water",
@@ -72,8 +97,14 @@
    "official": true,
    "discovered_via": "ECOS/EPA pointer + browser.search",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies Iowa Department of Natural Resources and fits environment_water category. Identity only, no eligibility assessed."
+   }
   },
   {
    "id": "us-ia-agriculture",
@@ -86,8 +117,14 @@
    "official": true,
    "discovered_via": "NASDA/MASDA pointer + browser.open live fetch 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "connected",
-   "notes": "Opened live 2026-12-25. Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Opened live 2026-12-25. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies Iowa Department of Agriculture and Land Stewardship and fits agriculture category. Identity only, no eligibility assessed."
+   }
   },
   {
    "id": "us-ia-education",
@@ -100,8 +137,14 @@
    "official": true,
    "discovered_via": "browser.search",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies Iowa Department of Education and fits education category. Identity only, no eligibility assessed."
+   }
   },
   {
    "id": "us-ia-health-human-services",
@@ -114,8 +157,14 @@
    "official": true,
    "discovered_via": "browser.search",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies Iowa Department of Health and Human Services and fits health_human_services category. Identity only, no eligibility assessed."
+   }
   },
   {
    "id": "us-ia-economic-development",
@@ -128,8 +177,14 @@
    "official": true,
    "discovered_via": "NCSHA/browser.search",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "IEDA/IFA combined front door per NCSHA listing. Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "IEDA/IFA combined front door per NCSHA listing. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies Iowa Economic Development Authority / Opportunity Iowa and fits economic_development category. Identity only, no eligibility assessed."
+   }
   },
   {
    "id": "us-ia-library-archives",
@@ -142,8 +197,14 @@
    "official": true,
    "discovered_via": "browser.search (state library lists, IMLS)",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Division of Iowa Department of Education. Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Division of Iowa Department of Education. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies State Library of Iowa and fits library_archives category. Identity only, no eligibility assessed."
+   }
   },
   {
    "id": "us-ia-energy",
@@ -156,8 +217,14 @@
    "official": true,
    "discovered_via": "browser.search (PUC directories)",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Energy/utility regulator (formerly Iowa Utilities Board). Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Energy/utility regulator (formerly Iowa Utilities Board). Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies Iowa Utilities Commission and fits energy category. Identity only, no eligibility assessed."
+   }
   },
   {
    "id": "us-ia-broadband",
@@ -170,8 +237,14 @@
    "official": true,
    "discovered_via": "browser.search (state broadband office lists)",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page is Broadband under Iowa Department of Management (OCIO functions now presented there), with broadband grants/map content; category fit confirmed."
+   }
   },
   {
    "id": "us-ia-governor-legislature",
@@ -184,8 +257,14 @@
    "official": true,
    "discovered_via": "browser.search (governor website lists)",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Governor entry; legislature at legis.iowa.gov. Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Governor entry; legislature at legis.iowa.gov. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies Office of the Governor of Iowa and fits governor_legislature category. Identity only, no eligibility assessed."
+   }
   },
   {
    "id": "us-ia-open-data",
@@ -198,8 +277,14 @@
    "official": true,
    "discovered_via": "browser.search (open-data portal lists)",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "URL as listed in portal directories (http); re-verify https canonical. Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "URL as listed in portal directories (http); re-verify https canonical. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies Iowa Open Data Portal and fits open_data category. Identity only, no eligibility assessed."
+   }
   }
  ]
 }

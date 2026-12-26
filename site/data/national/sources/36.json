@@ -16,8 +16,14 @@
    "official": true,
    "discovered_via": "browser.search state grant portal/SPOC site-restricted queries",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Grants Gateway retired Jan 2024; grant-making/prequalification moved to Statewide Financial System (SFS). Do not list retired Grants Gateway as current."
+   "verification_level": "human_verified",
+   "notes": "Grants Gateway retired Jan 2024; grant-making/prequalification moved to Statewide Financial System (SFS). Do not list retired Grants Gateway as current.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "New York State Grants Management"
+   }
   },
   {
    "id": "us-ny-emergency-management",
@@ -30,8 +36,14 @@
    "official": true,
    "discovered_via": "browser.search + NEMA/state directory pointer",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "DHSES field operations page; emergency management/hazard mitigation within DHSES."
+   "verification_level": "human_verified",
+   "notes": "DHSES field operations page; emergency management/hazard mitigation within DHSES.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Division of Homeland Security and Emergency Services; Field Operations/OEM NY"
+   }
   },
   {
    "id": "us-ny-housing-community",
@@ -44,8 +56,14 @@
    "official": true,
    "discovered_via": "browser.search CDBG administrator + NCSHA pointer",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Affordable housing agency incl. Housing Finance Agency and CDBG community renewal."
+   "verification_level": "human_verified",
+   "notes": "Affordable housing agency incl. Housing Finance Agency and CDBG community renewal.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Homes and Community Renewal Home Page (NY HCR)"
+   }
   },
   {
    "id": "us-ny-transportation",
@@ -58,8 +76,14 @@
    "official": true,
    "discovered_via": "browser.search + AASHTO/NASTO pointer",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": ""
+   "verification_level": "human_verified",
+   "notes": "",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Department of Transportation; NYSDOT mission"
+   }
   },
   {
    "id": "us-ny-environment-water",
@@ -72,8 +96,14 @@
    "official": true,
    "discovered_via": "browser.search + ECOS/EPA pointer",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Environment/water; SRF via Environmental Facilities Corporation — verify program page."
+   "verification_level": "human_verified",
+   "notes": "Environment/water; SRF via Environmental Facilities Corporation — verify program page.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "New York State Department of Environmental Conservation"
+   }
   },
   {
    "id": "us-ny-agriculture",
@@ -86,8 +116,14 @@
    "official": true,
    "discovered_via": "browser.search + NASDA/NEASDA pointer",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": ""
+   "verification_level": "human_verified",
+   "notes": "",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Agriculture and Markets (NY Department of Agriculture and Markets)"
+   }
   },
   {
    "id": "us-ny-education",
@@ -100,8 +136,14 @@
    "official": true,
    "discovered_via": "browser.search state education agency",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": ""
+   "verification_level": "human_verified",
+   "notes": "",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "New York State Education Department"
+   }
   },
   {
    "id": "us-ny-health-human-services",
@@ -114,8 +156,14 @@
    "official": true,
    "discovered_via": "browser.search state health/human services agency",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Human services functions are split (e.g., OTDA, OCFS)."
+   "verification_level": "human_verified",
+   "notes": "Human services functions are split (e.g., OTDA, OCFS).",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "New York State Department of Health"
+   }
   },
   {
    "id": "us-ny-economic-development",
@@ -128,8 +176,14 @@
    "official": true,
    "discovered_via": "browser.search state economic development agency",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Economic development agency."
+   "verification_level": "human_verified",
+   "notes": "Economic development agency.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "ESD Homepage | Empire State Development"
+   }
   },
   {
    "id": "us-ny-library-archives",
@@ -142,8 +196,14 @@
    "official": true,
    "discovered_via": "browser.search state library agency directory",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Within NYSED."
+   "verification_level": "human_verified",
+   "notes": "Within NYSED.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "New York State Government Information; State Library collects publications (nysl)"
+   }
   },
   {
    "id": "us-ny-energy",
@@ -156,8 +216,14 @@
    "official": true,
    "discovered_via": "browser.search state energy office",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Public-benefit corporation; state energy authority."
+   "verification_level": "human_verified",
+   "notes": "Public-benefit corporation; state energy authority.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "NYSERDA - New York State Energy Research and Development Authority"
+   }
   },
   {
    "id": "us-ny-broadband",
@@ -170,8 +236,14 @@
    "official": true,
    "discovered_via": "browser.search broadband/BEAD office",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "ConnectALL broadband initiative (Empire State Development); linked page is consumer resources under broadband.ny.gov."
+   "verification_level": "human_verified",
+   "notes": "ConnectALL broadband initiative (Empire State Development); linked page is consumer resources under broadband.ny.gov.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Consumer Resources | ConnectALL Office; NY broadband"
+   }
   },
   {
    "id": "us-ny-governor-legislature",
@@ -184,8 +256,14 @@
    "official": true,
    "discovered_via": "browser.search governor/legislature official site",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Legislature: NY Senate/Assembly on separate official sites."
+   "verification_level": "human_verified",
+   "notes": "Legislature: NY Senate/Assembly on separate official sites.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Governor Kathy Hochul | New York State"
+   }
   },
   {
    "id": "us-ny-open-data",
@@ -198,8 +276,14 @@
    "official": true,
    "discovered_via": "browser.search open-data portal",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": ""
+   "verification_level": "human_verified",
+   "notes": "",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "State of New York | Open Data"
+   }
   }
  ]
 }

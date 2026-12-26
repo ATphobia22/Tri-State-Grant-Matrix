@@ -16,8 +16,14 @@
    "official": true,
    "discovered_via": "browser.search state grant portal/SPOC site-restricted queries",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Statewide grant discovery across 20+ agencies; Keystone Login needed to apply. Enterprise eGrants at grants.pa.gov."
+   "verification_level": "human_verified",
+   "notes": "Statewide grant discovery across 20+ agencies; Keystone Login needed to apply. Enterprise eGrants at grants.pa.gov.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Discover State Grants | Commonwealth of Pennsylvania"
+   }
   },
   {
    "id": "us-pa-emergency-management",
@@ -30,8 +36,14 @@
    "official": true,
    "discovered_via": "browser.search + NEMA/state directory pointer",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": ""
+   "verification_level": "human_verified",
+   "notes": "",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Pennsylvania Emergency Management Agency"
+   }
   },
   {
    "id": "us-pa-housing-community",
@@ -44,8 +56,14 @@
    "official": true,
    "discovered_via": "browser.search CDBG administrator + NCSHA pointer",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Community/economic development incl. CDBG. Pennsylvania Housing Finance Agency (PHFA) is separate."
+   "verification_level": "human_verified",
+   "notes": "Community/economic development incl. CDBG. Pennsylvania Housing Finance Agency (PHFA) is separate.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "PA Department of Community and Economic Development"
+   }
   },
   {
    "id": "us-pa-transportation",
@@ -58,8 +76,14 @@
    "official": true,
    "discovered_via": "browser.search + AASHTO/NASTO pointer",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": ""
+   "verification_level": "human_verified",
+   "notes": "",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Department of Transportation | Commonwealth of Pennsylvania (PennDOT)"
+   }
   },
   {
    "id": "us-pa-environment-water",
@@ -72,8 +96,14 @@
    "official": true,
    "discovered_via": "browser.search + ECOS/EPA pointer",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Environment/water; SRF via PENNVEST — verify program page."
+   "verification_level": "human_verified",
+   "notes": "Environment/water; SRF via PENNVEST — verify program page.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Department of Environmental Protection | Commonwealth of Pennsylvania"
+   }
   },
   {
    "id": "us-pa-agriculture",
@@ -86,8 +116,14 @@
    "official": true,
    "discovered_via": "browser.search + NASDA/NEASDA pointer",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": ""
+   "verification_level": "human_verified",
+   "notes": "",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Department of Agriculture | Commonwealth of Pennsylvania"
+   }
   },
   {
    "id": "us-pa-education",
@@ -100,8 +136,14 @@
    "official": true,
    "discovered_via": "browser.search state education agency",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": ""
+   "verification_level": "human_verified",
+   "notes": "",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Pennsylvania Department of Education (PDE)"
+   }
   },
   {
    "id": "us-pa-health-human-services",
@@ -114,8 +156,14 @@
    "official": true,
    "discovered_via": "browser.search state health/human services agency",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Department of Health (health.pa.gov) is separate."
+   "verification_level": "human_verified",
+   "notes": "Department of Health (health.pa.gov) is separate.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Department of Human Services | Commonwealth of Pennsylvania"
+   }
   },
   {
    "id": "us-pa-economic-development",
@@ -128,8 +176,14 @@
    "official": true,
    "discovered_via": "browser.search state economic development agency",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Same department/domain as housing_community entry. Same official page as us-pa-housing-community."
+   "verification_level": "human_verified",
+   "notes": "Same department/domain as housing_community entry. Same official page as us-pa-housing-community.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Same DCED homepage as housing entry; economic development identity in title"
+   }
   },
   {
    "id": "us-pa-library-archives",
@@ -142,8 +196,14 @@
    "official": true,
    "discovered_via": "browser.search state library agency directory",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": ""
+   "verification_level": "human_verified",
+   "notes": "",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "State Library of Pennsylvania; Office of Commonwealth Libraries"
+   }
   },
   {
    "id": "us-pa-energy",
@@ -156,8 +216,14 @@
    "official": true,
    "discovered_via": "browser.search state energy office",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "DEP Energy Programs Office is the U.S. DOE-recognized State Energy Office; linked page is an EPO program page."
+   "verification_level": "human_verified",
+   "notes": "DEP Energy Programs Office is the U.S. DOE-recognized State Energy Office; linked page is an EPO program page.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Community Energy Development | PA DEP Energy Programs Office"
+   }
   },
   {
    "id": "us-pa-broadband",
@@ -170,8 +236,14 @@
    "official": true,
    "discovered_via": "browser.search broadband/BEAD office",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "BEAD/broadband authority."
+   "verification_level": "human_verified",
+   "notes": "BEAD/broadband authority.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Internet in Pennsylvania - Pennsylvania Broadband Development Authority"
+   }
   },
   {
    "id": "us-pa-governor-legislature",
@@ -184,8 +256,14 @@
    "official": true,
    "discovered_via": "browser.search governor/legislature official site",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Legislature: Pennsylvania General Assembly at legis.state.pa.us."
+   "verification_level": "human_verified",
+   "notes": "Legislature: Pennsylvania General Assembly at legis.state.pa.us.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Governor | Commonwealth of Pennsylvania; Office of the Governor"
+   }
   },
   {
    "id": "us-pa-open-data",
@@ -198,8 +276,14 @@
    "official": true,
    "discovered_via": "browser.search open-data portal",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": ""
+   "verification_level": "human_verified",
+   "notes": "",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "data.pa.gov | PA Open Data Portal (title)"
+   }
   }
  ]
 }

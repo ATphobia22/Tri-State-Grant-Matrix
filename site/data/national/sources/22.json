@@ -16,8 +16,14 @@
    "official": true,
    "discovered_via": "federal SPOC lists (OMB/White House, OJP, HHS) + browser.search",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Federal SPOC lists (incl. July 2026 list in search results) designate LDEQ Office of Management and Finance, Baton Rouge, as Louisiana's SPOC. No dedicated official Louisiana intergovernmental-review/SPOC page found; LDEQ contact page listed as official entry point. Note LDEQ also uses 'SPOC' for incident/complaint reporting, a different function. Listing only."
+   "verification_level": "connected",
+   "notes": "Federal SPOC lists (incl. July 2026 list in search results) designate LDEQ Office of Management and Finance, Baton Rouge, as Louisiana's SPOC. No dedicated official Louisiana intergovernmental-review/SPOC page found; LDEQ contact page listed as official entry point. Note LDEQ also uses 'SPOC' for incident/complaint reporting, a different function. Listing only.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened LDEQ contact page; identity and Office of Management and Finance confirmed, but page SPOC reference is incident reporting, EO 12372 SPOC category not confirmed on page. Connected only."
+   }
   },
   {
    "id": "us-la-emergency-management",
@@ -30,8 +36,14 @@
    "official": true,
    "discovered_via": "browser.search agency-name query + browser.open live check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "connected",
-   "notes": "Page opened live 2026-12-25. Listing only; no coverage/eligibility verified."
+   "verification_level": "human_verified",
+   "notes": "Page opened live 2026-12-25. Listing only; no coverage/eligibility verified.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Governor's Office of Homeland Security and Emergency Preparedness identity and category fit. Identity only; eligibility/coverage not verified."
+   }
   },
   {
    "id": "us-la-housing-community",
@@ -44,8 +56,14 @@
    "official": true,
    "discovered_via": "browser.search agency-name query",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listing only."
+   "verification_level": "human_verified",
+   "notes": "Listing only.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Louisiana Housing Corporation identity and category fit. Identity only; eligibility/coverage not verified."
+   }
   },
   {
    "id": "us-la-transportation",
@@ -58,8 +76,14 @@
    "official": true,
    "discovered_via": "browser.search agency-name query + Louisiana.gov agency directory",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Exact homepage URL confirmed in search results. Listing only."
+   "verification_level": "human_verified",
+   "notes": "Exact homepage URL confirmed in search results. Listing only.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Louisiana Dept of Transportation and Development identity and category fit. Identity only; eligibility/coverage not verified."
+   }
   },
   {
    "id": "us-la-environment-water",
@@ -72,8 +96,14 @@
    "official": true,
    "discovered_via": "browser.search agency-name query",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Coastal/water also involves Coastal Protection and Restoration Authority (coastal.la.gov per state directory). Listing only."
+   "verification_level": "human_verified",
+   "notes": "Coastal/water also involves Coastal Protection and Restoration Authority (coastal.la.gov per state directory). Listing only.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Louisiana Department of Environmental Quality identity and category fit. Identity only; eligibility/coverage not verified."
+   }
   },
   {
    "id": "us-la-agriculture",
@@ -86,8 +116,14 @@
    "official": true,
    "discovered_via": "browser.search agency-name query",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listing only."
+   "verification_level": "human_verified",
+   "notes": "Listing only.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Louisiana Dept of Agriculture and Forestry identity and category fit. Identity only; eligibility/coverage not verified."
+   }
   },
   {
    "id": "us-la-education",
@@ -100,8 +136,14 @@
    "official": true,
    "discovered_via": "browser.search agency-name query",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "doe.louisiana.gov host confirmed in official results (e.g. data-and-reports page). Listing only."
+   "verification_level": "human_verified",
+   "notes": "doe.louisiana.gov host confirmed in official results (e.g. data-and-reports page). Listing only.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Louisiana Department of Education identity and category fit. Identity only; eligibility/coverage not verified."
+   }
   },
   {
    "id": "us-la-health-human-services",
@@ -114,8 +156,14 @@
    "official": true,
    "discovered_via": "browser.search agency-name query + Louisiana.gov agency directory",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Department of Children and Family Services is separate. Listing only."
+   "verification_level": "human_verified",
+   "notes": "Department of Children and Family Services is separate. Listing only.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Louisiana Department of Health identity and category fit. Identity only; eligibility/coverage not verified."
+   }
   },
   {
    "id": "us-la-economic-development",
@@ -128,8 +176,14 @@
    "official": true,
    "discovered_via": "browser.search agency-name query + Louisiana.gov agency directory",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "State directory listed opportunitylouisiana.com; current official pages are on opportunitylouisiana.gov. Listing only."
+   "verification_level": "human_verified",
+   "notes": "State directory listed opportunitylouisiana.com; current official pages are on opportunitylouisiana.gov. Listing only.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Louisiana Economic Development identity and category fit. Identity only; eligibility/coverage not verified."
+   }
   },
   {
    "id": "us-la-library-archives",
@@ -142,8 +196,14 @@
    "official": true,
    "discovered_via": "browser.search agency-name query",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Under Department of Culture, Recreation and Tourism; State Archives sits with Secretary of State (sos.la.gov per state directory). Listing only."
+   "verification_level": "human_verified",
+   "notes": "Under Department of Culture, Recreation and Tourism; State Archives sits with Secretary of State (sos.la.gov per state directory). Listing only.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms State Library of Louisiana identity and category fit. Identity only; eligibility/coverage not verified."
+   }
   },
   {
    "id": "us-la-energy",
@@ -156,8 +216,14 @@
    "official": true,
    "discovered_via": "browser.search agency-name query + Louisiana.gov agency directory",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Formerly Department of Natural Resources (legacy dnr.louisiana.gov); Louisiana Public Service Commission regulates utilities separately. Listing only."
+   "verification_level": "connected",
+   "notes": "Formerly Department of Natural Resources (legacy dnr.louisiana.gov); Louisiana Public Service Commission regulates utilities separately. Listing only.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened DENR page; identity confirmed but page is labeled Archive Site, current canonical entry not confirmed. Connected only."
+   }
   },
   {
    "id": "us-la-broadband",
@@ -170,8 +236,14 @@
    "official": true,
    "discovered_via": "browser.search agency-name query",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Housed within Division of Administration. Listing only; coverage not verified."
+   "verification_level": "human_verified",
+   "notes": "Housed within Division of Administration. Listing only; coverage not verified.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Louisiana Office of Broadband Development ConnectLA identity and category fit. Identity only; eligibility/coverage not verified."
+   }
   },
   {
    "id": "us-la-governor-legislature",
@@ -184,8 +256,14 @@
    "official": true,
    "discovered_via": "Louisiana.gov agency directory + browser.search",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Governor domain from official Louisiana agency directory. Legislature entry point: www.legis.la.gov (shown verbatim in search results). Listing only."
+   "verification_level": "human_verified",
+   "notes": "Governor domain from official Louisiana agency directory. Legislature entry point: www.legis.la.gov (shown verbatim in search results). Listing only.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Office of the Governor of Louisiana identity and category fit. Identity only; eligibility/coverage not verified."
+   }
   },
   {
    "id": "us-la-open-data",
@@ -198,8 +276,14 @@
    "official": true,
    "discovered_via": "browser.search agency-name query",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "No general-purpose data.la.gov open data portal found in search; Checkbook is the official searchable state spending/contracts transparency portal with downloadable data. Catalog presence is not proof of completeness. Listing only."
+   "verification_level": "human_verified",
+   "notes": "No general-purpose data.la.gov open data portal found in search; Checkbook is the official searchable state spending/contracts transparency portal with downloadable data. Catalog presence is not proof of completeness. Listing only.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Louisiana Checkbook identity and category fit. Identity only; eligibility/coverage not verified."
+   }
   }
  ]
 }

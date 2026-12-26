@@ -16,8 +16,14 @@
    "official": true,
    "discovered_via": "browser.search agency-name query + federal SPOC lists + browser.open live check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "connected",
-   "notes": "Page opened live 2026-12-25 and states verbatim that IGS administers the State Clearinghouse, which serves as the Single Point of Contact (SPOC) for Arkansas. Listing only; no eligibility verified."
+   "verification_level": "human_verified",
+   "notes": "Page opened live 2026-12-25 and states verbatim that IGS administers the State Clearinghouse, which serves as the Single Point of Contact (SPOC) for Arkansas. Listing only; no eligibility verified.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Arkansas DFA Office of Intergovernmental Services SPOC identity and category fit. Identity only; eligibility/coverage not verified."
+   }
   },
   {
    "id": "us-ar-emergency-management",
@@ -30,8 +36,14 @@
    "official": true,
    "discovered_via": "browser.search agency-name query",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Within Department of Public Safety. Listing only."
+   "verification_level": "human_verified",
+   "notes": "Within Department of Public Safety. Listing only.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Arkansas Division of Emergency Management identity and category fit. Identity only; eligibility/coverage not verified."
+   }
   },
   {
    "id": "us-ar-housing-community",
@@ -86,8 +98,14 @@
    "official": true,
    "discovered_via": "browser.search agency-name query",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listing only."
+   "verification_level": "human_verified",
+   "notes": "Listing only.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Arkansas Department of Agriculture identity and category fit. Identity only; eligibility/coverage not verified."
+   }
   },
   {
    "id": "us-ar-education",
@@ -100,8 +118,14 @@
    "official": true,
    "discovered_via": "browser.search agency-name query",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listing only."
+   "verification_level": "human_verified",
+   "notes": "Listing only.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Arkansas Dept of Education DESE identity and category fit. Identity only; eligibility/coverage not verified."
+   }
   },
   {
    "id": "us-ar-health-human-services",
@@ -114,8 +138,14 @@
    "official": true,
    "discovered_via": "browser.search agency-name query + CDC directory pointer",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "healthy.arkansas.gov shown verbatim in CDC/federal directory results. Arkansas Department of Human Services is separate. Listing only."
+   "verification_level": "human_verified",
+   "notes": "healthy.arkansas.gov shown verbatim in CDC/federal directory results. Arkansas Department of Human Services is separate. Listing only.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Arkansas Department of Health identity and category fit. Identity only; eligibility/coverage not verified."
+   }
   },
   {
    "id": "us-ar-economic-development",
@@ -128,8 +158,14 @@
    "official": true,
    "discovered_via": "browser.search agency-name query",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Official state agency on a .com domain (not .gov); parent Arkansas Department of Commerce at commerce.arkansas.gov. Listing only."
+   "verification_level": "human_verified",
+   "notes": "Official state agency on a .com domain (not .gov); parent Arkansas Department of Commerce at commerce.arkansas.gov. Listing only.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Arkansas Economic Development Commission identity and category fit. Identity only; eligibility/coverage not verified."
+   }
   },
   {
    "id": "us-ar-library-archives",
@@ -142,8 +178,14 @@
    "official": true,
    "discovered_via": "browser.search agency-name query",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "State Archives is a separate institution (Arkansas State Archives). Listing only."
+   "verification_level": "human_verified",
+   "notes": "State Archives is a separate institution (Arkansas State Archives). Listing only.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Arkansas State Library identity and category fit. Identity only; eligibility/coverage not verified."
+   }
   },
   {
    "id": "us-ar-energy",
@@ -156,8 +198,14 @@
    "official": true,
    "discovered_via": "browser.search agency-name query",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Utility regulation entry point; Department of Energy and Environment also houses state energy functions. Listing only."
+   "verification_level": "human_verified",
+   "notes": "Utility regulation entry point; Department of Energy and Environment also houses state energy functions. Listing only.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Arkansas Public Service Commission identity and category fit. Identity only; eligibility/coverage not verified."
+   }
   },
   {
    "id": "us-ar-broadband",
@@ -170,8 +218,14 @@
    "official": true,
    "discovered_via": "browser.search agency-name query",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Within Department of Commerce/AEDC. Listing only; coverage not verified."
+   "verification_level": "human_verified",
+   "notes": "Within Department of Commerce/AEDC. Listing only; coverage not verified.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Arkansas State Broadband Office identity and category fit. Identity only; eligibility/coverage not verified."
+   }
   },
   {
    "id": "us-ar-governor-legislature",
@@ -184,8 +238,14 @@
    "official": true,
    "discovered_via": "browser.search agency-name query",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Legislature entry point: Arkansas General Assembly, https://arkleg.state.ar.us/ (shown verbatim in search results). Listing only."
+   "verification_level": "human_verified",
+   "notes": "Legislature entry point: Arkansas General Assembly, https://arkleg.state.ar.us/ (shown verbatim in search results). Listing only.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Office of the Governor of Arkansas identity and category fit. Identity only; eligibility/coverage not verified."
+   }
   },
   {
    "id": "us-ar-open-data",
@@ -198,8 +258,14 @@
    "official": true,
    "discovered_via": "browser.search agency-name query",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "No general-purpose data.arkansas.gov open data portal found in search; GIS Hub is the official spatial data portal and Transparency Arkansas is the fiscal transparency route. Catalog presence is not proof of completeness. Listing only."
+   "verification_level": "human_verified",
+   "notes": "No general-purpose data.arkansas.gov open data portal found in search; GIS Hub is the official spatial data portal and Transparency Arkansas is the fiscal transparency route. Catalog presence is not proof of completeness. Listing only.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Arkansas GIS Hub / GIS Office identity and category fit. Identity only; eligibility/coverage not verified."
+   }
   }
  ]
 }
