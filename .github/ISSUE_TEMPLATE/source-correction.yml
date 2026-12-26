@@ -1,0 +1,77 @@
+name: Source / lighthouse correction
+description: An official source ("lighthouse") link, registry entry, or jurisdiction fact is wrong, broken, or missing.
+title: "[Source correction] "
+labels: ["source-correction", "needs-source-review"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Lighthouses are registered official sources — state and federal
+        agency pages a community can trust as a starting point. "Listed /
+        connected" means the source is registered and reachable; it is not
+        proof of a verified facility, coverage, or eligibility. Please do
+        not post personal data or credentials in this public issue.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of correction is this?
+      options:
+        - Broken or moved link
+        - Wrong agency / category / state assignment
+        - Missing official source that should be registered
+        - Source should be marked UNAVAILABLE or removed
+        - Jurisdiction fact is wrong (county, township, city, FIPS…)
+    validations:
+      required: true
+  - type: input
+    id: entry
+    attributes:
+      label: Entry name as shown on the site (or the missing source's name)
+      placeholder: "e.g. Indiana DHS — Hazard Mitigation"
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Where did you see it?
+      placeholder: "https://tri-state-grant-matrix.pages.dev/lighthouses"
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong, and what should it be?
+    validations:
+      required: true
+  - type: input
+    id: official-url
+    attributes:
+      label: Official URL (the agency's own page)
+      placeholder: "https://www.in.gov/dhs/…"
+    validations:
+      required: true
+  - type: input
+    id: retrieved
+    attributes:
+      label: Date you retrieved that source (YYYY-MM-DD)
+      placeholder: "2026-12-25"
+    validations:
+      required: true
+  - type: dropdown
+    id: level
+    attributes:
+      label: Level of government
+      options:
+        - Federal
+        - State
+        - County
+        - Township / city / town
+        - Nonprofit / education (registered resource)
+        - Not sure
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: The URL above is the official agency page, not a third-party summary.
+          required: true
+        - label: This issue contains no personal data or credentials.
+          required: true

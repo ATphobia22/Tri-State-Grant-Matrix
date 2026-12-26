@@ -1,0 +1,67 @@
+/* i-CARE GODFirst Edition — shared accessibility layer (WCAG 2.2 AA).
+   Loaded last on every page; overrides only focus visibility, target size,
+   control borders, motion, and small-viewport overflow. No layout redesign. */
+
+/* Skip link (dashboard already had .skip; other pages use .skip-link) */
+.skip-link,.skip{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;white-space:nowrap}
+.skip-link:focus,.skip:focus{position:fixed;left:8px;top:8px;width:auto;height:auto;min-height:44px;
+  display:inline-flex;align-items:center;padding:10px 16px;background:#fff;color:#0b2a4a;
+  font-weight:800;border-radius:9px;z-index:999;white-space:normal}
+
+/* Visible focus everywhere (2.4.7 / 1.4.11): #b8860b is 3.25:1 on white,
+   3.01:1 on #f3f7f5, 4.47:1 on navy, 3.74:1 on deep teal; the white ring
+   separates it from dark/green controls. Replaces pale-gold outlines
+   (#f3c873 = 1.58:1, #e1ad3d = 2.05:1 on white) and apply.html's none. */
+:focus-visible{outline:3px solid #b8860b!important;outline-offset:2px;box-shadow:0 0 0 2px #fff}
+.dot:focus{stroke:#7a4d00;stroke-width:3}
+
+/* Tap targets >=44px where feasible (2.5.8 AA floor is 24px; 44 = Apple HIG) */
+button,.action,.tab,summary{min-height:44px}
+.action,button.tab{display:inline-flex;align-items:center;justify-content:center}
+header nav a,nav a{display:inline-block;padding-top:12px;padding-bottom:12px}
+aside nav a{padding-top:12px;padding-bottom:12px} /* dashboard sidebar links */
+.doc-grid a,.record-links a{display:flex;align-items:center;min-height:44px}
+summary{padding-top:10px;padding-bottom:10px;cursor:pointer}
+input:not([type=checkbox]):not([type=radio]),select,textarea{min-height:44px}
+/* 16px form text stops iOS Safari focus auto-zoom (dashboard search, etc.) */
+input:not([type=checkbox]):not([type=radio]),select,textarea{font-size:max(16px,1em)}
+.check-item input[type=checkbox]{width:24px;height:24px}
+
+/* Control boundaries >=3:1 (1.4.11): #5f7a6e = 4.67:1 on white,
+   replacing #bbd3c8 = 1.58:1. */
+input:not([type=checkbox]):not([type=radio]),select,textarea{border:1px solid #5f7a6e}
+
+/* Long official URLs / IDs must never force horizontal scroll at 375px */
+a,code{overflow-wrap:anywhere}
+p,li,td,th,.card{overflow-wrap:break-word}
+img,svg,video{max-width:100%}
+[hidden]{display:none!important}
+
+/* Lighthouse map dots: enlarge hit area where CSS geometry is supported
+   (progressive enhancement; the State <select> remains the equivalent
+   fully-accessible control — see REPORT.md). */
+.dot{r:13px}
+
+/* Small viewports: grid tracks may shrink below their desktop minimum
+   instead of overflowing (320–375px reflow, 1.4.10) */
+@media (max-width:480px){
+  .grid,.card-grid,.door,.er,.stategrid,.geo-grid{
+    grid-template-columns:repeat(auto-fill,minmax(min(240px,100%),1fr))}
+  .controls{grid-template-columns:1fr}
+  body>main{padding-left:13px;padding-right:13px}
+  .panel{padding:14px}
+  th,td{padding:8px 6px}
+}
+
+/* Reduced motion (2.3.3 / prefers-reduced-motion): only index had this,
+   via command-center.css. Note: JS scrollIntoView({behavior:"smooth"})
+   still needs the code change listed in REPORT.md. */
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}
+}
+
+/* Windows High Contrast / forced colors */
+@media (forced-colors:active){
+  :focus-visible{outline:3px solid Highlight!important;box-shadow:none}
+  .action,button,.tab{border:1px solid ButtonText}
+}

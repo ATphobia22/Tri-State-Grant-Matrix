@@ -1,0 +1,64 @@
+name: Accessibility report
+description: Something is hard or impossible to use — small phone, screen reader, keyboard, slow connection, language, or anything else.
+title: "[Accessibility] "
+labels: ["accessibility"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Equal capability is a ground rule of this project: a township of 300
+        on a 375px phone and a slow connection gets the same platform as a
+        large city on desktop. If any step is unclear or unusable, that is
+        a bug — thank you for reporting it. Please do not post personal
+        data or credentials in this public issue; describe the barrier, not
+        yourself, unless you choose to share.
+  - type: input
+    id: page
+    attributes:
+      label: Page where it happens
+      placeholder: "https://tri-state-grant-matrix.pages.dev/dashboard"
+    validations:
+      required: true
+  - type: textarea
+    id: barrier
+    attributes:
+      label: What were you trying to do, and what got in the way?
+    validations:
+      required: true
+  - type: dropdown
+    id: barrier-kind
+    attributes:
+      label: Barrier kind (closest match)
+      options:
+        - Screen reader
+        - Keyboard-only navigation
+        - Small screen / zoom / text size
+        - Color contrast / color-only meaning
+        - Slow connection / page weight / timeout
+        - Language / reading level / translation
+        - Motion / animation
+        - Other
+  - type: input
+    id: device
+    attributes:
+      label: Device, browser, and assistive technology (if you are comfortable sharing)
+      placeholder: "e.g. iPhone 11, Safari, VoiceOver"
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open …
+        2. Tap / tab to …
+        3. What happens instead of what you expected
+  - type: textarea
+    id: workaround
+    attributes:
+      label: Did you find a workaround? What would "fixed" look like for you?
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: This issue contains no personal data or credentials.
+          required: true

@@ -76,7 +76,17 @@ const RANK = { open: 0, closing_soon: 0, pathway: 1, verify: 2, unavailable: 3, 
 async function render() {
   const scope = $("#usgm-scope").value, cat = $("#usgm-cat").value,
     q = $("#usgm-q").value.trim().toLowerCase(), sort = $("#usgm-sort").value;
-  let list = await recordsForScope(scope);
+  let list;
+  try {
+    list = await recordsForScope(scope);
+  } catch (err) {
+    $("#usgm-summary").textContent =
+      "United States Grant Matrix data UNAVAILABLE for this view — reload, or browse the generated shards in the repository. " + err.message;
+    $("#usgm-cards").innerHTML =
+      `<div class="panel"><h3>Data UNAVAILABLE</h3><p class="small">The shard for this view failed to load. Missing data is UNAVAILABLE, never invented.</p></div>`;
+    $("#usgm-more").hidden = true;
+    return;
+  }
   list = list.filter((r) =>
     (!cat || r.category === cat || r.category_label === cat) &&
     (!q || `${r.title} ${r.agency} ${r.category_label} ${r.state} ${r.notes || ""}`.toLowerCase().includes(q)));
@@ -107,8 +117,14 @@ async function workerStatus(scope) {
       const d = await r.json();
       $("#usgm-summary").textContent +=
         ` Live Worker route connected for ${scope} (${d.total} aggregated; eligibility_verified: ${d.eligibility_verified}).`;
+    } else {
+      $("#usgm-summary").textContent +=
+        ` Live Worker route UNAVAILABLE for ${scope} (${r.status}) — showing the dated snapshot.`;
     }
-  } catch (_) { /* snapshot fallback is the honest default */ }
+  } catch (_) {
+    $("#usgm-summary").textContent +=
+      ` Live Worker route UNAVAILABLE for ${scope} — showing the dated snapshot.`;
+  }
 }
 
 async function init() {
@@ -151,7 +167,7 @@ async function init() {
     workerStatus(scopeSel.value);
   } catch (err) {
     $("#usgm-summary").textContent =
-      "United States Grant Matrix data unavailable — reload, or browse the generated shards in the repository. " + err.message;
+      "United States Grant Matrix data UNAVAILABLE — reload, or browse the generated shards in the repository. " + err.message;
     console.error(err);
   }
 }

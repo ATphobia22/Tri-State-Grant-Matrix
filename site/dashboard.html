@@ -3,6 +3,18 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>i-CARE GODFirst Edition Dashboard — National Community Care &amp; Grant Development Platform</title>
 <meta name="description" content="Care resources, beacons, and active grant opportunities for every state, DC, and Puerto Rico. Listed/connected sources with honest verification levels — verify eligibility in the agency notice.">
+<link rel="canonical" href="https://tri-state-grant-matrix.pages.dev/dashboard">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="i-CARE GODFirst Edition">
+<meta property="og:title" content="i-CARE GODFirst Edition Dashboard — National Community Care &amp; Grant Development Platform">
+<meta property="og:description" content="Care resources, beacons, and active grant opportunities for every state, DC, and Puerto Rico. Listed/connected sources with honest verification levels — verify eligibility in the agency notice.">
+<meta property="og:url" content="https://tri-state-grant-matrix.pages.dev/dashboard">
+
+<meta name="twitter:title" content="i-CARE GODFirst Edition Dashboard — National Community Care &amp; Grant Development Platform">
+<meta name="twitter:description" content="Care resources, beacons, and active grant opportunities for every state, DC, and Puerto Rico. Listed/connected sources with honest verification levels — verify eligibility in the agency notice.">
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./icons/apple-touch-icon.png"><link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32.png"><link rel="icon" type="image/png" sizes="16x16" href="./icons/favicon-16.png"><meta property="og:image" content="https://tri-state-grant-matrix.pages.dev/icons/og-image.png"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#103c39">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'self' https://tri-state-grants-api.atphobia22.workers.dev; img-src 'self' data:">
 <style>
 :root{--navy:#0b2a4a;--navy2:#123a63;--teal:#0e6b5c;--green:#1a7f37;--gold:#b8860b;--bg:#eef3f6;--card:#fff;--ink:#14232e;--mut:#47606e;--line:#d3dee6;--red:#b42318;--amber:#93370d}
@@ -42,7 +54,7 @@ th{color:var(--mut);font-size:12px;text-transform:uppercase;letter-spacing:.04em
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}.stat{border:1px solid var(--line);border-radius:12px;padding:12px}.stat b{font-size:24px;display:block}.stategrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}.stategrid button{text-align:left;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;cursor:pointer;font:inherit;min-height:64px}.stategrid button:hover,.stategrid button:focus{border-color:var(--teal)}
 footer{max-width:1280px;margin:auto;padding:0 14px 40px;color:var(--mut);font-size:14px}
 @media(max-width:760px){.layout{grid-template-columns:1fr}aside{position:static}aside nav{display:grid;grid-template-columns:1fr 1fr}}
-</style></head><body>
+</style><link rel="stylesheet" href="./a11y.css"></head><body>
 <a class="skip" href="#main">Skip to dashboard</a>
 <header class="top"><div class="wrap">
 <div class="brand">i-CARE GODFirst Edition<small>Love • Grace • Mercy &nbsp;|&nbsp; People • Place • Purpose</small></div>
@@ -70,7 +82,7 @@ footer{max-width:1280px;margin:auto;padding:0 14px 40px;color:var(--mut);font-si
 <p class="small" style="color:#bcd7ea">God First — stewardship, service, and forgiveness. All are welcome, no matter what you call Him. No one left behind.</p>
 </aside>
 
-<main id="main">
+<main id="main" tabindex="-1">
 <section class="panel" id="overview" aria-labelledby="ovH">
 <h2 id="ovH">National Overview — All States</h2>
 <p class="mut" id="ovText">Every state, DC, and Puerto Rico in one platform. Pick any state for its complete dashboard — beacons, pathways, deadlines, pipeline, crisis watch, coverage, and sources. Opportunities and light first.</p>
@@ -178,7 +190,7 @@ with the selected state's emergency-management and health beacons in the Beacons
 <p><strong>i-CARE GODFirst Edition</strong> — free, open-source, zero-dollar. Data: U.S. Census Bureau Gazetteer geography; official state/federal source registry;
 Grants.gov discovery snapshot; Tri-State catalog (IN/KY/IL + federal). Missing data is UNAVAILABLE, never invented.
 A visualization is never evidence. Human authority remains final.</p>
-</footer>
+<nav aria-label="Help and legal"><a href="./help.html">Help &amp; Install</a> · <a href="./privacy.html">Privacy</a> · <a href="./terms.html">Terms &amp; disclaimer</a></nav></footer>
 
 <script>
 "use strict";
@@ -358,7 +370,7 @@ async function loadState(rec){
     const openPaths=shard.entries.filter(e=>e.url).length;
     $("pipeStats").innerHTML=[[openPaths,"Open pathways in "+rec.name],[reg+"/14","Beacon categories covered"],[shard.entries.filter(e=>e.verification_level==="connected").length,"Connected beacons"]].map(([n,l])=>`<div class="stat"><b>${esc(n)}</b>${esc(l)}</div>`).join("");
     // Connector route when live; snapshot above is the honest fallback.
-    renderAgent(rec.usps);fetch(`https://tri-state-grants-api.atphobia22.workers.dev/v1/usa/${rec.usps}/overview`).then(r=>{if(r.ok)$("provNote").textContent+=` Connector route /v1/usa/${rec.usps}/overview connected.`;}).catch(()=>{});
+    renderAgent(rec.usps);fetch(`https://tri-state-grants-api.atphobia22.workers.dev/v1/usa/${rec.usps}/overview`).then(r=>{$("provNote").textContent+=r.ok?` Connector route /v1/usa/${rec.usps}/overview connected.`:` Connector route /v1/usa/${rec.usps}/overview UNAVAILABLE (${r.status}) — showing the dated snapshot above.`;}).catch(()=>{$("provNote").textContent+=` Connector route /v1/usa/${rec.usps}/overview UNAVAILABLE — showing the dated snapshot above.`;});
   }catch(err){$("beaconGrid").innerHTML=`<div class="card">UNAVAILABLE — state shard failed to load (${esc(err.message)}).</div>`;renderPathways([]);renderProvenance([],"UNAVAILABLE");}
   renderDeadlines(rec.usps);
   renderCoverage(rec);

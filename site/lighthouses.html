@@ -3,6 +3,18 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Lighthouses — State &amp; Federal Grant Sources for Every Community</title>
 <meta name="description" content="Free registry of official state and federal grant sources and resources for every state, DC, and Puerto Rico. Listed/connected only — verify eligibility in the agency notice.">
+<link rel="canonical" href="https://tri-state-grant-matrix.pages.dev/lighthouses">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="i-CARE GODFirst Edition">
+<meta property="og:title" content="Lighthouses — State &amp; Federal Grant Sources for Every Community">
+<meta property="og:description" content="Free registry of official state and federal grant sources and resources for every state, DC, and Puerto Rico. Listed/connected only — verify eligibility in the agency notice.">
+<meta property="og:url" content="https://tri-state-grant-matrix.pages.dev/lighthouses">
+
+<meta name="twitter:title" content="Lighthouses — State &amp; Federal Grant Sources for Every Community">
+<meta name="twitter:description" content="Free registry of official state and federal grant sources and resources for every state, DC, and Puerto Rico. Listed/connected only — verify eligibility in the agency notice.">
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./icons/apple-touch-icon.png"><link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32.png"><link rel="icon" type="image/png" sizes="16x16" href="./icons/favicon-16.png"><meta property="og:image" content="https://tri-state-grant-matrix.pages.dev/icons/og-image.png"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#103c39">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'self' https://tri-state-grants-api.atphobia22.workers.dev; img-src 'self' data:">
 <style>
 :root{--ink:#17332e;--teal:#103c39;--gold:#b8860b;--bg:#f7f5ee;--card:#fff;--mut:#476c62;--line:#d8e2da}
@@ -26,14 +38,14 @@ table{border-collapse:collapse;font-size:12px}th,td{border:1px solid var(--line)
 .dot{fill:var(--gold);stroke:#7a5a00;cursor:pointer}.dot:hover,.dot:focus{fill:#ffd75e}
 .notice{background:#fff8e1;border:1px solid #ecd28a;border-radius:10px;padding:10px 12px}
 @media(max-width:680px){.grid{grid-template-columns:1fr}header{padding:16px 13px}}
-</style></head><body>
+</style><link rel="stylesheet" href="./a11y.css"></head><body><a class="skip-link" href="#main">Skip to main content</a>
 <header>
 <h1>🗼 Lighthouses — where the light is</h1>
 <p>Official state &amp; federal grant sources and resources for <strong>every state, DC, and Puerto Rico</strong> — registered once, free for every community, so nobody has to search alone or duplicate work.</p>
 <p class="charter">God first. Stewardship, service, forgiveness, protect all — no one left behind, all are welcome, no matter what you call Him.</p>
 <p><a href="./us-grant-matrix.html" style="color:#ffe9a8">← United States Grant Matrix</a> · <a href="./" style="color:#ffe9a8">Home</a> · <a href="./dashboard.html" style="color:#ffe9a8">❤️ i-CARE GODFirst Edition Dashboard</a></p>
-<nav><a href="./index.html">Home</a> · <a href="./dashboard.html">Dashboard</a> · <a href="./us-grant-matrix.html">United States Grant Matrix</a> · <a href="./apply.html">Application Criteria</a></nav></header>
-<main>
+<nav aria-label="Platform"><a href="./index.html">Home</a> · <a href="./dashboard.html">Dashboard</a> · <a href="./us-grant-matrix.html">United States Grant Matrix</a> · <a href="./apply.html">Application Criteria</a></nav></header>
+<main id="main" tabindex="-1">
 <section class="panel" aria-labelledby="opp-h">
 <h2 id="opp-h">Opportunities shining now</h2>
 <p class="small">Open federal opportunities from the published Grants.gov discovery snapshot and the nine-county catalog — positive first. Deadlines are as published; the agency notice controls.</p>
@@ -43,7 +55,7 @@ table{border-collapse:collapse;font-size:12px}th,td{border:1px solid var(--line)
 <section class="panel" aria-labelledby="map-h">
 <h2 id="map-h">Where the lighthouses are</h2>
 <p class="small">One light per state at its Census Gazetteer internal point (placement DERIVED from those coordinates; not a facility location). Tap a light to load that state's sources.</p>
-<svg id="map" viewBox="0 0 1000 560" role="img" aria-label="Map of state lighthouse points"></svg>
+<svg id="map" viewBox="0 0 1000 560" role="group" aria-label="Map of state lighthouse points"></svg>
 <p class="small" id="map-note"></p>
 </section>
 
@@ -80,11 +92,11 @@ table{border-collapse:collapse;font-size:12px}th,td{border:1px solid var(--line)
 "use strict";
 const $=s=>document.querySelector(s), esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const CAT={grants_spoc:"Grants / SPOC",emergency_management:"Emergency mgmt",housing_community:"Housing / CDBG",transportation:"Transportation",environment_water:"Environment / water",agriculture:"Agriculture",education:"Education",health_human_services:"Health / human services",economic_development:"Economic development",library_archives:"Library / archives",energy:"Energy",broadband:"Broadband",governor_legislature:"Governor / legislature",open_data:"Open data"};
-let index=null,states=[],shardCache={},shown=60,current=[];
+let index=null,states=[],shardCache={},shown=60,current=[];const failedShards=new Set();
 async function getJSON(u){const r=await fetch(u);if(!r.ok)throw new Error(u+" "+r.status);return r.json()}
 async function loadShard(fips){if(shardCache[fips])return shardCache[fips];
  const path=fips==="00"?"./data/national/sources/federal.json":"./data/national/sources/"+fips+".json";
- try{const d=await getJSON(path);shardCache[fips]=d.entries||[]}catch(e){shardCache[fips]=[]}
+ try{const d=await getJSON(path);shardCache[fips]=d.entries||[]}catch(e){shardCache[fips]=[];failedShards.add(path)}
  return shardCache[fips]}
 async function allEntries(){const out=[];
  for(const s of states)out.push(...await loadShard(s.fips));
@@ -101,9 +113,9 @@ async function render(){const q=$("#q").value.trim().toLowerCase(),st=$("#state"
  current=entries.filter(e=>(!cat||e.category===cat)&&(!lvl||e.verification_level===lvl)&&
   (!q||(e.name+" "+e.category+" "+e.state+" "+(e.notes||"")).toLowerCase().includes(q)))
   .sort((a,b)=>(a.verification_level==="unavailable")-(b.verification_level==="unavailable")||a.state.localeCompare(b.state));
- $("#results").innerHTML=current.slice(0,shown).map(card).join("")||'<p class="small">No sources match — try clearing a filter. The light is still there.</p>';
+ $("#results").innerHTML=current.slice(0,shown).map(card).join("")||(failedShards.size?'<p class="small">UNAVAILABLE — registry shard(s) failed to load; no sources can be shown for this view. Please reload.</p>':'<p class="small">No sources match — try clearing a filter. The light is still there.</p>');
  $("#more").hidden=current.length<=shown;
- $("#summary").textContent=current.length+" lighthouses shown. Listed/connected only — not proof of verified facilities, coverage, or eligibility. The agency notice controls."}
+ $("#summary").textContent=current.length+" lighthouses shown. Listed/connected only — not proof of verified facilities, coverage, or eligibility. The agency notice controls."+(failedShards.size?" UNAVAILABLE: "+failedShards.size+" registry shard(s) failed to load ("+[...failedShards].join(", ")+") — shown results may be incomplete.":"")}
 function drawMap(){const svg=$("#map");const pts=states.filter(s=>s.lon>-172&&s.lon<-60&&s.lat>15&&s.lat<72);
  const xs=pts.map(s=>s.lon),ys=pts.map(s=>s.lat);
  const x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys);
@@ -117,7 +129,7 @@ function drawCoverage(){const cats=index.categories;
  for(const st of Object.keys(index.coverage).sort()){h+="<tr><th>"+esc(st)+"</th>"+cats.map(c=>{const v=index.coverage[st][c];
   return "<td>"+(v==="connected"?"●":v==="listed"?"○":"—")+"</td>"}).join("")+"</tr>"}
  $("#coverage").innerHTML=h}
-async function opportunities(){const box=$("#opportunities");const cards=[];
+async function opportunities(){const box=$("#opportunities");const cards=[];let oppFailed=0;
  try{const d=await getJSON("./data/discovery.json");const seen=new Set();
   for(const topic of Object.values(d))for(const hit of (topic.hits||[])){
    if(seen.has(hit.id))continue;seen.add(hit.id);
@@ -126,13 +138,14 @@ async function opportunities(){const box=$("#opportunities");const cards=[];
    cards.push({title:hit.title,agency:hit.agency,close:hit.closeDate,
     url:"https://www.grants.gov/search-results-detail/"+hit.id});
    if(cards.length>=9)break}
- }catch(e){}
+ }catch(e){oppFailed++}
  try{const c=await getJSON("./data/catalog.json");const today=new Date().toISOString().slice(0,10);
   for(const p of c.programs.filter(p=>p.deadline&&p.deadline>=today).sort((a,b)=>a.deadline.localeCompare(b.deadline)).slice(0,6))
    cards.push({title:p.name,agency:p.scope+" · "+p.sector,close:p.deadline,url:p.official});
- }catch(e){}
+ }catch(e){oppFailed++}
  box.innerHTML=cards.slice(0,12).map(o=>'<article class="card"><span class="pill conn">Open opportunity</span><h3>'+esc(o.title)+'</h3><p class="small">'+esc(o.agency||"")+(o.close?" · closes "+esc(o.close):"")+'</p><p><a href="'+esc(o.url)+'" rel="noopener noreferrer">Official notice ↗</a></p></article>').join("")
-  ||'<p class="small">Opportunity snapshot unavailable right now — the lighthouses below still shine.</p>'}
+  ||'<p class="small">Opportunity snapshot UNAVAILABLE right now — the lighthouses below still shine.</p>';
+ if(oppFailed&&cards.length)box.innerHTML+='<p class="small">UNAVAILABLE: '+oppFailed+' opportunity source(s) failed to load — shown opportunities may be incomplete.</p>'}
 async function init(){try{
  index=await getJSON("./data/national/sources/index.json");
  const sj=await getJSON("./data/national/states.json");states=sj.records||[];
@@ -142,6 +155,6 @@ async function init(){try{
  drawMap();drawCoverage();opportunities();await render();
  for(const id of ["q","state","category","level"])$( "#"+id).addEventListener(id==="q"?"input":"change",()=>{shown=60;render()});
  $("#more").addEventListener("click",()=>{shown+=60;render()});
-}catch(e){$("#summary").textContent="Registry unavailable right now ("+e.message+"). Please reload — the data is also in the public repository."}}
+}catch(e){$("#summary").textContent="Registry UNAVAILABLE right now ("+e.message+"). Please reload — the data is also in the public repository."}}
 init();
-</script></body></html>
+</script><footer style="padding:16px;text-align:center"><nav aria-label="Help and legal"><a href="./help.html">Help &amp; Install</a> · <a href="./privacy.html">Privacy</a> · <a href="./terms.html">Terms &amp; disclaimer</a></nav><p>i-CARE GODFirst Edition · God First · Love · Grace · Mercy · Not a government site — verify eligibility and deadlines with the awarding agency.</p></footer></body></html>
