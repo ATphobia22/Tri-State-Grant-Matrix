@@ -2,7 +2,7 @@
  "schema": "icare.us-grant-matrix.v1",
  "module": "United States Grant Matrix",
  "platform": "i-CARE GODFirst Edition",
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "catalog_as_of": "2026-12-19",
  "honesty": "Listed/connected only — not proof of verified facilities, coverage, or government-program eligibility. Eligibility shown is examples; verify eligibility, geography, deadlines, and amounts in the current NOFO / agency guidance. Pathway records carry no deadline or amount unless an official source published one in the curated catalog.",
  "categories": [
@@ -87,14 +87,18 @@
   "curated_programs": 101,
   "curated_federal": 40,
   "duplicates_dropped": 0,
-  "records_total": 944
+  "records_total": 1306,
+  "state_programs": 362,
+  "state_programs_researched": 367,
+  "state_programs_already_in_matrix": 5
  },
  "layers": {
   "federal_opportunity": "Grants.gov discovery snapshot, status computed from published close date",
   "connector_opportunity": "6h connector snapshots when committed; absent = reported, not faked",
   "federal_pathway": "Federal lighthouse registry doors by category",
   "state_pathway": "State lighthouse registry doors by category, cadence + next-check, no invented deadlines",
-  "curated_program": "101-program verified-depth subset (FED + IN/IL/KY nine counties) integrated by scope tag"
+  "curated_program": "101-program verified-depth subset (FED + IN/IL/KY nine counties) integrated by scope tag",
+  "state_program": "State funding programs researched 2026-12-26 (367 across 52 jurisdictions, 294 human_verified / 73 listed; 5 already present as curated/pathway records and not duplicated). Funding type labeled grant vs revolving loan; deadline UNAVAILABLE + cadence where unpublished."
  },
  "connector_snapshots_used": [],
  "states": [
@@ -109,7 +113,8 @@
    "curated_programs": 0,
    "federal_opportunities_available": 81,
    "federal_pathways_available": 34,
-   "total_records": 14
+   "total_records": 22,
+   "state_programs": 8
   },
   {
    "state": "AK",
@@ -122,7 +127,8 @@
    "curated_programs": 0,
    "federal_opportunities_available": 81,
    "federal_pathways_available": 34,
-   "total_records": 14
+   "total_records": 22,
+   "state_programs": 8
   },
   {
    "state": "AZ",
@@ -135,7 +141,8 @@
    "curated_programs": 0,
    "federal_opportunities_available": 81,
    "federal_pathways_available": 34,
-   "total_records": 14
+   "total_records": 20,
+   "state_programs": 6
   },
   {
    "state": "AR",
@@ -148,7 +155,8 @@
    "curated_programs": 0,
    "federal_opportunities_available": 81,
    "federal_pathways_available": 34,
-   "total_records": 14
+   "total_records": 22,
+   "state_programs": 8
   },
   {
    "state": "CA",
@@ -161,7 +169,8 @@
    "curated_programs": 0,
    "federal_opportunities_available": 81,
    "federal_pathways_available": 34,
-   "total_records": 14
+   "total_records": 21,
+   "state_programs": 7
   },
   {
    "state": "CO",
@@ -174,7 +183,8 @@
    "curated_programs": 0,
    "federal_opportunities_available": 81,
    "federal_pathways_available": 34,
-   "total_records": 14
+   "total_records": 20,
+   "state_programs": 6
   },
   {
    "state": "CT",
@@ -187,7 +197,8 @@
    "curated_programs": 0,
    "federal_opportunities_available": 81,
    "federal_pathways_available": 34,
-   "total_records": 14
+   "total_records": 21,
+   "state_programs": 7
   },
   {
    "state": "DE",
@@ -200,7 +211,8 @@
    "curated_programs": 0,
    "federal_opportunities_available": 81,
    "federal_pathways_available": 34,
-   "total_records": 14
+   "total_records": 22,
+   "state_programs": 8
   },
   {
    "state": "DC",
@@ -213,7 +225,8 @@
    "curated_programs": 0,
    "federal_opportunities_available": 81,
    "federal_pathways_available": 34,
-   "total_records": 14
+   "total_records": 22,
+   "state_programs": 8
   },
   {
    "state": "FL",
@@ -226,7 +239,8 @@
    "curated_programs": 0,
    "federal_opportunities_available": 81,
    "federal_pathways_available": 34,
-   "total_records": 14
+   "total_records": 21,
+   "state_programs": 7
   },
   {
    "state": "GA",
@@ -239,7 +253,8 @@
    "curated_programs": 0,
    "federal_opportunities_available": 81,
    "federal_pathways_available": 34,
-   "total_records": 14
+   "total_records": 21,
+   "state_programs": 7
   },
   {
    "state": "HI",
@@ -252,7 +267,8 @@
    "curated_programs": 0,
    "federal_opportunities_available": 81,
    "federal_pathways_available": 34,
-   "total_records": 14
+   "total_records": 22,
+   "state_programs": 8
   },
   {
    "state": "ID",
@@ -265,7 +281,8 @@
    "curated_programs": 0,
    "federal_opportunities_available": 81,
    "federal_pathways_available": 34,
-   "total_records": 14
+   "total_records": 20,
+   "state_programs": 6
   },
   {
    "state": "IL",
@@ -278,7 +295,8 @@
    "curated_programs": 18,
    "federal_opportunities_available": 81,
    "federal_pathways_available": 34,
-   "total_records": 32
+   "total_records": 39,
+   "state_programs": 7
   },
   {
    "state": "IN",
@@ -291,7 +309,8 @@
    "curated_programs": 22,
    "federal_opportunities_available": 81,
    "federal_pathways_available": 34,
-   "total_records": 36
+   "total_records": 41,
+   "state_programs": 5
   },
   {
    "state": "IA",
@@ -304,7 +323,8 @@
    "curated_programs": 0,
    "federal_opportunities_available": 81,
    "federal_pathways_available": 34,
-   "total_records": 14
+   "total_records": 22,
+   "state_programs": 8
   },
   {
    "state": "KS",
@@ -317,7 +337,8 @@
    "curated_programs": 0,
    "federal_opportunities_available": 81,
    "federal_pathways_available": 34,
-   "total_records": 14
+   "total_records": 21,
+   "state_programs": 7
   },
   {
    "state": "KY",
@@ -330,7 +351,8 @@
    "curated_programs": 21,
    "federal_opportunities_available": 81,
    "federal_pathways_available": 34,
-   "total_records": 35
+   "total_records": 41,
+   "state_programs": 6
   },
   {
    "state": "LA",
@@ -343,7 +365,8 @@
    "curated_programs": 0,
    "federal_opportunities_available": 81,
    "federal_pathways_available": 34,
-   "total_records": 14
+   "total_records": 22,
+   "state_programs": 8
   },
   {
    "state": "ME",
@@ -356,7 +379,8 @@
    "curated_programs": 0,
    "federal_opportunities_available": 81,
    "federal_pathways_available": 34,
-   "total_records": 14
+   "total_records": 21,
+   "state_programs": 7
   },
   {
    "state": "MD",
@@ -369,7 +393,8 @@
    "curated_programs": 0,
    "federal_opportunities_available": 81,
    "federal_pathways_available": 34,
-   "total_records": 14
+   "total_records": 21,
+   "state_programs": 7
   },
   {
    "state": "MA",
@@ -382,7 +407,8 @@
    "curated_programs": 0,
    "federal_opportunities_available": 81,
    "federal_pathways_available": 34,
-   "total_records": 14
+   "total_records": 21,
+   "state_programs": 7
   },
   {
    "state": "MI",
@@ -395,7 +421,8 @@
    "curated_programs": 0,
    "federal_opportunities_available": 81,
    "federal_pathways_available": 34,
-   "total_records": 14
+   "total_records": 21,
+   "state_programs": 7
   },
   {
    "state": "MN",
@@ -408,7 +435,8 @@
    "curated_programs": 0,
    "federal_opportunities_available": 81,
    "federal_pathways_available": 34,
-   "total_records": 14
+   "total_records": 21,
+   "state_programs": 7
   },
   {
    "state": "MS",
@@ -421,7 +449,8 @@
    "curated_programs": 0,
    "federal_opportunities_available": 81,
    "federal_pathways_available": 34,
-   "total_records": 14
+   "total_records": 22,
+   "state_programs": 8
   },
   {
    "state": "MO",
@@ -434,7 +463,8 @@
    "curated_programs": 0,
    "federal_opportunities_available": 81,
    "federal_pathways_available": 34,
-   "total_records": 14
+   "total_records": 21,
+   "state_programs": 7
   },
   {
    "state": "MT",
@@ -447,7 +477,8 @@
    "curated_programs": 0,
    "federal_opportunities_available": 81,
    "federal_pathways_available": 34,
-   "total_records": 14
+   "total_records": 20,
+   "state_programs": 6
   },
   {
    "state": "NE",
@@ -460,7 +491,8 @@
    "curated_programs": 0,
    "federal_opportunities_available": 81,
    "federal_pathways_available": 34,
-   "total_records": 14
+   "total_records": 21,
+   "state_programs": 7
   },
   {
    "state": "NV",
@@ -473,7 +505,8 @@
    "curated_programs": 0,
    "federal_opportunities_available": 81,
    "federal_pathways_available": 34,
-   "total_records": 14
+   "total_records": 21,
+   "state_programs": 7
   },
   {
    "state": "NH",
@@ -486,7 +519,8 @@
    "curated_programs": 0,
    "federal_opportunities_available": 81,
    "federal_pathways_available": 34,
-   "total_records": 14
+   "total_records": 21,
+   "state_programs": 7
   },
   {
    "state": "NJ",
@@ -499,7 +533,8 @@
    "curated_programs": 0,
    "federal_opportunities_available": 81,
    "federal_pathways_available": 34,
-   "total_records": 14
+   "total_records": 21,
+   "state_programs": 7
   },
   {
    "state": "NM",
@@ -512,7 +547,8 @@
    "curated_programs": 0,
    "federal_opportunities_available": 81,
    "federal_pathways_available": 34,
-   "total_records": 14
+   "total_records": 20,
+   "state_programs": 6
   },
   {
    "state": "NY",
@@ -525,7 +561,8 @@
    "curated_programs": 0,
    "federal_opportunities_available": 81,
    "federal_pathways_available": 34,
-   "total_records": 14
+   "total_records": 21,
+   "state_programs": 7
   },
   {
    "state": "NC",
@@ -538,7 +575,8 @@
    "curated_programs": 0,
    "federal_opportunities_available": 81,
    "federal_pathways_available": 34,
-   "total_records": 14
+   "total_records": 21,
+   "state_programs": 7
   },
   {
    "state": "ND",
@@ -551,7 +589,8 @@
    "curated_programs": 0,
    "federal_opportunities_available": 81,
    "federal_pathways_available": 34,
-   "total_records": 14
+   "total_records": 21,
+   "state_programs": 7
   },
   {
    "state": "OH",
@@ -564,7 +603,8 @@
    "curated_programs": 0,
    "federal_opportunities_available": 81,
    "federal_pathways_available": 34,
-   "total_records": 14
+   "total_records": 21,
+   "state_programs": 7
   },
   {
    "state": "OK",
@@ -577,7 +617,8 @@
    "curated_programs": 0,
    "federal_opportunities_available": 81,
    "federal_pathways_available": 34,
-   "total_records": 14
+   "total_records": 21,
+   "state_programs": 7
   },
   {
    "state": "OR",
@@ -590,7 +631,8 @@
    "curated_programs": 0,
    "federal_opportunities_available": 81,
    "federal_pathways_available": 34,
-   "total_records": 14
+   "total_records": 20,
+   "state_programs": 6
   },
   {
    "state": "PA",
@@ -603,7 +645,8 @@
    "curated_programs": 0,
    "federal_opportunities_available": 81,
    "federal_pathways_available": 34,
-   "total_records": 14
+   "total_records": 21,
+   "state_programs": 7
   },
   {
    "state": "RI",
@@ -616,7 +659,8 @@
    "curated_programs": 0,
    "federal_opportunities_available": 81,
    "federal_pathways_available": 34,
-   "total_records": 14
+   "total_records": 21,
+   "state_programs": 7
   },
   {
    "state": "SC",
@@ -629,7 +673,8 @@
    "curated_programs": 0,
    "federal_opportunities_available": 81,
    "federal_pathways_available": 34,
-   "total_records": 14
+   "total_records": 21,
+   "state_programs": 7
   },
   {
    "state": "SD",
@@ -642,7 +687,8 @@
    "curated_programs": 0,
    "federal_opportunities_available": 81,
    "federal_pathways_available": 34,
-   "total_records": 14
+   "total_records": 21,
+   "state_programs": 7
   },
   {
    "state": "TN",
@@ -655,7 +701,8 @@
    "curated_programs": 0,
    "federal_opportunities_available": 81,
    "federal_pathways_available": 34,
-   "total_records": 14
+   "total_records": 21,
+   "state_programs": 7
   },
   {
    "state": "TX",
@@ -668,7 +715,8 @@
    "curated_programs": 0,
    "federal_opportunities_available": 81,
    "federal_pathways_available": 34,
-   "total_records": 14
+   "total_records": 21,
+   "state_programs": 7
   },
   {
    "state": "UT",
@@ -681,7 +729,8 @@
    "curated_programs": 0,
    "federal_opportunities_available": 81,
    "federal_pathways_available": 34,
-   "total_records": 14
+   "total_records": 20,
+   "state_programs": 6
   },
   {
    "state": "VT",
@@ -694,7 +743,8 @@
    "curated_programs": 0,
    "federal_opportunities_available": 81,
    "federal_pathways_available": 34,
-   "total_records": 14
+   "total_records": 21,
+   "state_programs": 7
   },
   {
    "state": "VA",
@@ -707,7 +757,8 @@
    "curated_programs": 0,
    "federal_opportunities_available": 81,
    "federal_pathways_available": 34,
-   "total_records": 14
+   "total_records": 21,
+   "state_programs": 7
   },
   {
    "state": "WA",
@@ -720,7 +771,8 @@
    "curated_programs": 0,
    "federal_opportunities_available": 81,
    "federal_pathways_available": 34,
-   "total_records": 14
+   "total_records": 20,
+   "state_programs": 6
   },
   {
    "state": "WV",
@@ -733,7 +785,8 @@
    "curated_programs": 0,
    "federal_opportunities_available": 81,
    "federal_pathways_available": 34,
-   "total_records": 14
+   "total_records": 21,
+   "state_programs": 7
   },
   {
    "state": "WI",
@@ -746,7 +799,8 @@
    "curated_programs": 0,
    "federal_opportunities_available": 81,
    "federal_pathways_available": 34,
-   "total_records": 14
+   "total_records": 21,
+   "state_programs": 7
   },
   {
    "state": "WY",
@@ -759,7 +813,8 @@
    "curated_programs": 0,
    "federal_opportunities_available": 81,
    "federal_pathways_available": 34,
-   "total_records": 14
+   "total_records": 20,
+   "state_programs": 6
   },
   {
    "state": "PR",
@@ -772,7 +827,8 @@
    "curated_programs": 0,
    "federal_opportunities_available": 81,
    "federal_pathways_available": 34,
-   "total_records": 14
+   "total_records": 22,
+   "state_programs": 8
   }
  ],
  "worker_routes": {
@@ -780,5 +836,12 @@
   "opportunities": "/v1/usa/{state}/opportunities",
   "sources": "/v1/usa/{state}/sources",
   "note": "Live Worker aggregation with snapshot fallback in UI; eligibility_verified always false."
+ },
+ "state_funding": {
+  "dataset": "data/state-funding/index.json",
+  "programs": 367,
+  "human_verified": 294,
+  "listed": 73,
+  "net_new_matrix_records": 362
  }
 }

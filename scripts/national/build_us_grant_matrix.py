@@ -14,7 +14,13 @@ Layers (provenance-labeled, deduped, no invented facts):
      Pathways are doors to check, never invented deadlines/amounts.
   4. curated_programs — the 101-program catalog retained as the
      verified-depth subset (FED + IN/IL/KY), tagged by scope.
-  5. connector_opportunities — optional site/data/connectors/*.json
+  5. state_programs — state funding programs researched 2026-12-26
+     (site/data/state-funding/<XX>.json; 367 across 52 jurisdictions,
+     294 human_verified / 73 listed; records already present as
+     curated/pathway rows are cross-referenced, not duplicated).
+     Funding type is labeled grant vs revolving loan (SRF); missing
+     deadline stays UNAVAILABLE with the published cadence.
+  6. connector_opportunities — optional site/data/connectors/*.json
      snapshots (Grants.gov/OpenFEMA) when the 6h refresh has
      committed them; absent snapshots are reported, not faked.
 
@@ -259,6 +265,57 @@ def connector_records(conn_dir: Path, as_of: date) -> tuple[list[dict], list[str
     return out, used
 
 
+GROUP_LABELS = {
+    "water_srf": "Water / wastewater SRF",
+    "water_quality_grant": "Water quality grant",
+    "broadband": "Broadband",
+    "housing_cdbg": "Housing / CDBG",
+    "hazard_mitigation": "Hazard mitigation / resilience",
+    "agriculture": "Agriculture",
+    "health": "Health",
+    "historic_preservation": "Historic preservation",
+    "energy": "Energy",
+    "rural_community": "Rural / community development",
+    "other": "State funding",
+}
+
+
+def state_program_record(r: dict, fips: str, as_of: date) -> dict:
+    close = parse_close(r.get("deadline"))
+    eligible = r.get("eligible_applicants") or []
+    return {
+        "id": r["id"],
+        "layer": "state_program",
+        "title": r.get("program"),
+        "agency": r.get("agency"),
+        "state": r.get("state"),
+        "state_fips": fips,
+        "category": r.get("category_group"),
+        "category_label": GROUP_LABELS.get(r.get("category_group"),
+                                           r.get("category_group")),
+        "source_url": r.get("url"),
+        "official": True,
+        "verification_level": r.get("verification"),
+        "evidence_label": "OBSERVED" if r.get("verification") == "human_verified" else "LISTED",
+        "eligibility_examples": (", ".join(eligible)
+                                 if eligible and eligible != ["UNAVAILABLE"]
+                                 else "UNAVAILABLE — verify in official notice"),
+        "eligible_applicants": eligible,
+        "close_date": close.isoformat() if close else None,
+        "deadline_label": r.get("deadline_label") or "UNAVAILABLE",
+        "cadence": r.get("cadence"),
+        "status": status_for(close, as_of) if close else "program",
+        "funding_type": r.get("funding_type"),
+        "funding_label": r.get("funding_label"),
+        "amount": r.get("amount"),
+        "last_checked": "2026-12-26",
+        "discovered_via": "State funding depth research 2026-12-26 (data/registry/state-funding-source.json)",
+        "notes": r.get("evidence_note"),
+        "eligibility_verified": False,
+        "existing_refs": r.get("existing_refs") or [],
+    }
+
+
 def dedupe(records: list[dict]) -> tuple[list[dict], int]:
     seen, out, dropped = set(), [], 0
     for r in records:
@@ -326,7 +383,11 @@ def main() -> int:
         total_pathways += len(pathways)
         total_unavailable += sum(1 for r in pathways if r["status"] == "unavailable")
         state_curated = [r for r in curated if r["state"] == code]
-        records, _ = dedupe(pathways + state_curated)
+        sf_doc = load(site / "state-funding" / f"{code}.json", required=False) or {}
+        state_programs = [state_program_record(r, fips, as_of)
+                          for r in sf_doc.get("programs", [])
+                          if not r.get("already_in_matrix")]
+        records, _ = dedupe(pathways + state_curated + state_programs)
         doc = {
             "schema": SCHEMA, "module": MODULE, "platform": PLATFORM,
             "state": code, "state_name": name, "state_fips": fips,
@@ -336,6 +397,7 @@ def main() -> int:
                 "registered_pathways": sum(1 for r in pathways if r["status"] != "unavailable"),
                 "unavailable_pathways": sum(1 for r in pathways if r["status"] == "unavailable"),
                 "curated_programs": len(state_curated),
+                "state_programs": len(state_programs),
                 "federal_opportunities_available": len(fed_opps) + len(conn_opps),
                 "federal_pathways_available": len(fed_pathways),
                 "total_records": len(records),
@@ -347,6 +409,7 @@ def main() -> int:
                 "dashboard": f"dashboard.html#{code}",
                 "note": "County/township/city geography loads per state from Census Gazetteer shards (DERIVED hierarchy).",
             },
+            "state_funding_shard": f"data/state-funding/{code}.json",
             "records": records,
         }
         path = out_dir / "states" / f"{fips}.json"
@@ -378,8 +441,12 @@ def main() -> int:
             "curated_programs": len(curated),
             "curated_federal": len(curated_fed),
             "duplicates_dropped": dup_fed,
+            "state_programs": sum(s["state_programs"] for s in state_summaries),
+            "state_programs_researched": 367,
+            "state_programs_already_in_matrix": 5,
             "records_total": total_pathways + len(federal_records)
-                             + sum(s["curated_programs"] for s in state_summaries),
+                             + sum(s["curated_programs"] for s in state_summaries)
+                             + sum(s["state_programs"] for s in state_summaries),
         },
         "layers": {
             "federal_opportunity": "Grants.gov discovery snapshot, status computed from published close date",
@@ -387,8 +454,12 @@ def main() -> int:
             "federal_pathway": "Federal lighthouse registry doors by category",
             "state_pathway": "State lighthouse registry doors by category, cadence + next-check, no invented deadlines",
             "curated_program": "101-program verified-depth subset (FED + IN/IL/KY nine counties) integrated by scope tag",
+            "state_program": "State funding programs researched 2026-12-26 (367 across 52 jurisdictions, 294 human_verified / 73 listed; 5 already present as curated/pathway records and not duplicated). Funding type labeled grant vs revolving loan; deadline UNAVAILABLE + cadence where unpublished.",
         },
         "connector_snapshots_used": conn_files,
+        "state_funding": {"dataset": "data/state-funding/index.json", "programs": 367,
+                          "human_verified": 294, "listed": 73,
+                          "net_new_matrix_records": sum(s["state_programs"] for s in state_summaries)},
         "states": state_summaries,
         "worker_routes": {
             "overview": "/v1/usa/{state}/overview",
