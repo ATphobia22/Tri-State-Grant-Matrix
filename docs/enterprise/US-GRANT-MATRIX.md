@@ -1,7 +1,7 @@
 # United States Grant Matrix module
 
 **i-CARE GODFirst Edition** — God First · Love · Grace · Mercy.
-Anthony directive, 2026-12-25: the nine-county catalog becomes the
+Anthony directive, 2026-12-25: the curated catalog becomes part of the
 **United States Grant Matrix** module inside the national platform —
 all states in it, for every county, township, and city.
 
@@ -41,7 +41,7 @@ Total matrix records at first build: **944**.
 
 State selector (All / Federal / 52 states), category filter, search,
 opportunities-first / deadline / title sort, county-township-city
-entry via state geography shards + dashboard, Tri-State 120-unit
+entry via state geography shards + dashboard, 120-unit mapped
 picker retained on the home page. Snapshot-first; the Worker
 `/v1/usa/{state}/opportunities` route is checked live when a state
 is selected, with honest snapshot fallback.
