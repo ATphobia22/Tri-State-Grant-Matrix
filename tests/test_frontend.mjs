@@ -349,7 +349,7 @@ test("official county archive view has nine counties and explicitly flags Wabash
     "Avoid cache-busting query strings that break the offline snapshot.");
   assert.equal(app.errors.length, 0);
   assert.match(serviceWorker, /public-record-sources\.json/);
-  assert.match(serviceWorker, /public-records-audit\.json/);
+  assert.doesNotMatch(serviceWorker, /public-records-audit\.json/, "audit snapshot is runtime-cached (lazy-load), not precached");
   assert.match(serviceWorker, /public-records\.js/);
 });
 
