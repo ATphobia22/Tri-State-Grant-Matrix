@@ -1,24 +1,13 @@
 # i-CARE GODFirst Edition — Cloudflare Pages response headers
-# Verified against live pages 2026-12-25: /, /dashboard, /lighthouses,
-# /us-grant-matrix, /apply + their JS/CSS. The only cross-origin fetch
-# target is the Worker API below; grants.gov etc. appear only as links
-# (navigation is not governed by connect-src). No map tiles, fonts,
-# analytics, or other third-party origins are loaded today — if a map
-# tier (e.g. MapLibre + OSM tiles) ships, add its tile/style origins to
-# img-src/connect-src in the same change, or the map will be blocked.
-#
-# 'unsafe-inline' is REQUIRED today and kept honestly: every page uses
-# inline <script> and <style> blocks (and inline style attributes).
-# Removing it without first moving JS/CSS to external files (or adding
-# per-page hashes/nonces) would break the site. Migration path: extract
-# inline blocks to .js/.css, then drop 'unsafe-inline' from script-src
-# first, style-src second. The existing per-page <meta> CSPs are
-# compatible subsets; browsers enforce the intersection, so keep meta
-# and header policies in sync until the metas are removed.
+# Full-map dashboard (2026-12-25): CSP amended only for Leaflet CDN
+# (jsDelivr script/style), OpenStreetMap tile images, and the song source
+# origin for the corner player until audio/oak-grove-mercy.mp3 self-hosts.
+# 'unsafe-inline' kept honestly: pages use inline script/style blocks;
+# migration path is extraction to external files, then drop it.
 
 /*
   Strict-Transport-Security: max-age=31536000; includeSubDomains
-  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' https://tri-state-grants-api.atphobia22.workers.dev; worker-src 'self'; manifest-src 'self'; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; img-src 'self' data: blob: https://tile.openstreetmap.org; font-src 'self' data:; connect-src 'self' https://tri-state-grants-api.atphobia22.workers.dev; worker-src 'self'; manifest-src 'self'; media-src 'self' https://atphobia22.github.io; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests
   X-Content-Type-Options: nosniff
   X-Frame-Options: DENY
   Referrer-Policy: strict-origin-when-cross-origin
@@ -27,14 +16,10 @@
   Cross-Origin-Resource-Policy: same-site
   Cache-Control: public, max-age=0, must-revalidate
 
-# Data snapshots change on the monitor's schedule; short cache only.
-# (Pages fetch most JSON with cache:"no-store" anyway; this bounds any
-# intermediary/browser reuse. Never immutable: filenames are unhashed.)
 /data/*
   ! Cache-Control
   Cache-Control: public, max-age=300, stale-while-revalidate=3600
 
-# Unhashed JS/CSS: brief cache, always revalidate after it expires.
 /*.js
   ! Cache-Control
   Cache-Control: public, max-age=3600, must-revalidate
@@ -43,7 +28,6 @@
   ! Cache-Control
   Cache-Control: public, max-age=3600, must-revalidate
 
-# Service worker must never be served stale, or updates stop landing.
 /service-worker.js
   ! Cache-Control
   Cache-Control: no-cache, must-revalidate
