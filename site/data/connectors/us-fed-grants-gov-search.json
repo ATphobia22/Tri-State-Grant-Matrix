@@ -2,7 +2,7 @@
   "schema": "tristate.connector-snapshot.v1",
   "source_id": "us-fed-grants-gov-search",
   "SourceURL": "https://api.grants.gov/v1/api/search2",
-  "VerifiedAt": "2026-12-26T06:10:25Z",
+  "VerifiedAt": "2026-12-26T13:25:29Z",
   "Notes": "Grants.gov search2 observed listings; search2 has no state filter, so jurisdiction_code is a label, not a filter. Not proof of eligibility -- confirm in the current NOFO on Grants.gov.",
   "evidence_label": "OBSERVED",
   "eligibility_verified": false,
