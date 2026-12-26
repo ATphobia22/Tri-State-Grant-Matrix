@@ -4,11 +4,12 @@
  "state_fips": "20",
  "as_of": "2026-12-25",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 26,
+ "count": 34,
  "verification_counts": {
   "unavailable": 1,
-  "human_verified": 24,
-  "connected": 1
+  "human_verified": 25,
+  "connected": 6,
+  "listed": 2
  },
  "sources": [
   {
@@ -573,6 +574,190 @@
     "verifier": "agent-review",
     "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Federal & State Programs | KACAP — Kansas community action"
+   }
+  },
+  {
+   "id": "beacon-ks-archdiocese-of-kansas-city-in-kansas",
+   "state": "KS",
+   "state_fips": "20",
+   "category": "church",
+   "name": "Archdiocese of Kansas City in Kansas",
+   "url": "https://archkck.org/",
+   "domain": "archkck.org",
+   "official": false,
+   "discovered_via": "browser.search Catholic archdiocese query; official page opened",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official homepage read: parish/school finders, archdiocesan news/offices | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (church) — Archdiocese of Kansas City in Kansas",
+   "address": "12615 Parallel Parkway, Kansas City, KS 66109",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official homepage read: parish/school finders, archdiocesan news/offices"
+   }
+  },
+  {
+   "id": "beacon-ks-jewish-community-center-of-greater-kansas-city",
+   "state": "KS",
+   "state_fips": "20",
+   "category": "community_center",
+   "name": "Jewish Community Center of Greater Kansas City",
+   "url": "https://www.jcckc.org",
+   "domain": "www.jcckc.org",
+   "official": false,
+   "discovered_via": "browser.search Jewish community center query",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Website field WWW.JCCKC.ORG in Form 990-derived result; Overland Park | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (community center) — Jewish Community Center of Greater Kansas City",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Website field WWW.JCCKC.ORG in Form 990-derived result; Overland Park"
+   }
+  },
+  {
+   "id": "beacon-ks-islamic-center-of-kansas",
+   "state": "KS",
+   "state_fips": "20",
+   "category": "faith_community",
+   "name": "Islamic Center of Kansas",
+   "url": "https://ickansas.org/",
+   "domain": "ickansas.org",
+   "official": false,
+   "discovered_via": "browser.search mosque/Islamic center query",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Directory/place listing: mosque, 501(c)(3) religious organization, Olathe; website ickansas.org Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Islamic Center of Kansas &#8211; Islamic Center of Kansas'). | Address only from place listing, so left null. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Islamic Center of Kansas",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Directory/place listing: mosque, 501(c)(3) religious organization, Olathe; website ickansas.org Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Islamic Center of Kansas &#8211; Islamic Center of Kansas')."
+   }
+  },
+  {
+   "id": "beacon-ks-greater-wichita-ymca",
+   "state": "KS",
+   "state_fips": "20",
+   "category": "ymca_ywca",
+   "name": "Greater Wichita YMCA",
+   "url": "https://ymcawichita.org",
+   "domain": "ymcawichita.org",
+   "official": false,
+   "discovered_via": "browser.search YMCA query",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Official domain confirmed via official news pages Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Greater Wichita YMCA | Greater Wichita YMCA'). | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (ymca ywca) — Greater Wichita YMCA",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official domain confirmed via official news pages Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Greater Wichita YMCA | Greater Wichita YMCA')."
+   }
+  },
+  {
+   "id": "beacon-ks-boys-girls-clubs-of-south-central-kansas",
+   "state": "KS",
+   "state_fips": "20",
+   "category": "youth",
+   "name": "Boys & Girls Clubs of South Central Kansas",
+   "url": "https://bgcsck.org/parents/before-after-school-membership",
+   "domain": "bgcsck.org",
+   "official": false,
+   "discovered_via": "browser.search Boys & Girls Clubs query",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Official page in search results Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Before & After School Membership | Boys & Girls Clubs of South Central Kansas'). | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (youth) — Boys & Girls Clubs of South Central Kansas",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official page in search results Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Before & After School Membership | Boys & Girls Clubs of South Central Kansas')."
+   }
+  },
+  {
+   "id": "beacon-ks-union-rescue-mission",
+   "state": "KS",
+   "state_fips": "20",
+   "category": "shelter",
+   "name": "Union Rescue Mission",
+   "url": "https://www.urmwichita.org",
+   "domain": "www.urmwichita.org",
+   "official": false,
+   "discovered_via": "browser.search shelter/rescue mission query",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Official domain in search results; Wichita Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Union Rescue Mission Wichita | From Darkness to Hope'). | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (shelter) — Union Rescue Mission",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official domain in search results; Wichita Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Union Rescue Mission Wichita | From Darkness to Hope')."
+   }
+  },
+  {
+   "id": "beacon-ks-american-legion-department-of-kansas",
+   "state": "KS",
+   "state_fips": "20",
+   "category": "veterans",
+   "name": "American Legion Department of Kansas",
+   "url": "https://www.ksamlegion.org",
+   "domain": "www.ksamlegion.org",
+   "official": false,
+   "discovered_via": "browser.search veterans organization query",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Website KSAMLEGION.ORG on Form 990 and department letterhead | kansaslegion.org also hosts department PDFs; confirm canonical domain. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (veterans) — American Legion Department of Kansas",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Website KSAMLEGION.ORG on Form 990 and department letterhead"
+   }
+  },
+  {
+   "id": "beacon-ks-wichita-public-library",
+   "state": "KS",
+   "state_fips": "20",
+   "category": "library",
+   "name": "Wichita Public Library",
+   "url": "https://wichitalibrary.org",
+   "domain": "wichitalibrary.org",
+   "official": false,
+   "discovered_via": "browser.search library query",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Library online access at wichitalibrary.org stated in library notice reproduced in search results Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Wichita Public Library'). | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (library) — Wichita Public Library",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Library online access at wichitalibrary.org stated in library notice reproduced in search results Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Wichita Public Library')."
    }
   }
  ]

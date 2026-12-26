@@ -3,11 +3,11 @@
  "state_code": "MT",
  "state_fips": "30",
  "as_of": "2026-12-25",
- "honesty": "Listed/connected/human_verified describe source identity/category evidence only \u2014 never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 24,
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "count": 36,
  "verification_counts": {
   "unavailable": 1,
-  "human_verified": 23
+  "human_verified": 35
  },
  "sources": [
   {
@@ -179,7 +179,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened msl.mt.gov: 'Montana State Library' homepage, library services/catalog content confirms identity+library_archives."
    },
    "sector": "official_registry",
@@ -202,7 +202,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened deq.mt.gov/energy/: 'About Energy | Montana DEQ', Energy Bureau mission confirms identity+energy."
    },
    "sector": "official_registry",
@@ -225,7 +225,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened doa.mt.gov/ConnectMT/: 'ConnectMT Broadband Program', broadband deployment/BEAD content confirms identity+broadband."
    },
    "sector": "official_registry",
@@ -248,7 +248,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened governor.mt.gov: 'Montana Governor Greg Gianforte Official Website / Welcome to the Governor's Office' confirms identity+governor_legislature."
    },
    "sector": "official_registry",
@@ -271,7 +271,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened data.mt.gov: 'Montana Data Portal', featured datasets/categories confirms identity+open_data."
    },
    "sector": "official_registry",
@@ -349,7 +349,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened https://mtcf.org/about/about-us 2026-12-25; page title/content confirms Montana Community Foundation identity and category fit. Identity only; eligibility/coverage/deadlines/amounts not verified."
    },
    "purpose": "Fills nonprofit-edu community_foundation gap. Statewide community foundation identity confirmed on its own About page; no deadlines/amounts/eligibility recorded.",
@@ -360,7 +360,7 @@
    "state": "MT",
    "state_fips": "30",
    "category": "grants_portal",
-   "name": "Montana Department of Commerce \u2014 CDBG Planning Activities / Montana Grants and Loans Portal",
+   "name": "Montana Department of Commerce — CDBG Planning Activities / Montana Grants and Loans Portal",
    "url": "https://commerce.mt.gov/Infrastructure-Planning/Programs-and-Services/Community-Development-Block-Grant/Planning-Activities",
    "domain": "commerce.mt.gov",
    "official": true,
@@ -372,8 +372,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
-    "evidence": "Opened https://commerce.mt.gov/Infrastructure-Planning/Programs-and-Services/Community-Development-Block-Grant/Planning-Activities 2026-12-25; page title/content confirms Montana Department of Commerce \u2014 CDBG Planning Activities / Montana Grants and Loans Portal identity and category fit. Identity only; eligibility/coverage/deadlines/amounts not verified."
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened https://commerce.mt.gov/Infrastructure-Planning/Programs-and-Services/Community-Development-Block-Grant/Planning-Activities 2026-12-25; page title/content confirms Montana Department of Commerce — CDBG Planning Activities / Montana Grants and Loans Portal identity and category fit. Identity only; eligibility/coverage/deadlines/amounts not verified."
    },
    "purpose": "Montana has no EO 12372 SPOC (unavailable entry retained); this Commerce/CDBG page links the Montana Grants and Loans Portal and is NOT a SPOC substitute. Amounts/deadlines on page deliberately not recorded.",
    "as_of": "2026-12-25"
@@ -391,8 +391,8 @@
    "discovered_via": "browser.search 2026-12-25 + nonprofit-edu gaps",
    "verified_live_date": "2026-12-25",
    "verification_level": "human_verified",
-   "notes": "Montana United Way / Montana 211 \u2014 own-site URL not grounded verbatim this pass; recorded UNAVAILABLE rather than guessing. Dial 211. | 2026-12-25 completion pass: Was unavailable. Search (mt.gov guides + United Way partners) grounded montana211.org; opened: 'Montana 211 connects you with community resources... Call 2-1-1... free, anonymous, 24/7'. Fills united_way/211 slot.",
-   "purpose": "Montana United Way / Montana 211 \u2014 own-site URL not grounded verbatim this pass; recorded UNAVAILABLE rather than guessing. Dial 211.",
+   "notes": "Montana United Way / Montana 211 — own-site URL not grounded verbatim this pass; recorded UNAVAILABLE rather than guessing. Dial 211. | 2026-12-25 completion pass: Was unavailable. Search (mt.gov guides + United Way partners) grounded montana211.org; opened: 'Montana 211 connects you with community resources... Call 2-1-1... free, anonymous, 24/7'. Fills united_way/211 slot.",
+   "purpose": "Montana United Way / Montana 211 — own-site URL not grounded verbatim this pass; recorded UNAVAILABLE rather than guessing. Dial 211.",
    "as_of": "2026-12-25"
   },
   {
@@ -448,7 +448,7 @@
    "state": "MT",
    "state_fips": "30",
    "category": "sbdc",
-   "name": "Montana SBDC Network \u2014 Business Counseling",
+   "name": "Montana SBDC Network — Business Counseling",
    "url": "https://commerce.mt.gov/Business/Programs-and-Services/Small-Business-Development-Center/services/Business-Counseling",
    "domain": "commerce.mt.gov",
    "official": true,
@@ -458,6 +458,282 @@
    "notes": "Opened commerce.mt.gov SBDC page: 10 regional centers, free one-on-one consulting (planning, startup, finance, loan packaging). Subpage new vs staged commerce.mt.gov root. Note: dma.mt.gov/MVAD/index veterans URL from search returned 404 on open, not included. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
    "purpose": "sbdc",
    "as_of": "2026-12-25"
+  },
+  {
+   "id": "beacon-mt-diocese-of-great-falls-billings",
+   "state": "MT",
+   "state_fips": "30",
+   "category": "church",
+   "name": "Diocese of Great Falls-Billings",
+   "url": "https://diocesegfb.org/",
+   "domain": "diocesegfb.org",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site https://www.diocesegfb.org/ (HTTP 200); page title: 'Catholic Church|Diocese of Great Falls - Billings|MT' | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (church) — Diocese of Great Falls-Billings",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site https://www.diocesegfb.org/ (HTTP 200); page title: 'Catholic Church|Diocese of Great Falls - Billings|MT'"
+   }
+  },
+  {
+   "id": "beacon-mt-diocese-of-helena",
+   "state": "MT",
+   "state_fips": "30",
+   "category": "church",
+   "name": "Diocese of Helena",
+   "url": "https://diocesehelena.org/",
+   "domain": "diocesehelena.org",
+   "official": false,
+   "discovered_via": "browser.search + browser.open official site",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site: 'Roman Catholic Diocese of Helena'; Western Montana, 57 parishes (page text). PO Box 1729, Helena, MT 59624 | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (church) — Diocese of Helena",
+   "address": "PO Box 1729, Helena, MT 59624",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site: 'Roman Catholic Diocese of Helena'; Western Montana, 57 parishes (page text). PO Box 1729, Helena, MT 59624"
+   }
+  },
+  {
+   "id": "beacon-mt-missoula-food-bank-community-center",
+   "state": "MT",
+   "state_fips": "30",
+   "category": "food_bank",
+   "name": "Missoula Food Bank & Community Center",
+   "url": "https://missoulafoodbank.org/",
+   "domain": "missoulafoodbank.org",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site https://missoulafoodbank.org/ (HTTP 200); page title: 'Missoula Food Bank & Community Center|(406) 549-0543' | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (food bank) — Missoula Food Bank & Community Center",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site https://missoulafoodbank.org/ (HTTP 200); page title: 'Missoula Food Bank & Community Center|(406) 549-0543'"
+   }
+  },
+  {
+   "id": "beacon-mt-missoula-public-library",
+   "state": "MT",
+   "state_fips": "30",
+   "category": "library",
+   "name": "Missoula Public Library",
+   "url": "https://www.missoulapubliclibrary.org/",
+   "domain": "www.missoulapubliclibrary.org",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site https://www.missoulapubliclibrary.org/ (HTTP 200); page title: 'Home - Missoula Public Library' | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (library) — Missoula Public Library",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site https://www.missoulapubliclibrary.org/ (HTTP 200); page title: 'Home - Missoula Public Library'"
+   }
+  },
+  {
+   "id": "beacon-mt-blackfeet-nation",
+   "state": "MT",
+   "state_fips": "30",
+   "category": "other",
+   "name": "Blackfeet Nation",
+   "url": "https://blackfeetnation.com/",
+   "domain": "blackfeetnation.com",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site https://blackfeetnation.com/ (HTTP 200); page title: 'Blackfeet Nation' | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (other) — Blackfeet Nation",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site https://blackfeetnation.com/ (HTTP 200); page title: 'Blackfeet Nation'"
+   }
+  },
+  {
+   "id": "beacon-mt-confederated-salish-and-kootenai-tribes",
+   "state": "MT",
+   "state_fips": "30",
+   "category": "other",
+   "name": "Confederated Salish and Kootenai Tribes",
+   "url": "https://cskt.org/",
+   "domain": "cskt.org",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site https://cskt.org/ (HTTP 200); page title: 'Confederated Salish & Kootenai Tribes' | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (other) — Confederated Salish and Kootenai Tribes",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site https://cskt.org/ (HTTP 200); page title: 'Confederated Salish & Kootenai Tribes'"
+   }
+  },
+  {
+   "id": "beacon-mt-montana-rescue-mission",
+   "state": "MT",
+   "state_fips": "30",
+   "category": "shelter",
+   "name": "Montana Rescue Mission",
+   "url": "https://montanarescuemission.org/",
+   "domain": "montanarescuemission.org",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site https://montanarescuemission.org/ (HTTP 200); page title: 'Providing Shelter and Care|Montana Rescue Mission|Billings, MT - Montana Rescue Mission' | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (shelter) — Montana Rescue Mission",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site https://montanarescuemission.org/ (HTTP 200); page title: 'Providing Shelter and Care|Montana Rescue Mission|Billings, MT - Montana Rescue Mission'"
+   }
+  },
+  {
+   "id": "beacon-mt-poverello-center",
+   "state": "MT",
+   "state_fips": "30",
+   "category": "shelter",
+   "name": "Poverello Center",
+   "url": "https://thepoverellocenter.org/",
+   "domain": "thepoverellocenter.org",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site https://thepoverellocenter.org/ (HTTP 200); page title: 'Home - The Poverello Center' | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (shelter) — Poverello Center",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site https://thepoverellocenter.org/ (HTTP 200); page title: 'Home - The Poverello Center'"
+   }
+  },
+  {
+   "id": "beacon-mt-volunteers-of-america-northern-rockies",
+   "state": "MT",
+   "state_fips": "30",
+   "category": "veterans",
+   "name": "Volunteers of America Northern Rockies",
+   "url": "https://www.voanr.org/",
+   "domain": "www.voanr.org",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site https://www.voanr.org/ (HTTP 200); page title: 'Volunteers of America Northern Rockies' | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (veterans) — Volunteers of America Northern Rockies",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site https://www.voanr.org/ (HTTP 200); page title: 'Volunteers of America Northern Rockies'"
+   }
+  },
+  {
+   "id": "beacon-mt-billings-family-ymca",
+   "state": "MT",
+   "state_fips": "30",
+   "category": "ymca_ywca",
+   "name": "Billings Family YMCA",
+   "url": "https://billingsymca.org/",
+   "domain": "billingsymca.org",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site https://billingsymca.org/ (HTTP 200); page title: 'Family YMCA in Billings, MT|Gym, Fitness & Memberships' | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (ymca ywca) — Billings Family YMCA",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site https://billingsymca.org/ (HTTP 200); page title: 'Family YMCA in Billings, MT|Gym, Fitness & Memberships'"
+   }
+  },
+  {
+   "id": "beacon-mt-ywca-billings",
+   "state": "MT",
+   "state_fips": "30",
+   "category": "ymca_ywca",
+   "name": "YWCA Billings",
+   "url": "https://www.ywcabillings.org/",
+   "domain": "www.ywcabillings.org",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site https://www.ywcabillings.org/ (HTTP 200); page title: 'YWCA Billings|Legal Advocacy|Survivor Services' | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (ymca ywca) — YWCA Billings",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site https://www.ywcabillings.org/ (HTTP 200); page title: 'YWCA Billings|Legal Advocacy|Survivor Services'"
+   }
+  },
+  {
+   "id": "beacon-mt-ywca-missoula",
+   "state": "MT",
+   "state_fips": "30",
+   "category": "ymca_ywca",
+   "name": "YWCA Missoula",
+   "url": "https://ywcamissoula.org/",
+   "domain": "ywcamissoula.org",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site https://www.ywcamissoula.org/ (HTTP 200); page title: 'YWCA Missoula - Eliminating Racism, Empowering Women' | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (ymca ywca) — YWCA Missoula",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site https://www.ywcamissoula.org/ (HTTP 200); page title: 'YWCA Missoula - Eliminating Racism, Empowering Women'"
+   }
   }
  ]
 }

@@ -4,10 +4,12 @@
  "state_fips": "27",
  "as_of": "2026-12-25",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 23,
+ "count": 31,
  "verification_counts": {
   "unavailable": 1,
-  "human_verified": 22
+  "human_verified": 23,
+  "listed": 3,
+  "connected": 4
  },
  "sources": [
   {
@@ -484,6 +486,190 @@
    "notes": "Open-confirmed find-food page: supports hundreds of MN food shelves, SNAP/CSFP help, call/text 866-844-3663; largest MN food bank (GuideStar profile). Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
    "purpose": "food bank",
    "as_of": "2026-12-25"
+  },
+  {
+   "id": "beacon-mn-minnesota-council-of-churches",
+   "state": "MN",
+   "state_fips": "27",
+   "category": "faith_community",
+   "name": "Minnesota Council of Churches",
+   "url": "http://www.mnchurches.org/",
+   "domain": "www.mnchurches.org",
+   "official": false,
+   "discovered_via": "browser.search state council of churches query; official page opened",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official homepage read 2026-12-26: uniting Christian leaders to serve Minnesota | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Minnesota Council of Churches",
+   "address": "1600 University Ave. W., Ste. 500, St. Paul, MN 55104",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official homepage read 2026-12-26: uniting Christian leaders to serve Minnesota"
+   }
+  },
+  {
+   "id": "beacon-mn-archdiocese-of-saint-paul-and-minneapolis",
+   "state": "MN",
+   "state_fips": "27",
+   "category": "church",
+   "name": "Archdiocese of Saint Paul and Minneapolis",
+   "url": "https://archspm.org",
+   "domain": "archspm.org",
+   "official": false,
+   "discovered_via": "browser.search Catholic archdiocese query",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official domain archspm.org in search results | Domain-source only; confirm canonical URL. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (church) — Archdiocese of Saint Paul and Minneapolis",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official domain archspm.org in search results"
+   }
+  },
+  {
+   "id": "beacon-mn-jewish-community-relations-council-of-minnesota-and-the-dako",
+   "state": "MN",
+   "state_fips": "27",
+   "category": "faith_community",
+   "name": "Jewish Community Relations Council of Minnesota and the Dakotas",
+   "url": "https://minndakjcrc.org/what-we-do/advocacy/",
+   "domain": "minndakjcrc.org",
+   "official": false,
+   "discovered_via": "browser.search Jewish community query",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official page in search results | Regional scope includes MN and the Dakotas; assigned to MN, do not duplicate in ND/SD. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Jewish Community Relations Council of Minnesota and the Dakotas",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official page in search results"
+   }
+  },
+  {
+   "id": "beacon-mn-ymca-of-the-north",
+   "state": "MN",
+   "state_fips": "27",
+   "category": "ymca_ywca",
+   "name": "YMCA of the North",
+   "url": "http://www.ymcanorth.org",
+   "domain": "www.ymcanorth.org",
+   "official": false,
+   "discovered_via": "browser.search YMCA query",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Official domain in search results Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('YMCA of the North'). | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (ymca ywca) — YMCA of the North",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official domain in search results Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('YMCA of the North')."
+   }
+  },
+  {
+   "id": "beacon-mn-boys-girls-clubs-of-the-twin-cities",
+   "state": "MN",
+   "state_fips": "27",
+   "category": "youth",
+   "name": "Boys & Girls Clubs of the Twin Cities",
+   "url": "https://boysandgirls.org/about/who-we-are/club-locations/",
+   "domain": "boysandgirls.org",
+   "official": false,
+   "discovered_via": "browser.search Boys & Girls Clubs query",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official club-locations page in search results | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (youth) — Boys & Girls Clubs of the Twin Cities",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official club-locations page in search results"
+   }
+  },
+  {
+   "id": "beacon-mn-union-gospel-mission-twin-cities",
+   "state": "MN",
+   "state_fips": "27",
+   "category": "shelter",
+   "name": "Union Gospel Mission Twin Cities",
+   "url": "https://www.ugmtc.org/who-we-are/about-us/",
+   "domain": "www.ugmtc.org",
+   "official": false,
+   "discovered_via": "browser.search shelter/rescue mission query",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Official about page in search results Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('About Us - Union Gospel Mission Twin Cities'). | Shelter/recovery mission. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (shelter) — Union Gospel Mission Twin Cities",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official about page in search results Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('About Us - Union Gospel Mission Twin Cities')."
+   }
+  },
+  {
+   "id": "beacon-mn-american-legion-department-of-minnesota",
+   "state": "MN",
+   "state_fips": "27",
+   "category": "veterans",
+   "name": "American Legion Department of Minnesota",
+   "url": "https://www.mnlegion.org/contact",
+   "domain": "www.mnlegion.org",
+   "official": false,
+   "discovered_via": "browser.search veterans organization query",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Official contact page snippet: department headquarters, Veterans Service Building Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Contact | The American Legion Department of MN'). | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (veterans) — American Legion Department of Minnesota",
+   "address": "20 W. 12th Street, Room 300A, St. Paul, MN 55155-2000",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official contact page snippet: department headquarters, Veterans Service Building Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Contact | The American Legion Department of MN')."
+   }
+  },
+  {
+   "id": "beacon-mn-hennepin-county-library",
+   "state": "MN",
+   "state_fips": "27",
+   "category": "library",
+   "name": "Hennepin County Library",
+   "url": "https://www.hclib.org",
+   "domain": "www.hclib.org",
+   "official": false,
+   "discovered_via": "browser.search library query",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Official hclib.org domain via library digital collections/archives pages in search results Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Hennepin County Library | Hennepin County'). | Domain-source only; confirm landing URL. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (library) — Hennepin County Library",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official hclib.org domain via library digital collections/archives pages in search results Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Hennepin County Library | Hennepin County')."
+   }
   }
  ]
 }

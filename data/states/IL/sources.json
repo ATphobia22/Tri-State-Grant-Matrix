@@ -4,11 +4,12 @@
  "state_fips": "17",
  "as_of": "2026-12-25",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 23,
+ "count": 32,
  "verification_counts": {
   "unavailable": 1,
-  "human_verified": 19,
-  "connected": 3
+  "human_verified": 20,
+  "connected": 8,
+  "listed": 3
  },
  "sources": [
   {
@@ -448,6 +449,213 @@
    "notes": "Open-confirmed: resource for licensed childcare in Illinois - facility history, licensing standards, provider help, childcare-expense help, complaints. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
    "purpose": "childcare",
    "as_of": "2026-12-25"
+  },
+  {
+   "id": "beacon-il-illinois-conference-of-churches",
+   "state": "IL",
+   "state_fips": "17",
+   "category": "faith_community",
+   "name": "Illinois Conference of Churches",
+   "url": "https://illinoisconferenceofchurches.org/about-us/",
+   "domain": "illinoisconferenceofchurches.org",
+   "official": false,
+   "discovered_via": "browser.search state council of churches query; official page opened",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official About page read 2026-12-26: state ecumenical body, member denominations listed | Statewide ecumenical anchor. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Illinois Conference of Churches",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official About page read 2026-12-26: state ecumenical body, member denominations listed"
+   }
+  },
+  {
+   "id": "beacon-il-archdiocese-of-chicago",
+   "state": "IL",
+   "state_fips": "17",
+   "category": "church",
+   "name": "Archdiocese of Chicago",
+   "url": "https://www.archchicago.org",
+   "domain": "www.archchicago.org",
+   "official": false,
+   "discovered_via": "browser.search Catholic archdiocese query",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official domain in search-result text | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (church) — Archdiocese of Chicago",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official domain in search-result text"
+   }
+  },
+  {
+   "id": "beacon-il-central-illinois-mosque-islamic-center",
+   "state": "IL",
+   "state_fips": "17",
+   "category": "faith_community",
+   "name": "Central Illinois Mosque & Islamic Center",
+   "url": "http://www.cimic.org/",
+   "domain": "www.cimic.org",
+   "official": false,
+   "discovered_via": "browser.search mosque/Islamic center query",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Official domain in search results Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('CIMIC &#8211; Central Illinois Mosque &amp; Islamic Center'). | Urbana-area mosque. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Central Illinois Mosque & Islamic Center",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official domain in search results Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('CIMIC &#8211; Central Illinois Mosque &amp; Islamic Center')."
+   }
+  },
+  {
+   "id": "beacon-il-jewish-united-fund-of-metropolitan-chicago",
+   "state": "IL",
+   "state_fips": "17",
+   "category": "faith_community",
+   "name": "Jewish United Fund of Metropolitan Chicago",
+   "url": "https://www.juf.org/",
+   "domain": "www.juf.org",
+   "official": false,
+   "discovered_via": "browser.search Jewish federation query",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official domain in search results | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Jewish United Fund of Metropolitan Chicago",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official domain in search results"
+   }
+  },
+  {
+   "id": "beacon-il-ymca-of-metropolitan-chicago",
+   "state": "IL",
+   "state_fips": "17",
+   "category": "ymca_ywca",
+   "name": "YMCA of Metropolitan Chicago",
+   "url": "https://www.ymcachicago.org/",
+   "domain": "www.ymcachicago.org",
+   "official": false,
+   "discovered_via": "browser.search YMCA query",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Official domain in search results Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('YMCA Of Metropolitan Chicago'). | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (ymca ywca) — YMCA of Metropolitan Chicago",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official domain in search results Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('YMCA Of Metropolitan Chicago')."
+   }
+  },
+  {
+   "id": "beacon-il-boys-girls-clubs-of-chicago",
+   "state": "IL",
+   "state_fips": "17",
+   "category": "youth",
+   "name": "Boys & Girls Clubs of Chicago",
+   "url": "http://www.bgcc.org",
+   "domain": "www.bgcc.org",
+   "official": false,
+   "discovered_via": "browser.search Boys & Girls Clubs query",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official domain incl. handbook PDFs in search results | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (youth) — Boys & Girls Clubs of Chicago",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official domain incl. handbook PDFs in search results"
+   }
+  },
+  {
+   "id": "beacon-il-pacific-garden-mission",
+   "state": "IL",
+   "state_fips": "17",
+   "category": "shelter",
+   "name": "Pacific Garden Mission",
+   "url": "http://www.pgm.org/",
+   "domain": "www.pgm.org",
+   "official": false,
+   "discovered_via": "browser.search shelter/rescue mission query",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Official domain in search results Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Home - Pacific Garden Mission'). | Chicago shelter/recovery mission. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (shelter) — Pacific Garden Mission",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official domain in search results Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Home - Pacific Garden Mission')."
+   }
+  },
+  {
+   "id": "beacon-il-american-legion-department-of-illinois",
+   "state": "IL",
+   "state_fips": "17",
+   "category": "veterans",
+   "name": "American Legion Department of Illinois",
+   "url": "http://www.illegion.org/",
+   "domain": "www.illegion.org",
+   "official": false,
+   "discovered_via": "Illinois veterans directory via browser.search",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Listed on Illinois veterans statewide organizations page Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('American Legion Department of Illinois'). | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (veterans) — American Legion Department of Illinois",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Listed on Illinois veterans statewide organizations page Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('American Legion Department of Illinois')."
+   }
+  },
+  {
+   "id": "beacon-il-chicago-public-library",
+   "state": "IL",
+   "state_fips": "17",
+   "category": "library",
+   "name": "Chicago Public Library",
+   "url": "http://www.chipublib.org/hwlc",
+   "domain": "www.chipublib.org",
+   "official": false,
+   "discovered_via": "browser.search library query",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Official library domain/path in search results Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Harold Washington Library Center | Chicago Public Library'). | Branch path found; confirm preferred landing URL before ingest. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (library) — Chicago Public Library",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official library domain/path in search results Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Harold Washington Library Center | Chicago Public Library')."
+   }
   }
  ]
 }

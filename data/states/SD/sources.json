@@ -4,12 +4,12 @@
  "state_fips": "46",
  "as_of": "2026-12-25",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 28,
+ "count": 36,
  "verification_counts": {
   "unavailable": 1,
-  "connected": 3,
-  "human_verified": 22,
-  "listed": 2
+  "connected": 8,
+  "human_verified": 23,
+  "listed": 4
  },
  "sources": [
   {
@@ -579,6 +579,190 @@
     "verifier": "agent-review",
     "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "South Dakota Small Business Development Center"
+   }
+  },
+  {
+   "id": "beacon-sd-diocese-of-sioux-falls",
+   "state": "SD",
+   "state_fips": "46",
+   "category": "church",
+   "name": "Diocese of Sioux Falls",
+   "url": "https://sfcatholic.org/",
+   "domain": "sfcatholic.org",
+   "official": false,
+   "discovered_via": "browser.search Catholic diocese query; official page opened",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official homepage read 2026-12-26: Catholic Diocese of Sioux Falls, bishop/ministries | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (church) — Diocese of Sioux Falls",
+   "address": "523 N Duluth Ave, Sioux Falls, SD 57104",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official homepage read 2026-12-26: Catholic Diocese of Sioux Falls, bishop/ministries"
+   }
+  },
+  {
+   "id": "beacon-sd-muslims-community-center-of-south-dakota",
+   "state": "SD",
+   "state_fips": "46",
+   "category": "faith_community",
+   "name": "Muslims Community Center of South Dakota",
+   "url": "https://www.mccsdsiouxfalls.org/",
+   "domain": "www.mccsdsiouxfalls.org",
+   "official": false,
+   "discovered_via": "browser.search mosque/Islamic center query",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official domain in search results | A Form 990 snippet listed a different website; confirm current official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Muslims Community Center of South Dakota",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official domain in search results"
+   }
+  },
+  {
+   "id": "beacon-sd-sioux-falls-family-ymca",
+   "state": "SD",
+   "state_fips": "46",
+   "category": "ymca_ywca",
+   "name": "Sioux Falls Family YMCA",
+   "url": "http://www.siouxfallsymca.org/",
+   "domain": "www.siouxfallsymca.org",
+   "official": false,
+   "discovered_via": "browser.search YMCA query",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Website field in organization profile listing Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Youth Sports, After School Programs, Gym &amp; More - Sioux Falls YMCA'). | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (ymca ywca) — Sioux Falls Family YMCA",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Website field in organization profile listing Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Youth Sports, After School Programs, Gym &amp; More - Sioux Falls YMCA')."
+   }
+  },
+  {
+   "id": "beacon-sd-boys-girls-clubs-of-the-sioux-empire",
+   "state": "SD",
+   "state_fips": "46",
+   "category": "youth",
+   "name": "Boys & Girls Clubs of the Sioux Empire",
+   "url": "https://www.bgcsiouxempire.org/programs/teens",
+   "domain": "www.bgcsiouxempire.org",
+   "official": false,
+   "discovered_via": "browser.search Boys & Girls Clubs query; state directory",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Official teen-program page via SD Dakota At Home directory Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Teens | Boys &amp; Girls Club of the Sioux Empire'). | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (youth) — Boys & Girls Clubs of the Sioux Empire",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official teen-program page via SD Dakota At Home directory Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Teens | Boys &amp; Girls Club of the Sioux Empire')."
+   }
+  },
+  {
+   "id": "beacon-sd-union-gospel-mission-of-sioux-falls",
+   "state": "SD",
+   "state_fips": "46",
+   "category": "shelter",
+   "name": "Union Gospel Mission of Sioux Falls",
+   "url": "https://ugmsiouxfalls.com/",
+   "domain": "ugmsiouxfalls.com",
+   "official": false,
+   "discovered_via": "browser.search shelter/rescue mission query",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official domain in search results | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (shelter) — Union Gospel Mission of Sioux Falls",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official domain in search results"
+   }
+  },
+  {
+   "id": "beacon-sd-st-francis-house",
+   "state": "SD",
+   "state_fips": "46",
+   "category": "shelter",
+   "name": "St. Francis House",
+   "url": "https://stfrancishouse.com",
+   "domain": "stfrancishouse.com",
+   "official": false,
+   "discovered_via": "browser.search shelter query",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Domain via shelter directory listing; Sioux Falls Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('St. Francis House'). | Confirm identity/category on official page before ingest. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (shelter) — St. Francis House",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Domain via shelter directory listing; Sioux Falls Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('St. Francis House')."
+   }
+  },
+  {
+   "id": "beacon-sd-american-legion-department-of-south-dakota",
+   "state": "SD",
+   "state_fips": "46",
+   "category": "veterans",
+   "name": "American Legion Department of South Dakota",
+   "url": "https://www.sdlegion.org/",
+   "domain": "www.sdlegion.org",
+   "official": false,
+   "discovered_via": "browser.search veterans organization query",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Department website sdlegion.org in official training material Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('American Legion Department of South Dakota'). | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (veterans) — American Legion Department of South Dakota",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Department website sdlegion.org in official training material Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('American Legion Department of South Dakota')."
+   }
+  },
+  {
+   "id": "beacon-sd-mt-zion-congregation",
+   "state": "SD",
+   "state_fips": "46",
+   "category": "faith_community",
+   "name": "Mt. Zion Congregation",
+   "url": "https://www.mtzionsf.org/our-congregation-today",
+   "domain": "www.mtzionsf.org",
+   "official": false,
+   "discovered_via": "browser.search synagogue query",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Official congregation page snippet: Sioux Falls Jewish congregation, Shabbat services/religious education Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Our Congregation Today &mdash; Mt. Zion Congregation'). | Reform congregation per Synagogues360 listing. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Mt. Zion Congregation",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official congregation page snippet: Sioux Falls Jewish congregation, Shabbat services/religious education Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Our Congregation Today &mdash; Mt. Zion Congregation')."
    }
   }
  ]

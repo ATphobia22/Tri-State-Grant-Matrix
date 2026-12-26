@@ -4,10 +4,11 @@
  "state_fips": "29",
  "as_of": "2026-12-25",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 26,
+ "count": 34,
  "verification_counts": {
-  "human_verified": 25,
-  "connected": 1
+  "human_verified": 26,
+  "connected": 7,
+  "listed": 1
  },
  "sources": [
   {
@@ -547,6 +548,190 @@
     "verifier": "agent-review",
     "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "History - Missouri Community Action Network"
+   }
+  },
+  {
+   "id": "beacon-mo-archdiocese-of-st-louis",
+   "state": "MO",
+   "state_fips": "29",
+   "category": "church",
+   "name": "Archdiocese of St. Louis",
+   "url": "https://www.archstl.org/about/",
+   "domain": "www.archstl.org",
+   "official": false,
+   "discovered_via": "browser.search Catholic archdiocese query; official page opened",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official About page read 2026-12-26: mission, parishes/schools, Missouri region service | Address from official site footer in search results. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (church) — Archdiocese of St. Louis",
+   "address": "20 Archbishop May Drive, St. Louis, MO 63119",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official About page read 2026-12-26: mission, parishes/schools, Missouri region service"
+   }
+  },
+  {
+   "id": "beacon-mo-jewish-federation-of-st-louis",
+   "state": "MO",
+   "state_fips": "29",
+   "category": "faith_community",
+   "name": "Jewish Federation of St. Louis",
+   "url": "https://www.jfedstl.org/about/",
+   "domain": "www.jfedstl.org",
+   "official": false,
+   "discovered_via": "browser.search Jewish federation query",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Official about page in search results Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('About - Jewish Federation of St. Louis'). | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Jewish Federation of St. Louis",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official about page in search results Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('About - Jewish Federation of St. Louis')."
+   }
+  },
+  {
+   "id": "beacon-mo-interfaith-partnership-of-greater-st-louis",
+   "state": "MO",
+   "state_fips": "29",
+   "category": "faith_community",
+   "name": "Interfaith Partnership of Greater St. Louis",
+   "url": "https://interfaithstl.org/cabinet-leaders/meet-the-cabinet/",
+   "domain": "interfaithstl.org",
+   "official": false,
+   "discovered_via": "browser.search interfaith organization query",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Official page listing faith cabinet incl. Archdiocese and Islamic Foundation Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Meet the Cabinet - Interfaith Partnership of Greater St. Louis'). | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Interfaith Partnership of Greater St. Louis",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official page listing faith cabinet incl. Archdiocese and Islamic Foundation Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Meet the Cabinet - Interfaith Partnership of Greater St. Louis')."
+   }
+  },
+  {
+   "id": "beacon-mo-islamic-foundation-of-greater-st-louis",
+   "state": "MO",
+   "state_fips": "29",
+   "category": "faith_community",
+   "name": "Islamic Foundation of Greater St. Louis",
+   "url": "https://islamstl.org",
+   "domain": "islamstl.org",
+   "official": false,
+   "discovered_via": "browser.search mosque/Islamic foundation query",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Official website islamstl.org per company profile; operates Daar-ul-Islam and Masjed Bilal mosques Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('IFGSTL | The Islamic Foundation of Greater St Louis, Inc.'). | Confirm canonical domain (islamstl.com appeared for a similarly named org). | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Islamic Foundation of Greater St. Louis",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official website islamstl.org per company profile; operates Daar-ul-Islam and Masjed Bilal mosques Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('IFGSTL | The Islamic Foundation of Greater St Louis, Inc.')."
+   }
+  },
+  {
+   "id": "beacon-mo-gateway-region-ymca",
+   "state": "MO",
+   "state_fips": "29",
+   "category": "ymca_ywca",
+   "name": "Gateway Region YMCA",
+   "url": "http://gwrymca.org",
+   "domain": "gwrymca.org",
+   "official": false,
+   "discovered_via": "browser.search YMCA query",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "GuideStar profile website field; aka YMCA of Greater St. Louis Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Discover the Gateway Region YMCA | Membership, Child Care, Healthy Living Programs &amp; More'). | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (ymca ywca) — Gateway Region YMCA",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "GuideStar profile website field; aka YMCA of Greater St. Louis Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Discover the Gateway Region YMCA | Membership, Child Care, Healthy Living Programs &amp; More')."
+   }
+  },
+  {
+   "id": "beacon-mo-boys-girls-clubs-of-greater-st-louis",
+   "state": "MO",
+   "state_fips": "29",
+   "category": "youth",
+   "name": "Boys & Girls Clubs of Greater St. Louis",
+   "url": "https://www.bgcstl.org",
+   "domain": "www.bgcstl.org",
+   "official": false,
+   "discovered_via": "browser.search Boys & Girls Clubs query; city program page",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Official homepage snippet: youth programming, club locations, contact address Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Homepage | Welcome | Boys &amp; Girls Clubs of Greater St. Louis'). | Serves MO and IL club locations; assigned to MO. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (youth) — Boys & Girls Clubs of Greater St. Louis",
+   "address": "2901 N. Grand Blvd., St. Louis, MO 63107",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official homepage snippet: youth programming, club locations, contact address Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Homepage | Welcome | Boys &amp; Girls Clubs of Greater St. Louis')."
+   }
+  },
+  {
+   "id": "beacon-mo-st-louis-area-foodbank",
+   "state": "MO",
+   "state_fips": "29",
+   "category": "food_bank",
+   "name": "St. Louis Area Foodbank",
+   "url": "https://stlfoodbank.org/find-food/",
+   "domain": "stlfoodbank.org",
+   "official": false,
+   "discovered_via": "browser.search food bank query; United Way 211 listing",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official find-food page via United Way 211 resource document | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (food bank) — St. Louis Area Foodbank",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official find-food page via United Way 211 resource document"
+   }
+  },
+  {
+   "id": "beacon-mo-peter-paul-community-services",
+   "state": "MO",
+   "state_fips": "29",
+   "category": "shelter",
+   "name": "Peter & Paul Community Services",
+   "url": "https://ppcsinc.org/",
+   "domain": "ppcsinc.org",
+   "official": false,
+   "discovered_via": "browser.search shelter query; city listing",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Directory listings: housing/supportive services for people experiencing homelessness; official domain ppcsinc.org Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Home - Peter &amp; Paul Community Services'). | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (shelter) — Peter & Paul Community Services",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Directory listings: housing/supportive services for people experiencing homelessness; official domain ppcsinc.org Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Home - Peter &amp; Paul Community Services')."
    }
   }
  ]

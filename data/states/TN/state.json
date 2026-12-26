@@ -10,10 +10,11 @@
  "data_status": "complete",
  "scope": "Four-file state package: README.md, state.json, counties.json, sources.json",
  "package_status": "complete",
- "source_count": 22,
+ "source_count": 34,
  "verification_counts": {
   "connected": 3,
-  "human_verified": 19
+  "human_verified": 27,
+  "listed": 4
  },
  "files": [
   "README.md",

@@ -4,10 +4,11 @@
  "state_fips": "37",
  "as_of": "2026-12-25",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 24,
+ "count": 36,
  "verification_counts": {
-  "human_verified": 23,
-  "connected": 1
+  "human_verified": 29,
+  "connected": 1,
+  "listed": 6
  },
  "sources": [
   {
@@ -506,6 +507,282 @@
     "verifier": "agent-review",
     "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "N.C. Department of Military & Veterans Affairs"
+   }
+  },
+  {
+   "id": "beacon-nc-ymca-of-the-triangle",
+   "state": "NC",
+   "state_fips": "37",
+   "category": "ymca_ywca",
+   "name": "YMCA of the Triangle",
+   "url": "https://ymcatriangle.org/",
+   "domain": "ymcatriangle.org",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official domain evidenced in browser.search results/directories for this organization; direct fetch returned HTTP 403 (bot/Cloudflare block), so not upgraded. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (ymca ywca) — YMCA of the Triangle",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official domain evidenced in browser.search results/directories for this organization; direct fetch returned HTTP 403 (bot/Cloudflare block), so not upgraded."
+   }
+  },
+  {
+   "id": "beacon-nc-boys-girls-clubs-of-wake-johnston-counties",
+   "state": "NC",
+   "state_fips": "37",
+   "category": "youth",
+   "name": "Boys & Girls Clubs of Wake & Johnston Counties",
+   "url": "https://wakejohnstonbgc.org/",
+   "domain": "wakejohnstonbgc.org",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official domain evidenced in browser.search results/directories for this organization; direct fetch returned HTTP 403 (bot/Cloudflare block), so not upgraded. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (youth) — Boys & Girls Clubs of Wake & Johnston Counties",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official domain evidenced in browser.search results/directories for this organization; direct fetch returned HTTP 403 (bot/Cloudflare block), so not upgraded."
+   }
+  },
+  {
+   "id": "beacon-nc-catholic-diocese-of-raleigh",
+   "state": "NC",
+   "state_fips": "37",
+   "category": "faith_community",
+   "name": "Catholic Diocese of Raleigh",
+   "url": "https://dioceseofraleigh.org/",
+   "domain": "dioceseofraleigh.org",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official page loaded (HTTP 200); page title: 'Featured News' confirms identity/category. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Catholic Diocese of Raleigh",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official page loaded (HTTP 200); page title: 'Featured News' confirms identity/category."
+   }
+  },
+  {
+   "id": "beacon-nc-baptist-state-convention-of-north-carolina",
+   "state": "NC",
+   "state_fips": "37",
+   "category": "faith_community",
+   "name": "Baptist State Convention of North Carolina",
+   "url": "https://ncbaptist.org/",
+   "domain": "ncbaptist.org",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official domain evidenced in browser.search results/directories for this organization; direct fetch returned HTTP 403 (bot/Cloudflare block), so not upgraded. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Baptist State Convention of North Carolina",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official domain evidenced in browser.search results/directories for this organization; direct fetch returned HTTP 403 (bot/Cloudflare block), so not upgraded."
+   }
+  },
+  {
+   "id": "beacon-nc-north-carolina-conference-united-methodist-church",
+   "state": "NC",
+   "state_fips": "37",
+   "category": "faith_community",
+   "name": "North Carolina Conference United Methodist Church",
+   "url": "https://nccumc.org/",
+   "domain": "nccumc.org",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official domain evidenced in browser.search results/directories for this organization; direct fetch returned HTTP 403 (bot/Cloudflare block), so not upgraded. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — North Carolina Conference United Methodist Church",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official domain evidenced in browser.search results/directories for this organization; direct fetch returned HTTP 403 (bot/Cloudflare block), so not upgraded."
+   }
+  },
+  {
+   "id": "beacon-nc-inter-faith-food-shuttle",
+   "state": "NC",
+   "state_fips": "37",
+   "category": "food_bank",
+   "name": "Inter-Faith Food Shuttle",
+   "url": "https://www.foodshuttle.org/",
+   "domain": "www.foodshuttle.org",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official domain evidenced in browser.search results/directories for this organization; direct fetch returned HTTP 403 (bot/Cloudflare block), so not upgraded. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (food bank) — Inter-Faith Food Shuttle",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official domain evidenced in browser.search results/directories for this organization; direct fetch returned HTTP 403 (bot/Cloudflare block), so not upgraded."
+   }
+  },
+  {
+   "id": "beacon-nc-durham-rescue-mission",
+   "state": "NC",
+   "state_fips": "37",
+   "category": "shelter",
+   "name": "Durham Rescue Mission",
+   "url": "https://durhamrescuemission.org/",
+   "domain": "durhamrescuemission.org",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official page loaded (HTTP 200); page title: 'Durham Rescue Mission' confirms identity/category. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (shelter) — Durham Rescue Mission",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official page loaded (HTTP 200); page title: 'Durham Rescue Mission' confirms identity/category."
+   }
+  },
+  {
+   "id": "beacon-nc-wake-county-public-libraries",
+   "state": "NC",
+   "state_fips": "37",
+   "category": "library",
+   "name": "Wake County Public Libraries",
+   "url": "https://www.wake.gov/departments-government/libraries",
+   "domain": "www.wake.gov",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official page loaded (HTTP 200); page title: 'Libraries | Wake County Government' confirms identity/category. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (library) — Wake County Public Libraries",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official page loaded (HTTP 200); page title: 'Libraries | Wake County Government' confirms identity/category."
+   }
+  },
+  {
+   "id": "beacon-nc-ywca-central-carolinas",
+   "state": "NC",
+   "state_fips": "37",
+   "category": "ymca_ywca",
+   "name": "YWCA Central Carolinas",
+   "url": "https://ywcacentralcarolinas.org/",
+   "domain": "ywcacentralcarolinas.org",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official page loaded (HTTP 200); page title: 'YWCA Central Carolinas | Eliminating Racism, Empowering Women' confirms identity/category. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (ymca ywca) — YWCA Central Carolinas",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official page loaded (HTTP 200); page title: 'YWCA Central Carolinas | Eliminating Racism, Empowering Women' confirms identity/category."
+   }
+  },
+  {
+   "id": "beacon-nc-north-carolina-council-of-churches",
+   "state": "NC",
+   "state_fips": "37",
+   "category": "faith_community",
+   "name": "North Carolina Council of Churches",
+   "url": "https://ncchurches.org/",
+   "domain": "ncchurches.org",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official domain evidenced in browser.search results/directories for this organization; direct fetch returned HTTP 403 (bot/Cloudflare block), so not upgraded. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — North Carolina Council of Churches",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official domain evidenced in browser.search results/directories for this organization; direct fetch returned HTTP 403 (bot/Cloudflare block), so not upgraded."
+   }
+  },
+  {
+   "id": "beacon-nc-urban-ministries-of-wake-county",
+   "state": "NC",
+   "state_fips": "37",
+   "category": "nonprofit",
+   "name": "Urban Ministries of Wake County",
+   "url": "https://urbanmin.org/",
+   "domain": "urbanmin.org",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official page loaded (HTTP 200); page title: 'Urban Ministries of Wake County | Food, Shelter & Health' confirms identity/category. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (nonprofit) — Urban Ministries of Wake County",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official page loaded (HTTP 200); page title: 'Urban Ministries of Wake County | Food, Shelter & Health' confirms identity/category."
+   }
+  },
+  {
+   "id": "beacon-nc-veterans-bridge-home",
+   "state": "NC",
+   "state_fips": "37",
+   "category": "veterans",
+   "name": "Veterans Bridge Home",
+   "url": "https://veteransbridgehome.org/",
+   "domain": "veteransbridgehome.org",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official page loaded (HTTP 200); page title: 'Veterans Bridge Home' confirms identity/category. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (veterans) — Veterans Bridge Home",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official page loaded (HTTP 200); page title: 'Veterans Bridge Home' confirms identity/category."
    }
   }
  ]

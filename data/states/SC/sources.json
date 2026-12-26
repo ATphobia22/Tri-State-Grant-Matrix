@@ -4,10 +4,11 @@
  "state_fips": "45",
  "as_of": "2026-12-25",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 22,
+ "count": 34,
  "verification_counts": {
-  "connected": 2,
-  "human_verified": 20
+  "connected": 3,
+  "human_verified": 26,
+  "listed": 5
  },
  "sources": [
   {
@@ -465,6 +466,282 @@
     "verifier": "agent-review",
     "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "SC Small Business Development Centers locations"
+   }
+  },
+  {
+   "id": "beacon-sc-ymca-of-columbia",
+   "state": "SC",
+   "state_fips": "45",
+   "category": "ymca_ywca",
+   "name": "YMCA of Columbia",
+   "url": "https://columbiaymca.org/",
+   "domain": "columbiaymca.org",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official domain evidenced in browser.search results/directories for this organization; direct fetch returned HTTP 403 (bot/Cloudflare block), so not upgraded. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (ymca ywca) — YMCA of Columbia",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official domain evidenced in browser.search results/directories for this organization; direct fetch returned HTTP 403 (bot/Cloudflare block), so not upgraded."
+   }
+  },
+  {
+   "id": "beacon-sc-boys-girls-clubs-of-the-midlands",
+   "state": "SC",
+   "state_fips": "45",
+   "category": "youth",
+   "name": "Boys & Girls Clubs of the Midlands",
+   "url": "https://begreatacademy.org/",
+   "domain": "begreatacademy.org",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official page loaded (HTTP 200); page title: 'Be GREAT Academy – Great Futures Start Here' confirms identity/category. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (youth) — Boys & Girls Clubs of the Midlands",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official page loaded (HTTP 200); page title: 'Be GREAT Academy – Great Futures Start Here' confirms identity/category."
+   }
+  },
+  {
+   "id": "beacon-sc-catholic-diocese-of-charleston",
+   "state": "SC",
+   "state_fips": "45",
+   "category": "faith_community",
+   "name": "Catholic Diocese of Charleston",
+   "url": "https://charlestondiocese.org/",
+   "domain": "charlestondiocese.org",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official domain evidenced in browser.search results/directories for this organization; direct fetch returned HTTP 403 (bot/Cloudflare block), so not upgraded. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Catholic Diocese of Charleston",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official domain evidenced in browser.search results/directories for this organization; direct fetch returned HTTP 403 (bot/Cloudflare block), so not upgraded."
+   }
+  },
+  {
+   "id": "beacon-sc-south-carolina-baptist-convention",
+   "state": "SC",
+   "state_fips": "45",
+   "category": "faith_community",
+   "name": "South Carolina Baptist Convention",
+   "url": "https://www.scbaptist.org/",
+   "domain": "www.scbaptist.org",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official domain evidenced in browser.search results/directories for this organization; direct fetch returned HTTP 403 (bot/Cloudflare block), so not upgraded. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — South Carolina Baptist Convention",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official domain evidenced in browser.search results/directories for this organization; direct fetch returned HTTP 403 (bot/Cloudflare block), so not upgraded."
+   }
+  },
+  {
+   "id": "beacon-sc-south-carolina-conference-united-methodist-church",
+   "state": "SC",
+   "state_fips": "45",
+   "category": "faith_community",
+   "name": "South Carolina Conference United Methodist Church",
+   "url": "https://www.umcsc.org/main-full/",
+   "domain": "www.umcsc.org",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official page loaded (HTTP 200); page title: 'Main - South Carolina UMC' confirms identity/category. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — South Carolina Conference United Methodist Church",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official page loaded (HTTP 200); page title: 'Main - South Carolina UMC' confirms identity/category."
+   }
+  },
+  {
+   "id": "beacon-sc-lowcountry-food-bank",
+   "state": "SC",
+   "state_fips": "45",
+   "category": "food_bank",
+   "name": "Lowcountry Food Bank",
+   "url": "https://lowcountryfoodbank.org/",
+   "domain": "lowcountryfoodbank.org",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official domain evidenced in browser.search results/directories for this organization; direct fetch returned HTTP 403 (bot/Cloudflare block), so not upgraded. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (food bank) — Lowcountry Food Bank",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official domain evidenced in browser.search results/directories for this organization; direct fetch returned HTTP 403 (bot/Cloudflare block), so not upgraded."
+   }
+  },
+  {
+   "id": "beacon-sc-transitions-homeless-center",
+   "state": "SC",
+   "state_fips": "45",
+   "category": "shelter",
+   "name": "Transitions Homeless Center",
+   "url": "https://transitionssc.org/",
+   "domain": "transitionssc.org",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official page loaded (HTTP 200); page title: 'Transitions Homeless Shelter' confirms identity/category. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (shelter) — Transitions Homeless Center",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official page loaded (HTTP 200); page title: 'Transitions Homeless Shelter' confirms identity/category."
+   }
+  },
+  {
+   "id": "beacon-sc-habitat-for-humanity-central-south-carolina",
+   "state": "SC",
+   "state_fips": "45",
+   "category": "nonprofit",
+   "name": "Habitat for Humanity Central South Carolina",
+   "url": "https://habitatsc.org/",
+   "domain": "habitatsc.org",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official page loaded (HTTP 200); page title: 'Habitatsc.org' confirms identity/category. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (nonprofit) — Habitat for Humanity Central South Carolina",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official page loaded (HTTP 200); page title: 'Habitatsc.org' confirms identity/category."
+   }
+  },
+  {
+   "id": "beacon-sc-richland-library",
+   "state": "SC",
+   "state_fips": "45",
+   "category": "library",
+   "name": "Richland Library",
+   "url": "https://www.richlandlibrary.com/",
+   "domain": "www.richlandlibrary.com",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official domain evidenced in browser.search results/directories for this organization; direct fetch returned HTTP 403 (bot/Cloudflare block), so not upgraded. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (library) — Richland Library",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official domain evidenced in browser.search results/directories for this organization; direct fetch returned HTTP 403 (bot/Cloudflare block), so not upgraded."
+   }
+  },
+  {
+   "id": "beacon-sc-south-carolina-christian-action-council",
+   "state": "SC",
+   "state_fips": "45",
+   "category": "faith_community",
+   "name": "South Carolina Christian Action Council",
+   "url": "https://sccouncil.net/",
+   "domain": "sccouncil.net",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Official page loaded (HTTP 200) at https://sccouncil.net/; title '—' generic, identity matches domain. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — South Carolina Christian Action Council",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official page loaded (HTTP 200) at https://sccouncil.net/; title '—' generic, identity matches domain."
+   }
+  },
+  {
+   "id": "beacon-sc-oliver-gospel-mission",
+   "state": "SC",
+   "state_fips": "45",
+   "category": "shelter",
+   "name": "Oliver Gospel Mission",
+   "url": "https://www.olivergospel.org/",
+   "domain": "www.olivergospel.org",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official page loaded (HTTP 200); page title: 'Oliver Gospel - Transforming lives through the power of Christ's love.' confirms identity/category. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (shelter) — Oliver Gospel Mission",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official page loaded (HTTP 200); page title: 'Oliver Gospel - Transforming lives through the power of Christ's love.' confirms identity/category."
+   }
+  },
+  {
+   "id": "beacon-sc-senior-resources-inc-columbia",
+   "state": "SC",
+   "state_fips": "45",
+   "category": "senior_center",
+   "name": "Senior Resources Inc Columbia",
+   "url": "https://www.seniorresourcesinc.org/",
+   "domain": "www.seniorresourcesinc.org",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official page loaded (HTTP 200); page title: 'Home - Senior Resources' confirms identity/category. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (senior center) — Senior Resources Inc Columbia",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official page loaded (HTTP 200); page title: 'Home - Senior Resources' confirms identity/category."
    }
   }
  ]

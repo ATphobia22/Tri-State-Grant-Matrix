@@ -4,9 +4,10 @@
  "state_fips": "24",
  "as_of": "2026-12-25",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 22,
+ "count": 34,
  "verification_counts": {
-  "human_verified": 22
+  "human_verified": 31,
+  "connected": 3
  },
  "sources": [
   {
@@ -478,6 +479,282 @@
     "verifier": "agent-review",
     "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Maryland Access Point | Department of Aging"
+   }
+  },
+  {
+   "id": "beacon-md-archdiocese-of-baltimore",
+   "state": "MD",
+   "state_fips": "24",
+   "category": "church",
+   "name": "Archdiocese of Baltimore",
+   "url": "https://www.archbalt.org/",
+   "domain": "www.archbalt.org",
+   "official": false,
+   "discovered_via": "browser.search state council of churches / Catholic diocese / Episcopal diocese queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'Archdiocese of Baltimore' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (church) — Archdiocese of Baltimore",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'Archdiocese of Baltimore' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-md-central-maryland-ecumenical-council",
+   "state": "MD",
+   "state_fips": "24",
+   "category": "church",
+   "name": "Central Maryland Ecumenical Council",
+   "url": "https://cmecouncil.org/",
+   "domain": "cmecouncil.org",
+   "official": false,
+   "discovered_via": "browser.search state council of churches / Catholic diocese / Episcopal diocese queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'Central Maryland Ecumenical Council - A Christian Voice for Peace, Justice, Sustainability & Equality' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (church) — Central Maryland Ecumenical Council",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'Central Maryland Ecumenical Council - A Christian Voice for Peace, Justice, Sustainability & Equality' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-md-episcopal-diocese-of-maryland",
+   "state": "MD",
+   "state_fips": "24",
+   "category": "church",
+   "name": "Episcopal Diocese of Maryland",
+   "url": "https://episcopalmaryland.org/",
+   "domain": "episcopalmaryland.org",
+   "official": false,
+   "discovered_via": "browser.search state council of churches / Catholic diocese / Episcopal diocese queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'Episcopal Maryland' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (church) — Episcopal Diocese of Maryland",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'Episcopal Maryland' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-md-islamic-society-of-baltimore",
+   "state": "MD",
+   "state_fips": "24",
+   "category": "faith_community",
+   "name": "Islamic Society of Baltimore",
+   "url": "https://isb.org/",
+   "domain": "isb.org",
+   "official": false,
+   "discovered_via": "browser.search Jewish federation / Islamic center / interfaith queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Official homepage loads (HTTP 200) at the organization's domain; title/body not machine-readable in fetch, so identity rests on domain plus directory/search evidence. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Islamic Society of Baltimore",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official homepage loads (HTTP 200) at the organization's domain; title/body not machine-readable in fetch, so identity rests on domain plus directory/search evidence."
+   }
+  },
+  {
+   "id": "beacon-md-the-associated-jewish-federation-of-baltimore",
+   "state": "MD",
+   "state_fips": "24",
+   "category": "faith_community",
+   "name": "The Associated Jewish Federation of Baltimore",
+   "url": "https://associated.org/",
+   "domain": "associated.org",
+   "official": false,
+   "discovered_via": "browser.search Jewish federation / Islamic center / interfaith queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'Associated | Jewish Federation of Baltimore' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — The Associated Jewish Federation of Baltimore",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'Associated | Jewish Federation of Baltimore' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-md-enoch-pratt-free-library",
+   "state": "MD",
+   "state_fips": "24",
+   "category": "library",
+   "name": "Enoch Pratt Free Library",
+   "url": "https://www.prattlibrary.org/",
+   "domain": "www.prattlibrary.org",
+   "official": false,
+   "discovered_via": "browser.search public library queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'Home - Enoch Pratt Free Library' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (library) — Enoch Pratt Free Library",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'Home - Enoch Pratt Free Library' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-md-catholic-charities-of-baltimore",
+   "state": "MD",
+   "state_fips": "24",
+   "category": "nonprofit",
+   "name": "Catholic Charities of Baltimore",
+   "url": "https://cc-md.org/",
+   "domain": "cc-md.org",
+   "official": false,
+   "discovered_via": "browser.search Catholic Charities / community foundation queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Official homepage loads (HTTP 200) at the organization's domain; title/body not machine-readable in fetch, so identity rests on domain plus directory/search evidence. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (nonprofit) — Catholic Charities of Baltimore",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official homepage loads (HTTP 200) at the organization's domain; title/body not machine-readable in fetch, so identity rests on domain plus directory/search evidence."
+   }
+  },
+  {
+   "id": "beacon-md-voices-of-hope",
+   "state": "MD",
+   "state_fips": "24",
+   "category": "recovery",
+   "name": "Voices of Hope",
+   "url": "https://www.voicesofhopemaryland.org/",
+   "domain": "www.voicesofhopemaryland.org",
+   "official": false,
+   "discovered_via": "browser.search addiction recovery community organization queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'Voices of Hope' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (recovery) — Voices of Hope",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'Voices of Hope' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-md-health-care-for-the-homeless",
+   "state": "MD",
+   "state_fips": "24",
+   "category": "shelter",
+   "name": "Health Care for the Homeless",
+   "url": "https://www.hchmd.org/",
+   "domain": "www.hchmd.org",
+   "official": false,
+   "discovered_via": "browser.search homelessness coalition / shelter queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'Home | Health Care for the Homeless - Baltimore and Maryland' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (shelter) — Health Care for the Homeless",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'Home | Health Care for the Homeless - Baltimore and Maryland' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-md-maryland-center-for-veterans-education-and-training",
+   "state": "MD",
+   "state_fips": "24",
+   "category": "veterans",
+   "name": "Maryland Center for Veterans Education and Training",
+   "url": "https://www.mcvet.org/",
+   "domain": "www.mcvet.org",
+   "official": false,
+   "discovered_via": "browser.search veterans service organization queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'Home | Maryland Center for Veterans Education & Training | MCVET' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (veterans) — Maryland Center for Veterans Education and Training",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'Home | Maryland Center for Veterans Education & Training | MCVET' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-md-ymca-of-central-maryland",
+   "state": "MD",
+   "state_fips": "24",
+   "category": "ymca_ywca",
+   "name": "YMCA of Central Maryland",
+   "url": "https://ymaryland.org/",
+   "domain": "ymaryland.org",
+   "official": false,
+   "discovered_via": "browser.search YMCA/YWCA association queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'The Y in Central Maryland | For a Better Us' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (ymca ywca) — YMCA of Central Maryland",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'The Y in Central Maryland | For a Better Us' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-md-boys-girls-clubs-of-metropolitan-baltimore",
+   "state": "MD",
+   "state_fips": "24",
+   "category": "youth",
+   "name": "Boys & Girls Clubs of Metropolitan Baltimore",
+   "url": "https://www.bgcmetrobaltimore.org/",
+   "domain": "www.bgcmetrobaltimore.org",
+   "official": false,
+   "discovered_via": "browser.search Boys & Girls Clubs / youth organization directory (Cause IQ) queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Official homepage loads (HTTP 200) at the organization's domain; title/body not machine-readable in fetch, so identity rests on domain plus directory/search evidence. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (youth) — Boys & Girls Clubs of Metropolitan Baltimore",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official homepage loads (HTTP 200) at the organization's domain; title/body not machine-readable in fetch, so identity rests on domain plus directory/search evidence."
    }
   }
  ]

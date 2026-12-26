@@ -4,10 +4,11 @@
  "state_fips": "32",
  "as_of": "2026-12-25",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 29,
+ "count": 41,
  "verification_counts": {
   "connected": 3,
-  "human_verified": 26
+  "human_verified": 37,
+  "listed": 1
  },
  "sources": [
   {
@@ -381,6 +382,282 @@
     "verifier": "agent-review",
     "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Veteran Employment Services - Nevada DETR"
+   }
+  },
+  {
+   "id": "beacon-nv-archdiocese-of-las-vegas",
+   "state": "NV",
+   "state_fips": "32",
+   "category": "church",
+   "name": "Archdiocese of Las Vegas",
+   "url": "https://lvcatholic.org/parishfinder",
+   "domain": "lvcatholic.org",
+   "official": false,
+   "discovered_via": "browser.search + browser.open official site",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official Parish Finder: 'Parish Finder - Archdiocese of Las Vegas - Las Vegas, NV' listing parishes | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (church) — Archdiocese of Las Vegas",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official Parish Finder: 'Parish Finder - Archdiocese of Las Vegas - Las Vegas, NV' listing parishes"
+   }
+  },
+  {
+   "id": "beacon-nv-diocese-of-reno",
+   "state": "NV",
+   "state_fips": "32",
+   "category": "church",
+   "name": "Diocese of Reno",
+   "url": "https://www.catholicreno.org/",
+   "domain": "www.catholicreno.org",
+   "official": false,
+   "discovered_via": "browser.search + browser.open official site",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Search result from official catholicreno.org: 'Diocese of Reno'; 'Find a Parish & Mass Times'; 'Catholic Church in Northern Nevada' — directory/search evidence only, homepage not opened in this pass | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (church) — Diocese of Reno",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Search result from official catholicreno.org: 'Diocese of Reno'; 'Find a Parish & Mass Times'; 'Catholic Church in Northern Nevada' — directory/search evidence only, homepage not opened in this pass"
+   }
+  },
+  {
+   "id": "beacon-nv-interfaith-council-of-southern-nevada",
+   "state": "NV",
+   "state_fips": "32",
+   "category": "faith_community",
+   "name": "Interfaith Council of Southern Nevada",
+   "url": "https://interfaithsn.org/",
+   "domain": "interfaithsn.org",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site https://interfaithsn.org/ (HTTP 200); page title: 'Interfaith Council of Southern Nevada' | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Interfaith Council of Southern Nevada",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site https://interfaithsn.org/ (HTTP 200); page title: 'Interfaith Council of Southern Nevada'"
+   }
+  },
+  {
+   "id": "beacon-nv-jewish-nevada",
+   "state": "NV",
+   "state_fips": "32",
+   "category": "faith_community",
+   "name": "Jewish Nevada",
+   "url": "https://www.jewishnevada.org/",
+   "domain": "www.jewishnevada.org",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site https://www.jewishnevada.org/ (HTTP 200); page title: 'Your Jewish Community in Nevada|Jewish Nevada' | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Jewish Nevada",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site https://www.jewishnevada.org/ (HTTP 200); page title: 'Your Jewish Community in Nevada|Jewish Nevada'"
+   }
+  },
+  {
+   "id": "beacon-nv-food-bank-of-northern-nevada",
+   "state": "NV",
+   "state_fips": "32",
+   "category": "food_bank",
+   "name": "Food Bank of Northern Nevada",
+   "url": "https://fbnn.org/",
+   "domain": "fbnn.org",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site https://www.fbnn.org/ (HTTP 200); page title: 'Home - Food Bank of Northern Nevada' | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (food bank) — Food Bank of Northern Nevada",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site https://www.fbnn.org/ (HTTP 200); page title: 'Home - Food Bank of Northern Nevada'"
+   }
+  },
+  {
+   "id": "beacon-nv-las-vegas-clark-county-library-district",
+   "state": "NV",
+   "state_fips": "32",
+   "category": "library",
+   "name": "Las Vegas-Clark County Library District",
+   "url": "https://thelibrarydistrict.org/",
+   "domain": "thelibrarydistrict.org",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site https://thelibrarydistrict.org/ (HTTP 200); page title: 'Las Vegas-Clark County Library District' | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (library) — Las Vegas-Clark County Library District",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site https://thelibrarydistrict.org/ (HTTP 200); page title: 'Las Vegas-Clark County Library District'"
+   }
+  },
+  {
+   "id": "beacon-nv-washoe-county-library-system",
+   "state": "NV",
+   "state_fips": "32",
+   "category": "library",
+   "name": "Washoe County Library System",
+   "url": "https://www.washoecountylibrary.us/",
+   "domain": "www.washoecountylibrary.us",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site https://www.washoecountylibrary.us/ (HTTP 200); page title: 'Washoe County Library System' | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (library) — Washoe County Library System",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site https://www.washoecountylibrary.us/ (HTTP 200); page title: 'Washoe County Library System'"
+   }
+  },
+  {
+   "id": "beacon-nv-catholic-charities-of-southern-nevada",
+   "state": "NV",
+   "state_fips": "32",
+   "category": "nonprofit",
+   "name": "Catholic Charities of Southern Nevada",
+   "url": "https://www.catholiccharities.com/",
+   "domain": "www.catholiccharities.com",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site https://www.catholiccharities.com/ (HTTP 200); page title: 'Catholic Charities of Southern Nevada|Help & Services in Las Vegas' | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (nonprofit) — Catholic Charities of Southern Nevada",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site https://www.catholiccharities.com/ (HTTP 200); page title: 'Catholic Charities of Southern Nevada|Help & Services in Las Vegas'"
+   }
+  },
+  {
+   "id": "beacon-nv-the-shade-tree",
+   "state": "NV",
+   "state_fips": "32",
+   "category": "shelter",
+   "name": "The Shade Tree",
+   "url": "https://theshadetree.org/",
+   "domain": "theshadetree.org",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site https://theshadetree.org/ (HTTP 200); page title: 'Southern Nevada's Premier Domestic Violence Shelter|The Shade Tree' | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (shelter) — The Shade Tree",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site https://theshadetree.org/ (HTTP 200); page title: 'Southern Nevada's Premier Domestic Violence Shelter|The Shade Tree'"
+   }
+  },
+  {
+   "id": "beacon-nv-ymca-of-southern-nevada",
+   "state": "NV",
+   "state_fips": "32",
+   "category": "ymca_ywca",
+   "name": "YMCA of Southern Nevada",
+   "url": "https://www.lasvegasymca.org/",
+   "domain": "www.lasvegasymca.org",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site https://lasvegasymca.org/ (HTTP 200); page title: 'YMCA Of Southern Nevada|Let's Reach Your Goals, Together.' | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (ymca ywca) — YMCA of Southern Nevada",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site https://lasvegasymca.org/ (HTTP 200); page title: 'YMCA Of Southern Nevada|Let's Reach Your Goals, Together.'"
+   }
+  },
+  {
+   "id": "beacon-nv-boys-girls-club-of-truckee-meadows",
+   "state": "NV",
+   "state_fips": "32",
+   "category": "youth",
+   "name": "Boys & Girls Club of Truckee Meadows",
+   "url": "https://bgctm.org/",
+   "domain": "bgctm.org",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site https://www.bgctm.org/ (HTTP 200); page title: 'Boys & Girls Club of Truckee Meadows' | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (youth) — Boys & Girls Club of Truckee Meadows",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site https://www.bgctm.org/ (HTTP 200); page title: 'Boys & Girls Club of Truckee Meadows'"
+   }
+  },
+  {
+   "id": "beacon-nv-boys-girls-clubs-of-southern-nevada",
+   "state": "NV",
+   "state_fips": "32",
+   "category": "youth",
+   "name": "Boys & Girls Clubs of Southern Nevada",
+   "url": "https://www.bgcsnv.org/",
+   "domain": "www.bgcsnv.org",
+   "official": false,
+   "discovered_via": "browser.search + browser.open official site",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site: Boys & Girls Clubs of Southern Nevada, after-school/mentoring for children and teens | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (youth) — Boys & Girls Clubs of Southern Nevada",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site: Boys & Girls Clubs of Southern Nevada, after-school/mentoring for children and teens"
    }
   }
  ]

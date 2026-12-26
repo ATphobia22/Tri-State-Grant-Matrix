@@ -4,9 +4,9 @@
  "state_fips": "23",
  "as_of": "2026-12-25",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 22,
+ "count": 35,
  "verification_counts": {
-  "human_verified": 22
+  "human_verified": 35
  },
  "sources": [
   {
@@ -471,6 +471,305 @@
     "verifier": "agent-review",
     "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Maine SBDC Releases 2025 Results"
+   }
+  },
+  {
+   "id": "beacon-me-episcopal-diocese-of-maine",
+   "state": "ME",
+   "state_fips": "23",
+   "category": "church",
+   "name": "Episcopal Diocese of Maine",
+   "url": "https://episcopalmaine.org/",
+   "domain": "episcopalmaine.org",
+   "official": false,
+   "discovered_via": "browser.search state council of churches / Catholic diocese / Episcopal diocese queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'Episcopal Diocese of Maine - Building Communities of Faith' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (church) — Episcopal Diocese of Maine",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'Episcopal Diocese of Maine - Building Communities of Faith' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-me-maine-council-of-churches",
+   "state": "ME",
+   "state_fips": "23",
+   "category": "church",
+   "name": "Maine Council of Churches",
+   "url": "https://mainecouncilofchurches.org/",
+   "domain": "mainecouncilofchurches.org",
+   "official": false,
+   "discovered_via": "browser.search state council of churches / Catholic diocese / Episcopal diocese queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'Maine Council of Churches | Inspiring peace, justice, compassion, through collaborative action' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (church) — Maine Council of Churches",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'Maine Council of Churches | Inspiring peace, justice, compassion, through collaborative action' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-me-jewish-community-alliance-of-southern-maine",
+   "state": "ME",
+   "state_fips": "23",
+   "category": "faith_community",
+   "name": "Jewish Community Alliance of Southern Maine",
+   "url": "https://www.mainejewish.org/",
+   "domain": "www.mainejewish.org",
+   "official": false,
+   "discovered_via": "browser.search Jewish federation / Islamic center / interfaith queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'Jewish Community Hub | Jewish Community Alliance of Southern Maine | ME' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Jewish Community Alliance of Southern Maine",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'Jewish Community Hub | Jewish Community Alliance of Southern Maine | ME' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-me-wayside-food-programs",
+   "state": "ME",
+   "state_fips": "23",
+   "category": "food_bank",
+   "name": "Wayside Food Programs",
+   "url": "https://www.waysidemaine.org/",
+   "domain": "www.waysidemaine.org",
+   "official": false,
+   "discovered_via": "browser.search food bank / hunger organization queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'Wayside Food Programs' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (food bank) — Wayside Food Programs",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'Wayside Food Programs' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-me-portland-public-library",
+   "state": "ME",
+   "state_fips": "23",
+   "category": "library",
+   "name": "Portland Public Library",
+   "url": "https://www.portlandlibrary.org/",
+   "domain": "www.portlandlibrary.org",
+   "official": false,
+   "discovered_via": "browser.search public library queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'Explore Your Public Library | Portland Public Library' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (library) — Portland Public Library",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'Explore Your Public Library | Portland Public Library' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-me-catholic-charities-maine",
+   "state": "ME",
+   "state_fips": "23",
+   "category": "nonprofit",
+   "name": "Catholic Charities Maine",
+   "url": "https://www.ccmaine.org/",
+   "domain": "www.ccmaine.org",
+   "official": false,
+   "discovered_via": "browser.search Catholic Charities / community foundation queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'Catholic Charities Maine | Providing Help and Creating Hope' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (nonprofit) — Catholic Charities Maine",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'Catholic Charities Maine | Providing Help and Creating Hope' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-me-portland-recovery-community-center",
+   "state": "ME",
+   "state_fips": "23",
+   "category": "recovery",
+   "name": "Portland Recovery Community Center",
+   "url": "https://portlandrecovery.org/",
+   "domain": "portlandrecovery.org",
+   "official": false,
+   "discovered_via": "browser.search addiction recovery community organization queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'Home - Portland Recovery Community Center' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (recovery) — Portland Recovery Community Center",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'Home - Portland Recovery Community Center' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-me-agemaine-southern-maine-agency-on-aging",
+   "state": "ME",
+   "state_fips": "23",
+   "category": "senior_center",
+   "name": "AgeMaine (Southern Maine Agency on Aging)",
+   "url": "https://www.agemaine.org/",
+   "domain": "www.agemaine.org",
+   "official": false,
+   "discovered_via": "browser.search area agency on aging / senior services queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'AgeMaine - Help that feels like home' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (senior center) — AgeMaine (Southern Maine Agency on Aging)",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'AgeMaine - Help that feels like home' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-me-preble-street",
+   "state": "ME",
+   "state_fips": "23",
+   "category": "shelter",
+   "name": "Preble Street",
+   "url": "https://www.preblestreet.org/",
+   "domain": "www.preblestreet.org",
+   "official": false,
+   "discovered_via": "browser.search homelessness coalition / shelter queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'Preble Street - Social work services, supported housing, shelter, food pantry' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (shelter) — Preble Street",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'Preble Street - Social work services, supported housing, shelter, food pantry' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-me-maine-veterans-project",
+   "state": "ME",
+   "state_fips": "23",
+   "category": "veterans",
+   "name": "Maine Veterans Project",
+   "url": "https://maineveteransproject.org/",
+   "domain": "maineveteransproject.org",
+   "official": false,
+   "discovered_via": "browser.search veterans service organization queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'Maine Veterans Project | A Maine Veterans Nonprofit' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (veterans) — Maine Veterans Project",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'Maine Veterans Project | A Maine Veterans Nonprofit' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-me-ymca-of-southern-maine",
+   "state": "ME",
+   "state_fips": "23",
+   "category": "ymca_ywca",
+   "name": "YMCA of Southern Maine",
+   "url": "https://www.ymcaofsouthernmaine.org/",
+   "domain": "www.ymcaofsouthernmaine.org",
+   "official": false,
+   "discovered_via": "browser.search YMCA/YWCA association queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'YMCA of Southern Maine - YMCA of Southern Maine' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (ymca ywca) — YMCA of Southern Maine",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'YMCA of Southern Maine - YMCA of Southern Maine' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-me-boys-girls-clubs-of-southern-maine",
+   "state": "ME",
+   "state_fips": "23",
+   "category": "youth",
+   "name": "Boys & Girls Clubs of Southern Maine",
+   "url": "https://bgcmaine.org/",
+   "domain": "bgcmaine.org",
+   "official": false,
+   "discovered_via": "browser.search Boys & Girls Clubs / youth organization directory (Cause IQ) queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage; title 'Boys & Girls Clubs of Southern Maine | Youth Programs' confirms identity (corrected domain; bgcsm.org was a different state's club). | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (youth) — Boys & Girls Clubs of Southern Maine",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage; title 'Boys & Girls Clubs of Southern Maine | Youth Programs' confirms identity (corrected domain; bgcsm.org was a different state's club)."
+   }
+  },
+  {
+   "id": "beacon-me-maine-youth-action-network",
+   "state": "ME",
+   "state_fips": "23",
+   "category": "youth",
+   "name": "Maine Youth Action Network",
+   "url": "https://www.myan.org/",
+   "domain": "www.myan.org",
+   "official": false,
+   "discovered_via": "browser.search Boys & Girls Clubs / youth organization directory (Cause IQ) queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'Maine Youth Action Network' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (youth) — Maine Youth Action Network",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'Maine Youth Action Network' confirms identity and category."
    }
   }
  ]

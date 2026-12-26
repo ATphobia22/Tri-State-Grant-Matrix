@@ -4,11 +4,11 @@
  "state_fips": "16",
  "as_of": "2026-12-25",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 29,
+ "count": 39,
  "verification_counts": {
-  "connected": 2,
+  "connected": 3,
   "unavailable": 1,
-  "human_verified": 26
+  "human_verified": 35
  },
  "sources": [
   {
@@ -369,6 +369,236 @@
     "verifier": "agent-review",
     "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Home - Idaho Commission on Aging"
+   }
+  },
+  {
+   "id": "beacon-id-episcopal-diocese-of-idaho",
+   "state": "ID",
+   "state_fips": "16",
+   "category": "church",
+   "name": "Episcopal Diocese of Idaho",
+   "url": "https://www.episcopalidaho.org/",
+   "domain": "www.episcopalidaho.org",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site https://www.episcopalidaho.org/ (HTTP 200); page title: 'Episcopal Church in Idaho - Home' | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (church) — Episcopal Diocese of Idaho",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site https://www.episcopalidaho.org/ (HTTP 200); page title: 'Episcopal Church in Idaho - Home'"
+   }
+  },
+  {
+   "id": "beacon-id-roman-catholic-diocese-of-boise",
+   "state": "ID",
+   "state_fips": "16",
+   "category": "church",
+   "name": "Roman Catholic Diocese of Boise",
+   "url": "https://www.dioceseofboise.org/",
+   "domain": "www.dioceseofboise.org",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Official site https://www.dioceseofboise.org/ loaded (HTTP 200); no readable title extracted | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (church) — Roman Catholic Diocese of Boise",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official site https://www.dioceseofboise.org/ loaded (HTTP 200); no readable title extracted"
+   }
+  },
+  {
+   "id": "beacon-id-boise-public-library",
+   "state": "ID",
+   "state_fips": "16",
+   "category": "library",
+   "name": "Boise Public Library",
+   "url": "https://www.boisepubliclibrary.org/",
+   "domain": "www.boisepubliclibrary.org",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site https://www.boisepubliclibrary.org/ (HTTP 200); page title: 'Home|Boise Public Library' | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (library) — Boise Public Library",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site https://www.boisepubliclibrary.org/ (HTTP 200); page title: 'Home|Boise Public Library'"
+   }
+  },
+  {
+   "id": "beacon-id-linc-idaho-living-independence-network-corporation",
+   "state": "ID",
+   "state_fips": "16",
+   "category": "nonprofit",
+   "name": "LINC Idaho (Living Independence Network Corporation)",
+   "url": "https://lincidaho.org",
+   "domain": "lincidaho.org",
+   "official": false,
+   "discovered_via": "browser.search + browser.open official site",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site: 'Southwest Idaho's Center for Independent Living'; Empowering Independence | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (nonprofit) — LINC Idaho (Living Independence Network Corporation)",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site: 'Southwest Idaho's Center for Independent Living'; Empowering Independence"
+   }
+  },
+  {
+   "id": "beacon-id-nez-perce-tribe",
+   "state": "ID",
+   "state_fips": "16",
+   "category": "other",
+   "name": "Nez Perce Tribe",
+   "url": "https://nezperce.org/",
+   "domain": "nezperce.org",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site https://nezperce.org/ (HTTP 200); page title: 'Culture - Nez Perce TribeNez Perce Tribe' | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (other) — Nez Perce Tribe",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site https://nezperce.org/ (HTTP 200); page title: 'Culture - Nez Perce TribeNez Perce Tribe'"
+   }
+  },
+  {
+   "id": "beacon-id-recovery-idaho",
+   "state": "ID",
+   "state_fips": "16",
+   "category": "recovery",
+   "name": "Recovery Idaho",
+   "url": "https://recoveryidaho.org/",
+   "domain": "recoveryidaho.org",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site https://www.recoveryidaho.org/ (HTTP 200); page title: 'Home Page|Recovery Idaho' | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (recovery) — Recovery Idaho",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site https://www.recoveryidaho.org/ (HTTP 200); page title: 'Home Page|Recovery Idaho'"
+   }
+  },
+  {
+   "id": "beacon-id-boise-rescue-mission-ministries",
+   "state": "ID",
+   "state_fips": "16",
+   "category": "shelter",
+   "name": "Boise Rescue Mission Ministries",
+   "url": "https://boiserm.org/",
+   "domain": "boiserm.org",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site https://boiserm.org/ (HTTP 200); page title: 'Home Page|Boise Rescue Mission Ministries' | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (shelter) — Boise Rescue Mission Ministries",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site https://boiserm.org/ (HTTP 200); page title: 'Home Page|Boise Rescue Mission Ministries'"
+   }
+  },
+  {
+   "id": "beacon-id-women-s-and-children-s-alliance",
+   "state": "ID",
+   "state_fips": "16",
+   "category": "shelter",
+   "name": "Women's and Children's Alliance",
+   "url": "https://www.wcaboise.org/",
+   "domain": "www.wcaboise.org",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site https://wcaboise.org/ (HTTP 200); page title: 'Home Page - WCA' | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (shelter) — Women's and Children's Alliance",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site https://wcaboise.org/ (HTTP 200); page title: 'Home Page - WCA'"
+   }
+  },
+  {
+   "id": "beacon-id-treasure-valley-family-ymca",
+   "state": "ID",
+   "state_fips": "16",
+   "category": "ymca_ywca",
+   "name": "Treasure Valley Family YMCA",
+   "url": "https://www.ymcatvidaho.org/",
+   "domain": "www.ymcatvidaho.org",
+   "official": false,
+   "discovered_via": "browser.search + browser.open official site",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site title 'Treasure Valley Family YMCA | Wellness for everyone' | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (ymca ywca) — Treasure Valley Family YMCA",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site title 'Treasure Valley Family YMCA | Wellness for everyone'"
+   }
+  },
+  {
+   "id": "beacon-id-boys-girls-clubs-of-ada-county",
+   "state": "ID",
+   "state_fips": "16",
+   "category": "youth",
+   "name": "Boys & Girls Clubs of Ada County",
+   "url": "https://www.adaclubs.org/",
+   "domain": "www.adaclubs.org",
+   "official": false,
+   "discovered_via": "browser.search + browser.open official site",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site: mission to inspire/empower young people; Ada County clubs | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (youth) — Boys & Girls Clubs of Ada County",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site: mission to inspire/empower young people; Ada County clubs"
    }
   }
  ]

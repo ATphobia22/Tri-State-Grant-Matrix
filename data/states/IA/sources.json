@@ -4,9 +4,11 @@
  "state_fips": "19",
  "as_of": "2026-12-25",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 22,
+ "count": 30,
  "verification_counts": {
-  "human_verified": 22
+  "human_verified": 23,
+  "listed": 2,
+  "connected": 5
  },
  "sources": [
   {
@@ -472,6 +474,190 @@
    "notes": "Open-confirmed partners page lists Area Agencies on Aging, Easterseals Iowa, Iowa Compass; call 866-468-7887; searchable disability/aging database. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
    "purpose": "aging",
    "as_of": "2026-12-25"
+  },
+  {
+   "id": "beacon-ia-diocese-of-des-moines",
+   "state": "IA",
+   "state_fips": "19",
+   "category": "church",
+   "name": "Diocese of Des Moines",
+   "url": "https://www.dmdiocese.org/about-us",
+   "domain": "www.dmdiocese.org",
+   "official": false,
+   "discovered_via": "browser.search Catholic diocese query; official page opened",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official About page read 2026-12-26: serves 23 counties in southwest Iowa, 79 parishes | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (church) — Diocese of Des Moines",
+   "address": "601 Grand Ave, Des Moines, IA 50309",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official About page read 2026-12-26: serves 23 counties in southwest Iowa, 79 parishes"
+   }
+  },
+  {
+   "id": "beacon-ia-jewish-federation-of-greater-des-moines",
+   "state": "IA",
+   "state_fips": "19",
+   "category": "faith_community",
+   "name": "Jewish Federation of Greater Des Moines",
+   "url": "https://www.jewishdesmoines.org/",
+   "domain": "www.jewishdesmoines.org",
+   "official": false,
+   "discovered_via": "browser.search Jewish federation query",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official domain and address in official-page snippet | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Jewish Federation of Greater Des Moines",
+   "address": "33158 Ute Ave., Waukee, IA 50263",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official domain and address in official-page snippet"
+   }
+  },
+  {
+   "id": "beacon-ia-islamic-center-of-des-moines",
+   "state": "IA",
+   "state_fips": "19",
+   "category": "faith_community",
+   "name": "Islamic Center of Des Moines",
+   "url": "https://islamiccenterdm.com",
+   "domain": "islamiccenterdm.com",
+   "official": false,
+   "discovered_via": "browser.search mosque/Islamic center query; university directory",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Domain via Drake University Comparison Project directory Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('ISLAMIC CENTER OF DES MOINES - Home'). | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Islamic Center of Des Moines",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Domain via Drake University Comparison Project directory Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('ISLAMIC CENTER OF DES MOINES - Home')."
+   }
+  },
+  {
+   "id": "beacon-ia-ymca-of-greater-des-moines",
+   "state": "IA",
+   "state_fips": "19",
+   "category": "ymca_ywca",
+   "name": "YMCA of Greater Des Moines",
+   "url": "https://www.ymca.org/locations/ymca-greater-des-moines-iowa",
+   "domain": "www.ymca.org",
+   "official": false,
+   "discovered_via": "YMCA association finder via browser.search",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "YMCA USA association directory page | Prefer local association's own site if confirmed. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (ymca ywca) — YMCA of Greater Des Moines",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "YMCA USA association directory page"
+   }
+  },
+  {
+   "id": "beacon-ia-boys-girls-clubs-of-central-iowa",
+   "state": "IA",
+   "state_fips": "19",
+   "category": "youth",
+   "name": "Boys & Girls Clubs of Central Iowa",
+   "url": "https://www.bgcci.org",
+   "domain": "www.bgcci.org",
+   "official": false,
+   "discovered_via": "browser.search Boys & Girls Clubs query",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Website field WWW.BGCCI.ORG in Form 990-derived result Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Boys &amp; Girls Clubs of Central Iowa'). | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (youth) — Boys & Girls Clubs of Central Iowa",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Website field WWW.BGCCI.ORG in Form 990-derived result Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Boys &amp; Girls Clubs of Central Iowa')."
+   }
+  },
+  {
+   "id": "beacon-ia-food-bank-of-iowa",
+   "state": "IA",
+   "state_fips": "19",
+   "category": "food_bank",
+   "name": "Food Bank of Iowa",
+   "url": "https://foodbankiowa.org/about-us/",
+   "domain": "foodbankiowa.org",
+   "official": false,
+   "discovered_via": "browser.search food bank query",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Official About page snippet: distributes food to 700 partners across 55 Iowa counties Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('About Us - Food Bank of IowaFood Bank of Iowa'). | Address from official donation page snippet. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (food bank) — Food Bank of Iowa",
+   "address": "2220 E. 17th St., Des Moines, IA 50316",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official About page snippet: distributes food to 700 partners across 55 Iowa counties Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('About Us - Food Bank of IowaFood Bank of Iowa')."
+   }
+  },
+  {
+   "id": "beacon-ia-central-iowa-shelter-services",
+   "state": "IA",
+   "state_fips": "19",
+   "category": "shelter",
+   "name": "Central Iowa Shelter & Services",
+   "url": "https://centraliowashelter.org/",
+   "domain": "centraliowashelter.org",
+   "official": false,
+   "discovered_via": "browser.search shelter query",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Official domain in search results Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Central Iowa Shelter &amp; Services | Low-barrier Housing Assistance'). | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (shelter) — Central Iowa Shelter & Services",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official domain in search results Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Central Iowa Shelter &amp; Services | Low-barrier Housing Assistance')."
+   }
+  },
+  {
+   "id": "beacon-ia-american-legion-of-iowa",
+   "state": "IA",
+   "state_fips": "19",
+   "category": "veterans",
+   "name": "American Legion of Iowa",
+   "url": "https://ialegion.org/",
+   "domain": "ialegion.org",
+   "official": false,
+   "discovered_via": "browser.search veterans organization query",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Official homepage in search results (Department of Iowa) Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Home - The American Legion of Iowa'). | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (veterans) — American Legion of Iowa",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official homepage in search results (Department of Iowa) Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Home - The American Legion of Iowa')."
+   }
   }
  ]
 }

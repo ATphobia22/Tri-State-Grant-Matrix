@@ -3,11 +3,11 @@
  "state_code": "CO",
  "state_fips": "08",
  "as_of": "2026-12-25",
- "honesty": "Listed/connected/human_verified describe source identity/category evidence only \u2014 never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 25,
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "count": 39,
  "verification_counts": {
   "unavailable": 1,
-  "human_verified": 23,
+  "human_verified": 37,
   "connected": 1
  },
  "sources": [
@@ -44,7 +44,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened dhsem.colorado.gov: 'Division of Homeland Security and Emergency Management', OEM/grants/EOC confirms identity+emergency_management."
    },
    "sector": "official_registry",
@@ -67,7 +67,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened doh.colorado.gov: Colorado Division of Housing, affordable housing/funding directory confirms identity+housing_community."
    },
    "sector": "official_registry",
@@ -90,7 +90,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened codot.gov: 'Colorado Department of Transportation' homepage, programs/grants/transit confirms identity+transportation."
    },
    "sector": "official_registry",
@@ -113,7 +113,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened cdphe.colorado.gov: 'Colorado Department of Public Health and Environment', air quality/environmental laws confirms identity+environment_water."
    },
    "sector": "official_registry",
@@ -136,7 +136,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened ag.colorado.gov: Colorado Department of Agriculture, mission to advance Colorado agriculture confirms identity+agriculture."
    },
    "sector": "official_registry",
@@ -159,7 +159,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened cde.state.co.us: 'Colorado Department of Education', educator licensing confirms identity+education."
    },
    "sector": "official_registry",
@@ -182,7 +182,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened cdhs.colorado.gov: 'Colorado Department of Human Services', health/human services and benefits confirms identity+health_human_services."
    },
    "sector": "official_registry",
@@ -205,7 +205,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened choosecolorado.com: 'Colorado Office of Economic Development and International Trade (OEDIT)' confirms identity+economic_development."
    },
    "sector": "official_registry",
@@ -228,7 +228,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened archives.colorado.gov: 'Colorado State Archives', legal repository for state records confirms identity+library_archives."
    },
    "sector": "official_registry",
@@ -251,7 +251,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened energyoffice.colorado.gov: 'Colorado Energy Office', clean energy programs/funding confirms identity+energy."
    },
    "sector": "official_registry",
@@ -404,7 +404,7 @@
    "state": "CO",
    "state_fips": "08",
    "category": "grants_portal",
-   "name": "Colorado Division of Local Government \u2014 Funding Opportunities / DLG Grants Portal",
+   "name": "Colorado Division of Local Government — Funding Opportunities / DLG Grants Portal",
    "url": "https://dlg.colorado.gov/funding-opportunities",
    "domain": "dlg.colorado.gov",
    "official": true,
@@ -416,8 +416,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
-    "evidence": "Opened https://dlg.colorado.gov/funding-opportunities 2026-12-25; page title/content confirms Colorado Division of Local Government \u2014 Funding Opportunities / DLG Grants Portal identity and category fit. Identity only; eligibility/coverage/deadlines/amounts not verified."
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened https://dlg.colorado.gov/funding-opportunities 2026-12-25; page title/content confirms Colorado Division of Local Government — Funding Opportunities / DLG Grants Portal identity and category fit. Identity only; eligibility/coverage/deadlines/amounts not verified."
    },
    "purpose": "Colorado has no EO 12372 SPOC (unavailable entry retained honestly); this is a state grants entry point, NOT a SPOC substitute. No deadlines/amounts/eligibility recorded.",
    "as_of": "2026-12-25"
@@ -439,7 +439,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened https://www.211colorado.org/ 2026-12-25; page title/content confirms 211 Colorado identity and category fit. Identity only; eligibility/coverage/deadlines/amounts not verified."
    },
    "purpose": "Statewide 211 resource database/navigation entry point (Mile High United Way and regional partners per page). Coverage/eligibility not verified beyond page identity.",
@@ -466,7 +466,7 @@
    "state": "CO",
    "state_fips": "08",
    "category": "childcare",
-   "name": "Colorado Department of Early Childhood \u2014 Find Child Care",
+   "name": "Colorado Department of Early Childhood — Find Child Care",
    "url": "https://cdec.colorado.gov/for-families/find-child-care",
    "domain": "cdec.colorado.gov",
    "official": true,
@@ -508,6 +508,328 @@
    "notes": "Opened careandshare.org/findfood: food pantries, mobile markets, SNAP hotline, senior food boxes; Colorado Springs distribution center. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
    "purpose": "food_bank",
    "as_of": "2026-12-25"
+  },
+  {
+   "id": "beacon-co-archdiocese-of-denver",
+   "state": "CO",
+   "state_fips": "08",
+   "category": "church",
+   "name": "Archdiocese of Denver",
+   "url": "https://archden.org/",
+   "domain": "archden.org",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site https://archden.org/ (HTTP 200); page title: 'Archdiocese of Denver - The Catholic Church in Northern Colorado' | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (church) — Archdiocese of Denver",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site https://archden.org/ (HTTP 200); page title: 'Archdiocese of Denver - The Catholic Church in Northern Colorado'"
+   }
+  },
+  {
+   "id": "beacon-co-colorado-council-of-churches",
+   "state": "CO",
+   "state_fips": "08",
+   "category": "faith_community",
+   "name": "Colorado Council of Churches",
+   "url": "https://cochurches.org/who-we-are/",
+   "domain": "cochurches.org",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site https://cochurches.org/who-we-are/ (HTTP 200); page title: 'Who We Are|Colorado Council of Churches' | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Colorado Council of Churches",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site https://cochurches.org/who-we-are/ (HTTP 200); page title: 'Who We Are|Colorado Council of Churches'"
+   }
+  },
+  {
+   "id": "beacon-co-jewishcolorado",
+   "state": "CO",
+   "state_fips": "08",
+   "category": "faith_community",
+   "name": "JEWISHcolorado",
+   "url": "https://www.jewishcolorado.org/",
+   "domain": "www.jewishcolorado.org",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site https://www.jewishcolorado.org/ (HTTP 200); page title: 'Home - JEWISHcolorado' | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — JEWISHcolorado",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site https://www.jewishcolorado.org/ (HTTP 200); page title: 'Home - JEWISHcolorado'"
+   }
+  },
+  {
+   "id": "beacon-co-food-bank-of-the-rockies",
+   "state": "CO",
+   "state_fips": "08",
+   "category": "food_bank",
+   "name": "Food Bank of the Rockies",
+   "url": "https://www.foodbankrockies.org/",
+   "domain": "www.foodbankrockies.org",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site https://www.foodbankrockies.org/ (HTTP 200); page title: 'Food Bank of the Rockies|Colorado Food Bank' | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (food bank) — Food Bank of the Rockies",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site https://www.foodbankrockies.org/ (HTTP 200); page title: 'Food Bank of the Rockies|Colorado Food Bank'"
+   }
+  },
+  {
+   "id": "beacon-co-metro-caring",
+   "state": "CO",
+   "state_fips": "08",
+   "category": "food_bank",
+   "name": "Metro Caring",
+   "url": "https://metrocaring.org/",
+   "domain": "metrocaring.org",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site https://metrocaring.org/ (HTTP 200); page title: 'Home - Metro Caring' | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (food bank) — Metro Caring",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site https://metrocaring.org/ (HTTP 200); page title: 'Home - Metro Caring'"
+   }
+  },
+  {
+   "id": "beacon-co-denver-public-library",
+   "state": "CO",
+   "state_fips": "08",
+   "category": "library",
+   "name": "Denver Public Library",
+   "url": "https://www.denverlibrary.org/",
+   "domain": "www.denverlibrary.org",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site https://www.denverlibrary.org/ (HTTP 200); page title: 'Denver Public Library' | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (library) — Denver Public Library",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site https://www.denverlibrary.org/ (HTTP 200); page title: 'Denver Public Library'"
+   }
+  },
+  {
+   "id": "beacon-co-pikes-peak-library-district",
+   "state": "CO",
+   "state_fips": "08",
+   "category": "library",
+   "name": "Pikes Peak Library District",
+   "url": "https://ppld.org/",
+   "domain": "ppld.org",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site https://ppld.org/ (HTTP 200); page title: 'Home|Pikes Peak Library District' | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (library) — Pikes Peak Library District",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site https://ppld.org/ (HTTP 200); page title: 'Home|Pikes Peak Library District'"
+   }
+  },
+  {
+   "id": "beacon-co-catholic-charities-of-denver",
+   "state": "CO",
+   "state_fips": "08",
+   "category": "nonprofit",
+   "name": "Catholic Charities of Denver",
+   "url": "https://ccdenver.org/",
+   "domain": "ccdenver.org",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site https://ccdenver.org/ (HTTP 200); page title: 'Catholic Charities of Denver|Supporting Neighbors. Transforming Lives.' | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (nonprofit) — Catholic Charities of Denver",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site https://ccdenver.org/ (HTTP 200); page title: 'Catholic Charities of Denver|Supporting Neighbors. Transforming Lives.'"
+   }
+  },
+  {
+   "id": "beacon-co-southern-ute-indian-tribe",
+   "state": "CO",
+   "state_fips": "08",
+   "category": "other",
+   "name": "Southern Ute Indian Tribe",
+   "url": "https://www.southernute-nsn.gov/",
+   "domain": "www.southernute-nsn.gov",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site https://www.southernute-nsn.gov/ (HTTP 200); page title: 'Southern Ute Indian Tribe – Southern Ute Reservation, Colorado' | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (other) — Southern Ute Indian Tribe",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site https://www.southernute-nsn.gov/ (HTTP 200); page title: 'Southern Ute Indian Tribe – Southern Ute Reservation, Colorado'"
+   }
+  },
+  {
+   "id": "beacon-co-comitis-crisis-center",
+   "state": "CO",
+   "state_fips": "08",
+   "category": "shelter",
+   "name": "Comitis Crisis Center",
+   "url": "https://comitiscrisiscenter.org/",
+   "domain": "comitiscrisiscenter.org",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site https://comitiscrisiscenter.org/ (HTTP 200); page title: 'Comitis Crisis Center|program of Mile High Behavioral Healthcare' | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (shelter) — Comitis Crisis Center",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site https://comitiscrisiscenter.org/ (HTTP 200); page title: 'Comitis Crisis Center|program of Mile High Behavioral Healthcare'"
+   }
+  },
+  {
+   "id": "beacon-co-denver-rescue-mission",
+   "state": "CO",
+   "state_fips": "08",
+   "category": "shelter",
+   "name": "Denver Rescue Mission",
+   "url": "https://denverrescuemission.org/",
+   "domain": "denverrescuemission.org",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site https://denverrescuemission.org/ (HTTP 200); page title: 'End Homelessness One Life at a Time: Denver Rescue Mission' | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (shelter) — Denver Rescue Mission",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site https://denverrescuemission.org/ (HTTP 200); page title: 'End Homelessness One Life at a Time: Denver Rescue Mission'"
+   }
+  },
+  {
+   "id": "beacon-co-colorado-veterans-project",
+   "state": "CO",
+   "state_fips": "08",
+   "category": "veterans",
+   "name": "Colorado Veterans Project",
+   "url": "https://coloradoveteransproject.org/",
+   "domain": "coloradoveteransproject.org",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site https://www.coloradoveteransproject.org/ (HTTP 200); page title: 'COLORADO VETERANS PROJECT' | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (veterans) — Colorado Veterans Project",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site https://www.coloradoveteransproject.org/ (HTTP 200); page title: 'COLORADO VETERANS PROJECT'"
+   }
+  },
+  {
+   "id": "beacon-co-ymca-of-metropolitan-denver",
+   "state": "CO",
+   "state_fips": "08",
+   "category": "ymca_ywca",
+   "name": "YMCA of Metropolitan Denver",
+   "url": "https://www.denverymca.org/",
+   "domain": "www.denverymca.org",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site https://denverymca.org/ (HTTP 200); page title: 'Homepage|YMCA of Metro Denver' | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (ymca ywca) — YMCA of Metropolitan Denver",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site https://denverymca.org/ (HTTP 200); page title: 'Homepage|YMCA of Metro Denver'"
+   }
+  },
+  {
+   "id": "beacon-co-boys-girls-clubs-of-metro-denver",
+   "state": "CO",
+   "state_fips": "08",
+   "category": "youth",
+   "name": "Boys & Girls Clubs of Metro Denver",
+   "url": "https://www.bgcmd.org/",
+   "domain": "www.bgcmd.org",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site https://www.bgcmd.org/ (HTTP 200); page title: 'Homepage - Boys and Girls Clubs of Metro Denver' | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (youth) — Boys & Girls Clubs of Metro Denver",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site https://www.bgcmd.org/ (HTTP 200); page title: 'Homepage - Boys and Girls Clubs of Metro Denver'"
+   }
   }
  ]
 }
