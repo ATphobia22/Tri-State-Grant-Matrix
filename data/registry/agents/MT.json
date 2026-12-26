@@ -1,0 +1,55 @@
+{
+ "schema": "icare.state-agent.v1",
+ "agent_id": "agent-mt",
+ "jurisdiction_code": "MT",
+ "jurisdiction_name": "MT",
+ "state_fips": "30",
+ "role": "state steward: auto-update, verify, propose fixes; human approves",
+ "registry": "site/data/national/sources/30.json",
+ "sources_owned": [
+  "us-mt-grants-spoc",
+  "us-mt-emergency-management",
+  "us-mt-housing-community",
+  "us-mt-transportation",
+  "us-mt-environment-water",
+  "us-mt-agriculture",
+  "us-mt-education",
+  "us-mt-health-human-services",
+  "us-mt-economic-development",
+  "us-mt-library-archives",
+  "us-mt-energy",
+  "us-mt-broadband",
+  "us-mt-governor-legislature",
+  "us-mt-open-data"
+ ],
+ "schedule": {
+  "cadence_hours": 24,
+  "rotation_slot_utc": 2,
+  "slot_anchor": "slot = (utc_hour // 6) matches rotation_slot_utc",
+  "runtime": "github-actions steward.py (zero-dollar); worker cron dispatcher prepared"
+ },
+ "checks": [
+  "liveness",
+  "redirect_canonical",
+  "content_hash_change",
+  "deadline_scan"
+ ],
+ "auto_fix_policy": "safe canonical redirect only, with evidence; all else human review queue",
+ "counts": {
+  "owned": 14,
+  "registered": 13,
+  "unavailable": 1,
+  "connected": 0,
+  "human_verified": 0,
+  "listed": 13,
+  "broken": 0,
+  "stale": 0
+ },
+ "status": "registered",
+ "last_run": null,
+ "last_verified": null,
+ "next_run_slot_utc": 2,
+ "evidence_log": "site/data/agents/evidence/MT.json",
+ "review_queue": [],
+ "honesty": "Listed/connected is source identity only; never proof of facilities, coverage, or eligibility."
+}

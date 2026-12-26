@@ -1,0 +1,1070 @@
+{
+ "schema": "icare.state-agents.index.v1",
+ "generated_at": "2026-12-26T00:33:19Z",
+ "agents": 53,
+ "state_agents": 52,
+ "sources_owned_total": 808,
+ "rotation_slots": 4,
+ "agents_summary": [
+  {
+   "agent_id": "agent-al",
+   "jurisdiction_code": "AL",
+   "jurisdiction_name": "AL",
+   "state_fips": "01",
+   "status": "registered",
+   "last_run": null,
+   "last_verified": null,
+   "next_run_slot_utc": 0,
+   "counts": {
+    "owned": 14,
+    "registered": 14,
+    "unavailable": 0,
+    "connected": 0,
+    "human_verified": 0,
+    "listed": 14,
+    "broken": 0,
+    "stale": 0
+   }
+  },
+  {
+   "agent_id": "agent-ak",
+   "jurisdiction_code": "AK",
+   "jurisdiction_name": "AK",
+   "state_fips": "02",
+   "status": "registered",
+   "last_run": null,
+   "last_verified": null,
+   "next_run_slot_utc": 1,
+   "counts": {
+    "owned": 14,
+    "registered": 13,
+    "unavailable": 1,
+    "connected": 0,
+    "human_verified": 0,
+    "listed": 13,
+    "broken": 0,
+    "stale": 0
+   }
+  },
+  {
+   "agent_id": "agent-az",
+   "jurisdiction_code": "AZ",
+   "jurisdiction_name": "AZ",
+   "state_fips": "04",
+   "status": "registered",
+   "last_run": null,
+   "last_verified": null,
+   "next_run_slot_utc": 2,
+   "counts": {
+    "owned": 14,
+    "registered": 12,
+    "unavailable": 2,
+    "connected": 0,
+    "human_verified": 0,
+    "listed": 12,
+    "broken": 0,
+    "stale": 0
+   }
+  },
+  {
+   "agent_id": "agent-ar",
+   "jurisdiction_code": "AR",
+   "jurisdiction_name": "AR",
+   "state_fips": "05",
+   "status": "registered",
+   "last_run": null,
+   "last_verified": null,
+   "next_run_slot_utc": 3,
+   "counts": {
+    "owned": 14,
+    "registered": 14,
+    "unavailable": 0,
+    "connected": 1,
+    "human_verified": 0,
+    "listed": 13,
+    "broken": 0,
+    "stale": 0
+   }
+  },
+  {
+   "agent_id": "agent-ca",
+   "jurisdiction_code": "CA",
+   "jurisdiction_name": "CA",
+   "state_fips": "06",
+   "status": "registered",
+   "last_run": null,
+   "last_verified": null,
+   "next_run_slot_utc": 0,
+   "counts": {
+    "owned": 14,
+    "registered": 14,
+    "unavailable": 0,
+    "connected": 8,
+    "human_verified": 0,
+    "listed": 6,
+    "broken": 0,
+    "stale": 0
+   }
+  },
+  {
+   "agent_id": "agent-co",
+   "jurisdiction_code": "CO",
+   "jurisdiction_name": "CO",
+   "state_fips": "08",
+   "status": "registered",
+   "last_run": null,
+   "last_verified": null,
+   "next_run_slot_utc": 1,
+   "counts": {
+    "owned": 14,
+    "registered": 13,
+    "unavailable": 1,
+    "connected": 1,
+    "human_verified": 0,
+    "listed": 12,
+    "broken": 0,
+    "stale": 0
+   }
+  },
+  {
+   "agent_id": "agent-ct",
+   "jurisdiction_code": "CT",
+   "jurisdiction_name": "CT",
+   "state_fips": "09",
+   "status": "registered",
+   "last_run": null,
+   "last_verified": null,
+   "next_run_slot_utc": 2,
+   "counts": {
+    "owned": 14,
+    "registered": 14,
+    "unavailable": 0,
+    "connected": 0,
+    "human_verified": 0,
+    "listed": 14,
+    "broken": 0,
+    "stale": 0
+   }
+  },
+  {
+   "agent_id": "agent-de",
+   "jurisdiction_code": "DE",
+   "jurisdiction_name": "DE",
+   "state_fips": "10",
+   "status": "registered",
+   "last_run": null,
+   "last_verified": null,
+   "next_run_slot_utc": 3,
+   "counts": {
+    "owned": 14,
+    "registered": 14,
+    "unavailable": 0,
+    "connected": 2,
+    "human_verified": 0,
+    "listed": 12,
+    "broken": 0,
+    "stale": 0
+   }
+  },
+  {
+   "agent_id": "agent-dc",
+   "jurisdiction_code": "DC",
+   "jurisdiction_name": "DC",
+   "state_fips": "11",
+   "status": "registered",
+   "last_run": null,
+   "last_verified": null,
+   "next_run_slot_utc": 0,
+   "counts": {
+    "owned": 14,
+    "registered": 14,
+    "unavailable": 0,
+    "connected": 0,
+    "human_verified": 0,
+    "listed": 14,
+    "broken": 0,
+    "stale": 0
+   }
+  },
+  {
+   "agent_id": "agent-fl",
+   "jurisdiction_code": "FL",
+   "jurisdiction_name": "FL",
+   "state_fips": "12",
+   "status": "registered",
+   "last_run": null,
+   "last_verified": null,
+   "next_run_slot_utc": 1,
+   "counts": {
+    "owned": 14,
+    "registered": 14,
+    "unavailable": 0,
+    "connected": 0,
+    "human_verified": 0,
+    "listed": 14,
+    "broken": 0,
+    "stale": 0
+   }
+  },
+  {
+   "agent_id": "agent-ga",
+   "jurisdiction_code": "GA",
+   "jurisdiction_name": "GA",
+   "state_fips": "13",
+   "status": "registered",
+   "last_run": null,
+   "last_verified": null,
+   "next_run_slot_utc": 2,
+   "counts": {
+    "owned": 14,
+    "registered": 14,
+    "unavailable": 0,
+    "connected": 0,
+    "human_verified": 0,
+    "listed": 14,
+    "broken": 0,
+    "stale": 0
+   }
+  },
+  {
+   "agent_id": "agent-hi",
+   "jurisdiction_code": "HI",
+   "jurisdiction_name": "HI",
+   "state_fips": "15",
+   "status": "registered",
+   "last_run": null,
+   "last_verified": null,
+   "next_run_slot_utc": 3,
+   "counts": {
+    "owned": 14,
+    "registered": 12,
+    "unavailable": 2,
+    "connected": 0,
+    "human_verified": 0,
+    "listed": 12,
+    "broken": 0,
+    "stale": 0
+   }
+  },
+  {
+   "agent_id": "agent-id",
+   "jurisdiction_code": "ID",
+   "jurisdiction_name": "ID",
+   "state_fips": "16",
+   "status": "registered",
+   "last_run": null,
+   "last_verified": null,
+   "next_run_slot_utc": 0,
+   "counts": {
+    "owned": 14,
+    "registered": 13,
+    "unavailable": 1,
+    "connected": 0,
+    "human_verified": 0,
+    "listed": 13,
+    "broken": 0,
+    "stale": 0
+   }
+  },
+  {
+   "agent_id": "agent-il",
+   "jurisdiction_code": "IL",
+   "jurisdiction_name": "IL",
+   "state_fips": "17",
+   "status": "registered",
+   "last_run": null,
+   "last_verified": null,
+   "next_run_slot_utc": 1,
+   "counts": {
+    "owned": 14,
+    "registered": 13,
+    "unavailable": 1,
+    "connected": 3,
+    "human_verified": 0,
+    "listed": 10,
+    "broken": 0,
+    "stale": 0
+   }
+  },
+  {
+   "agent_id": "agent-in",
+   "jurisdiction_code": "IN",
+   "jurisdiction_name": "IN",
+   "state_fips": "18",
+   "status": "registered",
+   "last_run": null,
+   "last_verified": null,
+   "next_run_slot_utc": 2,
+   "counts": {
+    "owned": 14,
+    "registered": 13,
+    "unavailable": 1,
+    "connected": 6,
+    "human_verified": 0,
+    "listed": 7,
+    "broken": 0,
+    "stale": 0
+   }
+  },
+  {
+   "agent_id": "agent-ia",
+   "jurisdiction_code": "IA",
+   "jurisdiction_name": "IA",
+   "state_fips": "19",
+   "status": "registered",
+   "last_run": null,
+   "last_verified": null,
+   "next_run_slot_utc": 3,
+   "counts": {
+    "owned": 14,
+    "registered": 14,
+    "unavailable": 0,
+    "connected": 1,
+    "human_verified": 0,
+    "listed": 13,
+    "broken": 0,
+    "stale": 0
+   }
+  },
+  {
+   "agent_id": "agent-ks",
+   "jurisdiction_code": "KS",
+   "jurisdiction_name": "KS",
+   "state_fips": "20",
+   "status": "registered",
+   "last_run": null,
+   "last_verified": null,
+   "next_run_slot_utc": 0,
+   "counts": {
+    "owned": 14,
+    "registered": 13,
+    "unavailable": 1,
+    "connected": 2,
+    "human_verified": 0,
+    "listed": 11,
+    "broken": 0,
+    "stale": 0
+   }
+  },
+  {
+   "agent_id": "agent-ky",
+   "jurisdiction_code": "KY",
+   "jurisdiction_name": "KY",
+   "state_fips": "21",
+   "status": "registered",
+   "last_run": null,
+   "last_verified": null,
+   "next_run_slot_utc": 1,
+   "counts": {
+    "owned": 14,
+    "registered": 14,
+    "unavailable": 0,
+    "connected": 4,
+    "human_verified": 0,
+    "listed": 10,
+    "broken": 0,
+    "stale": 0
+   }
+  },
+  {
+   "agent_id": "agent-la",
+   "jurisdiction_code": "LA",
+   "jurisdiction_name": "LA",
+   "state_fips": "22",
+   "status": "registered",
+   "last_run": null,
+   "last_verified": null,
+   "next_run_slot_utc": 2,
+   "counts": {
+    "owned": 14,
+    "registered": 14,
+    "unavailable": 0,
+    "connected": 1,
+    "human_verified": 0,
+    "listed": 13,
+    "broken": 0,
+    "stale": 0
+   }
+  },
+  {
+   "agent_id": "agent-me",
+   "jurisdiction_code": "ME",
+   "jurisdiction_name": "ME",
+   "state_fips": "23",
+   "status": "registered",
+   "last_run": null,
+   "last_verified": null,
+   "next_run_slot_utc": 3,
+   "counts": {
+    "owned": 14,
+    "registered": 14,
+    "unavailable": 0,
+    "connected": 0,
+    "human_verified": 0,
+    "listed": 14,
+    "broken": 0,
+    "stale": 0
+   }
+  },
+  {
+   "agent_id": "agent-md",
+   "jurisdiction_code": "MD",
+   "jurisdiction_name": "MD",
+   "state_fips": "24",
+   "status": "registered",
+   "last_run": null,
+   "last_verified": null,
+   "next_run_slot_utc": 0,
+   "counts": {
+    "owned": 14,
+    "registered": 14,
+    "unavailable": 0,
+    "connected": 0,
+    "human_verified": 0,
+    "listed": 14,
+    "broken": 0,
+    "stale": 0
+   }
+  },
+  {
+   "agent_id": "agent-ma",
+   "jurisdiction_code": "MA",
+   "jurisdiction_name": "MA",
+   "state_fips": "25",
+   "status": "registered",
+   "last_run": null,
+   "last_verified": null,
+   "next_run_slot_utc": 1,
+   "counts": {
+    "owned": 14,
+    "registered": 14,
+    "unavailable": 0,
+    "connected": 0,
+    "human_verified": 0,
+    "listed": 14,
+    "broken": 0,
+    "stale": 0
+   }
+  },
+  {
+   "agent_id": "agent-mi",
+   "jurisdiction_code": "MI",
+   "jurisdiction_name": "MI",
+   "state_fips": "26",
+   "status": "registered",
+   "last_run": null,
+   "last_verified": null,
+   "next_run_slot_utc": 2,
+   "counts": {
+    "owned": 14,
+    "registered": 13,
+    "unavailable": 1,
+    "connected": 1,
+    "human_verified": 0,
+    "listed": 12,
+    "broken": 0,
+    "stale": 0
+   }
+  },
+  {
+   "agent_id": "agent-mn",
+   "jurisdiction_code": "MN",
+   "jurisdiction_name": "MN",
+   "state_fips": "27",
+   "status": "registered",
+   "last_run": null,
+   "last_verified": null,
+   "next_run_slot_utc": 3,
+   "counts": {
+    "owned": 14,
+    "registered": 13,
+    "unavailable": 1,
+    "connected": 0,
+    "human_verified": 0,
+    "listed": 13,
+    "broken": 0,
+    "stale": 0
+   }
+  },
+  {
+   "agent_id": "agent-ms",
+   "jurisdiction_code": "MS",
+   "jurisdiction_name": "MS",
+   "state_fips": "28",
+   "status": "registered",
+   "last_run": null,
+   "last_verified": null,
+   "next_run_slot_utc": 0,
+   "counts": {
+    "owned": 14,
+    "registered": 14,
+    "unavailable": 0,
+    "connected": 0,
+    "human_verified": 0,
+    "listed": 14,
+    "broken": 0,
+    "stale": 0
+   }
+  },
+  {
+   "agent_id": "agent-mo",
+   "jurisdiction_code": "MO",
+   "jurisdiction_name": "MO",
+   "state_fips": "29",
+   "status": "registered",
+   "last_run": null,
+   "last_verified": null,
+   "next_run_slot_utc": 1,
+   "counts": {
+    "owned": 14,
+    "registered": 14,
+    "unavailable": 0,
+    "connected": 1,
+    "human_verified": 0,
+    "listed": 13,
+    "broken": 0,
+    "stale": 0
+   }
+  },
+  {
+   "agent_id": "agent-mt",
+   "jurisdiction_code": "MT",
+   "jurisdiction_name": "MT",
+   "state_fips": "30",
+   "status": "registered",
+   "last_run": null,
+   "last_verified": null,
+   "next_run_slot_utc": 2,
+   "counts": {
+    "owned": 14,
+    "registered": 13,
+    "unavailable": 1,
+    "connected": 0,
+    "human_verified": 0,
+    "listed": 13,
+    "broken": 0,
+    "stale": 0
+   }
+  },
+  {
+   "agent_id": "agent-ne",
+   "jurisdiction_code": "NE",
+   "jurisdiction_name": "NE",
+   "state_fips": "31",
+   "status": "registered",
+   "last_run": null,
+   "last_verified": null,
+   "next_run_slot_utc": 3,
+   "counts": {
+    "owned": 14,
+    "registered": 13,
+    "unavailable": 1,
+    "connected": 0,
+    "human_verified": 0,
+    "listed": 13,
+    "broken": 0,
+    "stale": 0
+   }
+  },
+  {
+   "agent_id": "agent-nv",
+   "jurisdiction_code": "NV",
+   "jurisdiction_name": "NV",
+   "state_fips": "32",
+   "status": "registered",
+   "last_run": null,
+   "last_verified": null,
+   "next_run_slot_utc": 0,
+   "counts": {
+    "owned": 14,
+    "registered": 14,
+    "unavailable": 0,
+    "connected": 1,
+    "human_verified": 0,
+    "listed": 13,
+    "broken": 0,
+    "stale": 0
+   }
+  },
+  {
+   "agent_id": "agent-nh",
+   "jurisdiction_code": "NH",
+   "jurisdiction_name": "NH",
+   "state_fips": "33",
+   "status": "registered",
+   "last_run": null,
+   "last_verified": null,
+   "next_run_slot_utc": 1,
+   "counts": {
+    "owned": 14,
+    "registered": 13,
+    "unavailable": 1,
+    "connected": 0,
+    "human_verified": 0,
+    "listed": 13,
+    "broken": 0,
+    "stale": 0
+   }
+  },
+  {
+   "agent_id": "agent-nj",
+   "jurisdiction_code": "NJ",
+   "jurisdiction_name": "NJ",
+   "state_fips": "34",
+   "status": "registered",
+   "last_run": null,
+   "last_verified": null,
+   "next_run_slot_utc": 2,
+   "counts": {
+    "owned": 14,
+    "registered": 14,
+    "unavailable": 0,
+    "connected": 0,
+    "human_verified": 0,
+    "listed": 14,
+    "broken": 0,
+    "stale": 0
+   }
+  },
+  {
+   "agent_id": "agent-nm",
+   "jurisdiction_code": "NM",
+   "jurisdiction_name": "NM",
+   "state_fips": "35",
+   "status": "registered",
+   "last_run": null,
+   "last_verified": null,
+   "next_run_slot_utc": 3,
+   "counts": {
+    "owned": 14,
+    "registered": 14,
+    "unavailable": 0,
+    "connected": 1,
+    "human_verified": 0,
+    "listed": 13,
+    "broken": 0,
+    "stale": 0
+   }
+  },
+  {
+   "agent_id": "agent-ny",
+   "jurisdiction_code": "NY",
+   "jurisdiction_name": "NY",
+   "state_fips": "36",
+   "status": "registered",
+   "last_run": null,
+   "last_verified": null,
+   "next_run_slot_utc": 0,
+   "counts": {
+    "owned": 14,
+    "registered": 14,
+    "unavailable": 0,
+    "connected": 0,
+    "human_verified": 0,
+    "listed": 14,
+    "broken": 0,
+    "stale": 0
+   }
+  },
+  {
+   "agent_id": "agent-nc",
+   "jurisdiction_code": "NC",
+   "jurisdiction_name": "NC",
+   "state_fips": "37",
+   "status": "registered",
+   "last_run": null,
+   "last_verified": null,
+   "next_run_slot_utc": 1,
+   "counts": {
+    "owned": 14,
+    "registered": 14,
+    "unavailable": 0,
+    "connected": 1,
+    "human_verified": 0,
+    "listed": 13,
+    "broken": 0,
+    "stale": 0
+   }
+  },
+  {
+   "agent_id": "agent-nd",
+   "jurisdiction_code": "ND",
+   "jurisdiction_name": "ND",
+   "state_fips": "38",
+   "status": "registered",
+   "last_run": null,
+   "last_verified": null,
+   "next_run_slot_utc": 2,
+   "counts": {
+    "owned": 14,
+    "registered": 13,
+    "unavailable": 1,
+    "connected": 0,
+    "human_verified": 0,
+    "listed": 13,
+    "broken": 0,
+    "stale": 0
+   }
+  },
+  {
+   "agent_id": "agent-oh",
+   "jurisdiction_code": "OH",
+   "jurisdiction_name": "OH",
+   "state_fips": "39",
+   "status": "registered",
+   "last_run": null,
+   "last_verified": null,
+   "next_run_slot_utc": 3,
+   "counts": {
+    "owned": 14,
+    "registered": 13,
+    "unavailable": 1,
+    "connected": 0,
+    "human_verified": 0,
+    "listed": 13,
+    "broken": 0,
+    "stale": 0
+   }
+  },
+  {
+   "agent_id": "agent-ok",
+   "jurisdiction_code": "OK",
+   "jurisdiction_name": "OK",
+   "state_fips": "40",
+   "status": "registered",
+   "last_run": null,
+   "last_verified": null,
+   "next_run_slot_utc": 0,
+   "counts": {
+    "owned": 14,
+    "registered": 14,
+    "unavailable": 0,
+    "connected": 1,
+    "human_verified": 0,
+    "listed": 13,
+    "broken": 0,
+    "stale": 0
+   }
+  },
+  {
+   "agent_id": "agent-or",
+   "jurisdiction_code": "OR",
+   "jurisdiction_name": "OR",
+   "state_fips": "41",
+   "status": "registered",
+   "last_run": null,
+   "last_verified": null,
+   "next_run_slot_utc": 1,
+   "counts": {
+    "owned": 14,
+    "registered": 13,
+    "unavailable": 1,
+    "connected": 0,
+    "human_verified": 0,
+    "listed": 13,
+    "broken": 0,
+    "stale": 0
+   }
+  },
+  {
+   "agent_id": "agent-pa",
+   "jurisdiction_code": "PA",
+   "jurisdiction_name": "PA",
+   "state_fips": "42",
+   "status": "registered",
+   "last_run": null,
+   "last_verified": null,
+   "next_run_slot_utc": 2,
+   "counts": {
+    "owned": 14,
+    "registered": 14,
+    "unavailable": 0,
+    "connected": 0,
+    "human_verified": 0,
+    "listed": 14,
+    "broken": 0,
+    "stale": 0
+   }
+  },
+  {
+   "agent_id": "agent-ri",
+   "jurisdiction_code": "RI",
+   "jurisdiction_name": "RI",
+   "state_fips": "44",
+   "status": "registered",
+   "last_run": null,
+   "last_verified": null,
+   "next_run_slot_utc": 3,
+   "counts": {
+    "owned": 14,
+    "registered": 14,
+    "unavailable": 0,
+    "connected": 1,
+    "human_verified": 0,
+    "listed": 13,
+    "broken": 0,
+    "stale": 0
+   }
+  },
+  {
+   "agent_id": "agent-sc",
+   "jurisdiction_code": "SC",
+   "jurisdiction_name": "SC",
+   "state_fips": "45",
+   "status": "registered",
+   "last_run": null,
+   "last_verified": null,
+   "next_run_slot_utc": 0,
+   "counts": {
+    "owned": 14,
+    "registered": 14,
+    "unavailable": 0,
+    "connected": 0,
+    "human_verified": 0,
+    "listed": 14,
+    "broken": 0,
+    "stale": 0
+   }
+  },
+  {
+   "agent_id": "agent-sd",
+   "jurisdiction_code": "SD",
+   "jurisdiction_name": "SD",
+   "state_fips": "46",
+   "status": "registered",
+   "last_run": null,
+   "last_verified": null,
+   "next_run_slot_utc": 1,
+   "counts": {
+    "owned": 14,
+    "registered": 12,
+    "unavailable": 2,
+    "connected": 0,
+    "human_verified": 0,
+    "listed": 12,
+    "broken": 0,
+    "stale": 0
+   }
+  },
+  {
+   "agent_id": "agent-tn",
+   "jurisdiction_code": "TN",
+   "jurisdiction_name": "TN",
+   "state_fips": "47",
+   "status": "registered",
+   "last_run": null,
+   "last_verified": null,
+   "next_run_slot_utc": 2,
+   "counts": {
+    "owned": 14,
+    "registered": 14,
+    "unavailable": 0,
+    "connected": 0,
+    "human_verified": 0,
+    "listed": 14,
+    "broken": 0,
+    "stale": 0
+   }
+  },
+  {
+   "agent_id": "agent-tx",
+   "jurisdiction_code": "TX",
+   "jurisdiction_name": "TX",
+   "state_fips": "48",
+   "status": "registered",
+   "last_run": null,
+   "last_verified": null,
+   "next_run_slot_utc": 3,
+   "counts": {
+    "owned": 14,
+    "registered": 13,
+    "unavailable": 1,
+    "connected": 1,
+    "human_verified": 0,
+    "listed": 12,
+    "broken": 0,
+    "stale": 0
+   }
+  },
+  {
+   "agent_id": "agent-ut",
+   "jurisdiction_code": "UT",
+   "jurisdiction_name": "UT",
+   "state_fips": "49",
+   "status": "registered",
+   "last_run": null,
+   "last_verified": null,
+   "next_run_slot_utc": 0,
+   "counts": {
+    "owned": 14,
+    "registered": 14,
+    "unavailable": 0,
+    "connected": 0,
+    "human_verified": 0,
+    "listed": 14,
+    "broken": 0,
+    "stale": 0
+   }
+  },
+  {
+   "agent_id": "agent-vt",
+   "jurisdiction_code": "VT",
+   "jurisdiction_name": "VT",
+   "state_fips": "50",
+   "status": "registered",
+   "last_run": null,
+   "last_verified": null,
+   "next_run_slot_utc": 1,
+   "counts": {
+    "owned": 14,
+    "registered": 14,
+    "unavailable": 0,
+    "connected": 0,
+    "human_verified": 0,
+    "listed": 14,
+    "broken": 0,
+    "stale": 0
+   }
+  },
+  {
+   "agent_id": "agent-va",
+   "jurisdiction_code": "VA",
+   "jurisdiction_name": "VA",
+   "state_fips": "51",
+   "status": "registered",
+   "last_run": null,
+   "last_verified": null,
+   "next_run_slot_utc": 2,
+   "counts": {
+    "owned": 14,
+    "registered": 14,
+    "unavailable": 0,
+    "connected": 1,
+    "human_verified": 0,
+    "listed": 13,
+    "broken": 0,
+    "stale": 0
+   }
+  },
+  {
+   "agent_id": "agent-wa",
+   "jurisdiction_code": "WA",
+   "jurisdiction_name": "WA",
+   "state_fips": "53",
+   "status": "registered",
+   "last_run": null,
+   "last_verified": null,
+   "next_run_slot_utc": 3,
+   "counts": {
+    "owned": 14,
+    "registered": 13,
+    "unavailable": 1,
+    "connected": 0,
+    "human_verified": 0,
+    "listed": 13,
+    "broken": 0,
+    "stale": 0
+   }
+  },
+  {
+   "agent_id": "agent-wv",
+   "jurisdiction_code": "WV",
+   "jurisdiction_name": "WV",
+   "state_fips": "54",
+   "status": "registered",
+   "last_run": null,
+   "last_verified": null,
+   "next_run_slot_utc": 0,
+   "counts": {
+    "owned": 14,
+    "registered": 13,
+    "unavailable": 1,
+    "connected": 0,
+    "human_verified": 0,
+    "listed": 13,
+    "broken": 0,
+    "stale": 0
+   }
+  },
+  {
+   "agent_id": "agent-wi",
+   "jurisdiction_code": "WI",
+   "jurisdiction_name": "WI",
+   "state_fips": "55",
+   "status": "registered",
+   "last_run": null,
+   "last_verified": null,
+   "next_run_slot_utc": 1,
+   "counts": {
+    "owned": 14,
+    "registered": 13,
+    "unavailable": 1,
+    "connected": 1,
+    "human_verified": 0,
+    "listed": 12,
+    "broken": 0,
+    "stale": 0
+   }
+  },
+  {
+   "agent_id": "agent-wy",
+   "jurisdiction_code": "WY",
+   "jurisdiction_name": "WY",
+   "state_fips": "56",
+   "status": "registered",
+   "last_run": null,
+   "last_verified": null,
+   "next_run_slot_utc": 2,
+   "counts": {
+    "owned": 14,
+    "registered": 12,
+    "unavailable": 2,
+    "connected": 0,
+    "human_verified": 0,
+    "listed": 12,
+    "broken": 0,
+    "stale": 0
+   }
+  },
+  {
+   "agent_id": "agent-pr",
+   "jurisdiction_code": "PR",
+   "jurisdiction_name": "PR",
+   "state_fips": "72",
+   "status": "registered",
+   "last_run": null,
+   "last_verified": null,
+   "next_run_slot_utc": 3,
+   "counts": {
+    "owned": 14,
+    "registered": 14,
+    "unavailable": 0,
+    "connected": 0,
+    "human_verified": 0,
+    "listed": 14,
+    "broken": 0,
+    "stale": 0
+   }
+  },
+  {
+   "agent_id": "agent-federal",
+   "jurisdiction_code": "FEDERAL",
+   "jurisdiction_name": "Federal + supplemental",
+   "state_fips": null,
+   "status": "registered",
+   "last_run": null,
+   "last_verified": null,
+   "next_run_slot_utc": 0,
+   "counts": {
+    "owned": 80,
+    "registered": 79,
+    "unavailable": 1,
+    "connected": 45,
+    "human_verified": 0,
+    "listed": 34,
+    "broken": 0,
+    "stale": 0
+   }
+  }
+ ]
+}

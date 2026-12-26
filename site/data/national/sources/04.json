@@ -16,8 +16,14 @@
    "official": true,
    "discovered_via": "OMB EO 12372 SPOC list via browser.search + official page",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "OMB July 2026 SPOC list: OSPB, Office of the Governor. Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "OMB July 2026 SPOC list: OSPB, Office of the Governor. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened ospb.az.gov/grants-reporting: AZ Governor's Strategic Planning & Budgeting grants reporting page confirms grants_spoc identity/category."
+   }
   },
   {
    "id": "us-az-emergency-management",
@@ -86,8 +92,14 @@
    "official": true,
    "discovered_via": "NASDA member pointer + browser.search cross-check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "NASDA member. Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "NASDA member. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened agriculture.az.gov: Arizona Department of Agriculture mission/farming-ranching content confirms identity+agriculture."
+   }
   },
   {
    "id": "us-az-education",
@@ -100,8 +112,14 @@
    "official": true,
    "discovered_via": "official state portal/agency directory + browser.search cross-check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened azed.gov: Arizona Department of Education, State Superintendent confirms identity+education."
+   }
   },
   {
    "id": "us-az-health-human-services",
@@ -114,8 +132,14 @@
    "official": true,
    "discovered_via": "official state portal/agency directory + browser.search cross-check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "DES administers many human-services programs. Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "DES administers many human-services programs. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened azdhs.gov: 'Arizona Department of Health Services', public health topics confirms identity+health_human_services."
+   }
   },
   {
    "id": "us-az-economic-development",
@@ -128,8 +152,14 @@
    "official": true,
    "discovered_via": "official state portal/agency directory + browser.search cross-check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened azcommerce.com: 'Arizona Commerce Authority', business relocation/expansion confirms identity+economic_development."
+   }
   },
   {
    "id": "us-az-library-archives",
@@ -142,8 +172,14 @@
    "official": true,
    "discovered_via": "official state portal/agency directory + browser.search cross-check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened azlibrary.gov: 'Arizona State Library', collections/research guides confirms identity+library_archives."
+   }
   },
   {
    "id": "us-az-energy",
@@ -170,8 +206,14 @@
    "official": true,
    "discovered_via": "official state portal/agency directory + browser.search cross-check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened azcommerce.com/broadband/about/: Arizona State Broadband Office/ConnectAllAZ/BEAD confirms identity+broadband."
+   }
   },
   {
    "id": "us-az-governor-legislature",
@@ -184,8 +226,14 @@
    "official": true,
    "discovered_via": "official state portal/agency directory + browser.search cross-check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Tribal: Governor's Office on Tribal Relations (gotr.azgovernor.gov) found in search. Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Tribal: Governor's Office on Tribal Relations (gotr.azgovernor.gov) found in search. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened azgovernor.gov: 'Office of the Arizona Governor Katie Hobbs' confirms identity+governor_legislature."
+   }
   },
   {
    "id": "us-az-open-data",

@@ -1,0 +1,55 @@
+{
+ "schema": "icare.state-agent.v1",
+ "agent_id": "agent-md",
+ "jurisdiction_code": "MD",
+ "jurisdiction_name": "MD",
+ "state_fips": "24",
+ "role": "state steward: auto-update, verify, propose fixes; human approves",
+ "registry": "site/data/national/sources/24.json",
+ "sources_owned": [
+  "us-md-grants-spoc",
+  "us-md-emergency-management",
+  "us-md-housing-community",
+  "us-md-transportation",
+  "us-md-environment-water",
+  "us-md-agriculture",
+  "us-md-education",
+  "us-md-health-human-services",
+  "us-md-economic-development",
+  "us-md-library-archives",
+  "us-md-energy",
+  "us-md-broadband",
+  "us-md-governor-legislature",
+  "us-md-open-data"
+ ],
+ "schedule": {
+  "cadence_hours": 24,
+  "rotation_slot_utc": 0,
+  "slot_anchor": "slot = (utc_hour // 6) matches rotation_slot_utc",
+  "runtime": "github-actions steward.py (zero-dollar); worker cron dispatcher prepared"
+ },
+ "checks": [
+  "liveness",
+  "redirect_canonical",
+  "content_hash_change",
+  "deadline_scan"
+ ],
+ "auto_fix_policy": "safe canonical redirect only, with evidence; all else human review queue",
+ "counts": {
+  "owned": 14,
+  "registered": 14,
+  "unavailable": 0,
+  "connected": 0,
+  "human_verified": 0,
+  "listed": 14,
+  "broken": 0,
+  "stale": 0
+ },
+ "status": "registered",
+ "last_run": null,
+ "last_verified": null,
+ "next_run_slot_utc": 0,
+ "evidence_log": "site/data/agents/evidence/MD.json",
+ "review_queue": [],
+ "honesty": "Listed/connected is source identity only; never proof of facilities, coverage, or eligibility."
+}

@@ -1,0 +1,55 @@
+{
+ "schema": "icare.state-agent.v1",
+ "agent_id": "agent-fl",
+ "jurisdiction_code": "FL",
+ "jurisdiction_name": "FL",
+ "state_fips": "12",
+ "role": "state steward: auto-update, verify, propose fixes; human approves",
+ "registry": "site/data/national/sources/12.json",
+ "sources_owned": [
+  "us-fl-grants-spoc",
+  "us-fl-emergency-management",
+  "us-fl-housing-community",
+  "us-fl-transportation",
+  "us-fl-environment-water",
+  "us-fl-agriculture",
+  "us-fl-education",
+  "us-fl-health-human-services",
+  "us-fl-economic-development",
+  "us-fl-library-archives",
+  "us-fl-energy",
+  "us-fl-broadband",
+  "us-fl-governor-legislature",
+  "us-fl-open-data"
+ ],
+ "schedule": {
+  "cadence_hours": 24,
+  "rotation_slot_utc": 1,
+  "slot_anchor": "slot = (utc_hour // 6) matches rotation_slot_utc",
+  "runtime": "github-actions steward.py (zero-dollar); worker cron dispatcher prepared"
+ },
+ "checks": [
+  "liveness",
+  "redirect_canonical",
+  "content_hash_change",
+  "deadline_scan"
+ ],
+ "auto_fix_policy": "safe canonical redirect only, with evidence; all else human review queue",
+ "counts": {
+  "owned": 14,
+  "registered": 14,
+  "unavailable": 0,
+  "connected": 0,
+  "human_verified": 0,
+  "listed": 14,
+  "broken": 0,
+  "stale": 0
+ },
+ "status": "registered",
+ "last_run": null,
+ "last_verified": null,
+ "next_run_slot_utc": 1,
+ "evidence_log": "site/data/agents/evidence/FL.json",
+ "review_queue": [],
+ "honesty": "Listed/connected is source identity only; never proof of facilities, coverage, or eligibility."
+}

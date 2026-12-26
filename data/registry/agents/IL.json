@@ -1,0 +1,55 @@
+{
+ "schema": "icare.state-agent.v1",
+ "agent_id": "agent-il",
+ "jurisdiction_code": "IL",
+ "jurisdiction_name": "IL",
+ "state_fips": "17",
+ "role": "state steward: auto-update, verify, propose fixes; human approves",
+ "registry": "site/data/national/sources/17.json",
+ "sources_owned": [
+  "us-il-grants-spoc",
+  "us-il-emergency-management",
+  "us-il-housing-community",
+  "us-il-transportation",
+  "us-il-environment-water",
+  "us-il-agriculture",
+  "us-il-education",
+  "us-il-health-human-services",
+  "us-il-economic-development",
+  "us-il-library-archives",
+  "us-il-energy",
+  "us-il-broadband",
+  "us-il-governor-legislature",
+  "us-il-open-data"
+ ],
+ "schedule": {
+  "cadence_hours": 24,
+  "rotation_slot_utc": 1,
+  "slot_anchor": "slot = (utc_hour // 6) matches rotation_slot_utc",
+  "runtime": "github-actions steward.py (zero-dollar); worker cron dispatcher prepared"
+ },
+ "checks": [
+  "liveness",
+  "redirect_canonical",
+  "content_hash_change",
+  "deadline_scan"
+ ],
+ "auto_fix_policy": "safe canonical redirect only, with evidence; all else human review queue",
+ "counts": {
+  "owned": 14,
+  "registered": 13,
+  "unavailable": 1,
+  "connected": 3,
+  "human_verified": 0,
+  "listed": 10,
+  "broken": 0,
+  "stale": 0
+ },
+ "status": "registered",
+ "last_run": null,
+ "last_verified": null,
+ "next_run_slot_utc": 1,
+ "evidence_log": "site/data/agents/evidence/IL.json",
+ "review_queue": [],
+ "honesty": "Listed/connected is source identity only; never proof of facilities, coverage, or eligibility."
+}

@@ -59,7 +59,13 @@
    "discovered_via": "9-county catalog + AASHTO pointer",
    "verified_live_date": "2026-12-25",
    "verification_level": "connected",
-   "notes": "Already in 9-county catalog: IL-IDOT-ITEP. Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "notes": "Already in 9-county catalog: IL-IDOT-ITEP. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "browser.open blocked by upstream 429 rate limit; not opened, level kept. Search cross-check supports official identity/category, but no human verification claimed."
+   }
   },
   {
    "id": "us-il-environment-water",
@@ -73,7 +79,13 @@
    "discovered_via": "9-county catalog + ECOS/EPA pointer",
    "verified_live_date": "2026-12-25",
    "verification_level": "connected",
-   "notes": "Already in 9-county catalog: IL-IEPA-WPCLP/PWSLP/LEAD/319/GRANTS; DNR grants also catalogued (IL-DNR-OSLAD, IL-DNR-FLOOD). Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "notes": "Already in 9-county catalog: IL-IEPA-WPCLP/PWSLP/LEAD/319/GRANTS; DNR grants also catalogued (IL-DNR-OSLAD, IL-DNR-FLOOD). Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "browser.open blocked by upstream 429 rate limit; not opened, level kept. Search cross-check supports official identity/category, but no human verification claimed."
+   }
   },
   {
    "id": "us-il-agriculture",
@@ -129,7 +141,13 @@
    "discovered_via": "9-county catalog",
    "verified_live_date": "2026-12-25",
    "verification_level": "connected",
-   "notes": "Already in 9-county catalog: IL-DCEO-CDBG-PI/HR/CR/DR, IL-DCEO-FGSP, IL-DCEO-ETC. Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "notes": "Already in 9-county catalog: IL-DCEO-CDBG-PI/HR/CR/DR, IL-DCEO-FGSP, IL-DCEO-ETC. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "browser.open blocked by upstream 429 rate limit; not opened, level kept. Search cross-check supports official identity/category, but no human verification claimed."
+   }
   },
   {
    "id": "us-il-library-archives",

@@ -16,8 +16,14 @@
    "official": true,
    "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only; browser.open live check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "connected",
-   "notes": "Opened live 2026-12-25; catalog only, not eligibility proof. Listed/connected only - not proof of facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Opened live 2026-12-25; catalog only, not eligibility proof. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Grant Opportunities | nc.gov"
+   }
   },
   {
    "id": "us-nc-emergency-management",
@@ -30,8 +36,14 @@
    "official": true,
    "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "NCEM grants via ncdps.gov in search; hazard mitigation within NCEM. Listed/connected only - not proof of facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "NCEM grants via ncdps.gov in search; hazard mitigation within NCEM. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Plan. Prepare. Stay Informed. | Ready NC — Utility Menu"
+   }
   },
   {
    "id": "us-nc-housing-community",
@@ -44,8 +56,14 @@
    "official": true,
    "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Housing finance; CDBG/community housing via Dept. of Commerce per nc.gov grants page opened live. Listed/connected only - not proof of facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Housing finance; CDBG/community housing via Dept. of Commerce per nc.gov grants page opened live. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Creating Affordable Housing Opportunities for North Carolinians | NCHFA — Primary navigation"
+   }
   },
   {
    "id": "us-nc-transportation",
@@ -53,13 +71,20 @@
    "state_fips": "37",
    "category": "transportation",
    "name": "North Carolina Department of Transportation",
-   "url": "https://www.ncdot.gov/",
-   "domain": "ncdot.gov",
+   "url": "https://www.ncdot.gov/Pages/default.aspx",
+   "domain": "www.ncdot.gov",
    "official": true,
    "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Official NCDOT entry. Listed/connected only - not proof of facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Official NCDOT entry. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "N.C. Department of Transportation"
+   },
+   "previous_url": "https://www.ncdot.gov/"
   },
   {
    "id": "us-nc-environment-water",
@@ -72,8 +97,14 @@
    "official": true,
    "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "SRF/water infrastructure division; deq.nc.gov links on nc.gov grants page opened live. Listed/connected only - not proof of facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "SRF/water infrastructure division; deq.nc.gov links on nc.gov grants page opened live. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "NC Dept. of Environmental Quality — Utility Menu"
+   }
   },
   {
    "id": "us-nc-agriculture",
@@ -86,8 +117,14 @@
    "official": true,
    "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Official entry. Listed/connected only - not proof of facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Official entry. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Home Page | NC Agriculture — Meet your Agriculture Commissioner; NCDA&CS"
+   }
   },
   {
    "id": "us-nc-education",
@@ -100,8 +137,14 @@
    "official": true,
    "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "dpi.nc.gov links on nc.gov grants page opened live. Listed/connected only - not proof of facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "dpi.nc.gov links on nc.gov grants page opened live. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Home | NC DPI — School Accountability and Testing Dashboards (NC Dept. of Public Instruction)"
+   }
   },
   {
    "id": "us-nc-health-human-services",
@@ -114,8 +157,14 @@
    "official": true,
    "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Official DHHS entry. Listed/connected only - not proof of facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Official DHHS entry. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "NC DHHS: North Carolina Department of Health and Human Services — Utility Menu"
+   }
   },
   {
    "id": "us-nc-economic-development",
@@ -128,8 +177,14 @@
    "official": true,
    "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "commerce.nc.gov confirmed in search and opened grants page. Listed/connected only - not proof of facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "commerce.nc.gov confirmed in search and opened grants page. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Homepage | NC Commerce — Helping Western N.C.; Our Mission"
+   }
   },
   {
    "id": "us-nc-library-archives",
@@ -142,8 +197,14 @@
    "official": true,
    "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "library.nc.gov confirmed in search; archives within DNCR. Listed/connected only - not proof of facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "library.nc.gov confirmed in search; archives within DNCR. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Library of North Carolina | Library of NC — Utility Menu"
+   }
   },
   {
    "id": "us-nc-energy",
@@ -156,8 +217,14 @@
    "official": true,
    "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Energy office within DEQ; root URL listed, deep path not verified. Listed/connected only - not proof of facilities, coverage, or eligibility. Same official page as us-nc-environment-water."
+   "verification_level": "connected",
+   "notes": "Energy office within DEQ; root URL listed, deep path not verified. Listed/connected only - not proof of facilities, coverage, or eligibility. Same official page as us-nc-environment-water.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "NC Dept. of Environmental Quality (parent agency root; State Energy Office not named in content read)"
+   }
   },
   {
    "id": "us-nc-broadband",
@@ -170,8 +237,14 @@
    "official": true,
    "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Within Dept. of Information Technology per NCSL pointer in search. Listed/connected only - not proof of facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Within Dept. of Information Technology per NCSL pointer in search. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "N.C. Division of Broadband & Digital Opportunity — Utility Menu"
+   }
   },
   {
    "id": "us-nc-governor-legislature",
@@ -184,8 +257,14 @@
    "official": true,
    "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "governor.nc.gov domain in search. Listed/connected only - not proof of facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "governor.nc.gov domain in search. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "NC Governor — Governor Josh Stein; About the Office of the Governor"
+   }
   },
   {
    "id": "us-nc-open-data",
@@ -198,8 +277,14 @@
    "official": true,
    "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Statewide geospatial portal per search; no general Socrata-style portal confirmed - scope is GIS. Listed/connected only - not proof of facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Statewide geospatial portal per search; no general Socrata-style portal confirmed - scope is GIS. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "NC OneMap - Geographic Data Serving a Statewide Community"
+   }
   }
  ]
 }

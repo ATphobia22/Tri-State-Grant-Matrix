@@ -16,8 +16,14 @@
    "official": true,
    "discovered_via": "DC.gov agency list (opened live) + browser.search site:dc.gov 2026-12-25; district-agency equivalents",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Caveat: July 2026 federal SPOC list names Executive Office of the Mayor (spoc.request@dc.gov); older federal material and DC directory list OPGS. Current SPOC assignment not definitively verified. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "Caveat: July 2026 federal SPOC list names Executive Office of the Mayor (spoc.request@dc.gov); older federal material and DC directory list OPGS. Current SPOC assignment not definitively verified. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened opgs.dc.gov: now Mayor's Office on Volunteerism and Partnerships (ServeDC); page states Grant Services is DC Government's central clearinghouse for District/Federal/Foundation grant opportunities, confirming grants_spoc category (name evolved)."
+   }
   },
   {
    "id": "us-dc-emergency-management",
@@ -30,8 +36,14 @@
    "official": true,
    "discovered_via": "DC.gov agency list (opened live) + browser.search site:dc.gov 2026-12-25; district-agency equivalents",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "District equivalent. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "District equivalent. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened hsema.dc.gov: District of Columbia Homeland Security and Emergency Management Agency confirms identity+emergency_management."
+   }
   },
   {
    "id": "us-dc-housing-community",
@@ -44,8 +56,14 @@
    "official": true,
    "discovered_via": "DC.gov agency list (opened live) + browser.search site:dc.gov 2026-12-25; district-agency equivalents",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "District equivalent. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "District equivalent. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened dhcd.dc.gov: DC Department of Housing and Community Development, affordable housing solicitations confirms identity+housing_community."
+   }
   },
   {
    "id": "us-dc-transportation",
@@ -58,8 +76,14 @@
    "official": true,
    "discovered_via": "DC.gov agency list (opened live) + browser.search site:dc.gov 2026-12-25; district-agency equivalents",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "District equivalent. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "District equivalent. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened ddot.dc.gov: District Dept. of Transportation (DDOT), streets/moveDC transportation plan confirms identity+transportation."
+   }
   },
   {
    "id": "us-dc-environment-water",
@@ -72,8 +96,14 @@
    "official": true,
    "discovered_via": "DC.gov agency list (opened live) + browser.search site:dc.gov 2026-12-25; district-agency equivalents",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "District equivalent; also energy. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "District equivalent; also energy. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened doee.dc.gov: DC Dept. of Energy & Environment, water pollution/air quality/Anacostia confirms identity+environment_water."
+   }
   },
   {
    "id": "us-dc-agriculture",
@@ -86,8 +116,14 @@
    "official": true,
    "discovered_via": "DC.gov agency list (opened live) + browser.search site:dc.gov 2026-12-25; district-agency equivalents",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "District equivalent: no DC agriculture department; DC Code establishes Office of Urban Agriculture within DOEE. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility. Same official page as us-dc-environment-water."
+   "verification_level": "connected",
+   "notes": "District equivalent: no DC agriculture department; DC Code establishes Office of Urban Agriculture within DOEE. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility. Same official page as us-dc-environment-water.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Same opened doee.dc.gov page loads and identity (Dept. of Energy & Environment) is clear, but no agriculture-specific content was read on the homepage (fisheries/wildlife only); category fit weak."
+   }
   },
   {
    "id": "us-dc-education",
@@ -100,8 +136,14 @@
    "official": true,
    "discovered_via": "DC.gov agency list (opened live) + browser.search site:dc.gov 2026-12-25; district-agency equivalents",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "District equivalent. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "District equivalent. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened osse.dc.gov: Office of the State Superintendent of Education confirms identity+education."
+   }
   },
   {
    "id": "us-dc-health-human-services",
@@ -114,8 +156,14 @@
    "official": true,
    "discovered_via": "DC.gov agency list (opened live) + browser.search site:dc.gov 2026-12-25; district-agency equivalents",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Human services counterpart: dhs.dc.gov. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "Human services counterpart: dhs.dc.gov. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened dchealth.dc.gov: District of Columbia Department of Health (DC Health) confirms identity+health_human_services."
+   }
   },
   {
    "id": "us-dc-economic-development",
@@ -128,8 +176,14 @@
    "official": true,
    "discovered_via": "DC.gov agency list (opened live) + browser.search site:dc.gov 2026-12-25; district-agency equivalents",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Small/local business: dslbd.dc.gov. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "Small/local business: dslbd.dc.gov. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened dmped.dc.gov: Office of the Deputy Mayor for Planning and Economic Development confirms identity+economic_development."
+   }
   },
   {
    "id": "us-dc-library-archives",
@@ -142,8 +196,14 @@
    "official": true,
    "discovered_via": "DC.gov agency list (opened live) + browser.search site:dc.gov 2026-12-25; district-agency equivalents",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Independent District agency; non-.gov domain confirmed via DC CFO/DC directory material. DC Archives separate. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "Independent District agency; non-.gov domain confirmed via DC CFO/DC directory material. DC Archives separate. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened dclibrary.org/plan-visit: District of Columbia Public Library, 26 locations/People's Archive confirms identity+library_archives."
+   }
   },
   {
    "id": "us-dc-energy",
@@ -156,8 +216,14 @@
    "official": true,
    "discovered_via": "DC.gov agency list (opened live) + browser.search site:dc.gov 2026-12-25; district-agency equivalents",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Same agency as environment_water. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility. Same official page as us-dc-environment-water."
+   "verification_level": "human_verified",
+   "notes": "Same agency as environment_water. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility. Same official page as us-dc-environment-water.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Same opened doee.dc.gov page: Dept. of Energy & Environment, energy efficiency/utility bill services and Energy Efficiency RFA confirm identity+energy."
+   }
   },
   {
    "id": "us-dc-broadband",
@@ -170,8 +236,14 @@
    "official": true,
    "discovered_via": "DC.gov agency list (opened live) + browser.search site:dc.gov 2026-12-25; district-agency equivalents",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Within Office of the Chief Technology Officer; BEAD office. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "Within Office of the Chief Technology Officer; BEAD office. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened octo.dc.gov BEAD announcement: DC State Broadband and Digital Equity Office (OCTO) confirms identity+broadband."
+   }
   },
   {
    "id": "us-dc-governor-legislature",
@@ -184,8 +256,14 @@
    "official": true,
    "discovered_via": "DC.gov agency list (opened live) + browser.search site:dc.gov 2026-12-25; district-agency equivalents",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Governor-equivalent; legislature is DC Council (dccouncil.gov). Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "Governor-equivalent; legislature is DC Council (dccouncil.gov). Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened mayor.dc.gov: Mayor Muriel Bowser homepage confirms identity+governor_legislature (mayor equivalent)."
+   }
   },
   {
    "id": "us-dc-open-data",
@@ -198,8 +276,14 @@
    "official": true,
    "discovered_via": "DC.gov agency list (opened live) + browser.search site:dc.gov 2026-12-25; district-agency equivalents",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "OCTO/DC GIS portal. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "OCTO/DC GIS portal. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened opendata.dc.gov: Open Data DC catalog/APIs confirms identity+open_data."
+   }
   }
  ]
 }

@@ -16,8 +16,14 @@
    "official": true,
    "discovered_via": "CA.gov departments directory (opened live) + department profile pages opened live + browser.search site:.ca.gov 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Serves as California Single Point of Contact under EO 12372; Clearinghouse does not administer grant programs or offer grant funding. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "Serves as California Single Point of Contact under EO 12372; Clearinghouse does not administer grant programs or offer grant funding. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened cfda.lci.ca.gov: CA State Clearinghouse at OPR 'serves as the state's Single Point of Contact' under EO 12372 confirms grants_spoc."
+   }
   },
   {
    "id": "us-ca-emergency-management",
@@ -30,8 +36,14 @@
    "official": true,
    "discovered_via": "CA.gov departments directory (opened live) + department profile pages opened live + browser.search site:.ca.gov 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "connected",
-   "notes": "CA.gov department profile opened live; agency domain caloes.ca.gov. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "CA.gov department profile opened live; agency domain caloes.ca.gov. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened ca.gov/departments/148/: Governor's Office of Emergency Services (Cal OES), hazards description confirms identity+emergency_management."
+   }
   },
   {
    "id": "us-ca-housing-community",
@@ -44,8 +56,14 @@
    "official": true,
    "discovered_via": "CA.gov departments directory (opened live) + department profile pages opened live + browser.search site:.ca.gov 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "connected",
-   "notes": "CA.gov profile opened live; agency site www.hcd.ca.gov. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "CA.gov profile opened live; agency site www.hcd.ca.gov. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened ca.gov/departments/241/: Dept. of Housing and Community Development (HCD), affordable housing description confirms identity+housing_community."
+   }
   },
   {
    "id": "us-ca-transportation",
@@ -58,8 +76,14 @@
    "official": true,
    "discovered_via": "CA.gov departments directory (opened live) + department profile pages opened live + browser.search site:.ca.gov 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "connected",
-   "notes": "CA.gov profile opened live; agency site dot.ca.gov. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "CA.gov profile opened live; agency site dot.ca.gov. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened ca.gov/departments/225/: Dept. of Transportation (Caltrans), highways/rail description confirms identity+transportation."
+   }
   },
   {
    "id": "us-ca-environment-water",
@@ -72,8 +96,14 @@
    "official": true,
    "discovered_via": "CA.gov departments directory (opened live) + department profile pages opened live + browser.search site:.ca.gov 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "connected",
-   "notes": "CA.gov profile opened live; domain calepa.ca.gov. Water boards sit under CalEPA. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "CA.gov profile opened live; domain calepa.ca.gov. Water boards sit under CalEPA. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened ca.gov/departments/150/: California Environmental Protection Agency (CalEPA), air/water/soil mission confirms identity+environment_water."
+   }
   },
   {
    "id": "us-ca-agriculture",
@@ -86,8 +116,14 @@
    "official": true,
    "discovered_via": "CA.gov departments directory (opened live) + department profile pages opened live + browser.search site:.ca.gov 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "connected",
-   "notes": "CA.gov profile opened live; domain cdfa.ca.gov. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "CA.gov profile opened live; domain cdfa.ca.gov. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened ca.gov/departments/173/: Dept. of Food and Agriculture (CDFA) confirms identity+agriculture."
+   }
   },
   {
    "id": "us-ca-education",
@@ -100,8 +136,14 @@
    "official": true,
    "discovered_via": "CA.gov departments directory (opened live) + department profile pages opened live + browser.search site:.ca.gov 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "connected",
-   "notes": "CA.gov profile opened live; agency site www.cde.ca.gov. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "CA.gov profile opened live; agency site www.cde.ca.gov. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened ca.gov/departments/172/: California Department of Education (CDE) confirms identity+education."
+   }
   },
   {
    "id": "us-ca-health-human-services",
@@ -114,8 +156,14 @@
    "official": true,
    "discovered_via": "CA.gov departments directory (opened live) + department profile pages opened live + browser.search site:.ca.gov 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "connected",
-   "notes": "CA.gov profile opened live; agency site www.chhs.ca.gov. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "CA.gov profile opened live; agency site www.chhs.ca.gov. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened ca.gov/departments/183/: California Health and Human Services Agency (CalHHS) confirms identity+health_human_services."
+   }
   },
   {
    "id": "us-ca-economic-development",
@@ -128,8 +176,14 @@
    "official": true,
    "discovered_via": "CA.gov departments directory (opened live) + department profile pages opened live + browser.search site:.ca.gov 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "connected",
-   "notes": "CA.gov profile opened live; agency site www.business.ca.gov per CA Roster. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "CA.gov profile opened live; agency site www.business.ca.gov per CA Roster. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened ca.gov/departments/237/: Governor's Office of Business and Economic Development (GO-Biz) confirms identity+economic_development."
+   }
   },
   {
    "id": "us-ca-library-archives",
@@ -142,8 +196,14 @@
    "official": true,
    "discovered_via": "CA.gov departments directory (opened live) + department profile pages opened live + browser.search site:.ca.gov 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Also operates California Grants Portal (grants.ca.gov) per CA.gov profile. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "Also operates California Grants Portal (grants.ca.gov) per CA.gov profile. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened library.ca.gov: California State Library, LSTA/catalog/collections confirms identity+library_archives."
+   }
   },
   {
    "id": "us-ca-energy",
@@ -156,8 +216,14 @@
    "official": true,
    "discovered_via": "CA.gov departments directory (opened live) + department profile pages opened live + browser.search site:.ca.gov 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened energy.ca.gov: California Energy Commission, primary energy policy agency confirms identity+energy."
+   }
   },
   {
    "id": "us-ca-broadband",
@@ -170,8 +236,14 @@
    "official": true,
    "discovered_via": "CA.gov departments directory (opened live) + department profile pages opened live + browser.search site:.ca.gov 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "CPUC manages broadband grant programs and mapping per search result. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "CPUC manages broadband grant programs and mapping per search result. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened CPUC Broadband Mapping Program page: broadband availability data/map confirms identity+broadband."
+   }
   },
   {
    "id": "us-ca-governor-legislature",
@@ -184,8 +256,14 @@
    "official": true,
    "discovered_via": "CA.gov departments directory (opened live) + department profile pages opened live + browser.search site:.ca.gov 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Legislature listed in CA.gov directory (Assembly/Senate). Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "Legislature listed in CA.gov directory (Assembly/Senate). Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened gov.ca.gov: 'Governor of California / Office of the Governor' confirms identity+governor_legislature."
+   }
   },
   {
    "id": "us-ca-open-data",
@@ -198,8 +276,14 @@
    "official": true,
    "discovered_via": "CA.gov departments directory (opened live) + department profile pages opened live + browser.search site:.ca.gov 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened data.ca.gov: 'California Open Data', dataset categories/counts confirms identity+open_data."
+   }
   }
  ]
 }

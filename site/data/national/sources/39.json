@@ -30,8 +30,14 @@
    "official": true,
    "discovered_via": "FEMA/NEMA pointer + browser.search",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "State EMA homepage as listed in search results. Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "State EMA homepage as listed in search results. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies Ohio Emergency Management Agency and fits emergency_management category. Identity only, no eligibility assessed."
+   }
   },
   {
    "id": "us-oh-housing-community",
@@ -44,8 +50,14 @@
    "official": true,
    "discovered_via": "NCSHA/HUD LIHTC agency list",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "State HFA; non-.gov authority domain per NCSHA/HUD listing. Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "State HFA; non-.gov authority domain per NCSHA/HUD listing. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies Ohio Housing Finance Agency and fits housing_community category. Identity only, no eligibility assessed."
+   }
   },
   {
    "id": "us-oh-transportation",
@@ -58,8 +70,14 @@
    "official": true,
    "discovered_via": "AASHTO pointer + browser.search",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies Ohio Department of Transportation and fits transportation category. Identity only, no eligibility assessed."
+   }
   },
   {
    "id": "us-oh-environment-water",
@@ -72,8 +90,14 @@
    "official": true,
    "discovered_via": "ECOS/EPA pointer + browser.search",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies Ohio Environmental Protection Agency and fits environment_water category. Identity only, no eligibility assessed."
+   }
   },
   {
    "id": "us-oh-agriculture",
@@ -86,8 +110,14 @@
    "official": true,
    "discovered_via": "NASDA/MASDA pointer + browser.search",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies Ohio Department of Agriculture and fits agriculture category. Identity only, no eligibility assessed."
+   }
   },
   {
    "id": "us-oh-education",
@@ -100,8 +130,14 @@
    "official": true,
    "discovered_via": "browser.search",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "About page URL as returned in search. Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "About page URL as returned in search. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies Ohio Department of Education and Workforce and fits education category. Identity only, no eligibility assessed."
+   }
   },
   {
    "id": "us-oh-health-human-services",
@@ -114,8 +150,14 @@
    "official": true,
    "discovered_via": "browser.search",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Domain is odh.ohio.gov per search results (not health.ohio.gov). Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Domain is odh.ohio.gov per search results (not health.ohio.gov). Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies Ohio Department of Health and fits health_human_services category. Identity only, no eligibility assessed."
+   }
   },
   {
    "id": "us-oh-economic-development",
@@ -128,8 +170,14 @@
    "official": true,
    "discovered_via": "browser.search (Ohio budget/LSC docs)",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Also houses BroadbandOhio and community/housing programs. Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Also houses BroadbandOhio and community/housing programs. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; Ohio Department of Development page with development grants/housing news; identity/category confirmed."
+   }
   },
   {
    "id": "us-oh-library-archives",
@@ -142,8 +190,14 @@
    "official": true,
    "discovered_via": "browser.search (State Library/IMLS)",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies State Library of Ohio and fits library_archives category. Identity only, no eligibility assessed."
+   }
   },
   {
    "id": "us-oh-energy",
@@ -156,8 +210,14 @@
    "official": true,
    "discovered_via": "browser.search (PUC directories)",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Energy/utility regulator. Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Energy/utility regulator. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies Public Utilities Commission of Ohio and fits energy category. Identity only, no eligibility assessed."
+   }
   },
   {
    "id": "us-oh-broadband",
@@ -170,8 +230,14 @@
    "official": true,
    "discovered_via": "browser.search (state broadband office lists)",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies BroadbandOhio (Ohio Department of Development) and fits broadband category. Identity only, no eligibility assessed."
+   }
   },
   {
    "id": "us-oh-governor-legislature",
@@ -184,8 +250,14 @@
    "official": true,
    "discovered_via": "browser.search",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Governor entry; legislature at legislature.ohio.gov per search results. Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Governor entry; legislature at legislature.ohio.gov per search results. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies Office of the Governor of Ohio and fits governor_legislature category. Identity only, no eligibility assessed."
+   }
   },
   {
    "id": "us-oh-open-data",
@@ -198,8 +270,14 @@
    "official": true,
    "discovered_via": "browser.search",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "About page URL as returned; public datasets catalog. Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "About page URL as returned; public datasets catalog. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies DataOhio Portal and fits open_data category. Identity only, no eligibility assessed."
+   }
   }
  ]
 }

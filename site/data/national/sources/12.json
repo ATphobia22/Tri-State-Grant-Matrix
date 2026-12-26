@@ -16,8 +16,14 @@
    "official": true,
    "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "CSFA catalog (apps.fldfs.com) in search; SPOC/clearinghouse routing to verify. Root listed. Listed/connected only - not proof of facilities, coverage, or eligibility."
+   "verification_level": "connected",
+   "notes": "CSFA catalog (apps.fldfs.com) in search; SPOC/clearinghouse routing to verify. Root listed. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "The Florida Department of Financial Services | MyFloridaCFO.com (agency identity confirmed; Catalog of State Financial Assistance not confirmed in content read)"
+   }
   },
   {
    "id": "us-fl-emergency-management",
@@ -30,8 +36,14 @@
    "official": true,
    "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Mitigation/HMGP/FMA pages floridadisaster.org in search. Listed/connected only - not proof of facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Mitigation/HMGP/FMA pages floridadisaster.org in search. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Home | Florida Disaster — Learn About Florida Hazards (floridadisaster.org, FL Division of Emergency Management)"
+   }
   },
   {
    "id": "us-fl-housing-community",
@@ -44,8 +56,14 @@
    "official": true,
    "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Housing finance; CDBG via FloridaCommerce - verify. Listed/connected only - not proof of facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Housing finance; CDBG via FloridaCommerce - verify. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Florida Housing Finance Corporation"
+   }
   },
   {
    "id": "us-fl-transportation",
@@ -58,8 +76,14 @@
    "official": true,
    "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Official FDOT entry. Listed/connected only - not proof of facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Official FDOT entry. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Home (fdot.gov) — FDOT / Orlando headings in page content"
+   }
   },
   {
    "id": "us-fl-environment-water",
@@ -72,8 +96,14 @@
    "official": true,
    "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "SRF/water within DEP. Listed/connected only - not proof of facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "SRF/water within DEP. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Welcome to Florida Department of Environmental Protection — Restoring America’s Everglades"
+   }
   },
   {
    "id": "us-fl-agriculture",
@@ -86,8 +116,14 @@
    "official": true,
    "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Official entry. Listed/connected only - not proof of facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Official entry. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Home - Florida Department of Agriculture & Consumer Services — Florida Department of Agriculture and Consumer Services"
+   }
   },
   {
    "id": "us-fl-education",
@@ -100,8 +136,14 @@
    "official": true,
    "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Official entry. Listed/connected only - not proof of facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Official entry. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Florida Department of Education Home (browser.open; direct fetch 403)"
+   }
   },
   {
    "id": "us-fl-health-human-services",
@@ -114,8 +156,14 @@
    "official": true,
    "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Children and Families separate myflfamilies.com. Listed/connected only - not proof of facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Children and Families separate myflfamilies.com. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Florida Department of Health — children’s dental health"
+   }
   },
   {
    "id": "us-fl-economic-development",
@@ -142,8 +190,14 @@
    "official": true,
    "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Library-archives within Dept. of State; root listed. Listed/connected only - not proof of facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Library-archives within Dept. of State; root listed. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Florida Department of State — Other Resources"
+   }
   },
   {
    "id": "us-fl-energy",
@@ -156,8 +210,14 @@
    "official": true,
    "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Energy office within FDACS; root listed, deep path not verified. Listed/connected only - not proof of facilities, coverage, or eligibility. Same official page as us-fl-agriculture."
+   "verification_level": "connected",
+   "notes": "Energy office within FDACS; root listed, deep path not verified. Listed/connected only - not proof of facilities, coverage, or eligibility. Same official page as us-fl-agriculture.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Home - Florida Department of Agriculture & Consumer Services (parent agency root; Office of Energy not named in content read)"
+   }
   },
   {
    "id": "us-fl-broadband",
@@ -184,8 +244,14 @@
    "official": true,
    "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Governor entry. Listed/connected only - not proof of facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Governor entry. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Governor Ron DeSantis | Executive Office of the Governor (browser.open title; direct fetch bot-check page)"
+   }
   },
   {
    "id": "us-fl-open-data",

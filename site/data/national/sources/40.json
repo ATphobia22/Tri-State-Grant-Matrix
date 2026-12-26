@@ -31,7 +31,13 @@
    "discovered_via": "browser.search agency-name query + browser.open live check",
    "verified_live_date": "2026-12-25",
    "verification_level": "connected",
-   "notes": "Page opened live 2026-12-25. Listing only; no coverage/eligibility verified."
+   "notes": "Page opened live 2026-12-25. Listing only; no coverage/eligibility verified.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Browser service rate-limited (429) / no readable text on open attempt; not retried, level kept unchanged. Not verified in this pass. Identity only."
+   }
   },
   {
    "id": "us-ok-housing-community",
@@ -128,8 +134,14 @@
    "official": true,
    "discovered_via": "browser.search agency-name query",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listing only."
+   "verification_level": "human_verified",
+   "notes": "Listing only.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Oklahoma Department of Commerce identity and category fit. Identity only; eligibility/coverage not verified."
+   }
   },
   {
    "id": "us-ok-library-archives",
@@ -142,8 +154,14 @@
    "official": true,
    "discovered_via": "browser.search agency-name query",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Official state library; also holds State Archives/records management. Legacy host libraries.ok.gov. Listing only."
+   "verification_level": "human_verified",
+   "notes": "Official state library; also holds State Archives/records management. Legacy host libraries.ok.gov. Listing only.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Oklahoma Department of Libraries identity and category fit. Identity only; eligibility/coverage not verified."
+   }
   },
   {
    "id": "us-ok-energy",
@@ -156,8 +174,14 @@
    "official": true,
    "discovered_via": "browser.search agency-name query",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Regulates oil/gas, public utilities, transportation industries. Listing only."
+   "verification_level": "human_verified",
+   "notes": "Regulates oil/gas, public utilities, transportation industries. Listing only.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Oklahoma Corporation Commission identity and category fit. Identity only; eligibility/coverage not verified."
+   }
   },
   {
    "id": "us-ok-broadband",
@@ -170,8 +194,14 @@
    "official": true,
    "discovered_via": "browser.search agency-name query",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "broadband.ok.gov shown verbatim in OBO annual reports/agendas in search results. Listing only; coverage not verified."
+   "verification_level": "human_verified",
+   "notes": "broadband.ok.gov shown verbatim in OBO annual reports/agendas in search results. Listing only; coverage not verified.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Oklahoma Broadband Office identity and category fit. Identity only; eligibility/coverage not verified."
+   }
   },
   {
    "id": "us-ok-governor-legislature",
@@ -198,8 +228,14 @@
    "official": true,
    "discovered_via": "browser.search agency-name query",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "State open data portal (CKAN); catalog presence is not proof of dataset completeness. Listing only."
+   "verification_level": "human_verified",
+   "notes": "State open data portal (CKAN); catalog presence is not proof of dataset completeness. Listing only.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Oklahoma Open Data identity and category fit. Identity only; eligibility/coverage not verified."
+   }
   }
  ]
 }

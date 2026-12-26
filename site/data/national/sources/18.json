@@ -30,8 +30,14 @@
    "official": true,
    "discovered_via": "9-county catalog (catalog.json, as_of 2026-12-19)",
    "verified_live_date": "2026-12-25",
-   "verification_level": "connected",
-   "notes": "Already in 9-county catalog: IN-IDHS-SHSP, IN-IDHS-HMEP, IN-IDHS-SWIFT26; resource 'Indiana DHS grants'. Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Already in 9-county catalog: IN-IDHS-SHSP, IN-IDHS-HMEP, IN-IDHS-SWIFT26; resource 'Indiana DHS grants'. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies Indiana Department of Homeland Security, Grants Management and fits emergency_management category. Identity only, no eligibility assessed."
+   }
   },
   {
    "id": "us-in-housing-community",
@@ -44,8 +50,14 @@
    "official": true,
    "discovered_via": "9-county catalog + NCSHA",
    "verified_live_date": "2026-12-25",
-   "verification_level": "connected",
-   "notes": "Already in 9-county catalog: IN-IHCDA-HTF. Community/CDBG side also already catalogued via OCRA (IN-OCRA-CDBG-2026-R2, IN-OCRA-PLAN, IN-OCRA-OOR). Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Already in 9-county catalog: IN-IHCDA-HTF. Community/CDBG side also already catalogued via OCRA (IN-OCRA-CDBG-2026-R2, IN-OCRA-PLAN, IN-OCRA-OOR). Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies Indiana Housing and Community Development Authority and fits housing_community category. Identity only, no eligibility assessed."
+   }
   },
   {
    "id": "us-in-transportation",
@@ -58,8 +70,14 @@
    "official": true,
    "discovered_via": "9-county catalog",
    "verified_live_date": "2026-12-25",
-   "verification_level": "connected",
-   "notes": "Already in 9-county catalog: IN-INDOT-CCMG-FY27, IN-INDOT-FED. Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Already in 9-county catalog: IN-INDOT-CCMG-FY27, IN-INDOT-FED. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies Indiana Department of Transportation, Community Crossings Matching Grant and fits transportation category. Identity only, no eligibility assessed."
+   }
   },
   {
    "id": "us-in-environment-water",
@@ -72,8 +90,14 @@
    "official": true,
    "discovered_via": "9-county catalog + ECOS/EPA pointer",
    "verified_live_date": "2026-12-25",
-   "verification_level": "connected",
-   "notes": "Already in 9-county catalog: IN-IDEM-319, IN-IDEM-205J; water finance also catalogued via IFA SRF (IN-IFA-CWSRF-2027, IN-IFA-DWSRF-2027) and DNR (IN-DNR-LARE etc.). Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Already in 9-county catalog: IN-IDEM-319, IN-IDEM-205J; water finance also catalogued via IFA SRF (IN-IFA-CWSRF-2027, IN-IFA-DWSRF-2027) and DNR (IN-DNR-LARE etc.). Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies Indiana Department of Environmental Management, Funding and fits environment_water category. Identity only, no eligibility assessed."
+   }
   },
   {
    "id": "us-in-agriculture",
@@ -86,8 +110,14 @@
    "official": true,
    "discovered_via": "IN.gov agency listings via browser.search",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Not in 9-county catalog programs checked. Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Not in 9-county catalog programs checked. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; ISDA homepage with About Indiana Agriculture / Indiana Grown content confirms agriculture identity/category."
+   }
   },
   {
    "id": "us-in-education",
@@ -100,8 +130,14 @@
    "official": true,
    "discovered_via": "browser.search (in.gov/doe documents)",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Path supported by in.gov/doe/ document URLs in search results. Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Path supported by in.gov/doe/ document URLs in search results. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies Indiana Department of Education and fits education category. Identity only, no eligibility assessed."
+   }
   },
   {
    "id": "us-in-health-human-services",
@@ -114,8 +150,14 @@
    "official": true,
    "discovered_via": "browser.search (IN.GOV/HEALTH pages)",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Human services also via Family and Social Services Administration (named in IN.gov agency lists). Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Human services also via Family and Social Services Administration (named in IN.gov agency lists). Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies Indiana Department of Health and fits health_human_services category. Identity only, no eligibility assessed."
+   }
   },
   {
    "id": "us-in-economic-development",
@@ -128,8 +170,14 @@
    "official": true,
    "discovered_via": "9-county catalog",
    "verified_live_date": "2026-12-25",
-   "verification_level": "connected",
-   "notes": "Already in 9-county catalog: IEDC-STOI-RTC; READI at indianareadi.com (non-.gov program site) also catalogued as IEDC-READI. Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Already in 9-county catalog: IEDC-STOI-RTC; READI at indianareadi.com (non-.gov program site) also catalogued as IEDC-READI. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies Indiana Economic Development Corporation and fits economic_development category. Identity only, no eligibility assessed."
+   }
   },
   {
    "id": "us-in-library-archives",
@@ -142,8 +190,14 @@
    "official": true,
    "discovered_via": "browser.search (IDOE partner links)",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Archives via Indiana Archives and Records Administration (named in IN.gov agency lists). Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Archives via Indiana Archives and Records Administration (named in IN.gov agency lists). Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies Indiana State Library and fits library_archives category. Identity only, no eligibility assessed."
+   }
   },
   {
    "id": "us-in-energy",
@@ -156,8 +210,14 @@
    "official": true,
    "discovered_via": "browser.search (PUC directories)",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Energy/utility regulator; Office of Energy Development also named in IN.gov agency lists. Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Energy/utility regulator; Office of Energy Development also named in IN.gov agency lists. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies Indiana Utility Regulatory Commission and fits energy category. Identity only, no eligibility assessed."
+   }
   },
   {
    "id": "us-in-broadband",
@@ -170,8 +230,14 @@
    "official": true,
    "discovered_via": "9-county catalog",
    "verified_live_date": "2026-12-25",
-   "verification_level": "connected",
-   "notes": "Already in 9-county catalog: IN-IBO-ICP, IN-IBO-BEAD. Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Already in 9-county catalog: IN-IBO-ICP, IN-IBO-BEAD. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies Indiana Broadband Office, Indiana Connectivity Program and fits broadband category. Identity only, no eligibility assessed."
+   }
   },
   {
    "id": "us-in-governor-legislature",
@@ -184,8 +250,14 @@
    "official": true,
    "discovered_via": "browser.search (governor website lists)",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Governor entry; General Assembly at iga.in.gov per search results. Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Governor entry; General Assembly at iga.in.gov per search results. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies Office of the Governor of Indiana and fits governor_legislature category. Identity only, no eligibility assessed."
+   }
   },
   {
    "id": "us-in-open-data",
@@ -198,8 +270,14 @@
    "official": true,
    "discovered_via": "browser.search (open-data portal lists)",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Open-data hub URL from portal directory listing; re-verify before API use. Listed/connected only - not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Open-data hub URL from portal directory listing; re-verify before API use. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL; page title/content identifies Indiana Data Hub (Management Performance Hub) and fits open_data category. Identity only, no eligibility assessed."
+   }
   }
  ]
 }

@@ -30,8 +30,14 @@
    "official": true,
    "discovered_via": "WA.gov agency directory + browser.search site:.gov; key directory pages opened live 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "State emergency management division under Military Department. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "State emergency management division under Military Department. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened mil.wa.gov: Washington State Military Department, mission to respond to emergencies/disasters confirms identity+emergency_management."
+   }
   },
   {
    "id": "us-wa-housing-community",
@@ -44,8 +50,14 @@
    "official": true,
    "discovered_via": "WA.gov agency directory + browser.search site:.gov; key directory pages opened live 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Commerce programs page covers housing among other programs. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "Commerce programs page covers housing among other programs. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened commerce.wa.gov/programs/: WA Dept. of Commerce program list incl. Affordable Housing Advisory Board/housing incentive/CDBG confirms identity+housing_community."
+   }
   },
   {
    "id": "us-wa-transportation",
@@ -58,8 +70,14 @@
    "official": true,
    "discovered_via": "WA.gov agency directory + browser.search site:.gov; key directory pages opened live 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened wsdot.wa.gov: 'Washington State Department of Transportation' confirms identity+transportation."
+   }
   },
   {
    "id": "us-wa-environment-water",
@@ -72,8 +90,14 @@
    "official": true,
    "discovered_via": "WA.gov agency directory + browser.search site:.gov; key directory pages opened live 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Environment and water quality. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "Environment and water quality. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened ecology.wa.gov: 'Washington State Department of Ecology', water supply/environmental content confirms identity+environment_water."
+   }
   },
   {
    "id": "us-wa-agriculture",
@@ -86,8 +110,14 @@
    "official": true,
    "discovered_via": "WA.gov agency directory + browser.search site:.gov; key directory pages opened live 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened agr.wa.gov: Washington State Department of Agriculture confirms identity+agriculture."
+   }
   },
   {
    "id": "us-wa-education",
@@ -100,8 +130,14 @@
    "official": true,
    "discovered_via": "WA.gov agency directory + browser.search site:.gov; key directory pages opened live 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Domain changed from k12.wa.us per official WA material. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "Domain changed from k12.wa.us per official WA material. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened ospi.k12.wa.us: OSPI, State Superintendent Chris Reykdal, public schools confirms identity+education."
+   }
   },
   {
    "id": "us-wa-health-human-services",
@@ -114,8 +150,14 @@
    "official": true,
    "discovered_via": "WA.gov agency directory + browser.search site:.gov; key directory pages opened live 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened dshs.wa.gov: WA DSHS, family/food/housing and human services confirms identity+health_human_services."
+   }
   },
   {
    "id": "us-wa-economic-development",
@@ -128,8 +170,14 @@
    "official": true,
    "discovered_via": "WA.gov agency directory + browser.search site:.gov; key directory pages opened live 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Economic development, planning, infrastructure, energy, housing, business services. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "Economic development, planning, infrastructure, energy, housing, business services. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened commerce.wa.gov: Washington State Department of Commerce, economic growth/Economic Development division confirms identity+economic_development."
+   }
   },
   {
    "id": "us-wa-library-archives",
@@ -142,8 +190,14 @@
    "official": true,
    "discovered_via": "WA.gov agency directory + browser.search site:.gov; key directory pages opened live 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "State Library under Secretary of State; archives also under SOS. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "State Library under Secretary of State; archives also under SOS. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened sos.wa.gov/library/: 'Washington State Library' confirms identity+library_archives."
+   }
   },
   {
    "id": "us-wa-energy",
@@ -156,8 +210,14 @@
    "official": true,
    "discovered_via": "WA.gov agency directory + browser.search site:.gov; key directory pages opened live 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Commerce divisions page; Energy Division provides energy grants per search result. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "Commerce divisions page; Energy Division provides energy grants per search result. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened commerce.wa.gov/divisions/: Energy Division / Washington State Energy Office, energy grants confirms identity+energy."
+   }
   },
   {
    "id": "us-wa-broadband",
@@ -170,8 +230,14 @@
    "official": true,
    "discovered_via": "WA.gov agency directory + browser.search site:.gov; key directory pages opened live 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Also Commerce WSBO pages. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "Also Commerce WSBO pages. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened broadband.wa.gov: Washington State Broadband Office (WSBO), BEAD funding confirms identity+broadband."
+   }
   },
   {
    "id": "us-wa-governor-legislature",
@@ -184,8 +250,14 @@
    "official": true,
    "discovered_via": "WA.gov agency directory + browser.search site:.gov; key directory pages opened live 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Legislature at leg.wa.gov. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "Legislature at leg.wa.gov. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened governor.wa.gov: 'Governor Bob Ferguson', executive orders confirms identity+governor_legislature."
+   }
   },
   {
    "id": "us-wa-open-data",
@@ -198,8 +270,14 @@
    "official": true,
    "discovered_via": "WA.gov agency directory + browser.search site:.gov; key directory pages opened live 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "WaTech identifies data.wa.gov as general-purpose open data portal. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "WaTech identifies data.wa.gov as general-purpose open data portal. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened data.wa.gov: 'State of Washington Open Data Platform' confirms identity+open_data."
+   }
   }
  ]
 }

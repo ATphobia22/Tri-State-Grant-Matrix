@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Live site — i-CARE GODFirst Edition
+    url: https://tri-state-grant-matrix.pages.dev/
+    about: Search grants, lighthouses, the US Grant Matrix, and application criteria.
+  - name: API readiness / health
+    url: https://tri-state-grants-api.atphobia22.workers.dev/readyz
+    about: Public read-only API status, counts, and warnings.
+  - name: Contributing guide
+    url: https://github.com/ATphobia22/Tri-State-Grant-Matrix/blob/main/CONTRIBUTING.md
+    about: Ground rules — facts need primary sources, no eligibility determinations, owner-only write.
+  - name: Security policy
+    url: https://github.com/ATphobia22/Tri-State-Grant-Matrix/blob/main/SECURITY.md
+    about: Report security issues through the policy there, never in a public issue with credentials or personal data.

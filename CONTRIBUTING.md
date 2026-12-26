@@ -32,8 +32,21 @@ step below is unclear, open an issue and ask.
 
 ## Ways to contribute
 
-- **Report a wrong/stale fact** — issue with program name, what's wrong,
-  and the primary-source link. Corrections are credited in the changelog.
+- **Report a wrong/stale grant fact** — use the
+  [Grant correction](https://github.com/ATphobia22/Tri-State-Grant-Matrix/issues/new?template=grant-correction.yml)
+  issue form: program name, what's wrong, and the primary-source link with
+  retrieval date. Corrections are credited in the changelog.
+- **Report a broken/missing official source** — use the
+  [Source / lighthouse correction](https://github.com/ATphobia22/Tri-State-Grant-Matrix/issues/new?template=source-correction.yml)
+  issue form.
+- **Report an accessibility barrier** — small phone, screen reader,
+  keyboard, slow connection, language — use the
+  [Accessibility report](https://github.com/ATphobia22/Tri-State-Grant-Matrix/issues/new?template=accessibility.yml)
+  issue form. Equal capability is a ground rule, not a nice-to-have.
+- **Ask a question or share local knowledge** — GitHub Discussions, when
+  enabled by the owner; otherwise open an issue and ask. A welcome-post
+  draft lives at
+  [docs/community/discussions-welcome-draft.md](docs/community/discussions-welcome-draft.md).
 - **Add a program or jurisdiction** — PR with source-cited catalog entry,
   provenance label, and `as_of` update.
 - **Curate a state pack** — see the national roadmap:
@@ -49,6 +62,10 @@ step below is unclear, open an issue and ask.
 - [ ] 375px + low-bandwidth considered for UI changes
 - [ ] No secrets, no personal data, no eligibility claims
 - [ ] Changelog entry under Unreleased for user-visible changes
+- [ ] Public-readiness smoke tests still pass against the live site after
+      deploy: `python3 scripts/public_readiness_smoke.py --strict`
+      (see [docs/enterprise/PUBLIC-READINESS-PERF.md](docs/enterprise/PUBLIC-READINESS-PERF.md)
+      for page-weight budgets and free-tier guardrails)
 
 ## Code of conduct
 

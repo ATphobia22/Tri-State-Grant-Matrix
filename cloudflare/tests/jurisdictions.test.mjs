@@ -212,9 +212,9 @@ test("groupJurisdictions and vocabulary contract", () => {
   assert.ok(APPLICANT_TYPES.includes("special_district"));
 });
 
-test("existing routes keep their contract at v2.2.1", async () => {
+test("existing routes keep their contract at v2.3.0", async () => {
   const version = await (await handler().fetch(req("/version"), env(fakeDb()))).json();
-  assert.equal(version.source_version, "2.2.1");
+  assert.equal(version.source_version, "2.3.0");
   assert.equal(version.eligibility_verified, false);
   const health = await handler().fetch(req("/healthz"), env(fakeDb()));
   assert.equal(health.status, 200);

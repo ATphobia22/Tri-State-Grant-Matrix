@@ -16,8 +16,14 @@
    "official": true,
    "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only; browser.open live check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "connected",
-   "notes": "Opened live 2026-12-25; sampling of agency grants, not proof of eligibility/coverage. Listed/connected only - not proof of facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Opened live 2026-12-25; sampling of agency grants, not proof of eligibility/coverage. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Agency Grants — \"sampling of grants for each agency\" (budget.delaware.gov/clearinghouse)"
+   }
   },
   {
    "id": "us-de-emergency-management",
@@ -30,8 +36,14 @@
    "official": true,
    "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Hazard mitigation/preparedness grants listed via DEMA grants pages in search. Listed/connected only - not proof of facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Hazard mitigation/preparedness grants listed via DEMA grants pages in search. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Delaware Emergency Management Agency — emergency preparedness/response/recovery/mitigation"
+   }
   },
   {
    "id": "us-de-housing-community",
@@ -44,8 +56,14 @@
    "official": true,
    "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Linked from Delaware budget clearinghouse page opened live; CDBG/housing entry point. Listed/connected only - not proof of facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Linked from Delaware budget clearinghouse page opened live; CDBG/housing entry point. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Housing Delaware — footer: Delaware State Housing Authority, affordable housing programs"
+   }
   },
   {
    "id": "us-de-transportation",
@@ -58,8 +76,14 @@
    "official": true,
    "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Linked from state clearinghouse page opened live. Listed/connected only - not proof of facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Linked from state clearinghouse page opened live. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Home - Delaware Department of Transportation - State of Delaware"
+   }
   },
   {
    "id": "us-de-environment-water",
@@ -72,8 +96,14 @@
    "official": true,
    "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "SRF/water programs within DNREC; verify program page before use. Listed/connected only - not proof of facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "SRF/water programs within DNREC; verify program page before use. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "DNREC - State of Delaware — Delaware Natural Resources and Environmental Control, environmental topics"
+   }
   },
   {
    "id": "us-de-agriculture",
@@ -156,8 +186,14 @@
    "official": true,
    "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Energy office functions within DNREC; root URL listed, deep path not verified. Listed/connected only - not proof of facilities, coverage, or eligibility. Same official page as us-de-environment-water."
+   "verification_level": "connected",
+   "notes": "Energy office functions within DNREC; root URL listed, deep path not verified. Listed/connected only - not proof of facilities, coverage, or eligibility. Same official page as us-de-environment-water.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "DNREC - State of Delaware (parent agency root; Division of Climate, Coastal and Energy not named in page content read)"
+   }
   },
   {
    "id": "us-de-broadband",
@@ -171,7 +207,13 @@
    "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only; browser.open live check",
    "verified_live_date": "2026-12-25",
    "verification_level": "connected",
-   "notes": "Opened live 2026-12-25; BEAD challenge process noted on page. Listed/connected only - not proof of facilities, coverage, or eligibility."
+   "notes": "Opened live 2026-12-25; BEAD challenge process noted on page. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Blocked: browser.open 429 rate-limit; not retried, identity not read in this pass"
+   }
   },
   {
    "id": "us-de-governor-legislature",

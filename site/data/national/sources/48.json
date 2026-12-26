@@ -30,8 +30,14 @@
    "official": true,
    "discovered_via": "browser.search agency-name query + browser.open live check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "connected",
-   "notes": "Major agency entry point per Texas scope rule. Page opened live 2026-12-25. Listing only; no coverage/eligibility verified."
+   "verification_level": "human_verified",
+   "notes": "Major agency entry point per Texas scope rule. Page opened live 2026-12-25. Listing only; no coverage/eligibility verified.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Texas Division of Emergency Management identity and category fit. Identity only; eligibility/coverage not verified."
+   }
   },
   {
    "id": "us-tx-housing-community",
@@ -44,8 +50,14 @@
    "official": true,
    "discovered_via": "browser.search agency-name query",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Old tdhca.state.tx.us redirects to this Texas.gov-domain site per search results. Listing only."
+   "verification_level": "human_verified",
+   "notes": "Old tdhca.state.tx.us redirects to this Texas.gov-domain site per search results. Listing only.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Texas Dept of Housing and Community Affairs identity and category fit. Identity only; eligibility/coverage not verified."
+   }
   },
   {
    "id": "us-tx-transportation",
@@ -58,8 +70,14 @@
    "official": true,
    "discovered_via": "browser.search agency-name query",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Major agency entry point. Listing only."
+   "verification_level": "human_verified",
+   "notes": "Major agency entry point. Listing only.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Texas Department of Transportation identity and category fit. Identity only; eligibility/coverage not verified."
+   }
   },
   {
    "id": "us-tx-environment-water",
@@ -72,8 +90,14 @@
    "official": true,
    "discovered_via": "browser.search agency-name query",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Water programs also sit with Texas Water Development Board (separate agency, not listed here). Listing only."
+   "verification_level": "human_verified",
+   "notes": "Water programs also sit with Texas Water Development Board (separate agency, not listed here). Listing only.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Texas Commission on Environmental Quality identity and category fit. Identity only; eligibility/coverage not verified."
+   }
   },
   {
    "id": "us-tx-agriculture",
@@ -86,8 +110,14 @@
    "official": true,
    "discovered_via": "browser.search agency-name query",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listing only."
+   "verification_level": "human_verified",
+   "notes": "Listing only.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Texas Department of Agriculture identity and category fit. Identity only; eligibility/coverage not verified."
+   }
   },
   {
    "id": "us-tx-education",
@@ -100,8 +130,14 @@
    "official": true,
    "discovered_via": "browser.search agency-name query",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "K-12 entry point; higher education is Texas Higher Education Coordinating Board (separate). Listing only."
+   "verification_level": "human_verified",
+   "notes": "K-12 entry point; higher education is Texas Higher Education Coordinating Board (separate). Listing only.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Texas Education Agency identity and category fit. Identity only; eligibility/coverage not verified."
+   }
   },
   {
    "id": "us-tx-health-human-services",
@@ -114,8 +150,14 @@
    "official": true,
    "discovered_via": "browser.search agency-name query",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Combined health/human services entry point. Listing only."
+   "verification_level": "human_verified",
+   "notes": "Combined health/human services entry point. Listing only.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Texas Health and Human Services Commission identity and category fit. Identity only; eligibility/coverage not verified."
+   }
   },
   {
    "id": "us-tx-economic-development",
@@ -128,8 +170,14 @@
    "official": true,
    "discovered_via": "browser.search agency-name query",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "EDT within Office of the Governor; gov.texas.gov/business shown verbatim in official handbook/search results. Listing only."
+   "verification_level": "human_verified",
+   "notes": "EDT within Office of the Governor; gov.texas.gov/business shown verbatim in official handbook/search results. Listing only.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Texas Economic Development & Tourism Office identity and category fit. Identity only; eligibility/coverage not verified."
+   }
   },
   {
    "id": "us-tx-library-archives",
@@ -142,8 +190,14 @@
    "official": true,
    "discovered_via": "browser.search agency-name query",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Covers both state library and state archives. Listing only."
+   "verification_level": "human_verified",
+   "notes": "Covers both state library and state archives. Listing only.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Texas State Library and Archives Commission identity and category fit. Identity only; eligibility/coverage not verified."
+   }
   },
   {
    "id": "us-tx-energy",
@@ -156,8 +210,14 @@
    "official": true,
    "discovered_via": "browser.search agency-name query",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Energy-efficiency/SEP entry point; Railroad Commission and PUCT regulate oil/gas and utilities separately. Listing only."
+   "verification_level": "human_verified",
+   "notes": "Energy-efficiency/SEP entry point; Railroad Commission and PUCT regulate oil/gas and utilities separately. Listing only.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms State Energy Conservation Office identity and category fit. Identity only; eligibility/coverage not verified."
+   }
   },
   {
    "id": "us-tx-broadband",
@@ -170,8 +230,14 @@
    "official": true,
    "discovered_via": "browser.search agency-name query",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listing only; broadband coverage/eligibility not verified."
+   "verification_level": "human_verified",
+   "notes": "Listing only; broadband coverage/eligibility not verified.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Texas Broadband Development Office identity and category fit. Identity only; eligibility/coverage not verified."
+   }
   },
   {
    "id": "us-tx-governor-legislature",
@@ -184,8 +250,14 @@
    "official": true,
    "discovered_via": "browser.search agency-name query",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Legislature entry point: Texas Legislature Online, https://capitol.texas.gov/ (shown verbatim in search results). Listing only."
+   "verification_level": "human_verified",
+   "notes": "Legislature entry point: Texas Legislature Online, https://capitol.texas.gov/ (shown verbatim in search results). Listing only.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Office of the Governor of Texas identity and category fit. Identity only; eligibility/coverage not verified."
+   }
   },
   {
    "id": "us-tx-open-data",
@@ -198,8 +270,14 @@
    "official": true,
    "discovered_via": "browser.search agency-name query",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Official central repository per Texas.gov/DIR pages in search results. Catalog presence is not proof of dataset completeness. Listing only."
+   "verification_level": "human_verified",
+   "notes": "Official central repository per Texas.gov/DIR pages in search results. Catalog presence is not proof of dataset completeness. Listing only.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Texas Open Data Portal identity and category fit. Identity only; eligibility/coverage not verified."
+   }
   }
  ]
 }

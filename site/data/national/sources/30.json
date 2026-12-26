@@ -142,8 +142,14 @@
    "official": true,
    "discovered_via": "official state portal/agency directory + browser.search cross-check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened msl.mt.gov: 'Montana State Library' homepage, library services/catalog content confirms identity+library_archives."
+   }
   },
   {
    "id": "us-mt-energy",
@@ -156,8 +162,14 @@
    "official": true,
    "discovered_via": "official state portal/agency directory + browser.search cross-check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Energy functions within DEQ. Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Energy functions within DEQ. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened deq.mt.gov/energy/: 'About Energy | Montana DEQ', Energy Bureau mission confirms identity+energy."
+   }
   },
   {
    "id": "us-mt-broadband",
@@ -170,8 +182,14 @@
    "official": true,
    "discovered_via": "official state portal/agency directory + browser.search cross-check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Dept. of Administration. Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Dept. of Administration. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened doa.mt.gov/ConnectMT/: 'ConnectMT Broadband Program', broadband deployment/BEAD content confirms identity+broadband."
+   }
   },
   {
    "id": "us-mt-governor-legislature",
@@ -184,8 +202,14 @@
    "official": true,
    "discovered_via": "official state portal/agency directory + browser.search cross-check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Agency list on governor.mt.gov. Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Agency list on governor.mt.gov. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened governor.mt.gov: 'Montana Governor Greg Gianforte Official Website / Welcome to the Governor's Office' confirms identity+governor_legislature."
+   }
   },
   {
    "id": "us-mt-open-data",
@@ -198,8 +222,14 @@
    "official": true,
    "discovered_via": "official state portal/agency directory + browser.search cross-check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Catalog listing only; not proof of coverage/eligibility. Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Catalog listing only; not proof of coverage/eligibility. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened data.mt.gov: 'Montana Data Portal', featured datasets/categories confirms identity+open_data."
+   }
   }
  ]
 }

@@ -1,0 +1,55 @@
+{
+ "schema": "icare.state-agent.v1",
+ "agent_id": "agent-ri",
+ "jurisdiction_code": "RI",
+ "jurisdiction_name": "RI",
+ "state_fips": "44",
+ "role": "state steward: auto-update, verify, propose fixes; human approves",
+ "registry": "site/data/national/sources/44.json",
+ "sources_owned": [
+  "us-ri-grants-spoc",
+  "us-ri-emergency-management",
+  "us-ri-housing-community",
+  "us-ri-transportation",
+  "us-ri-environment-water",
+  "us-ri-agriculture",
+  "us-ri-education",
+  "us-ri-health-human-services",
+  "us-ri-economic-development",
+  "us-ri-library-archives",
+  "us-ri-energy",
+  "us-ri-broadband",
+  "us-ri-governor-legislature",
+  "us-ri-open-data"
+ ],
+ "schedule": {
+  "cadence_hours": 24,
+  "rotation_slot_utc": 3,
+  "slot_anchor": "slot = (utc_hour // 6) matches rotation_slot_utc",
+  "runtime": "github-actions steward.py (zero-dollar); worker cron dispatcher prepared"
+ },
+ "checks": [
+  "liveness",
+  "redirect_canonical",
+  "content_hash_change",
+  "deadline_scan"
+ ],
+ "auto_fix_policy": "safe canonical redirect only, with evidence; all else human review queue",
+ "counts": {
+  "owned": 14,
+  "registered": 14,
+  "unavailable": 0,
+  "connected": 1,
+  "human_verified": 0,
+  "listed": 13,
+  "broken": 0,
+  "stale": 0
+ },
+ "status": "registered",
+ "last_run": null,
+ "last_verified": null,
+ "next_run_slot_utc": 3,
+ "evidence_log": "site/data/agents/evidence/RI.json",
+ "review_queue": [],
+ "honesty": "Listed/connected is source identity only; never proof of facilities, coverage, or eligibility."
+}

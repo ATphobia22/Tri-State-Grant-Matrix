@@ -1,0 +1,50 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Application Criteria Library — i-CARE GODFirst Edition</title>
+<meta name="description" content="Grant application criteria in one place for applicants and government portal workers: SAM.gov, SF-424 forms, NOFO anatomy, budgets, match, indirect costs, procurement, Single Audit, calculators and templates. Official sources cited.">
+<link rel="canonical" href="https://tri-state-grant-matrix.pages.dev/apply">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="i-CARE GODFirst Edition">
+<meta property="og:title" content="Application Criteria Library — i-CARE GODFirst Edition">
+<meta property="og:description" content="Grant application criteria in one place for applicants and government portal workers: SAM.gov, SF-424 forms, NOFO anatomy, budgets, match, indirect costs, procurement, Single Audit, calculators and templates. Official sources cited.">
+<meta property="og:url" content="https://tri-state-grant-matrix.pages.dev/apply">
+
+<meta name="twitter:title" content="Application Criteria Library — i-CARE GODFirst Edition">
+<meta name="twitter:description" content="Grant application criteria in one place for applicants and government portal workers: SAM.gov, SF-424 forms, NOFO anatomy, budgets, match, indirect costs, procurement, Single Audit, calculators and templates. Official sources cited.">
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./icons/icon.svg"><meta property="og:image" content="https://tri-state-grant-matrix.pages.dev/icons/icon.svg"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#103c39">
+<style>body{font-family:system-ui,sans-serif;margin:0;color:#12233a;background:#f4f8fb}header{background:#0b2a4a;color:#fff;padding:16px}header a{color:#bfe3ff}main{max-width:900px;margin:auto;padding:16px}section{background:#fff;border:1px solid #d7e3ee;border-radius:12px;padding:16px;margin:14px 0}h1{font-size:1.5rem}h2{font-size:1.15rem}.src{font-size:.85rem;color:#456}.calc label{display:block;margin:8px 0}.calc input{width:100%;padding:10px;font-size:1rem;box-sizing:border-box}button{background:#0b6e4f;color:#fff;border:0;padding:12px 18px;border-radius:8px;font-size:1rem}.out{font-weight:700;margin-top:8px}pre{white-space:pre-wrap;background:#eef4f9;padding:12px;border-radius:8px;overflow:auto}@media print{header,button{display:none}}</style><link rel="stylesheet" href="./a11y.css"></head>
+<body><a class="skip-link" href="#main">Skip to main content</a><header><b>i-CARE GODFirst Edition</b> · Love · Grace · Mercy<br><nav aria-label="Platform"><a href="./index.html">Home</a> · <a href="./dashboard.html">Dashboard</a> · <a href="./lighthouses.html">Lighthouses</a> · <a href="./us-grant-matrix.html">United States Grant Matrix</a></nav></header>
+<main id="main" tabindex="-1"><h1>Application Criteria Library</h1>
+<p>Every required grant-application criterion in one place — for applicants <b>and</b> the government portal workers who process submitted forms, plans, and computations. Each item cites its official source with an as-of date. Where a figure depends on the NOFO or statute, it says so plainly — never guessed. God First; technology informs people, human authority remains final.</p>
+<section class="calc"><h2>Calculators (formulas shown)</h2>
+<label>Federal amount ($) <input id="fed" type="number" value="200000"></label>
+<label>Match rate (% — check whether NOFO states % of total or % of federal) <input id="rate" type="number" value="25"></label>
+<button onclick="calcMatch()">Compute match both ways</button><div class="out" id="matchOut" aria-live="polite"></div>
+<label>Modified Total Direct Costs MTDC ($) <input id="mtdc" type="number" value="215000"></label>
+<label>Indirect rate (% — de minimis up to 15% of MTDC, 2 CFR 200.414) <input id="ind" type="number" value="15"></label>
+<button onclick="calcInd()">Compute indirect cost</button><div class="out" id="indOut" aria-live="polite"></div>
+<label>Deadline (date/time) <input id="dl" type="datetime-local"></label>
+<button onclick="calcSafe()">Safe submit-by (72h buffer)</button><div class="out" id="safeOut" aria-live="polite"></div>
+<script>
+function n(id){return parseFloat(document.getElementById(id).value)||0}
+function money(x){return "$"+x.toLocaleString(undefined,{maximumFractionDigits:0})}
+function calcMatch(){var f=n("fed"),r=n("rate")/100;document.getElementById("matchOut").textContent="If "+n("rate")+"% of TOTAL project: match = federal × r/(1−r) = "+money(f*r/(1-r))+" (total "+money(f/(1-r))+"). If "+n("rate")+"% of FEDERAL: match = "+money(f*r)+". The NOFO denominator decides — read it."}
+function calcInd(){document.getElementById("indOut").textContent="Indirect = MTDC × rate = "+money(n("mtdc")*n("ind")/100)}
+function calcSafe(){var v=document.getElementById("dl").value;if(!v)return;var d=new Date(v);d.setHours(d.getHours()-72);document.getElementById("safeOut").textContent="Submit by "+d.toLocaleString()+" (72-hour buffer for portal/SAM issues)."}
+</script></section>
+<div id="lib">Loading criteria library…</div>
+<section><h2>Nonprofit, .org &amp; .edu resources</h2><p>Community foundations, United Way, state nonprofit associations, land-grant extension, and university grant offices for every state are registered in the <a href="./lighthouses.html">Lighthouses</a> registry layer (<code>data/national/sources/nonprofit-edu/</code>) and the <a href="./us-grant-matrix.html">United States Grant Matrix</a>.</p></section>
+</main>
+<script>
+fetch("./data/criteria.json").then(r=>{if(!r.ok)throw new Error("criteria.json "+r.status);return r.json()}).then(d=>{
+ let h="<p class=src>Library as of "+d.as_of+" · "+d.sections.length+" sections</p>";
+ for(const s of d.sections){h+="<section><h2>"+s.title+"</h2><p class=src>Audience: "+s.audience+"</p>";
+  for(const i of s.items){h+="<h3>"+i.title+"</h3><div>"+i.body_md.replace(/\n/g,"<br>")+"</div><p class=src>Source: <a href=\""+i.source_url+"\">"+i.source_name+"</a> · as of "+i.as_of+" · "+i.verification+"</p>"}
+  h+="</section>"}
+ h+="<section><h2>Templates (draft — print or copy)</h2>";
+ for(const t of d.templates){h+="<h3>"+t.title+"</h3><pre>"+t.body_md.replace(/</g,"&lt;")+"</pre>"}
+ h+="</section>";
+ document.getElementById("lib").innerHTML=h;
+}).catch(e=>{document.getElementById("lib").textContent="Criteria data UNAVAILABLE right now — see docs/enterprise/APPLICATION-CRITERIA.md in the repository."});
+</script><footer style="padding:16px;text-align:center"><nav aria-label="Help and legal"><a href="./help.html">Help &amp; Install</a> · <a href="./privacy.html">Privacy</a> · <a href="./terms.html">Terms &amp; disclaimer</a></nav><p>i-CARE GODFirst Edition · God First · Love · Grace · Mercy · Not a government site — verify eligibility and deadlines with the awarding agency.</p></footer></body></html>

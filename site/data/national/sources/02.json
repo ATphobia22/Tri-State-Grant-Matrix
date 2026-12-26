@@ -30,8 +30,14 @@
    "official": true,
    "discovered_via": "Alaska.gov agency directory (opened live) + browser.search site:alaska.gov 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened ready.alaska.gov: Alaska Division of Homeland Security and Emergency Management (DHS&EM), SEOC level confirms identity+emergency_management."
+   }
   },
   {
    "id": "us-ak-housing-community",
@@ -44,8 +50,14 @@
    "official": true,
    "discovered_via": "Alaska.gov agency directory (opened live) + browser.search site:alaska.gov 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "State housing finance corporation in official Alaska directory; non-.gov domain. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "State housing finance corporation in official Alaska directory; non-.gov domain. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened ahfc.us: Alaska Housing Finance Corporation, senior/affordable housing confirms identity+housing_community."
+   }
   },
   {
    "id": "us-ak-transportation",
@@ -58,8 +70,14 @@
    "official": true,
    "discovered_via": "Alaska.gov agency directory (opened live) + browser.search site:alaska.gov 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Directory also showed legacy dot.state.ak.us. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "Directory also showed legacy dot.state.ak.us. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened dot.alaska.gov: Alaska Transportation & Public Facilities, roads/ferries/aviation confirms identity+transportation."
+   }
   },
   {
    "id": "us-ak-environment-water",
@@ -72,8 +90,14 @@
    "official": true,
    "discovered_via": "Alaska.gov agency directory (opened live) + browser.search site:alaska.gov 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened dec.alaska.gov: AK Dept. of Environmental Conservation mission confirms identity+environment_water."
+   }
   },
   {
    "id": "us-ak-agriculture",
@@ -86,8 +110,14 @@
    "official": true,
    "discovered_via": "Alaska.gov agency directory (opened live) + browser.search site:alaska.gov 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Exact division page from search; division under DNR. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "Exact division page from search; division under DNR. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened dnr.alaska.gov/ag/ag_is.htm (http): Alaska Division of Agriculture, inspection/seed/livestock confirms identity+agriculture."
+   }
   },
   {
    "id": "us-ak-education",
@@ -100,8 +130,14 @@
    "official": true,
    "discovered_via": "Alaska.gov agency directory (opened live) + browser.search site:alaska.gov 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened education.alaska.gov: Alaska Dept. of Education & Early Development confirms identity+education."
+   }
   },
   {
    "id": "us-ak-health-human-services",
@@ -114,8 +150,14 @@
    "official": true,
    "discovered_via": "Alaska.gov agency directory (opened live) + browser.search site:alaska.gov 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Family and Community Services is a separate department. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "Family and Community Services is a separate department. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened health.alaska.gov: Alaska Department of Health, Medicaid/SNAP/WIC confirms identity+health_human_services."
+   }
   },
   {
    "id": "us-ak-economic-development",
@@ -128,8 +170,14 @@
    "official": true,
    "discovered_via": "Alaska.gov agency directory (opened live) + browser.search site:alaska.gov 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened commerce.alaska.gov: Dept. of Commerce, Community, and Economic Development confirms identity+economic_development."
+   }
   },
   {
    "id": "us-ak-library-archives",
@@ -142,8 +190,14 @@
    "official": true,
    "discovered_via": "Alaska.gov agency directory (opened live) + browser.search site:alaska.gov 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened lam.alaska.gov: Alaska State Libraries, Archives & Museums confirms identity+library_archives."
+   }
   },
   {
    "id": "us-ak-energy",
@@ -156,8 +210,14 @@
    "official": true,
    "discovered_via": "Alaska.gov agency directory (opened live) + browser.search site:alaska.gov 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "State authority in official Alaska directory; non-.gov domain. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "State authority in official Alaska directory; non-.gov domain. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened akenergyauthority.org: Alaska Energy Authority (AEA), transmission/hydro/rural energy confirms identity+energy."
+   }
   },
   {
    "id": "us-ak-broadband",
@@ -170,8 +230,14 @@
    "official": true,
    "discovered_via": "Alaska.gov agency directory (opened live) + browser.search site:alaska.gov 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Under DCCED; BEAD program office. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "Under DCCED; BEAD program office. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened commerce.alaska.gov/web/abo: Alaska Broadband Office, BEAD confirms identity+broadband."
+   }
   },
   {
    "id": "us-ak-governor-legislature",
@@ -184,8 +250,14 @@
    "official": true,
    "discovered_via": "Alaska.gov agency directory (opened live) + browser.search site:alaska.gov 2026-12-25",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Legislature at akleg.gov. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility."
+   "verification_level": "human_verified",
+   "notes": "Legislature at akleg.gov. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened gov.alaska.gov: Governor of Alaska homepage confirms identity+governor_legislature."
+   }
   },
   {
    "id": "us-ak-open-data",

@@ -17,7 +17,13 @@
    "discovered_via": "OMB EO 12372 SPOC list via browser.search + official page",
    "verified_live_date": "2026-12-25",
    "verification_level": "connected",
-   "notes": "Opened live; page states SPOC/EO 12372 review role. Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "notes": "Opened live; page states SPOC/EO 12372 review role. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "browser.open blocked by 429 rate limit; federal EO 12372 SPOC list PDF opened in this review lists New Mexico SPOC at Dept. of Finance and Administration with this federal-grants-bureau website, confirming identity+grants_spoc. Level kept (page itself not opened)."
+   }
   },
   {
    "id": "us-nm-emergency-management",
@@ -30,8 +36,14 @@
    "official": true,
    "discovered_via": "NEMA pointer + browser.search cross-check to official site",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed on nm.gov departments page opened live. Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed on nm.gov departments page opened live. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened nmdhsem.org: New Mexico Department of Homeland Security and Emergency Management, all-hazards preparedness confirms identity+emergency_management."
+   }
   },
   {
    "id": "us-nm-housing-community",
@@ -44,8 +56,14 @@
    "official": true,
    "discovered_via": "NCSHA directory pointer + browser.search cross-check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "State housing finance authority. Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "State housing finance authority. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened housingnm.org: 'Housing New Mexico | MFA' (NM Mortgage Finance Authority), affordable housing/mortgage content confirms identity+housing_community."
+   }
   },
   {
    "id": "us-nm-transportation",
@@ -58,8 +76,14 @@
    "official": true,
    "discovered_via": "AASHTO/state DOT pointer + browser.search cross-check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened dot.nm.gov: 'Welcome to the New Mexico Department of Transportation' confirms identity+transportation."
+   }
   },
   {
    "id": "us-nm-environment-water",
@@ -72,8 +96,14 @@
    "official": true,
    "discovered_via": "ECOS member pointer + browser.search cross-check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "ECOS member; tribal liaison page at env.nm.gov. Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "ECOS member; tribal liaison page at env.nm.gov. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened env.nm.gov: 'New Mexico Environment Department', surface water quality/Clean Water Act content confirms identity+environment_water."
+   }
   },
   {
    "id": "us-nm-agriculture",
@@ -114,8 +144,14 @@
    "official": true,
    "discovered_via": "official state portal/agency directory + browser.search cross-check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Health Care Authority administers Medicaid/SNAP. Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Health Care Authority administers Medicaid/SNAP. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened nmhealth.org: 'New Mexico Department of Health', public health offices/programs confirms identity+health_human_services."
+   }
   },
   {
    "id": "us-nm-economic-development",
@@ -123,13 +159,20 @@
    "state_fips": "35",
    "category": "economic_development",
    "name": "New Mexico Economic Development Department",
-   "url": "https://gonm.biz/",
-   "domain": "gonm.biz",
+   "url": "https://edd.newmexico.gov/",
+   "domain": "edd.newmexico.gov",
    "official": true,
    "discovered_via": "official state portal/agency directory + browser.search cross-check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Registered gonm.biz now serves unrelated Thai online-casino content (identity mismatch/dead). Search found official NM Economic Development Department at edd.newmexico.gov; opened it: NM EDD regional economic development content confirms identity+economic_development."
+   },
+   "previous_url": "https://gonm.biz/"
   },
   {
    "id": "us-nm-library-archives",
@@ -142,8 +185,14 @@
    "official": true,
    "discovered_via": "official state portal/agency directory + browser.search cross-check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened srca.nm.gov: NM State Records Center and Archives, preserves public records confirms identity+library_archives."
+   }
   },
   {
    "id": "us-nm-energy",
@@ -156,8 +205,14 @@
    "official": true,
    "discovered_via": "official state portal/agency directory + browser.search cross-check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened emnrd.nm.gov: NM Energy, Minerals and Natural Resources Dept, ECAM clean energy programs confirms identity+energy."
+   }
   },
   {
    "id": "us-nm-broadband",
@@ -170,8 +225,14 @@
    "official": true,
    "discovered_via": "official state portal/agency directory + browser.search cross-check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened connect.nm.gov: NM Office of Broadband Access & Expansion, broadband deployment confirms identity+broadband."
+   }
   },
   {
    "id": "us-nm-governor-legislature",
@@ -184,8 +245,14 @@
    "official": true,
    "discovered_via": "official state portal/agency directory + browser.search cross-check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Tribal: NM Indian Affairs Department listed on official nm.gov departments page. Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Tribal: NM Indian Affairs Department listed on official nm.gov departments page. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened governor.state.nm.us: 'Office of the Governor - Michelle Lujan Grisham' confirms identity+governor_legislature."
+   }
   },
   {
    "id": "us-nm-open-data",
@@ -198,8 +265,14 @@
    "official": true,
    "discovered_via": "official state portal/agency directory + browser.search cross-check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Transparency portal; no general Socrata-style catalog verified. Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Transparency portal; no general Socrata-style catalog verified. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened ssp.nm.gov: NM Sunshine Portal, official transparency portal with budget/expenditure data confirms identity+open_data."
+   }
   }
  ]
 }

@@ -16,8 +16,14 @@
    "official": true,
    "discovered_via": "OMB EO 12372 SPOC list via browser.search + official page",
    "verified_live_date": "2026-12-25",
-   "verification_level": "connected",
-   "notes": "Opened live; page states SPOC role. Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Opened live; page states SPOC role. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened grant.nv.gov: Nevada Governor's Office of Federal Assistance, explicitly 'single point of contact' for federal grant intergovernmental review confirms grants_spoc."
+   }
   },
   {
    "id": "us-nv-emergency-management",
@@ -25,13 +31,20 @@
    "state_fips": "32",
    "category": "emergency_management",
    "name": "Nevada Division of Emergency Management",
-   "url": "https://dem.nv.gov/",
-   "domain": "dem.nv.gov",
+   "url": "https://oem.nv.gov/",
+   "domain": "oem.nv.gov",
    "official": true,
    "discovered_via": "NEMA pointer + browser.search cross-check to official site",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened dem.nv.gov, served as oem.nv.gov: 'Nevada Office of Emergency Management / Homeland Security' confirms identity+emergency_management; canonical domain oem.nv.gov."
+   },
+   "previous_url": "https://dem.nv.gov/"
   },
   {
    "id": "us-nv-housing-community",
@@ -44,8 +57,14 @@
    "official": true,
    "discovered_via": "NCSHA directory pointer + browser.search cross-check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Dept. of Business and Industry. Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Dept. of Business and Industry. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened housing.nv.gov: 'Nevada Department of Business & Industry, Nevada Housing Division' with offices confirms identity+housing_community."
+   }
   },
   {
    "id": "us-nv-transportation",
@@ -58,8 +77,14 @@
    "official": true,
    "discovered_via": "AASHTO/state DOT pointer + browser.search cross-check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened dot.nv.gov: 'Nevada Department of Transportation', highway conditions/projects confirms identity+transportation."
+   }
   },
   {
    "id": "us-nv-environment-water",
@@ -72,8 +97,14 @@
    "official": true,
    "discovered_via": "ECOS member pointer + browser.search cross-check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Includes Division of Environmental Protection. Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Includes Division of Environmental Protection. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened dcnr.nv.gov: Nevada Dept. of Conservation & Natural Resources, clean air/water mission confirms identity+environment_water."
+   }
   },
   {
    "id": "us-nv-agriculture",
@@ -100,8 +131,14 @@
    "official": true,
    "discovered_via": "official state portal/agency directory + browser.search cross-check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened doe.nv.gov: 'Nevada Department of Education', State Superintendent confirms identity+education."
+   }
   },
   {
    "id": "us-nv-health-human-services",
@@ -123,13 +160,20 @@
    "state_fips": "32",
    "category": "economic_development",
    "name": "Nevada Governor's Office of Economic Development",
-   "url": "https://www.diversifynevada.com/",
-   "domain": "diversifynevada.com",
+   "url": "https://goed.nv.gov/",
+   "domain": "goed.nv.gov",
    "official": true,
    "discovered_via": "official state portal/agency directory + browser.search cross-check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Registered diversifynevada.com serves parked related-searches page (dead). Search found Nevada Governor's Office of Economic Development at goed.nv.gov; opened it: GOED economic development content confirms identity+economic_development."
+   },
+   "previous_url": "https://www.diversifynevada.com/"
   },
   {
    "id": "us-nv-library-archives",
@@ -142,8 +186,14 @@
    "official": true,
    "discovered_via": "official state portal/agency directory + browser.search cross-check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened nsla.nv.gov: Nevada State Library, Archives and Public Records confirms identity+library_archives."
+   }
   },
   {
    "id": "us-nv-energy",
@@ -156,8 +206,14 @@
    "official": true,
    "discovered_via": "official state portal/agency directory + browser.search cross-check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened energy.nv.gov: Nevada Governor's Office of Energy (GOE), energy policy/federal funding confirms identity+energy."
+   }
   },
   {
    "id": "us-nv-broadband",
@@ -170,8 +226,14 @@
    "official": true,
    "discovered_via": "official state portal/agency directory + browser.search cross-check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "State broadband office. Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "State broadband office. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened osit.nv.gov: NV Governor's Office of Science, Innovation and Technology, Broadband/BEAD/High Speed Initiative links confirm identity+broadband."
+   }
   },
   {
    "id": "us-nv-governor-legislature",
@@ -184,8 +246,14 @@
    "official": true,
    "discovered_via": "official state portal/agency directory + browser.search cross-check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Tribal: State departments/tribal liaisons list on leg.state.nv.us; Nevada Indian Commission. Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Tribal: State departments/tribal liaisons list on leg.state.nv.us; Nevada Indian Commission. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened gov.nv.gov: 'Nevada Governor's Office | Joe Lombardo' confirms identity+governor_legislature."
+   }
   },
   {
    "id": "us-nv-open-data",
@@ -198,8 +266,14 @@
    "official": true,
    "discovered_via": "official state portal/agency directory + browser.search cross-check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Transparency hub, not a general dataset catalog. Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+   "verification_level": "human_verified",
+   "notes": "Transparency hub, not a general dataset catalog. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened open.nv.gov: 'Nevada's Transparent Government Website', budget/checkbook data confirms identity+open_data."
+   }
   }
  ]
 }

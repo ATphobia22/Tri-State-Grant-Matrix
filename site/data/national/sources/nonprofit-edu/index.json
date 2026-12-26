@@ -1,0 +1,616 @@
+{
+ "as_of": "2026-12-25",
+ "schema": "icare.nonprofit_edu.v1",
+ "total": 201,
+ "by_category": {
+  "community_foundation": 23,
+  "extension": 50,
+  "faith_community": 2,
+  "national_nonprofit": 8,
+  "nonprofit_association": 49,
+  "united_way": 17,
+  "university_grants": 52
+ },
+ "by_state_counts": {
+  "AL": 4,
+  "AK": 4,
+  "AZ": 4,
+  "AR": 4,
+  "CA": 4,
+  "CO": 5,
+  "CT": 3,
+  "DE": 3,
+  "DC": 2,
+  "FL": 4,
+  "GA": 4,
+  "HI": 5,
+  "ID": 4,
+  "IL": 4,
+  "IN": 5,
+  "IA": 3,
+  "KS": 2,
+  "KY": 5,
+  "LA": 3,
+  "ME": 4,
+  "MD": 4,
+  "MA": 3,
+  "MI": 4,
+  "MN": 4,
+  "MS": 4,
+  "MO": 4,
+  "MT": 3,
+  "NE": 4,
+  "NV": 3,
+  "NH": 4,
+  "NJ": 4,
+  "NM": 4,
+  "NY": 3,
+  "NC": 5,
+  "ND": 4,
+  "OH": 5,
+  "OK": 3,
+  "OR": 3,
+  "PA": 5,
+  "RI": 4,
+  "SC": 3,
+  "SD": 3,
+  "TN": 4,
+  "TX": 3,
+  "UT": 4,
+  "VT": 3,
+  "VA": 3,
+  "WA": 3,
+  "WV": 4,
+  "WI": 3,
+  "WY": 3,
+  "PR": 2,
+  "US": 10
+ },
+ "gaps": [
+  {
+   "state_fips": "20",
+   "state_code": "KS",
+   "category": "nonprofit_association",
+   "status": "UNAVAILABLE",
+   "search_note": "No statewide association listed in National Council of Nonprofits network (corroborated by state-list search); Kansas Nonprofit Association appears only in old/forfeiture records, not listed as live."
+  },
+  {
+   "state_fips": "55",
+   "state_code": "WI",
+   "category": "nonprofit_association",
+   "status": "UNAVAILABLE",
+   "search_note": "No statewide nonprofit association listed in National Council of Nonprofits network; Wisconsin Philanthropy Network (wiphilanthropy.org) is a grantmaker association, not a nonprofit association, so not substituted."
+  },
+  {
+   "state_fips": "72",
+   "state_code": "PR",
+   "category": "nonprofit_association",
+   "status": "UNAVAILABLE",
+   "search_note": "No Puerto Rico statewide nonprofit association found in NCN network or searches."
+  },
+  {
+   "state_fips": "11",
+   "state_code": "DC",
+   "category": "extension",
+   "status": "UNAVAILABLE",
+   "search_note": "University of the District of Columbia Cooperative Extension Service / Center for Urban Agriculture & Gardening Education named in NIFA directory, but its specific extension URL was not grounded in search results; university gateway listed under university_grants instead of guessing a path."
+  },
+  {
+   "state_fips": "72",
+   "state_code": "PR",
+   "category": "extension",
+   "status": "UNAVAILABLE",
+   "search_note": "University of Puerto Rico Mayaguez is the land-grant institution (APLU), but a specific Puerto Rico Cooperative Extension URL was not grounded in search results; university gateway listed under university_grants instead of guessing a path."
+  },
+  {
+   "state_fips": "02",
+   "state_code": "AK",
+   "category": "community_foundation",
+   "status": "UNAVAILABLE",
+   "search_note": "Alaska Community Foundation named in Council on Foundations / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: open COF locator state page for outlink."
+  },
+  {
+   "state_fips": "05",
+   "state_code": "AR",
+   "category": "community_foundation",
+   "status": "UNAVAILABLE",
+   "search_note": "Arkansas Community Foundation named in Council on Foundations / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: open COF locator state page for outlink."
+  },
+  {
+   "state_fips": "06",
+   "state_code": "CA",
+   "category": "community_foundation",
+   "status": "UNAVAILABLE",
+   "search_note": "California Community Foundation / Silicon Valley Community Foundation named in Council on Foundations / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: open COF locator state page for outlink."
+  },
+  {
+   "state_fips": "09",
+   "state_code": "CT",
+   "category": "community_foundation",
+   "status": "UNAVAILABLE",
+   "search_note": "Hartford Foundation for Public Giving named in Council on Foundations / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: open COF locator state page for outlink."
+  },
+  {
+   "state_fips": "10",
+   "state_code": "DE",
+   "category": "community_foundation",
+   "status": "UNAVAILABLE",
+   "search_note": "Delaware Community Foundation named in Council on Foundations / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: open COF locator state page for outlink."
+  },
+  {
+   "state_fips": "11",
+   "state_code": "DC",
+   "category": "community_foundation",
+   "status": "UNAVAILABLE",
+   "search_note": "Greater Washington Community Foundation named in Council on Foundations / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: open COF locator state page for outlink."
+  },
+  {
+   "state_fips": "13",
+   "state_code": "GA",
+   "category": "community_foundation",
+   "status": "UNAVAILABLE",
+   "search_note": "Community Foundation for Greater Atlanta named in Council on Foundations / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: open COF locator state page for outlink."
+  },
+  {
+   "state_fips": "16",
+   "state_code": "ID",
+   "category": "community_foundation",
+   "status": "UNAVAILABLE",
+   "search_note": "Idaho Community Foundation named in Council on Foundations / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: open COF locator state page for outlink."
+  },
+  {
+   "state_fips": "17",
+   "state_code": "IL",
+   "category": "community_foundation",
+   "status": "UNAVAILABLE",
+   "search_note": "The Chicago Community Trust named in Council on Foundations / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: open COF locator state page for outlink."
+  },
+  {
+   "state_fips": "19",
+   "state_code": "IA",
+   "category": "community_foundation",
+   "status": "UNAVAILABLE",
+   "search_note": "Community Foundation of Greater Des Moines named in Council on Foundations / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: open COF locator state page for outlink."
+  },
+  {
+   "state_fips": "20",
+   "state_code": "KS",
+   "category": "community_foundation",
+   "status": "UNAVAILABLE",
+   "search_note": "Topeka Community Foundation / Wichita Foundation named in Council on Foundations / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: open COF locator state page for outlink."
+  },
+  {
+   "state_fips": "22",
+   "state_code": "LA",
+   "category": "community_foundation",
+   "status": "UNAVAILABLE",
+   "search_note": "Baton Rouge Area Foundation named in Council on Foundations / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: open COF locator state page for outlink."
+  },
+  {
+   "state_fips": "25",
+   "state_code": "MA",
+   "category": "community_foundation",
+   "status": "UNAVAILABLE",
+   "search_note": "The Boston Foundation named in Council on Foundations / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: open COF locator state page for outlink."
+  },
+  {
+   "state_fips": "30",
+   "state_code": "MT",
+   "category": "community_foundation",
+   "status": "UNAVAILABLE",
+   "search_note": "Montana Community Foundation named in Council on Foundations / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: open COF locator state page for outlink."
+  },
+  {
+   "state_fips": "31",
+   "state_code": "NE",
+   "category": "community_foundation",
+   "status": "UNAVAILABLE",
+   "search_note": "Omaha Community Foundation named in Council on Foundations / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: open COF locator state page for outlink."
+  },
+  {
+   "state_fips": "32",
+   "state_code": "NV",
+   "category": "community_foundation",
+   "status": "UNAVAILABLE",
+   "search_note": "Community Foundation of Northern/Western Nevada (name variants in results, unverified) named in Council on Foundations / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: open COF locator state page for outlink."
+  },
+  {
+   "state_fips": "36",
+   "state_code": "NY",
+   "category": "community_foundation",
+   "status": "UNAVAILABLE",
+   "search_note": "The New York Community Trust named in Council on Foundations / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: open COF locator state page for outlink."
+  },
+  {
+   "state_fips": "40",
+   "state_code": "OK",
+   "category": "community_foundation",
+   "status": "UNAVAILABLE",
+   "search_note": "Oklahoma City Community Foundation named in Council on Foundations / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: open COF locator state page for outlink."
+  },
+  {
+   "state_fips": "41",
+   "state_code": "OR",
+   "category": "community_foundation",
+   "status": "UNAVAILABLE",
+   "search_note": "Oregon Community Foundation named in Council on Foundations / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: open COF locator state page for outlink."
+  },
+  {
+   "state_fips": "45",
+   "state_code": "SC",
+   "category": "community_foundation",
+   "status": "UNAVAILABLE",
+   "search_note": "Central Carolina Community Foundation named in Council on Foundations / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: open COF locator state page for outlink."
+  },
+  {
+   "state_fips": "46",
+   "state_code": "SD",
+   "category": "community_foundation",
+   "status": "UNAVAILABLE",
+   "search_note": "South Dakota Community Foundation named in Council on Foundations / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: open COF locator state page for outlink."
+  },
+  {
+   "state_fips": "48",
+   "state_code": "TX",
+   "category": "community_foundation",
+   "status": "UNAVAILABLE",
+   "search_note": "Communities Foundation of Texas named in Council on Foundations / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: open COF locator state page for outlink."
+  },
+  {
+   "state_fips": "49",
+   "state_code": "UT",
+   "category": "community_foundation",
+   "status": "UNAVAILABLE",
+   "search_note": "Community Foundation of Utah named in Council on Foundations / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: open COF locator state page for outlink."
+  },
+  {
+   "state_fips": "50",
+   "state_code": "VT",
+   "category": "community_foundation",
+   "status": "UNAVAILABLE",
+   "search_note": "Vermont Community Foundation named in Council on Foundations / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: open COF locator state page for outlink."
+  },
+  {
+   "state_fips": "51",
+   "state_code": "VA",
+   "category": "community_foundation",
+   "status": "UNAVAILABLE",
+   "search_note": "Community Foundation for a Greater Richmond named in Council on Foundations / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: open COF locator state page for outlink."
+  },
+  {
+   "state_fips": "53",
+   "state_code": "WA",
+   "category": "community_foundation",
+   "status": "UNAVAILABLE",
+   "search_note": "Seattle Foundation named in Council on Foundations / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: open COF locator state page for outlink."
+  },
+  {
+   "state_fips": "55",
+   "state_code": "WI",
+   "category": "community_foundation",
+   "status": "UNAVAILABLE",
+   "search_note": "Greater Milwaukee Foundation / Madison Community Foundation named in Council on Foundations / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: open COF locator state page for outlink."
+  },
+  {
+   "state_fips": "56",
+   "state_code": "WY",
+   "category": "community_foundation",
+   "status": "UNAVAILABLE",
+   "search_note": "Wyoming Community Foundation named in Council on Foundations / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: open COF locator state page for outlink."
+  },
+  {
+   "state_fips": "72",
+   "state_code": "PR",
+   "category": "community_foundation",
+   "status": "UNAVAILABLE",
+   "search_note": "Puerto Rico Community Foundation, Inc. named in Council on Foundations / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: open COF locator state page for outlink."
+  },
+  {
+   "state_fips": "01",
+   "state_code": "AL",
+   "category": "united_way",
+   "status": "UNAVAILABLE",
+   "search_note": "United Ways of Alabama / United Way of Central Alabama identified via United Way finder / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: United Way finder https://www.unitedway.org/find-your-united-way"
+  },
+  {
+   "state_fips": "04",
+   "state_code": "AZ",
+   "category": "united_way",
+   "status": "UNAVAILABLE",
+   "search_note": "Valley of the Sun United Way identified via United Way finder / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: United Way finder https://www.unitedway.org/find-your-united-way"
+  },
+  {
+   "state_fips": "09",
+   "state_code": "CT",
+   "category": "united_way",
+   "status": "UNAVAILABLE",
+   "search_note": "United Way of Connecticut identified via United Way finder / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: United Way finder https://www.unitedway.org/find-your-united-way"
+  },
+  {
+   "state_fips": "10",
+   "state_code": "DE",
+   "category": "united_way",
+   "status": "UNAVAILABLE",
+   "search_note": "United Way of Delaware, Inc. identified via United Way finder / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: United Way finder https://www.unitedway.org/find-your-united-way"
+  },
+  {
+   "state_fips": "11",
+   "state_code": "DC",
+   "category": "united_way",
+   "status": "UNAVAILABLE",
+   "search_note": "United Way of the National Capital Area identified via United Way finder / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: United Way finder https://www.unitedway.org/find-your-united-way"
+  },
+  {
+   "state_fips": "12",
+   "state_code": "FL",
+   "category": "united_way",
+   "status": "UNAVAILABLE",
+   "search_note": "United Way of Florida, Inc. (Tallahassee) identified via United Way finder / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: United Way finder https://www.unitedway.org/find-your-united-way"
+  },
+  {
+   "state_fips": "19",
+   "state_code": "IA",
+   "category": "united_way",
+   "status": "UNAVAILABLE",
+   "search_note": "United Ways of Iowa identified via United Way finder / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: United Way finder https://www.unitedway.org/find-your-united-way"
+  },
+  {
+   "state_fips": "20",
+   "state_code": "KS",
+   "category": "united_way",
+   "status": "UNAVAILABLE",
+   "search_note": "United Ways of Kansas identified via United Way finder / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: United Way finder https://www.unitedway.org/find-your-united-way"
+  },
+  {
+   "state_fips": "22",
+   "state_code": "LA",
+   "category": "united_way",
+   "status": "UNAVAILABLE",
+   "search_note": "Louisiana Association of United Ways identified via United Way finder / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: United Way finder https://www.unitedway.org/find-your-united-way"
+  },
+  {
+   "state_fips": "23",
+   "state_code": "ME",
+   "category": "united_way",
+   "status": "UNAVAILABLE",
+   "search_note": "United Ways of Maine identified via United Way finder / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: United Way finder https://www.unitedway.org/find-your-united-way"
+  },
+  {
+   "state_fips": "24",
+   "state_code": "MD",
+   "category": "united_way",
+   "status": "UNAVAILABLE",
+   "search_note": "United Way of Central Maryland / Maryland State Association of United Ways identified via United Way finder / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: United Way finder https://www.unitedway.org/find-your-united-way"
+  },
+  {
+   "state_fips": "25",
+   "state_code": "MA",
+   "category": "united_way",
+   "status": "UNAVAILABLE",
+   "search_note": "United Way of Massachusetts Bay (name not grounded this pass) identified via United Way finder / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: United Way finder https://www.unitedway.org/find-your-united-way"
+  },
+  {
+   "state_fips": "26",
+   "state_code": "MI",
+   "category": "united_way",
+   "status": "UNAVAILABLE",
+   "search_note": "United Way for Southeastern Michigan (name not grounded this pass) identified via United Way finder / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: United Way finder https://www.unitedway.org/find-your-united-way"
+  },
+  {
+   "state_fips": "27",
+   "state_code": "MN",
+   "category": "united_way",
+   "status": "UNAVAILABLE",
+   "search_note": "United Ways of Minnesota identified via United Way finder / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: United Way finder https://www.unitedway.org/find-your-united-way"
+  },
+  {
+   "state_fips": "28",
+   "state_code": "MS",
+   "category": "united_way",
+   "status": "UNAVAILABLE",
+   "search_note": "United Way of the Capital Area (name not grounded this pass) identified via United Way finder / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: United Way finder https://www.unitedway.org/find-your-united-way"
+  },
+  {
+   "state_fips": "29",
+   "state_code": "MO",
+   "category": "united_way",
+   "status": "UNAVAILABLE",
+   "search_note": "United Way of Greater Kansas City / Greater St. Louis identified via United Way finder / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: United Way finder https://www.unitedway.org/find-your-united-way"
+  },
+  {
+   "state_fips": "30",
+   "state_code": "MT",
+   "category": "united_way",
+   "status": "UNAVAILABLE",
+   "search_note": "State Association of United Ways of Montana identified via United Way finder / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: United Way finder https://www.unitedway.org/find-your-united-way"
+  },
+  {
+   "state_fips": "32",
+   "state_code": "NV",
+   "category": "united_way",
+   "status": "UNAVAILABLE",
+   "search_note": "United Way of Southern Nevada (name not grounded this pass) identified via United Way finder / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: United Way finder https://www.unitedway.org/find-your-united-way"
+  },
+  {
+   "state_fips": "33",
+   "state_code": "NH",
+   "category": "united_way",
+   "status": "UNAVAILABLE",
+   "search_note": "Granite United Way (name not grounded this pass) identified via United Way finder / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: United Way finder https://www.unitedway.org/find-your-united-way"
+  },
+  {
+   "state_fips": "34",
+   "state_code": "NJ",
+   "category": "united_way",
+   "status": "UNAVAILABLE",
+   "search_note": "United Ways of New Jersey, Inc. identified via United Way finder / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: United Way finder https://www.unitedway.org/find-your-united-way"
+  },
+  {
+   "state_fips": "35",
+   "state_code": "NM",
+   "category": "united_way",
+   "status": "UNAVAILABLE",
+   "search_note": "United Way of Central New Mexico (name not grounded this pass) identified via United Way finder / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: United Way finder https://www.unitedway.org/find-your-united-way"
+  },
+  {
+   "state_fips": "36",
+   "state_code": "NY",
+   "category": "united_way",
+   "status": "UNAVAILABLE",
+   "search_note": "United Way of New York City / state association (name not grounded this pass) identified via United Way finder / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: United Way finder https://www.unitedway.org/find-your-united-way"
+  },
+  {
+   "state_fips": "38",
+   "state_code": "ND",
+   "category": "united_way",
+   "status": "UNAVAILABLE",
+   "search_note": "United Way of Cass-Clay (name not grounded this pass) identified via United Way finder / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: United Way finder https://www.unitedway.org/find-your-united-way"
+  },
+  {
+   "state_fips": "40",
+   "state_code": "OK",
+   "category": "united_way",
+   "status": "UNAVAILABLE",
+   "search_note": "United Way of Central Oklahoma, Inc. identified via United Way finder / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: United Way finder https://www.unitedway.org/find-your-united-way"
+  },
+  {
+   "state_fips": "41",
+   "state_code": "OR",
+   "category": "united_way",
+   "status": "UNAVAILABLE",
+   "search_note": "United Way of the Columbia-Willamette (name not grounded this pass) identified via United Way finder / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: United Way finder https://www.unitedway.org/find-your-united-way"
+  },
+  {
+   "state_fips": "44",
+   "state_code": "RI",
+   "category": "united_way",
+   "status": "UNAVAILABLE",
+   "search_note": "United Way of Rhode Island (domain unitedwayri.org already used by RI nonprofit association entry; dedupe conflict) identified via United Way finder / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: United Way finder https://www.unitedway.org/find-your-united-way"
+  },
+  {
+   "state_fips": "45",
+   "state_code": "SC",
+   "category": "united_way",
+   "status": "UNAVAILABLE",
+   "search_note": "United Way Association of South Carolina / United Way of the Midlands identified via United Way finder / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: United Way finder https://www.unitedway.org/find-your-united-way"
+  },
+  {
+   "state_fips": "46",
+   "state_code": "SD",
+   "category": "united_way",
+   "status": "UNAVAILABLE",
+   "search_note": "Sioux Empire United Way (name not grounded this pass) identified via United Way finder / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: United Way finder https://www.unitedway.org/find-your-united-way"
+  },
+  {
+   "state_fips": "47",
+   "state_code": "TN",
+   "category": "united_way",
+   "status": "UNAVAILABLE",
+   "search_note": "United Ways of Tennessee identified via United Way finder / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: United Way finder https://www.unitedway.org/find-your-united-way"
+  },
+  {
+   "state_fips": "48",
+   "state_code": "TX",
+   "category": "united_way",
+   "status": "UNAVAILABLE",
+   "search_note": "United Ways of Texas (Austin) identified via United Way finder / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: United Way finder https://www.unitedway.org/find-your-united-way"
+  },
+  {
+   "state_fips": "50",
+   "state_code": "VT",
+   "category": "united_way",
+   "status": "UNAVAILABLE",
+   "search_note": "United Ways of Vermont identified via United Way finder / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: United Way finder https://www.unitedway.org/find-your-united-way"
+  },
+  {
+   "state_fips": "51",
+   "state_code": "VA",
+   "category": "united_way",
+   "status": "UNAVAILABLE",
+   "search_note": "United Way of Greater Richmond & Petersburg identified via United Way finder / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: United Way finder https://www.unitedway.org/find-your-united-way"
+  },
+  {
+   "state_fips": "53",
+   "state_code": "WA",
+   "category": "united_way",
+   "status": "UNAVAILABLE",
+   "search_note": "United Ways of the Pacific Northwest identified via United Way finder / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: United Way finder https://www.unitedway.org/find-your-united-way"
+  },
+  {
+   "state_fips": "54",
+   "state_code": "WV",
+   "category": "united_way",
+   "status": "UNAVAILABLE",
+   "search_note": "United Way of the River Cities / Southern West Virginia identified via United Way finder / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: United Way finder https://www.unitedway.org/find-your-united-way"
+  },
+  {
+   "state_fips": "56",
+   "state_code": "WY",
+   "category": "united_way",
+   "status": "UNAVAILABLE",
+   "search_note": "United Way of Southwest Wyoming (name not grounded this pass) identified via United Way finder / directory search results, but its own-site URL was not grounded in search snippets this pass; recorded UNAVAILABLE rather than guessing a domain. Follow-up: United Way finder https://www.unitedway.org/find-your-united-way"
+  }
+ ],
+ "cross_references": [
+  {
+   "name": "Grants.gov",
+   "url": "https://www.grants.gov/",
+   "note": "Federal layer already covered; cross-reference only, no duplicate entry in this nonprofit/.edu registry. Domain grounded in search results (www.grants.gov)."
+  }
+ ],
+ "shards": [
+  "01",
+  "02",
+  "04",
+  "05",
+  "06",
+  "08",
+  "09",
+  "10",
+  "11",
+  "12",
+  "13",
+  "15",
+  "16",
+  "17",
+  "18",
+  "19",
+  "20",
+  "21",
+  "22",
+  "23",
+  "24",
+  "25",
+  "26",
+  "27",
+  "28",
+  "29",
+  "30",
+  "31",
+  "32",
+  "33",
+  "34",
+  "35",
+  "36",
+  "37",
+  "38",
+  "39",
+  "40",
+  "41",
+  "42",
+  "44",
+  "45",
+  "46",
+  "47",
+  "48",
+  "49",
+  "50",
+  "51",
+  "53",
+  "54",
+  "55",
+  "56",
+  "72",
+  "US"
+ ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema": "tristate.connector-registry.v1",
+  "manifest_type": "federal_source",
+  "generated_at": "2026-12-25T23:09:37Z",
+  "as_of": "2026-12-25",
+  "honesty": "Catalog/API/search success is not proof of verified facilities, coverage, or eligibility. Confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on any source. evidence_label reflects registry verification only (connected=OBSERVED, listed=DERIVED, unavailable=UNAVAILABLE); missing sources stay UNAVAILABLE and are never invented.",
+  "source_id": "us-fed-grants-gov-search",
+  "jurisdiction_code": "US",
+  "jurisdiction_fips": "00",
+  "category": "grants_spoc",
+  "name": "Grants.gov — Search Grants",
+  "base_url": "https://api.grants.gov/v1/api/search2",
+  "registry_url": "https://www.grants.gov/learn-grants/grant-programs.html",
+  "auth_type": "none",
+  "env_key_name": null,
+  "refresh_hours": 6,
+  "target_tables": [
+    "FundingOpportunity",
+    "SourceEvidence"
+  ],
+  "connector": "grants_gov",
+  "verification_level": "connected",
+  "evidence_label": "OBSERVED",
+  "connection_status": "ready_no_auth",
+  "supplemental": false,
+  "official": true,
+  "discovered_via": "browser.search + browser.open 2026-12-25; cross-checked Grants.gov agency/program pages",
+  "verified_live_date": "2026-12-25",
+  "notes": "Grants.gov search2 API (no auth). Registry entry is the Grants.gov Search Grants hub page; connector endpoint is the search2 API. Search results are catalog data, not verified eligibility.",
+  "registry_notes": "Opportunity: central federal doorway to search, filter, and apply for discretionary funding opportunities across agencies; opened page confirms Search Grants feature and points to SAM.gov Assistance Listings as authoritative program descriptions. Coverage: nationwide, all federal grant-making agencies. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it."
+}

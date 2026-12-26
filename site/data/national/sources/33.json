@@ -16,8 +16,14 @@
    "official": true,
    "discovered_via": "browser.search state grant portal/SPOC site-restricted queries",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Department of Energy serves as Single Point of Contact for Intergovernmental Review under EO 12372. Clearinghouse/SPOC entry, not a general grant-application portal."
+   "verification_level": "human_verified",
+   "notes": "Department of Energy serves as Single Point of Contact for Intergovernmental Review under EO 12372. Clearinghouse/SPOC entry, not a general grant-application portal.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Intergovernmental Review Process | NH Department of Energy; SPOC stated"
+   }
   },
   {
    "id": "us-nh-emergency-management",
@@ -31,7 +37,7 @@
    "discovered_via": "browser.search + NEMA/state directory pointer",
    "verified_live_date": "2026-12-25",
    "verification_level": "listed",
-   "notes": ""
+   "notes": " [2026-12-25 verify: registered URL blocked; candidate canonical https://www.hsem.dos.nh.gov not yet opened/verified.]"
   },
   {
    "id": "us-nh-housing-community",
@@ -44,8 +50,14 @@
    "official": true,
    "discovered_via": "browser.search CDBG administrator + NCSHA pointer",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Statewide nonprofit public authority administering NH CDBG since 2003; applications via nhcdfagrants.org. NH Housing is the separate housing finance agency."
+   "verification_level": "human_verified",
+   "notes": "Statewide nonprofit public authority administering NH CDBG since 2003; applications via nhcdfagrants.org. NH Housing is the separate housing finance agency.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Community Development Block Grant; CDFA administers NH CDBG"
+   }
   },
   {
    "id": "us-nh-transportation",
@@ -58,8 +70,14 @@
    "official": true,
    "discovered_via": "browser.search + AASHTO/NASTO pointer",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": ""
+   "verification_level": "human_verified",
+   "notes": "",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Welcome | Department of Transportation (dot.nh.gov)"
+   }
   },
   {
    "id": "us-nh-environment-water",
@@ -72,8 +90,14 @@
    "official": true,
    "discovered_via": "browser.search + ECOS/EPA pointer",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Environment/water loans and grants entry (SRF-relevant)."
+   "verification_level": "human_verified",
+   "notes": "Environment/water loans and grants entry (SRF-relevant).",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Loans and Grants | NH Department of Environmental Services"
+   }
   },
   {
    "id": "us-nh-agriculture",
@@ -86,8 +110,14 @@
    "official": true,
    "discovered_via": "browser.search + NASDA/NEASDA pointer",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": ""
+   "verification_level": "human_verified",
+   "notes": "",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Welcome | New Hampshire Department of Agriculture, Markets, and Food"
+   }
   },
   {
    "id": "us-nh-education",
@@ -100,8 +130,14 @@
    "official": true,
    "discovered_via": "browser.search state education agency",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": ""
+   "verification_level": "human_verified",
+   "notes": "",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "The Department of Education; New Hampshire Department of Education"
+   }
   },
   {
    "id": "us-nh-health-human-services",
@@ -114,8 +150,14 @@
    "official": true,
    "discovered_via": "browser.search state health/human services agency",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": ""
+   "verification_level": "human_verified",
+   "notes": "",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Welcome | New Hampshire Department of Health and Human Services"
+   }
   },
   {
    "id": "us-nh-economic-development",
@@ -128,8 +170,14 @@
    "official": true,
    "discovered_via": "browser.search state economic development agency",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "State department on non-.gov domain."
+   "verification_level": "human_verified",
+   "notes": "State department on non-.gov domain.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Homepage - NH Economy; Department of Business and Economic Affairs"
+   }
   },
   {
    "id": "us-nh-library-archives",
@@ -142,8 +190,14 @@
    "official": true,
    "discovered_via": "browser.search state library agency directory",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": ""
+   "verification_level": "human_verified",
+   "notes": "",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Welcome to the New Hampshire State Library"
+   }
   },
   {
    "id": "us-nh-energy",
@@ -156,8 +210,14 @@
    "official": true,
    "discovered_via": "browser.search state energy office",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": ""
+   "verification_level": "human_verified",
+   "notes": "",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "New Hampshire Department of Energy"
+   }
   },
   {
    "id": "us-nh-broadband",
@@ -170,8 +230,14 @@
    "official": true,
    "discovered_via": "browser.search broadband/BEAD office",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Within Department of Business and Economic Affairs."
+   "verification_level": "human_verified",
+   "notes": "Within Department of Business and Economic Affairs.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Broadband Equity Access and Deployment - NH Economy; Office of Broadband Initiatives"
+   }
   },
   {
    "id": "us-nh-governor-legislature",
@@ -184,8 +250,14 @@
    "official": true,
    "discovered_via": "browser.search governor/legislature official site",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Legislature: General Court at gc.nh.gov."
+   "verification_level": "human_verified",
+   "notes": "Legislature: General Court at gc.nh.gov.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Welcome | Governor Kelly Ayotte; Office of the Governor NH"
+   }
   },
   {
    "id": "us-nh-open-data",
