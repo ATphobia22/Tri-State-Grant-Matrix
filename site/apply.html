@@ -27,11 +27,29 @@
 <label>Deadline (date/time) <input id="dl" type="datetime-local"></label>
 <button onclick="calcSafe()">Safe submit-by (72h buffer)</button><div class="out" id="safeOut" aria-live="polite"></div>
 <script>
-function n(id){return parseFloat(document.getElementById(id).value)||0}
+function n(id){return parseFloat(document.getElementById(id).value)}
 function money(x){return "$"+x.toLocaleString(undefined,{maximumFractionDigits:0})}
-function calcMatch(){var f=n("fed"),r=n("rate")/100;document.getElementById("matchOut").textContent="If "+n("rate")+"% of TOTAL project: match = federal × r/(1−r) = "+money(f*r/(1-r))+" (total "+money(f/(1-r))+"). If "+n("rate")+"% of FEDERAL: match = "+money(f*r)+". The NOFO denominator decides — read it."}
-function calcInd(){document.getElementById("indOut").textContent="Indirect = MTDC × rate = "+money(n("mtdc")*n("ind")/100)}
-function calcSafe(){var v=document.getElementById("dl").value;if(!v)return;var d=new Date(v);d.setHours(d.getHours()-72);document.getElementById("safeOut").textContent="Submit by "+d.toLocaleString()+" (72-hour buffer for portal/SAM issues)."}
+function out(id,t){document.getElementById(id).textContent=t}
+function calcMatch(){
+  var f=n("fed"),r=n("rate");
+  if(!isFinite(f)||f<0||!isFinite(r)||r<0||r>=100){
+    out("matchOut","Enter a federal amount of $0 or more and a match rate from 0% to under 100%. A 100%-of-total match leaves no federal share — check the NOFO denominator.");return;}
+  r=r/100;
+  out("matchOut","If "+n("rate")+"% of TOTAL project: match = federal × r/(1−r) = "+money(f*r/(1-r))+" (total "+money(f/(1-r))+"). If "+n("rate")+"% of FEDERAL: match = "+money(f*r)+". The NOFO denominator decides — read it.");
+}
+function calcInd(){
+  var m=n("mtdc"),r=n("ind");
+  if(!isFinite(m)||m<0||!isFinite(r)||r<0){out("indOut","Enter MTDC of $0 or more and a rate of 0% or more.");return;}
+  out("indOut","Indirect = MTDC × rate = "+money(m*r/100)+
+    (r>15?" — note: "+r+"% exceeds the 15% de minimis cap (2 CFR 200.414); use it only with a negotiated indirect cost rate agreement.":""));
+}
+function calcSafe(){
+  var v=document.getElementById("dl").value;if(!v)return;
+  var d=new Date(v);                       /* deadline as entered; label it ET in the field help */
+  function minusBiz(date,days){var x=new Date(date);while(days>0){x.setDate(x.getDate()-1);if(x.getDay()!==0&&x.getDay()!==6)days--;}return x;}
+  var safe=minusBiz(d,3),internal=minusBiz(safe,2);
+  out("safeOut","Submit by "+safe.toLocaleString()+" (3 business days before deadline, portal/SAM buffer). Internal complete (signatures/QA) by "+internal.toLocaleString()+". Confirm the deadline timezone in the NOFO — federal deadlines are usually Eastern.");
+}
 </script></section>
 <div id="lib">Loading criteria library…</div>
 <section><h2>Nonprofit, .org &amp; .edu resources</h2><p>Community foundations, United Way, state nonprofit associations, land-grant extension, and university grant offices for every state are registered in the <a href="./lighthouses.html">Lighthouses</a> registry layer (<code>data/national/sources/nonprofit-edu/</code>) and the <a href="./us-grant-matrix.html">United States Grant Matrix</a>.</p></section>

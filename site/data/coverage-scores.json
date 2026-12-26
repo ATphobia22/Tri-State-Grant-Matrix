@@ -1,0 +1,828 @@
+{
+ "schema": "icare.coverage_scores.v1",
+ "as_of": "2026-12-25",
+ "generated_from": "state packages after 2026-12-25 verification completion pass (1,260 sources, 1,158 human-verified)",
+ "formula": {
+  "basis": "14 core categories per state/DC/PR, best verification level per category in state package",
+  "credit": {
+   "human_verified": 1,
+   "connected": 0.75,
+   "listed": 0.5,
+   "unavailable": 0
+  },
+  "score": "100 * sum(credit)/14",
+  "bands": {
+   "Covered": ">=90",
+   "Thin": "75-89.9",
+   "Gap": "<75"
+  },
+  "honesty": "Source-identity/category evidence triage only; never proof of facilities, coverage, eligibility, deadlines or amounts. UNAVAILABLE never invented."
+ },
+ "categories": [
+  "grants_spoc",
+  "emergency_management",
+  "housing_community",
+  "transportation",
+  "environment_water",
+  "agriculture",
+  "education",
+  "health_human_services",
+  "economic_development",
+  "library_archives",
+  "energy",
+  "broadband",
+  "governor_legislature",
+  "open_data"
+ ],
+ "summary": {
+  "mean": 95.2,
+  "bands": {
+   "Covered": 47,
+   "Thin": 5
+  }
+ },
+ "states": [
+  {
+   "code": "AK",
+   "name": "Alaska",
+   "score": 92.9,
+   "band": "Covered",
+   "categories_covered": 13,
+   "human_verified_categories": 13,
+   "unavailable_categories": [
+    "grants_spoc"
+   ],
+   "package_source_count": 30,
+   "package_verification_counts": {
+    "connected": 1,
+    "unavailable": 1,
+    "human_verified": 28
+   }
+  },
+  {
+   "code": "AL",
+   "name": "Alabama",
+   "score": 96.4,
+   "band": "Covered",
+   "categories_covered": 14,
+   "human_verified_categories": 13,
+   "unavailable_categories": [],
+   "package_source_count": 23,
+   "package_verification_counts": {
+    "human_verified": 22,
+    "listed": 1
+   }
+  },
+  {
+   "code": "AR",
+   "name": "Arkansas",
+   "score": 100.0,
+   "band": "Covered",
+   "categories_covered": 14,
+   "human_verified_categories": 14,
+   "unavailable_categories": [],
+   "package_source_count": 24,
+   "package_verification_counts": {
+    "human_verified": 22,
+    "connected": 1,
+    "listed": 1
+   }
+  },
+  {
+   "code": "AZ",
+   "name": "Arizona",
+   "score": 100.0,
+   "band": "Covered",
+   "categories_covered": 14,
+   "human_verified_categories": 14,
+   "unavailable_categories": [],
+   "package_source_count": 30,
+   "package_verification_counts": {
+    "connected": 1,
+    "human_verified": 29
+   }
+  },
+  {
+   "code": "CA",
+   "name": "California",
+   "score": 100.0,
+   "band": "Covered",
+   "categories_covered": 14,
+   "human_verified_categories": 14,
+   "unavailable_categories": [],
+   "package_source_count": 30,
+   "package_verification_counts": {
+    "connected": 1,
+    "human_verified": 29
+   }
+  },
+  {
+   "code": "CO",
+   "name": "Colorado",
+   "score": 91.1,
+   "band": "Covered",
+   "categories_covered": 13,
+   "human_verified_categories": 12,
+   "unavailable_categories": [
+    "grants_spoc"
+   ],
+   "package_source_count": 25,
+   "package_verification_counts": {
+    "unavailable": 1,
+    "human_verified": 23,
+    "connected": 1
+   }
+  },
+  {
+   "code": "CT",
+   "name": "Connecticut",
+   "score": 100.0,
+   "band": "Covered",
+   "categories_covered": 14,
+   "human_verified_categories": 14,
+   "unavailable_categories": [],
+   "package_source_count": 22,
+   "package_verification_counts": {
+    "human_verified": 22
+   }
+  },
+  {
+   "code": "DC",
+   "name": "District of Columbia",
+   "score": 98.2,
+   "band": "Covered",
+   "categories_covered": 14,
+   "human_verified_categories": 13,
+   "unavailable_categories": [],
+   "package_source_count": 21,
+   "package_verification_counts": {
+    "human_verified": 20,
+    "connected": 1
+   }
+  },
+  {
+   "code": "DE",
+   "name": "Delaware",
+   "score": 96.4,
+   "band": "Covered",
+   "categories_covered": 14,
+   "human_verified_categories": 12,
+   "unavailable_categories": [],
+   "package_source_count": 21,
+   "package_verification_counts": {
+    "human_verified": 19,
+    "connected": 2
+   }
+  },
+  {
+   "code": "FL",
+   "name": "Florida",
+   "score": 89.3,
+   "band": "Thin",
+   "categories_covered": 14,
+   "human_verified_categories": 10,
+   "unavailable_categories": [],
+   "package_source_count": 22,
+   "package_verification_counts": {
+    "connected": 2,
+    "human_verified": 18,
+    "listed": 2
+   }
+  },
+  {
+   "code": "GA",
+   "name": "Georgia",
+   "score": 98.2,
+   "band": "Covered",
+   "categories_covered": 14,
+   "human_verified_categories": 13,
+   "unavailable_categories": [],
+   "package_source_count": 22,
+   "package_verification_counts": {
+    "connected": 1,
+    "human_verified": 20,
+    "listed": 1
+   }
+  },
+  {
+   "code": "HI",
+   "name": "Hawaii",
+   "score": 85.7,
+   "band": "Thin",
+   "categories_covered": 13,
+   "human_verified_categories": 9,
+   "unavailable_categories": [
+    "grants_spoc"
+   ],
+   "package_source_count": 25,
+   "package_verification_counts": {
+    "unavailable": 1,
+    "human_verified": 19,
+    "connected": 4,
+    "listed": 1
+   }
+  },
+  {
+   "code": "IA",
+   "name": "Iowa",
+   "score": 100.0,
+   "band": "Covered",
+   "categories_covered": 14,
+   "human_verified_categories": 14,
+   "unavailable_categories": [],
+   "package_source_count": 22,
+   "package_verification_counts": {
+    "human_verified": 22
+   }
+  },
+  {
+   "code": "ID",
+   "name": "Idaho",
+   "score": 91.1,
+   "band": "Covered",
+   "categories_covered": 13,
+   "human_verified_categories": 12,
+   "unavailable_categories": [
+    "grants_spoc"
+   ],
+   "package_source_count": 29,
+   "package_verification_counts": {
+    "connected": 2,
+    "unavailable": 1,
+    "human_verified": 26
+   }
+  },
+  {
+   "code": "IL",
+   "name": "Illinois",
+   "score": 87.5,
+   "band": "Thin",
+   "categories_covered": 13,
+   "human_verified_categories": 10,
+   "unavailable_categories": [
+    "grants_spoc"
+   ],
+   "package_source_count": 23,
+   "package_verification_counts": {
+    "unavailable": 1,
+    "human_verified": 19,
+    "connected": 3
+   }
+  },
+  {
+   "code": "IN",
+   "name": "Indiana",
+   "score": 100.0,
+   "band": "Covered",
+   "categories_covered": 14,
+   "human_verified_categories": 14,
+   "unavailable_categories": [],
+   "package_source_count": 24,
+   "package_verification_counts": {
+    "human_verified": 23,
+    "connected": 1
+   }
+  },
+  {
+   "code": "KS",
+   "name": "Kansas",
+   "score": 91.1,
+   "band": "Covered",
+   "categories_covered": 13,
+   "human_verified_categories": 12,
+   "unavailable_categories": [
+    "grants_spoc"
+   ],
+   "package_source_count": 26,
+   "package_verification_counts": {
+    "unavailable": 1,
+    "human_verified": 24,
+    "connected": 1
+   }
+  },
+  {
+   "code": "KY",
+   "name": "Kentucky",
+   "score": 94.6,
+   "band": "Covered",
+   "categories_covered": 14,
+   "human_verified_categories": 12,
+   "unavailable_categories": [],
+   "package_source_count": 23,
+   "package_verification_counts": {
+    "human_verified": 21,
+    "connected": 1,
+    "listed": 1
+   }
+  },
+  {
+   "code": "LA",
+   "name": "Louisiana",
+   "score": 96.4,
+   "band": "Covered",
+   "categories_covered": 14,
+   "human_verified_categories": 12,
+   "unavailable_categories": [],
+   "package_source_count": 22,
+   "package_verification_counts": {
+    "connected": 3,
+    "human_verified": 19
+   }
+  },
+  {
+   "code": "MA",
+   "name": "Massachusetts",
+   "score": 100.0,
+   "band": "Covered",
+   "categories_covered": 14,
+   "human_verified_categories": 14,
+   "unavailable_categories": [],
+   "package_source_count": 22,
+   "package_verification_counts": {
+    "human_verified": 21,
+    "listed": 1
+   }
+  },
+  {
+   "code": "MD",
+   "name": "Maryland",
+   "score": 100.0,
+   "band": "Covered",
+   "categories_covered": 14,
+   "human_verified_categories": 14,
+   "unavailable_categories": [],
+   "package_source_count": 22,
+   "package_verification_counts": {
+    "human_verified": 22
+   }
+  },
+  {
+   "code": "ME",
+   "name": "Maine",
+   "score": 100.0,
+   "band": "Covered",
+   "categories_covered": 14,
+   "human_verified_categories": 14,
+   "unavailable_categories": [],
+   "package_source_count": 22,
+   "package_verification_counts": {
+    "human_verified": 22
+   }
+  },
+  {
+   "code": "MI",
+   "name": "Michigan",
+   "score": 91.1,
+   "band": "Covered",
+   "categories_covered": 13,
+   "human_verified_categories": 12,
+   "unavailable_categories": [
+    "grants_spoc"
+   ],
+   "package_source_count": 23,
+   "package_verification_counts": {
+    "unavailable": 1,
+    "human_verified": 21,
+    "connected": 1
+   }
+  },
+  {
+   "code": "MN",
+   "name": "Minnesota",
+   "score": 92.9,
+   "band": "Covered",
+   "categories_covered": 13,
+   "human_verified_categories": 13,
+   "unavailable_categories": [
+    "grants_spoc"
+   ],
+   "package_source_count": 23,
+   "package_verification_counts": {
+    "unavailable": 1,
+    "human_verified": 22
+   }
+  },
+  {
+   "code": "MO",
+   "name": "Missouri",
+   "score": 100.0,
+   "band": "Covered",
+   "categories_covered": 14,
+   "human_verified_categories": 14,
+   "unavailable_categories": [],
+   "package_source_count": 26,
+   "package_verification_counts": {
+    "human_verified": 25,
+    "connected": 1
+   }
+  },
+  {
+   "code": "MS",
+   "name": "Mississippi",
+   "score": 92.9,
+   "band": "Covered",
+   "categories_covered": 14,
+   "human_verified_categories": 10,
+   "unavailable_categories": [],
+   "package_source_count": 22,
+   "package_verification_counts": {
+    "connected": 4,
+    "human_verified": 18
+   }
+  },
+  {
+   "code": "MT",
+   "name": "Montana",
+   "score": 92.9,
+   "band": "Covered",
+   "categories_covered": 13,
+   "human_verified_categories": 13,
+   "unavailable_categories": [
+    "grants_spoc"
+   ],
+   "package_source_count": 24,
+   "package_verification_counts": {
+    "unavailable": 1,
+    "human_verified": 23
+   }
+  },
+  {
+   "code": "NC",
+   "name": "North Carolina",
+   "score": 98.2,
+   "band": "Covered",
+   "categories_covered": 14,
+   "human_verified_categories": 13,
+   "unavailable_categories": [],
+   "package_source_count": 24,
+   "package_verification_counts": {
+    "human_verified": 23,
+    "connected": 1
+   }
+  },
+  {
+   "code": "ND",
+   "name": "North Dakota",
+   "score": 92.9,
+   "band": "Covered",
+   "categories_covered": 13,
+   "human_verified_categories": 13,
+   "unavailable_categories": [
+    "grants_spoc"
+   ],
+   "package_source_count": 27,
+   "package_verification_counts": {
+    "unavailable": 1,
+    "human_verified": 25,
+    "connected": 1
+   }
+  },
+  {
+   "code": "NE",
+   "name": "Nebraska",
+   "score": 92.9,
+   "band": "Covered",
+   "categories_covered": 13,
+   "human_verified_categories": 13,
+   "unavailable_categories": [
+    "grants_spoc"
+   ],
+   "package_source_count": 27,
+   "package_verification_counts": {
+    "unavailable": 1,
+    "human_verified": 26
+   }
+  },
+  {
+   "code": "NH",
+   "name": "New Hampshire",
+   "score": 100.0,
+   "band": "Covered",
+   "categories_covered": 14,
+   "human_verified_categories": 14,
+   "unavailable_categories": [],
+   "package_source_count": 23,
+   "package_verification_counts": {
+    "human_verified": 22,
+    "unavailable": 1
+   }
+  },
+  {
+   "code": "NJ",
+   "name": "New Jersey",
+   "score": 98.2,
+   "band": "Covered",
+   "categories_covered": 14,
+   "human_verified_categories": 13,
+   "unavailable_categories": [],
+   "package_source_count": 22,
+   "package_verification_counts": {
+    "human_verified": 21,
+    "connected": 1
+   }
+  },
+  {
+   "code": "NM",
+   "name": "New Mexico",
+   "score": 92.9,
+   "band": "Covered",
+   "categories_covered": 14,
+   "human_verified_categories": 11,
+   "unavailable_categories": [],
+   "package_source_count": 23,
+   "package_verification_counts": {
+    "connected": 2,
+    "human_verified": 20,
+    "listed": 1
+   }
+  },
+  {
+   "code": "NV",
+   "name": "Nevada",
+   "score": 96.4,
+   "band": "Covered",
+   "categories_covered": 14,
+   "human_verified_categories": 12,
+   "unavailable_categories": [],
+   "package_source_count": 29,
+   "package_verification_counts": {
+    "connected": 3,
+    "human_verified": 26
+   }
+  },
+  {
+   "code": "NY",
+   "name": "New York",
+   "score": 100.0,
+   "band": "Covered",
+   "categories_covered": 14,
+   "human_verified_categories": 14,
+   "unavailable_categories": [],
+   "package_source_count": 22,
+   "package_verification_counts": {
+    "human_verified": 22
+   }
+  },
+  {
+   "code": "OH",
+   "name": "Ohio",
+   "score": 92.9,
+   "band": "Covered",
+   "categories_covered": 13,
+   "human_verified_categories": 13,
+   "unavailable_categories": [
+    "grants_spoc"
+   ],
+   "package_source_count": 24,
+   "package_verification_counts": {
+    "unavailable": 1,
+    "human_verified": 23
+   }
+  },
+  {
+   "code": "OK",
+   "name": "Oklahoma",
+   "score": 96.4,
+   "band": "Covered",
+   "categories_covered": 14,
+   "human_verified_categories": 12,
+   "unavailable_categories": [],
+   "package_source_count": 25,
+   "package_verification_counts": {
+    "connected": 3,
+    "human_verified": 22
+   }
+  },
+  {
+   "code": "OR",
+   "name": "Oregon",
+   "score": 85.7,
+   "band": "Thin",
+   "categories_covered": 13,
+   "human_verified_categories": 9,
+   "unavailable_categories": [
+    "grants_spoc"
+   ],
+   "package_source_count": 30,
+   "package_verification_counts": {
+    "connected": 5,
+    "unavailable": 1,
+    "human_verified": 24
+   }
+  },
+  {
+   "code": "PA",
+   "name": "Pennsylvania",
+   "score": 100.0,
+   "band": "Covered",
+   "categories_covered": 14,
+   "human_verified_categories": 14,
+   "unavailable_categories": [],
+   "package_source_count": 23,
+   "package_verification_counts": {
+    "human_verified": 23
+   }
+  },
+  {
+   "code": "PR",
+   "name": "Puerto Rico",
+   "score": 94.6,
+   "band": "Covered",
+   "categories_covered": 14,
+   "human_verified_categories": 12,
+   "unavailable_categories": [],
+   "package_source_count": 23,
+   "package_verification_counts": {
+    "human_verified": 21,
+    "connected": 1,
+    "listed": 1
+   }
+  },
+  {
+   "code": "RI",
+   "name": "Rhode Island",
+   "score": 94.6,
+   "band": "Covered",
+   "categories_covered": 14,
+   "human_verified_categories": 11,
+   "unavailable_categories": [],
+   "package_source_count": 22,
+   "package_verification_counts": {
+    "human_verified": 19,
+    "connected": 3
+   }
+  },
+  {
+   "code": "SC",
+   "name": "South Carolina",
+   "score": 98.2,
+   "band": "Covered",
+   "categories_covered": 14,
+   "human_verified_categories": 13,
+   "unavailable_categories": [],
+   "package_source_count": 22,
+   "package_verification_counts": {
+    "connected": 2,
+    "human_verified": 20
+   }
+  },
+  {
+   "code": "SD",
+   "name": "South Dakota",
+   "score": 91.1,
+   "band": "Covered",
+   "categories_covered": 13,
+   "human_verified_categories": 12,
+   "unavailable_categories": [
+    "grants_spoc"
+   ],
+   "package_source_count": 28,
+   "package_verification_counts": {
+    "unavailable": 1,
+    "connected": 3,
+    "human_verified": 22,
+    "listed": 2
+   }
+  },
+  {
+   "code": "TN",
+   "name": "Tennessee",
+   "score": 94.6,
+   "band": "Covered",
+   "categories_covered": 14,
+   "human_verified_categories": 11,
+   "unavailable_categories": [],
+   "package_source_count": 22,
+   "package_verification_counts": {
+    "connected": 3,
+    "human_verified": 19
+   }
+  },
+  {
+   "code": "TX",
+   "name": "Texas",
+   "score": 92.9,
+   "band": "Covered",
+   "categories_covered": 13,
+   "human_verified_categories": 13,
+   "unavailable_categories": [
+    "grants_spoc"
+   ],
+   "package_source_count": 26,
+   "package_verification_counts": {
+    "unavailable": 1,
+    "human_verified": 22,
+    "connected": 1,
+    "listed": 2
+   }
+  },
+  {
+   "code": "UT",
+   "name": "Utah",
+   "score": 96.4,
+   "band": "Covered",
+   "categories_covered": 14,
+   "human_verified_categories": 12,
+   "unavailable_categories": [],
+   "package_source_count": 24,
+   "package_verification_counts": {
+    "human_verified": 22,
+    "connected": 2
+   }
+  },
+  {
+   "code": "VA",
+   "name": "Virginia",
+   "score": 100.0,
+   "band": "Covered",
+   "categories_covered": 14,
+   "human_verified_categories": 14,
+   "unavailable_categories": [],
+   "package_source_count": 23,
+   "package_verification_counts": {
+    "human_verified": 22,
+    "listed": 1
+   }
+  },
+  {
+   "code": "VT",
+   "name": "Vermont",
+   "score": 98.2,
+   "band": "Covered",
+   "categories_covered": 14,
+   "human_verified_categories": 13,
+   "unavailable_categories": [],
+   "package_source_count": 22,
+   "package_verification_counts": {
+    "connected": 1,
+    "human_verified": 21
+   }
+  },
+  {
+   "code": "WA",
+   "name": "Washington",
+   "score": 92.9,
+   "band": "Covered",
+   "categories_covered": 13,
+   "human_verified_categories": 13,
+   "unavailable_categories": [
+    "grants_spoc"
+   ],
+   "package_source_count": 31,
+   "package_verification_counts": {
+    "connected": 1,
+    "unavailable": 1,
+    "human_verified": 29
+   }
+  },
+  {
+   "code": "WI",
+   "name": "Wisconsin",
+   "score": 92.9,
+   "band": "Covered",
+   "categories_covered": 13,
+   "human_verified_categories": 13,
+   "unavailable_categories": [
+    "grants_spoc"
+   ],
+   "package_source_count": 22,
+   "package_verification_counts": {
+    "unavailable": 1,
+    "human_verified": 21
+   }
+  },
+  {
+   "code": "WV",
+   "name": "West Virginia",
+   "score": 92.9,
+   "band": "Covered",
+   "categories_covered": 13,
+   "human_verified_categories": 13,
+   "unavailable_categories": [
+    "open_data"
+   ],
+   "package_source_count": 24,
+   "package_verification_counts": {
+    "human_verified": 23,
+    "unavailable": 1
+   }
+  },
+  {
+   "code": "WY",
+   "name": "Wyoming",
+   "score": 85.7,
+   "band": "Thin",
+   "categories_covered": 12,
+   "human_verified_categories": 12,
+   "unavailable_categories": [
+    "grants_spoc",
+    "open_data"
+   ],
+   "package_source_count": 24,
+   "package_verification_counts": {
+    "unavailable": 3,
+    "human_verified": 21
+   }
+  }
+ ]
+}

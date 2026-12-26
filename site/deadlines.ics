@@ -1,0 +1,1818 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//i-CARE GODFirst USA//Deadline Alerts//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:i-CARE Grant Deadlines
+X-WR-CALDESC:Upcoming grant deadlines (Grants.gov discovery + catalog saf
+ e dates). All-day events: exact cutoff time is in the official notice on
+ ly. 68 upcoming deadlines listed; 8 past, 13 beyond the 400-day horizon,
+  and 93 with UNAVAILABLE dates excluded.
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:994af9d2479672715d19c5d3fd78718a@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Grant deadline — Fiscal Year 2024 Flood Mitigation Assistance S
+ wift Current
+DESCRIPTION:Deadline 2026-12-30. Source: Grants.gov discovery. Topic/scop
+ e: flood mitigation. Department of Homeland Security - FEMA. Source chec
+ ked: 2026-12-25T19:21:27.599457+00:00. Exact cutoff time is controlled o
+ nly by the official notice/source -- verify there before relying on this
+  date.
+URL:https://www.grants.gov/search-results-detail/354620
+CATEGORIES:Grants.gov discovery
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: Fiscal Year 2024 Flood Mitigation A
+ ssistance Swift Current
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: Fiscal Year 2024 Flood Mitigation As
+ sistance Swift Current
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5dbadd27965419b5161e2c4297dd571e@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Grant deadline — WATER RESOURCES RESEARCH ACT PROGRAM ANNUAL BA
+ SE GRANTS
+DESCRIPTION:Deadline 2026-12-30. Source: Grants.gov discovery. Topic/scop
+ e: water infrastructure. Geological Survey. Source checked: 2026-12-25T1
+ 9:21:27.796738+00:00. Exact cutoff time is controlled only by the offici
+ al notice/source -- verify there before relying on this date.
+URL:https://www.grants.gov/search-results-detail/364278
+CATEGORIES:Grants.gov discovery
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: WATER RESOURCES RESEARCH ACT PROGRA
+ M ANNUAL BASE GRANTS
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: WATER RESOURCES RESEARCH ACT PROGRAM
+  ANNUAL BASE GRANTS
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:34065d42263ba78a4bae8b94e2ef5be6@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Grant deadline — Agriculture and Food Research Initiative Compe
+ titive Grants Program Foundational and Applied Science Program
+DESCRIPTION:Deadline 2026-12-31. Source: Grants.gov discovery. Topic/scop
+ e: rural broadband. National Institute of Food and Agriculture. Source c
+ hecked: 2026-12-25T19:21:28.208908+00:00. Exact cutoff time is controlle
+ d only by the official notice/source -- verify there before relying on t
+ his date.
+URL:https://www.grants.gov/search-results-detail/360205
+CATEGORIES:Grants.gov discovery
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: Agriculture and Food Research Initi
+ ative Competitive Grants Program Foundational and Applied Science Progra
+ m
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: Agriculture and Food Research Initia
+ tive Competitive Grants Program Foundational and Applied Science Program
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a9b238f2ca28461452c19da28fdd5e48@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Grant deadline — Indiana DNR Lake and River Enhancement
+DESCRIPTION:Deadline 2026-12-31. Source: Catalog (safe date). Topic/scope
+ : IN\, Flood & resilience. Open — 2027 cycle\; deadline moved up from 
+ Jan 15\, 2027. Source checked: 2026-12-19. Exact cutoff time is controll
+ ed only by the official notice/source -- verify there before relying on 
+ this date.
+URL:https://www.in.gov/dnr/fish-and-wildlife/wildlife-resources/lake-and-
+ river-enhancement/lare-program-manual
+CATEGORIES:Catalog (safe date)
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: Indiana DNR Lake and River Enhancem
+ ent
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: Indiana DNR Lake and River Enhanceme
+ nt
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9c9234f9d84db7ab6df33806335099e0@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Grant deadline — Solid Waste Management Grant Program
+DESCRIPTION:Deadline 2026-12-31. Source: Grants.gov discovery. Topic/scop
+ e: community facilities\, rural broadband. Rural Utilities Service. Sour
+ ce checked: 2026-12-25T19:21:28.019467+00:00. Exact cutoff time is contr
+ olled only by the official notice/source -- verify there before relying 
+ on this date.
+URL:https://www.grants.gov/search-results-detail/364018
+CATEGORIES:Grants.gov discovery
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: Solid Waste Management Grant Progra
+ m
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: Solid Waste Management Grant Program
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6d7f5193676be7815627d156dbd658a5@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Grant deadline — Technical Assistance and Training Grant Progra
+ m
+DESCRIPTION:Deadline 2026-12-31. Source: Grants.gov discovery. Topic/scop
+ e: water infrastructure\, community facilities. Rural Utilities Service.
+  Source checked: 2026-12-25T19:21:27.796738+00:00. Exact cutoff time is 
+ controlled only by the official notice/source -- verify there before rel
+ ying on this date.
+URL:https://www.grants.gov/search-results-detail/364019
+CATEGORIES:Grants.gov discovery
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: Technical Assistance and Training G
+ rant Program
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: Technical Assistance and Training Gr
+ ant Program
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:87c889332ba8a8136618f19bd574cf30@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Grant deadline — ERDC Broad Agency Announcement
+DESCRIPTION:Deadline 2027-01-01. Source: Grants.gov discovery. Topic/scop
+ e: water infrastructure. Engineer Research and Development Center. Sourc
+ e checked: 2026-12-25T19:21:27.796738+00:00. Exact cutoff time is contro
+ lled only by the official notice/source -- verify there before relying o
+ n this date.
+URL:https://www.grants.gov/search-results-detail/361080
+CATEGORIES:Grants.gov discovery
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: ERDC Broad Agency Announcement
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: ERDC Broad Agency Announcement
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:549d206f444f4f7279758e2eb94262c0@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Grant deadline — Accelerating Solutions to Improve Access and Q
+ uality of Empirically-Supported Practices for Youth Mental Health (R01 C
+ linical Trial Optional)
+DESCRIPTION:Deadline 2027-01-07. Source: Grants.gov discovery. Topic/scop
+ e: rural broadband. National Institutes of Health. Source checked: 2026-
+ 12-25T19:21:28.208908+00:00. Exact cutoff time is controlled only by the
+  official notice/source -- verify there before relying on this date.
+URL:https://www.grants.gov/search-results-detail/357524
+CATEGORIES:Grants.gov discovery
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: Accelerating Solutions to Improve A
+ ccess and Quality of Empirically-Supported Practices for Youth Mental He
+ alth (R01 Clinical Trial Optional)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: Accelerating Solutions to Improve Ac
+ cess and Quality of Empirically-Supported Practices for Youth Mental Hea
+ lth (R01 Clinical Trial Optional)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d4181140076943272402b85bf89ace42@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Grant deadline — Annual Program Statement (APS) for Fiscal Year
+  2027
+DESCRIPTION:Deadline 2027-01-08. Source: Grants.gov discovery. Topic/scop
+ e: water infrastructure. U.S. Mission to Tunisia. Source checked: 2026-1
+ 2-25T19:21:27.796738+00:00. Exact cutoff time is controlled only by the 
+ official notice/source -- verify there before relying on this date.
+URL:https://www.grants.gov/search-results-detail/364343
+CATEGORIES:Grants.gov discovery
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: Annual Program Statement (APS) for 
+ Fiscal Year 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: Annual Program Statement (APS) for F
+ iscal Year 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6cbc7839991a53f7f92b5338f0bc889c@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Grant deadline — Harvest to Hallways: National School Lunch Pro
+ gram\, Equipment Assistance Grants
+DESCRIPTION:Deadline 2027-01-11. Source: Grants.gov discovery. Topic/scop
+ e: rural broadband. Food and Nutrition Service. Source checked: 2026-12-
+ 25T19:21:28.208908+00:00. Exact cutoff time is controlled only by the of
+ ficial notice/source -- verify there before relying on this date.
+URL:https://www.grants.gov/search-results-detail/364164
+CATEGORIES:Grants.gov discovery
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: Harvest to Hallways: National Schoo
+ l Lunch Program\, Equipment Assistance Grants
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: Harvest to Hallways: National School
+  Lunch Program\, Equipment Assistance Grants
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:78ccfdde9069bb757efea2a1d5542faa@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Grant deadline — Oceanographic Facilities and Equipment Support
+DESCRIPTION:Deadline 2027-01-11. Source: Grants.gov discovery. Topic/scop
+ e: community facilities. U.S. National Science Foundation. Source checke
+ d: 2026-12-25T19:21:28.019467+00:00. Exact cutoff time is controlled onl
+ y by the official notice/source -- verify there before relying on this d
+ ate.
+URL:https://www.grants.gov/search-results-detail/344715
+CATEGORIES:Grants.gov discovery
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: Oceanographic Facilities and Equipm
+ ent Support
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: Oceanographic Facilities and Equipme
+ nt Support
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e6145545cf5de152a880416477377646@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Grant deadline — SEFSC Bluefin Tuna Research Program
+DESCRIPTION:Deadline 2027-01-13. Source: Grants.gov discovery. Topic/scop
+ e: rural broadband. DOC NOAA - ERA Production. Source checked: 2026-12-2
+ 5T19:21:28.208908+00:00. Exact cutoff time is controlled only by the off
+ icial notice/source -- verify there before relying on this date.
+URL:https://www.grants.gov/search-results-detail/363729
+CATEGORIES:Grants.gov discovery
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: SEFSC Bluefin Tuna Research Program
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: SEFSC Bluefin Tuna Research Program
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:31b9d15436e72cf888a36135707f0dfa@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Grant deadline — EPA Brownfields Assessment FY2027
+DESCRIPTION:Deadline 2027-01-21. Source: Catalog (safe date). Topic/scope
+ : FED\, Economic development. Open — federal deadline. Source checked:
+  2026-12-19. Exact cutoff time is controlled only by the official notice
+ /source -- verify there before relying on this date.
+URL:https://www.epa.gov/brownfields/fy-2027-brownfields-assessment-revolv
+ ing-loan-fund-and-cleanup-grant-competition
+CATEGORIES:Catalog (safe date)
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: EPA Brownfields Assessment FY2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: EPA Brownfields Assessment FY2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:36b07a84990191168934693388040c56@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Grant deadline — EPA Brownfields Cleanup FY2027
+DESCRIPTION:Deadline 2027-01-21. Source: Catalog (safe date). Topic/scope
+ : FED\, Economic development. Open — federal deadline. Source checked:
+  2026-12-19. Exact cutoff time is controlled only by the official notice
+ /source -- verify there before relying on this date.
+URL:https://www.epa.gov/brownfields/fy-2027-brownfields-assessment-revolv
+ ing-loan-fund-and-cleanup-grant-competition
+CATEGORIES:Catalog (safe date)
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: EPA Brownfields Cleanup FY2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: EPA Brownfields Cleanup FY2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0f3071cf2877df12d975912090dfd9d0@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Grant deadline — EPA Brownfields Revolving Loan Fund FY2027
+DESCRIPTION:Deadline 2027-01-21. Source: Catalog (safe date). Topic/scope
+ : FED\, Economic development. Open — federal deadline. Source checked:
+  2026-12-19. Exact cutoff time is controlled only by the official notice
+ /source -- verify there before relying on this date.
+URL:https://www.epa.gov/brownfields/brownfields-revolving-loan-fund-rlf-g
+ rants
+CATEGORIES:Catalog (safe date)
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: EPA Brownfields Revolving Loan Fund
+  FY2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: EPA Brownfields Revolving Loan Fund 
+ FY2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9a9dd5f148f2e28466c4fcf2ce47265b@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Grant deadline — Alliance for Innovation on Maternal Health (AI
+ M) Technical Assistance Center
+DESCRIPTION:Deadline 2027-01-26. Source: Grants.gov discovery. Topic/scop
+ e: community facilities. Health Resources and Services Administration. S
+ ource checked: 2026-12-25T19:21:28.019467+00:00. Exact cutoff time is co
+ ntrolled only by the official notice/source -- verify there before relyi
+ ng on this date.
+URL:https://www.grants.gov/search-results-detail/363532
+CATEGORIES:Grants.gov discovery
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: Alliance for Innovation on Maternal
+  Health (AIM) Technical Assistance Center
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: Alliance for Innovation on Maternal 
+ Health (AIM) Technical Assistance Center
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3b1210498e3b3623e6a702511ff08b54@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Grant deadline — Landscape Scale Restoration Grant Program for 
+ Non-Federal Lands
+DESCRIPTION:Deadline 2027-01-26. Source: Grants.gov discovery. Topic/scop
+ e: rural broadband. Forest Service. Source checked: 2026-12-25T19:21:28.
+ 208908+00:00. Exact cutoff time is controlled only by the official notic
+ e/source -- verify there before relying on this date.
+URL:https://www.grants.gov/search-results-detail/364144
+CATEGORIES:Grants.gov discovery
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: Landscape Scale Restoration Grant P
+ rogram for Non-Federal Lands
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: Landscape Scale Restoration Grant Pr
+ ogram for Non-Federal Lands
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0e56bdb28c82dbf87fbbd50c87a252be@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Grant deadline — Landscape Scale Restoration Grant Program for 
+ Tribes
+DESCRIPTION:Deadline 2027-01-26. Source: Grants.gov discovery. Topic/scop
+ e: rural broadband. Forest Service. Source checked: 2026-12-25T19:21:28.
+ 208908+00:00. Exact cutoff time is controlled only by the official notic
+ e/source -- verify there before relying on this date.
+URL:https://www.grants.gov/search-results-detail/364145
+CATEGORIES:Grants.gov discovery
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: Landscape Scale Restoration Grant P
+ rogram for Tribes
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: Landscape Scale Restoration Grant Pr
+ ogram for Tribes
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9388fb65ca6edc853bb5f75ad13216fa@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Grant deadline — FY27 Guidelines for Brownfield Assessment Gran
+ ts (Assessment Coalition Grants)
+DESCRIPTION:Deadline 2027-01-28. Source: Grants.gov discovery. Topic/scop
+ e: rural broadband. Environmental Protection Agency. Source checked: 202
+ 6-12-25T19:21:28.208908+00:00. Exact cutoff time is controlled only by t
+ he official notice/source -- verify there before relying on this date.
+URL:https://www.grants.gov/search-results-detail/364199
+CATEGORIES:Grants.gov discovery
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: FY27 Guidelines for Brownfield Asse
+ ssment Grants (Assessment Coalition Grants)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: FY27 Guidelines for Brownfield Asses
+ sment Grants (Assessment Coalition Grants)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e092bb69662e057d592da257b8cfda84@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Grant deadline — FY27 Guidelines for Brownfield Assessment Gran
+ ts (Community-wide Assessment Grants for States and Tribes)
+DESCRIPTION:Deadline 2027-01-28. Source: Grants.gov discovery. Topic/scop
+ e: rural broadband. Environmental Protection Agency. Source checked: 202
+ 6-12-25T19:21:28.208908+00:00. Exact cutoff time is controlled only by t
+ he official notice/source -- verify there before relying on this date.
+URL:https://www.grants.gov/search-results-detail/364200
+CATEGORIES:Grants.gov discovery
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: FY27 Guidelines for Brownfield Asse
+ ssment Grants (Community-wide Assessment Grants for States and Tribes)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: FY27 Guidelines for Brownfield Asses
+ sment Grants (Community-wide Assessment Grants for States and Tribes)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:977e1bffbaec014b1e74f49e0800d534@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Grant deadline — FY27 Guidelines for Brownfield Assessment Gran
+ ts (Community-wide Assessment Grants)
+DESCRIPTION:Deadline 2027-01-28. Source: Grants.gov discovery. Topic/scop
+ e: rural broadband. Environmental Protection Agency. Source checked: 202
+ 6-12-25T19:21:28.208908+00:00. Exact cutoff time is controlled only by t
+ he official notice/source -- verify there before relying on this date.
+URL:https://www.grants.gov/search-results-detail/364198
+CATEGORIES:Grants.gov discovery
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: FY27 Guidelines for Brownfield Asse
+ ssment Grants (Community-wide Assessment Grants)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: FY27 Guidelines for Brownfield Asses
+ sment Grants (Community-wide Assessment Grants)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2a8a57e53417461d9bf4870860a5c5ab@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Grant deadline — FY27 Guidelines for Brownfield Cleanup Grants
+DESCRIPTION:Deadline 2027-01-28. Source: Grants.gov discovery. Topic/scop
+ e: rural broadband. Environmental Protection Agency. Source checked: 202
+ 6-12-25T19:21:28.208908+00:00. Exact cutoff time is controlled only by t
+ he official notice/source -- verify there before relying on this date.
+URL:https://www.grants.gov/search-results-detail/364202
+CATEGORIES:Grants.gov discovery
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: FY27 Guidelines for Brownfield Clea
+ nup Grants
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: FY27 Guidelines for Brownfield Clean
+ up Grants
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7d3a83e1eadebd34f161e87135ca9935@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Grant deadline — FY27 Guidelines for Brownfield Revolving Loan 
+ Fund Grants
+DESCRIPTION:Deadline 2027-01-28. Source: Grants.gov discovery. Topic/scop
+ e: rural broadband. Environmental Protection Agency. Source checked: 202
+ 6-12-25T19:21:28.208908+00:00. Exact cutoff time is controlled only by t
+ he official notice/source -- verify there before relying on this date.
+URL:https://www.grants.gov/search-results-detail/364201
+CATEGORIES:Grants.gov discovery
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: FY27 Guidelines for Brownfield Revo
+ lving Loan Fund Grants
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: FY27 Guidelines for Brownfield Revol
+ ving Loan Fund Grants
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9f663a15601ee3f7122bb62eebc34bff@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Grant deadline — Limited Competition: NIMHD Initiative for Impr
+ oving American Indian and Alaska Native Cancer Outcomes (U19 - Clinical 
+ Trial Optional)
+DESCRIPTION:Deadline 2027-01-29. Source: Grants.gov discovery. Topic/scop
+ e: rural broadband. National Institutes of Health. Source checked: 2026-
+ 12-25T19:21:28.208908+00:00. Exact cutoff time is controlled only by the
+  official notice/source -- verify there before relying on this date.
+URL:https://www.grants.gov/search-results-detail/363217
+CATEGORIES:Grants.gov discovery
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: Limited Competition: NIMHD Initiati
+ ve for Improving American Indian and Alaska Native Cancer Outcomes (U19 
+ - Clinical Trial Optional)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: Limited Competition: NIMHD Initiativ
+ e for Improving American Indian and Alaska Native Cancer Outcomes (U19 -
+  Clinical Trial Optional)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:652223a0894d074058c6d061bc9d8460@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Grant deadline — Kentucky CDBG Economic Development
+DESCRIPTION:Deadline 2027-01-30. Source: Catalog (safe date). Topic/scope
+ : KY\, Economic development. CONFLICT — DLG pages disagree\; safe date
+  shown. Source checked: 2026-12-19. Exact cutoff time is controlled only
+  by the official notice/source -- verify there before relying on this da
+ te.
+URL:https://dlg.ky.gov/grants/federal/cdbg/Pages/Economic-Development.asp
+ x
+CATEGORIES:Catalog (safe date)
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: Kentucky CDBG Economic Development
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: Kentucky CDBG Economic Development
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:40247ee8b85c111cba439d8a597aec69@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Grant deadline — Kentucky CDBG Housing
+DESCRIPTION:Deadline 2027-01-30. Source: Catalog (safe date). Topic/scope
+ : KY\, Housing. CONFLICT — DLG pages disagree\; safe date shown. Sourc
+ e checked: 2026-12-19. Exact cutoff time is controlled only by the offic
+ ial notice/source -- verify there before relying on this date.
+URL:https://dlg.ky.gov/grants/federal/cdbg/Pages/Housing-Program.aspx
+CATEGORIES:Catalog (safe date)
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: Kentucky CDBG Housing
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: Kentucky CDBG Housing
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:062498cf21967541c5b5267d2f90fe24@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Grant deadline — Kentucky CDBG Recovery Kentucky Public Service
+ s
+DESCRIPTION:Deadline 2027-01-30. Source: Catalog (safe date). Topic/scope
+ : KY\, Health. CONFLICT — DLG pages disagree\; safe date shown. Restri
+ cted program. Source checked: 2026-12-19. Exact cutoff time is controlle
+ d only by the official notice/source -- verify there before relying on t
+ his date.
+URL:https://dlg.ky.gov/grants/federal/cdbg/RKY/Pages/default.aspx
+CATEGORIES:Catalog (safe date)
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: Kentucky CDBG Recovery Kentucky Pub
+ lic Services
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: Kentucky CDBG Recovery Kentucky Publ
+ ic Services
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:69573a94e5a59ce78a4b4cdcbe341c38@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Grant deadline — Advanced Nuclear Energy Licensing Cost-Share G
+ rant Program
+DESCRIPTION:Deadline 2027-01-31. Source: Grants.gov discovery. Topic/scop
+ e: flood mitigation. Idaho Field Office. Source checked: 2026-12-25T19:2
+ 1:27.599457+00:00. Exact cutoff time is controlled only by the official 
+ notice/source -- verify there before relying on this date.
+URL:https://www.grants.gov/search-results-detail/358100
+CATEGORIES:Grants.gov discovery
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: Advanced Nuclear Energy Licensing C
+ ost-Share Grant Program
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: Advanced Nuclear Energy Licensing Co
+ st-Share Grant Program
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8330b37d928b53b0fcf82c36ca605d92@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Grant deadline — Kentucky CDBG Emergency Relief Fund
+DESCRIPTION:Deadline 2027-01-31. Source: Catalog (safe date). Topic/scope
+ : KY\, Flood & resilience. CONFLICT — DLG page vs guidelines PDF\; ear
+ lier date shown. Emergency-specific intake. Source checked: 2026-12-19. 
+ Exact cutoff time is controlled only by the official notice/source -- ve
+ rify there before relying on this date.
+URL:https://dlg.ky.gov/grants/federal/cdbg/Pages/Community-Emergency-Reli
+ ef-Fund.aspx
+CATEGORIES:Catalog (safe date)
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: Kentucky CDBG Emergency Relief Fund
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: Kentucky CDBG Emergency Relief Fund
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fb18ce2d44f6f4273159e2b4e4d72195@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Grant deadline — 2028 Summer Olympics and Paralympics (2028 Oly
+ mpic Games) Games Grant Program
+DESCRIPTION:Deadline 2027-02-01. Source: Grants.gov discovery. Topic/scop
+ e: flood mitigation. Department of Homeland Security - FEMA. Source chec
+ ked: 2026-12-25T19:21:27.599457+00:00. Exact cutoff time is controlled o
+ nly by the official notice/source -- verify there before relying on this
+  date.
+URL:https://www.grants.gov/search-results-detail/364431
+CATEGORIES:Grants.gov discovery
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: 2028 Summer Olympics and Paralympic
+ s (2028 Olympic Games) Games Grant Program
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: 2028 Summer Olympics and Paralympics
+  (2028 Olympic Games) Games Grant Program
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7d492390f93b62963937b6671edf4015@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Grant deadline — USGS Cooperative Landslide Hazard Mapping and 
+ Assessment Program Announcement for Fiscal Year 2027
+DESCRIPTION:Deadline 2027-02-01. Source: Grants.gov discovery. Topic/scop
+ e: flood mitigation. Geological Survey. Source checked: 2026-12-25T19:21
+ :27.599457+00:00. Exact cutoff time is controlled only by the official n
+ otice/source -- verify there before relying on this date.
+URL:https://www.grants.gov/search-results-detail/364196
+CATEGORIES:Grants.gov discovery
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: USGS Cooperative Landslide Hazard M
+ apping and Assessment Program Announcement for Fiscal Year 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: USGS Cooperative Landslide Hazard Ma
+ pping and Assessment Program Announcement for Fiscal Year 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0b6fcb2b80f2cf1ba54266665a915698@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Grant deadline — Frontier Advancement in Scalable Technologies 
+ for Energy Resilience (FASTER)
+DESCRIPTION:Deadline 2027-02-02. Source: Grants.gov discovery. Topic/scop
+ e: flood mitigation\, community facilities. Advanced Research Projects A
+ gency Energy. Source checked: 2026-12-25T19:21:27.599457+00:00. Exact cu
+ toff time is controlled only by the official notice/source -- verify the
+ re before relying on this date.
+URL:https://www.grants.gov/search-results-detail/364330
+CATEGORIES:Grants.gov discovery
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: Frontier Advancement in Scalable Te
+ chnologies for Energy Resilience (FASTER)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: Frontier Advancement in Scalable Tec
+ hnologies for Energy Resilience (FASTER)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b75f3e8c97042cd0ebf592d7772bd38d@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Grant deadline — Mathematical Sciences Infrastructure Program
+DESCRIPTION:Deadline 2027-02-02. Source: Grants.gov discovery. Topic/scop
+ e: water infrastructure. U.S. National Science Foundation. Source checke
+ d: 2026-12-25T19:21:27.796738+00:00. Exact cutoff time is controlled onl
+ y by the official notice/source -- verify there before relying on this d
+ ate.
+URL:https://www.grants.gov/search-results-detail/328573
+CATEGORIES:Grants.gov discovery
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: Mathematical Sciences Infrastructur
+ e Program
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: Mathematical Sciences Infrastructure
+  Program
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3700caf4a0014e5eb4c369440e145f25@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Grant deadline — Advancing Real-Time Control and Optimization i
+ n Small- and Medium- Size Water Treatment Systems Using Super Intelligen
+ ce
+DESCRIPTION:Deadline 2027-02-03. Source: Grants.gov discovery. Topic/scop
+ e: flood mitigation\, water infrastructure. Environmental Protection Age
+ ncy. Source checked: 2026-12-25T19:21:27.599457+00:00. Exact cutoff time
+  is controlled only by the official notice/source -- verify there before
+  relying on this date.
+URL:https://www.grants.gov/search-results-detail/364346
+CATEGORIES:Grants.gov discovery
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: Advancing Real-Time Control and Opt
+ imization in Small- and Medium- Size Water Treatment Systems Using Super
+  Intelligence
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: Advancing Real-Time Control and Opti
+ mization in Small- and Medium- Size Water Treatment Systems Using Super 
+ Intelligence
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9cb3b0b99730b245da38659a4bcf6189@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Grant deadline — National Priorities: Assessing the Occurrence 
+ and Characteristics of Micro- and Nanoplastics in Drinking Water
+DESCRIPTION:Deadline 2027-02-03. Source: Grants.gov discovery. Topic/scop
+ e: water infrastructure. Environmental Protection Agency. Source checked
+ : 2026-12-25T19:21:27.796738+00:00. Exact cutoff time is controlled only
+  by the official notice/source -- verify there before relying on this da
+ te.
+URL:https://www.grants.gov/search-results-detail/364344
+CATEGORIES:Grants.gov discovery
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: National Priorities: Assessing the 
+ Occurrence and Characteristics of Micro- and Nanoplastics in Drinking Wa
+ ter
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: National Priorities: Assessing the O
+ ccurrence and Characteristics of Micro- and Nanoplastics in Drinking Wat
+ er
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b155cd2d4b114a86e44cf186c7adfa4a@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Grant deadline — WATER RESOURCES RESEARCH ACT PROGRAM NATIONAL 
+ COMPETITIVE GRANTS (PER &ndash\; AND POLYFLUOROALKYL SUBSTANCES (PFAS))
+DESCRIPTION:Deadline 2027-02-03. Source: Grants.gov discovery. Topic/scop
+ e: water infrastructure. Geological Survey. Source checked: 2026-12-25T1
+ 9:21:27.796738+00:00. Exact cutoff time is controlled only by the offici
+ al notice/source -- verify there before relying on this date.
+URL:https://www.grants.gov/search-results-detail/364380
+CATEGORIES:Grants.gov discovery
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: WATER RESOURCES RESEARCH ACT PROGRA
+ M NATIONAL COMPETITIVE GRANTS (PER &ndash\; AND POLYFLUOROALKYL SUBSTANC
+ ES (PFAS))
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: WATER RESOURCES RESEARCH ACT PROGRAM
+  NATIONAL COMPETITIVE GRANTS (PER &ndash\; AND POLYFLUOROALKYL SUBSTANCE
+ S (PFAS))
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:538172df5f96e33836e414ce2519d72d@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Grant deadline — Mid-scale Research Infrastructure-1
+DESCRIPTION:Deadline 2027-02-08. Source: Grants.gov discovery. Topic/scop
+ e: water infrastructure\, community facilities. U.S. National Science Fo
+ undation. Source checked: 2026-12-25T19:21:27.796738+00:00. Exact cutoff
+  time is controlled only by the official notice/source -- verify there b
+ efore relying on this date.
+URL:https://www.grants.gov/search-results-detail/356129
+CATEGORIES:Grants.gov discovery
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: Mid-scale Research Infrastructure-1
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: Mid-scale Research Infrastructure-1
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5047879c8d893bdd78d90f9a59974772@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Grant deadline — Climate Program Office FY 2027 - Super Intelli
+ gence/Machine Learning Innovation to Advance NOAA's Earth System Science
+  and Support Hazard Resilience
+DESCRIPTION:Deadline 2027-02-09. Source: Grants.gov discovery. Topic/scop
+ e: flood mitigation. DOC NOAA - ERA Production. Source checked: 2026-12-
+ 25T19:21:27.599457+00:00. Exact cutoff time is controlled only by the of
+ ficial notice/source -- verify there before relying on this date.
+URL:https://www.grants.gov/search-results-detail/364160
+CATEGORIES:Grants.gov discovery
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: Climate Program Office FY 2027 - Su
+ per Intelligence/Machine Learning Innovation to Advance NOAA's Earth Sys
+ tem Science and Support Hazard Resilience
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: Climate Program Office FY 2027 - Sup
+ er Intelligence/Machine Learning Innovation to Advance NOAA's Earth Syst
+ em Science and Support Hazard Resilience
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:85ed126cc0010a3cc78658cae5af3616@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Grant deadline — FY 2026 Competitive Funding Opportunity: Accel
+ erating Innovative Mobility Program
+DESCRIPTION:Deadline 2027-02-09. Source: Grants.gov discovery. Topic/scop
+ e: flood mitigation. DOT - Federal Transit Administration. Source checke
+ d: 2026-12-25T19:21:27.599457+00:00. Exact cutoff time is controlled onl
+ y by the official notice/source -- verify there before relying on this d
+ ate.
+URL:https://www.grants.gov/search-results-detail/364376
+CATEGORIES:Grants.gov discovery
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: FY 2026 Competitive Funding Opportu
+ nity: Accelerating Innovative Mobility Program
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: FY 2026 Competitive Funding Opportun
+ ity: Accelerating Innovative Mobility Program
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4a9f1e85f93be25d5dd8b440dad4aef5@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Grant deadline — NEA Grants for Arts Projects 1\, FY 2028
+DESCRIPTION:Deadline 2027-02-11. Source: Grants.gov discovery. Topic/scop
+ e: rural broadband. National Endowment for the Arts. Source checked: 202
+ 6-12-25T19:21:28.208908+00:00. Exact cutoff time is controlled only by t
+ he official notice/source -- verify there before relying on this date.
+URL:https://www.grants.gov/search-results-detail/364363
+CATEGORIES:Grants.gov discovery
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: NEA Grants for Arts Projects 1\, FY
+  2028
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: NEA Grants for Arts Projects 1\, FY 
+ 2028
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:050a0bde61a20510a0693dbecd7ac2ef@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Grant deadline — Advancing coastal flood protection through pub
+ lic-private partnerships\, innovative insurance products\, and improved 
+ sediment management.
+DESCRIPTION:Deadline 2027-02-12. Source: Grants.gov discovery. Topic/scop
+ e: flood mitigation. DOC NOAA - ERA Production. Source checked: 2026-12-
+ 25T19:21:27.599457+00:00. Exact cutoff time is controlled only by the of
+ ficial notice/source -- verify there before relying on this date.
+URL:https://www.grants.gov/search-results-detail/363958
+CATEGORIES:Grants.gov discovery
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: Advancing coastal flood protection 
+ through public-private partnerships\, innovative insurance products\, an
+ d improved sediment management.
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: Advancing coastal flood protection t
+ hrough public-private partnerships\, innovative insurance products\, and
+  improved sediment management.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e0b2a15a88aa69b600119d1c5c8f58ca@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Grant deadline — National Estuarine Research Reserve System (NE
+ RRS) Land Acquisition and Construction Program for Fiscal Year 2027
+DESCRIPTION:Deadline 2027-02-12. Source: Grants.gov discovery. Topic/scop
+ e: flood mitigation\, water infrastructure\, community facilities. DOC N
+ OAA - ERA Production. Source checked: 2026-12-25T19:21:27.599457+00:00. 
+ Exact cutoff time is controlled only by the official notice/source -- ve
+ rify there before relying on this date.
+URL:https://www.grants.gov/search-results-detail/364383
+CATEGORIES:Grants.gov discovery
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: National Estuarine Research Reserve
+  System (NERRS) Land Acquisition and Construction Program for Fiscal Yea
+ r 2027
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: National Estuarine Research Reserve 
+ System (NERRS) Land Acquisition and Construction Program for Fiscal Year
+  2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d647201d2ebffb76c0a7521da861f216@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Grant deadline — Healthy Tomorrows Partnership for Children Pro
+ gram (HTPCP)
+DESCRIPTION:Deadline 2027-02-15. Source: Grants.gov discovery. Topic/scop
+ e: rural broadband. Health Resources and Services Administration. Source
+  checked: 2026-12-25T19:21:28.208908+00:00. Exact cutoff time is control
+ led only by the official notice/source -- verify there before relying on
+  this date.
+URL:https://www.grants.gov/search-results-detail/363533
+CATEGORIES:Grants.gov discovery
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: Healthy Tomorrows Partnership for C
+ hildren Program (HTPCP)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: Healthy Tomorrows Partnership for Ch
+ ildren Program (HTPCP)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e3db10d6c6a44734353736899742c161@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Grant deadline — The State Component of the National Cooperativ
+ e Geologic Mapping Program
+DESCRIPTION:Deadline 2027-02-17. Source: Grants.gov discovery. Topic/scop
+ e: water infrastructure. Geological Survey. Source checked: 2026-12-25T1
+ 9:21:27.796738+00:00. Exact cutoff time is controlled only by the offici
+ al notice/source -- verify there before relying on this date.
+URL:https://www.grants.gov/search-results-detail/364265
+CATEGORIES:Grants.gov discovery
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: The State Component of the National
+  Cooperative Geologic Mapping Program
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: The State Component of the National 
+ Cooperative Geologic Mapping Program
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eac4834eb922f5995ab31cc12aaac9e0@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Grant deadline — FY26 US DOT Drone Infrastructure Inspection Gr
+ ants (DIIG) Program
+DESCRIPTION:Deadline 2027-02-19. Source: Grants.gov discovery. Topic/scop
+ e: water infrastructure. 69A345 Office of the Under Secretary for Policy
+ . Source checked: 2026-12-25T19:21:27.796738+00:00. Exact cutoff time is
+  controlled only by the official notice/source -- verify there before re
+ lying on this date.
+URL:https://www.grants.gov/search-results-detail/363242
+CATEGORIES:Grants.gov discovery
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: FY26 US DOT Drone Infrastructure In
+ spection Grants (DIIG) Program
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: FY26 US DOT Drone Infrastructure Ins
+ pection Grants (DIIG) Program
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:58da7bb47df92afd4cc4c5648297a6a2@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Grant deadline — FEMA Flood Mitigation Assistance FY2026
+DESCRIPTION:Deadline 2027-02-26. Source: Catalog (safe date). Topic/scope
+ : FED\, Flood & resilience. Open — federal deadline Feb 26\, 2027\, 3 
+ p.m. ET\; IN IDHS gate Jan 8\, 2027\; IL first-draft gate Dec 18\, 2026 
+ passed\, final IL gate UNAVAILABLE\; KY gate UNAVAILABLE. Source checked
+ : 2026-12-19. Exact cutoff time is controlled only by the official notic
+ e/source -- verify there before relying on this date.
+URL:https://www.fema.gov/grants/mitigation/learn/flood-mitigation-assista
+ nce
+CATEGORIES:Catalog (safe date)
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: FEMA Flood Mitigation Assistance FY
+ 2026
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: FEMA Flood Mitigation Assistance FY2
+ 026
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e73fe53b9c276e4dded8b840ec6edf3b@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Grant deadline — Fiscal Year 2026 Flood Mitigation Assistance
+DESCRIPTION:Deadline 2027-02-26. Source: Grants.gov discovery. Topic/scop
+ e: flood mitigation. Department of Homeland Security - FEMA. Source chec
+ ked: 2026-12-25T19:21:27.599457+00:00. Exact cutoff time is controlled o
+ nly by the official notice/source -- verify there before relying on this
+  date.
+URL:https://www.grants.gov/search-results-detail/364124
+CATEGORIES:Grants.gov discovery
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: Fiscal Year 2026 Flood Mitigation A
+ ssistance
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: Fiscal Year 2026 Flood Mitigation As
+ sistance
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4325ffb77717b9472b0280d71f2cfc6d@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Grant deadline — FY 2027 Build to Scale Notice of Funding Oppor
+ tunity
+DESCRIPTION:Deadline 2027-02-26. Source: Grants.gov discovery. Topic/scop
+ e: rural broadband. Economic Development Administration. Source checked:
+  2026-12-25T19:21:28.208908+00:00. Exact cutoff time is controlled only 
+ by the official notice/source -- verify there before relying on this dat
+ e.
+URL:https://www.grants.gov/search-results-detail/364206
+CATEGORIES:Grants.gov discovery
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: FY 2027 Build to Scale Notice of Fu
+ nding Opportunity
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: FY 2027 Build to Scale Notice of Fun
+ ding Opportunity
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b8a500856654f55075298bfb6aa7f1c7@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Grant deadline — FY 2027 National Infrastructure Investments
+DESCRIPTION:Deadline 2027-02-28. Source: Grants.gov discovery. Topic/scop
+ e: water infrastructure\, rural broadband. Office of the Secretary - Pol
+ icy. Source checked: 2026-12-25T19:21:27.796738+00:00. Exact cutoff time
+  is controlled only by the official notice/source -- verify there before
+  relying on this date.
+URL:https://www.grants.gov/search-results-detail/364322
+CATEGORIES:Grants.gov discovery
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: FY 2027 National Infrastructure Inv
+ estments
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: FY 2027 National Infrastructure Inve
+ stments
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:38a07a1785af00703347d6da43a4304a@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Grant deadline — NSF Scholarships in Science\, Technology\, Eng
+ ineering\, and Mathematics (S-STEM)
+DESCRIPTION:Deadline 2027-03-02. Source: Grants.gov discovery. Topic/scop
+ e: rural broadband. U.S. National Science Foundation. Source checked: 20
+ 26-12-25T19:21:28.208908+00:00. Exact cutoff time is controlled only by 
+ the official notice/source -- verify there before relying on this date.
+URL:https://www.grants.gov/search-results-detail/357498
+CATEGORIES:Grants.gov discovery
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: NSF Scholarships in Science\, Techn
+ ology\, Engineering\, and Mathematics (S-STEM)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: NSF Scholarships in Science\, Techno
+ logy\, Engineering\, and Mathematics (S-STEM)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e36386cb630feb78eea3d26d4ad9ce0a@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Grant deadline — F27AS00018 Sea Duck Joint Venture FY27 Competi
+ tive Grants
+DESCRIPTION:Deadline 2027-03-13. Source: Grants.gov discovery. Topic/scop
+ e: rural broadband. Fish and Wildlife Service. Source checked: 2026-12-2
+ 5T19:21:28.208908+00:00. Exact cutoff time is controlled only by the off
+ icial notice/source -- verify there before relying on this date.
+URL:https://www.grants.gov/search-results-detail/364351
+CATEGORIES:Grants.gov discovery
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: F27AS00018 Sea Duck Joint Venture F
+ Y27 Competitive Grants
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: F27AS00018 Sea Duck Joint Venture FY
+ 27 Competitive Grants
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:86bb2673da02abb223e01193784175ce@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:Grant deadline — EPSCoR Research Infrastructure Improvement (RI
+ I): EPSCoR Research Fellows
+DESCRIPTION:Deadline 2027-04-13. Source: Grants.gov discovery. Topic/scop
+ e: community facilities. U.S. National Science Foundation. Source checke
+ d: 2026-12-25T19:21:28.019467+00:00. Exact cutoff time is controlled onl
+ y by the official notice/source -- verify there before relying on this d
+ ate.
+URL:https://www.grants.gov/search-results-detail/351923
+CATEGORIES:Grants.gov discovery
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: EPSCoR Research Infrastructure Impr
+ ovement (RII): EPSCoR Research Fellows
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: EPSCoR Research Infrastructure Impro
+ vement (RII): EPSCoR Research Fellows
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8274c96527ac344977a6bd16b5dabe89@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Grant deadline — FY27 Tribal Grant Directed Announcement for th
+ e Abandoned Hardrock Mine Reclamation Program
+DESCRIPTION:Deadline 2027-04-15. Source: Grants.gov discovery. Topic/scop
+ e: water infrastructure. Interior Business Center. Source checked: 2026-
+ 12-25T19:21:27.796738+00:00. Exact cutoff time is controlled only by the
+  official notice/source -- verify there before relying on this date.
+URL:https://www.grants.gov/search-results-detail/364474
+CATEGORIES:Grants.gov discovery
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: FY27 Tribal Grant Directed Announce
+ ment for the Abandoned Hardrock Mine Reclamation Program
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: FY27 Tribal Grant Directed Announcem
+ ent for the Abandoned Hardrock Mine Reclamation Program
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ec68ea81c97b43f93ad44be5d6bd7493@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:Grant deadline — Environmental Health Sciences Core Centers Pro
+ gram (P30 Clinical Trials Optional)
+DESCRIPTION:Deadline 2027-04-20. Source: Grants.gov discovery. Topic/scop
+ e: community facilities. National Institutes of Health. Source checked: 
+ 2026-12-25T19:21:28.019467+00:00. Exact cutoff time is controlled only b
+ y the official notice/source -- verify there before relying on this date
+ .
+URL:https://www.grants.gov/search-results-detail/357121
+CATEGORIES:Grants.gov discovery
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: Environmental Health Sciences Core 
+ Centers Program (P30 Clinical Trials Optional)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: Environmental Health Sciences Core C
+ enters Program (P30 Clinical Trials Optional)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:73da02132efa9615ce922806afa49393@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Grant deadline — F26AS00105 National Fish Passage Program
+DESCRIPTION:Deadline 2027-04-30. Source: Grants.gov discovery. Topic/scop
+ e: flood mitigation\, water infrastructure. Fish and Wildlife Service. S
+ ource checked: 2026-12-25T19:21:27.599457+00:00. Exact cutoff time is co
+ ntrolled only by the official notice/source -- verify there before relyi
+ ng on this date.
+URL:https://www.grants.gov/search-results-detail/363699
+CATEGORIES:Grants.gov discovery
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: F26AS00105 National Fish Passage Pr
+ ogram
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: F26AS00105 National Fish Passage Pro
+ gram
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ca54b2f6dc2496e56600ce27656310c9@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:Grant deadline — NIGMS National and Regional Resources (R24 - C
+ linical Trial Not Allowed)
+DESCRIPTION:Deadline 2027-06-14. Source: Grants.gov discovery. Topic/scop
+ e: community facilities. National Institutes of Health. Source checked: 
+ 2026-12-25T19:21:28.019467+00:00. Exact cutoff time is controlled only b
+ y the official notice/source -- verify there before relying on this date
+ .
+URL:https://www.grants.gov/search-results-detail/358934
+CATEGORIES:Grants.gov discovery
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: NIGMS National and Regional Resourc
+ es (R24 - Clinical Trial Not Allowed)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: NIGMS National and Regional Resource
+ s (R24 - Clinical Trial Not Allowed)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:36bf818ec77cbdacacb5002fe2beb034@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Grant deadline — BRAIN Initiative: Reagent Resources for Brain 
+ Cell Type-Specific Access to Broaden Distribution of Enabling Technologi
+ es for Neuroscience (U24 Clinical Trial Not Allowed)
+DESCRIPTION:Deadline 2027-06-15. Source: Grants.gov discovery. Topic/scop
+ e: community facilities. National Institutes of Health. Source checked: 
+ 2026-12-25T19:21:28.019467+00:00. Exact cutoff time is controlled only b
+ y the official notice/source -- verify there before relying on this date
+ .
+URL:https://www.grants.gov/search-results-detail/356530
+CATEGORIES:Grants.gov discovery
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: BRAIN Initiative: Reagent Resources
+  for Brain Cell Type-Specific Access to Broaden Distribution of Enabling
+  Technologies for Neuroscience (U24 Clinical Trial Not Allowed)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: BRAIN Initiative: Reagent Resources 
+ for Brain Cell Type-Specific Access to Broaden Distribution of Enabling 
+ Technologies for Neuroscience (U24 Clinical Trial Not Allowed)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5b6eac655b679f55045c379bd0fd4454@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:Grant deadline — EPSCoR Research Infrastructure Improvement Pro
+ gram: EPSCoR Collaborations for Optimizing Research Ecosystems (E-CORE)
+DESCRIPTION:Deadline 2027-07-20. Source: Grants.gov discovery. Topic/scop
+ e: community facilities. U.S. National Science Foundation. Source checke
+ d: 2026-12-25T19:21:28.019467+00:00. Exact cutoff time is controlled onl
+ y by the official notice/source -- verify there before relying on this d
+ ate.
+URL:https://www.grants.gov/search-results-detail/357725
+CATEGORIES:Grants.gov discovery
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: EPSCoR Research Infrastructure Impr
+ ovement Program: EPSCoR Collaborations for Optimizing Research Ecosystem
+ s (E-CORE)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: EPSCoR Research Infrastructure Impro
+ vement Program: EPSCoR Collaborations for Optimizing Research Ecosystems
+  (E-CORE)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:25f2b25b72295db8e57e93dd0a1a82d2@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+SUMMARY:Grant deadline — Title XVI Water Reclamation and Reuse Projects
+DESCRIPTION:Deadline 2027-08-26. Source: Grants.gov discovery. Topic/scop
+ e: flood mitigation\, water infrastructure. Bureau of Reclamation. Sourc
+ e checked: 2026-12-25T19:21:27.599457+00:00. Exact cutoff time is contro
+ lled only by the official notice/source -- verify there before relying o
+ n this date.
+URL:https://www.grants.gov/search-results-detail/362396
+CATEGORIES:Grants.gov discovery
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: Title XVI Water Reclamation and Reu
+ se Projects
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: Title XVI Water Reclamation and Reus
+ e Projects
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fa2fe990c0d9c42230c81a436ebce94b@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+SUMMARY:Grant deadline — WaterSMART: Desalination Construction Projects
+DESCRIPTION:Deadline 2027-08-26. Source: Grants.gov discovery. Topic/scop
+ e: flood mitigation\, water infrastructure\, community facilities. Burea
+ u of Reclamation. Source checked: 2026-12-25T19:21:27.599457+00:00. Exac
+ t cutoff time is controlled only by the official notice/source -- verify
+  there before relying on this date.
+URL:https://www.grants.gov/search-results-detail/362395
+CATEGORIES:Grants.gov discovery
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: WaterSMART: Desalination Constructi
+ on Projects
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: WaterSMART: Desalination Constructio
+ n Projects
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:45f10475bba32b20900afde4e6300a62@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:Grant deadline — WaterSMART Enhancing Water Resources Projects
+DESCRIPTION:Deadline 2027-09-08. Source: Grants.gov discovery. Topic/scop
+ e: water infrastructure. Bureau of Reclamation. Source checked: 2026-12-
+ 25T19:21:27.796738+00:00. Exact cutoff time is controlled only by the of
+ ficial notice/source -- verify there before relying on this date.
+URL:https://www.grants.gov/search-results-detail/362394
+CATEGORIES:Grants.gov discovery
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: WaterSMART Enhancing Water Resource
+ s Projects
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: WaterSMART Enhancing Water Resources
+  Projects
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fe1671caa62485f016fda36a43c36b4b@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270911
+SUMMARY:Grant deadline — Community Infrastructure for Research in Compu
+ ter and Information Science and Engineering (CIRC)
+DESCRIPTION:Deadline 2027-09-10. Source: Grants.gov discovery. Topic/scop
+ e: water infrastructure. U.S. National Science Foundation. Source checke
+ d: 2026-12-25T19:21:27.796738+00:00. Exact cutoff time is controlled onl
+ y by the official notice/source -- verify there before relying on this d
+ ate.
+URL:https://www.grants.gov/search-results-detail/359325
+CATEGORIES:Grants.gov discovery
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: Community Infrastructure for Resear
+ ch in Computer and Information Science and Engineering (CIRC)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: Community Infrastructure for Researc
+ h in Computer and Information Science and Engineering (CIRC)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:45aa97cd966cb00cc252fe416f1b7f50@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:Grant deadline — NRL Long Range Broad Agency Announcement (BAA)
+  for Basic and Applied Research
+DESCRIPTION:Deadline 2027-09-30. Source: Grants.gov discovery. Topic/scop
+ e: flood mitigation\, rural broadband. Naval Research Laboratory. Source
+  checked: 2026-12-25T19:21:27.599457+00:00. Exact cutoff time is control
+ led only by the official notice/source -- verify there before relying on
+  this date.
+URL:https://www.grants.gov/search-results-detail/352741
+CATEGORIES:Grants.gov discovery
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: NRL Long Range Broad Agency Announc
+ ement (BAA) for Basic and Applied Research
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: NRL Long Range Broad Agency Announce
+ ment (BAA) for Basic and Applied Research
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5d54b26b561c3845c7a0d0b68bb198b8@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:Grant deadline — RESTORE Act Direct Component &ndash\; Construc
+ tion and Real Property Acquisition Activities
+DESCRIPTION:Deadline 2027-10-31. Source: Grants.gov discovery. Topic/scop
+ e: flood mitigation. U.S. Dept. of Treasury RESTORE Act Program. Source 
+ checked: 2026-12-25T19:21:27.599457+00:00. Exact cutoff time is controll
+ ed only by the official notice/source -- verify there before relying on 
+ this date.
+URL:https://www.grants.gov/search-results-detail/356562
+CATEGORIES:Grants.gov discovery
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: RESTORE Act Direct Component &ndash
+ \; Construction and Real Property Acquisition Activities
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: RESTORE Act Direct Component &ndash\
+ ; Construction and Real Property Acquisition Activities
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9bd1eb0e2ebbf883ce149c0b47d3d34c@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:Grant deadline — RESTORE Act Direct Component - Non-Constructio
+ n Activities
+DESCRIPTION:Deadline 2027-10-31. Source: Grants.gov discovery. Topic/scop
+ e: flood mitigation. U.S. Dept. of Treasury RESTORE Act Program. Source 
+ checked: 2026-12-25T19:21:27.599457+00:00. Exact cutoff time is controll
+ ed only by the official notice/source -- verify there before relying on 
+ this date.
+URL:https://www.grants.gov/search-results-detail/356561
+CATEGORIES:Grants.gov discovery
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: RESTORE Act Direct Component - Non-
+ Construction Activities
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: RESTORE Act Direct Component - Non-C
+ onstruction Activities
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e0a6aedfbf486be0c85f3b48980a9c84@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271104
+SUMMARY:Grant deadline — U.S. National Science Foundation State and Reg
+ ional Artificial Intelligence Infrastructure Hubs:
+DESCRIPTION:Deadline 2027-11-03. Source: Grants.gov discovery. Topic/scop
+ e: water infrastructure. U.S. National Science Foundation. Source checke
+ d: 2026-12-25T19:21:27.796738+00:00. Exact cutoff time is controlled onl
+ y by the official notice/source -- verify there before relying on this d
+ ate.
+URL:https://www.grants.gov/search-results-detail/363481
+CATEGORIES:Grants.gov discovery
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: U.S. National Science Foundation St
+ ate and Regional Artificial Intelligence Infrastructure Hubs:
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: U.S. National Science Foundation Sta
+ te and Regional Artificial Intelligence Infrastructure Hubs:
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fac9956a78ae505454f22ec5c9517abe@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20280108
+DTEND;VALUE=DATE:20280109
+SUMMARY:Grant deadline — DoW&rsquo\;s Energy\, Installations\, and Envi
+ ronment Innovation Partners Programs
+DESCRIPTION:Deadline 2028-01-08. Source: Grants.gov discovery. Topic/scop
+ e: flood mitigation. Washington Headquarters Services. Source checked: 2
+ 026-12-25T19:21:27.599457+00:00. Exact cutoff time is controlled only by
+  the official notice/source -- verify there before relying on this date.
+URL:https://www.grants.gov/search-results-detail/348830
+CATEGORIES:Grants.gov discovery
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: DoW&rsquo\;s Energy\, Installations
+ \, and Environment Innovation Partners Programs
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: DoW&rsquo\;s Energy\, Installations\
+ , and Environment Innovation Partners Programs
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bd08932f51a8b2c926e62dffd4a7c1ca@icare-godfirst-usa
+DTSTAMP:20261226T043503Z
+DTSTART;VALUE=DATE:20280125
+DTEND;VALUE=DATE:20280126
+SUMMARY:Grant deadline — Development of Collaborative Research Faciliti
+ es or Research-Resource Facilities (C06 Clinical Trial Not Allowed)
+DESCRIPTION:Deadline 2028-01-25. Source: Grants.gov discovery. Topic/scop
+ e: community facilities. National Institutes of Health. Source checked: 
+ 2026-12-25T19:21:28.019467+00:00. Exact cutoff time is controlled only b
+ y the official notice/source -- verify there before relying on this date
+ .
+URL:https://www.grants.gov/search-results-detail/359701
+CATEGORIES:Grants.gov discovery
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:Grant deadline in 7 days: Development of Collaborative Resear
+ ch Facilities or Research-Resource Facilities (C06 Clinical Trial Not Al
+ lowed)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Grant deadline in 1 day: Development of Collaborative Researc
+ h Facilities or Research-Resource Facilities (C06 Clinical Trial Not All
+ owed)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -8,6 +8,7 @@
 <link rel="canonical" href="https://tri-state-grant-matrix.pages.dev/dashboard">
 <link rel="icon" href="./icons/icon.svg" type="image/svg+xml">
 <link rel="manifest" href="./manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="i-CARE Grant Deadline Alerts" href="alerts.xml">
 <meta name="theme-color" content="#0b2a4a">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="anonymous">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" integrity="sha256-YU3qCpj/P06tdPBJGPax0bm6Q1wltfwjsho5TR4+TYc=" crossorigin="anonymous">
@@ -144,6 +145,223 @@ body.reduced *{transition:none!important;animation:none!important}
   <h3>Key Grant Deadlines</h3><div id="deadlines">Loading…</div></section>
  </div>
 
+ <div class="grid" style="margin-top:14px"><section class="card" id="deadline-alerts" aria-labelledby="da-title">
+  <h2 id="da-title">🔔 Deadline Alerts</h2>
+  <p class="small mut">Closing in the next 45 days, from Grants.gov discovery
+  snapshots and catalog safe dates. Missing dates stay UNAVAILABLE — never
+  invented. Verify the exact cutoff in the official notice.</p>
+  <div id="da-list" aria-live="polite">Loading deadlines…</div>
+  <p>
+    <a class="btn" href="alerts.xml">📡 Subscribe (RSS)</a>
+    <a class="btn" href="deadlines.ics">🗓️ Calendar file (.ics)</a>
+    <a class="btn" id="da-webcal" href="deadlines.ics">🗓️ Subscribe (calendar)</a>
+  </p>
+  <p class="small mut">RSS readers and calendar apps check these files on
+  their own schedule (regenerated on refresh; your app decides).
+  Calendar events are all-day with 7-day and 1-day reminders, because the
+  sources publish dates, not cutoff times.</p>
+  <p>
+    <button type="button" class="btn" id="da-notify" hidden></button>
+    <span class="small mut" id="da-notify-note"></span>
+  </p>
+  <p class="small mut">Browser notifications are <strong>local to this
+  device</strong>: no server push, no email, no account. They can only
+  appear while this page is open or when you revisit it — for alerts while
+  the page is closed, use the RSS or calendar subscription above.</p>
+</section>
+<script>
+(function () {
+  "use strict";
+  var CLOSING_SOON_DAYS = 45, NOTIFY_WITHIN_DAYS = 14, MAX_SHOWN = 10;
+  var STORE_KEY = "icare-deadline-alerts-v1";
+  var listEl = document.getElementById("da-list");
+  var btn = document.getElementById("da-notify");
+  var note = document.getElementById("da-notify-note");
+  if (!listEl) return;
+
+  // Calendar subscription needs an absolute webcal:// URL.
+  var webcal = document.getElementById("da-webcal");
+  if (webcal && /^https?:$/.test(location.protocol)) {
+    webcal.href = "webcal://" + location.host +
+      location.pathname.replace(/[^/]*$/, "") + "deadlines.ics";
+  }
+
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+  function safeUrl(u) { return /^https:\/\//.test(u || "") ? u : "#"; }
+  // Date-only parsing in local time; unparseable/empty -> null (UNAVAILABLE).
+  function parseDate(v) {
+    var m;
+    if (typeof v !== "string") return null;
+    if ((m = v.match(/^(\d{4})-(\d{2})-(\d{2})$/)))
+      return new Date(+m[1], +m[2] - 1, +m[3]);
+    if ((m = v.match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/)))
+      return new Date(+m[3], +m[1] - 1, +m[2]);
+    return null;
+  }
+  function daysUntil(d) {
+    var now = new Date(), today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+    return Math.round((d - today) / 864e5);
+  }
+  function iso(d) {
+    return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") +
+           "-" + String(d.getDate()).padStart(2, "0");
+  }
+  function loadState() {
+    try { return JSON.parse(localStorage.getItem(STORE_KEY)) || {}; }
+    catch (e) { return {}; }
+  }
+  function saveState(s) {
+    try { localStorage.setItem(STORE_KEY, JSON.stringify(s)); } catch (e) {}
+  }
+
+  function collect(discovery, catalog) {
+    var rows = [], seen = {}, unavailable = 0, k, i, h, p, d;
+    for (k in (discovery || {})) {
+      var hits = (discovery[k] && discovery[k].hits) || [];
+      for (i = 0; i < hits.length; i++) {
+        h = hits[i];
+        if (!h || !h.id || seen[h.id]) continue;
+        seen[h.id] = 1;
+        d = parseDate(h.closeDate);
+        if (!d) { unavailable++; continue; }
+        rows.push({ key: "grantsgov:" + h.id, title: h.title || ("Opportunity " + h.id),
+          when: d, source: "Grants.gov discovery",
+          url: "https://www.grants.gov/search-results-detail/" + encodeURIComponent(h.id) });
+      }
+    }
+    var programs = (catalog && catalog.programs) || [];
+    for (i = 0; i < programs.length; i++) {
+      p = programs[i];
+      d = parseDate(p && p.deadline);
+      if (!d) { unavailable++; continue; }
+      rows.push({ key: "catalog:" + (p.id || p.name), title: p.name || p.id,
+        when: d, source: "Catalog (safe date)" +
+          (/CONFLICT/.test(p.status || "") ? " — CONFLICT, safe date shown" : ""),
+        url: safeUrl(p.official || p.deadline_source) });
+    }
+    rows = rows.filter(function (r) { return daysUntil(r.when) >= 0; });
+    rows.sort(function (a, b) { return a.when - b.when; });
+    return { rows: rows, unavailable: unavailable };
+  }
+
+  function render(result) {
+    var soon = result.rows.filter(function (r) {
+      return daysUntil(r.when) <= CLOSING_SOON_DAYS;
+    });
+    if (!soon.length) {
+      listEl.innerHTML = "<p>No deadlines closing in the next " + CLOSING_SOON_DAYS +
+        " days in the current snapshots. " + result.unavailable +
+        " records have UNAVAILABLE dates and are not guessed.</p>";
+      return soon;
+    }
+    listEl.innerHTML = "<ul style='margin:0;padding-left:1.1em'>" +
+      soon.slice(0, MAX_SHOWN).map(function (r) {
+        var n = daysUntil(r.when);
+        return "<li><a href='" + esc(safeUrl(r.url)) + "' target='_blank' rel='noopener'>" +
+          esc(r.title) + "</a> — <strong>" + iso(r.when) + "</strong> (" +
+          (n === 0 ? "today" : "in " + n + " day" + (n === 1 ? "" : "s")) +
+          ")<br><span class='small mut'>" + esc(r.source) + "</span></li>";
+      }).join("") + "</ul>" +
+      (soon.length > MAX_SHOWN
+        ? "<p class='small mut'>…and " + (soon.length - MAX_SHOWN) +
+          " more in the RSS/calendar feeds.</p>" : "") +
+      "<p class='small mut'>" + result.unavailable +
+      " records have UNAVAILABLE dates and are not guessed.</p>";
+    return soon;
+  }
+
+  // Local notifications: permission is requested ONLY from the button tap
+  // below. On later visits, if the user opted in and permission is already
+  // granted, deadlines newly inside the notify window (not in last-seen)
+  // raise a local notification. Nothing is sent to any server.
+  function maybeNotify(soon) {
+    var state = loadState();
+    if (!state.opted || !("Notification" in window) ||
+        Notification.permission !== "granted") return;
+    state.seen = state.seen || {};
+    var fresh = soon.filter(function (r) {
+      return daysUntil(r.when) <= NOTIFY_WITHIN_DAYS &&
+             state.seen[r.key] !== iso(r.when);
+    });
+    fresh.slice(0, 3).forEach(function (r) {
+      try {
+        new Notification("Grant deadline " + iso(r.when), {
+          body: r.title + " (" + r.source + "). Verify in the official notice.",
+          tag: "icare-" + r.key
+        });
+      } catch (e) { /* some browsers require a service worker; RSS/ICS still work */ }
+    });
+    fresh.forEach(function (r) { state.seen[r.key] = iso(r.when); });
+    if (fresh.length) saveState(state);
+  }
+
+  function paintButton() {
+    if (!("Notification" in window)) {
+      btn.hidden = true;
+      note.textContent = "This browser does not support local notifications; " +
+        "the RSS/calendar subscriptions above still work.";
+      return;
+    }
+    btn.hidden = false;
+    var state = loadState();
+    if (Notification.permission === "denied") {
+      btn.disabled = true;
+      btn.textContent = "🔕 Notifications blocked in browser settings";
+      note.textContent = "Re-enable them in your browser's site settings, or use RSS/calendar.";
+    } else if (state.opted && Notification.permission === "granted") {
+      btn.disabled = false;
+      btn.textContent = "🔕 Turn off on-device deadline notifications";
+      note.textContent = "On for this device. Checked when you open this page.";
+    } else {
+      btn.disabled = false;
+      btn.textContent = "🔔 Notify me on this device";
+      note.textContent = "Asks permission only when you tap; stored only in this browser.";
+    }
+  }
+
+  btn.addEventListener("click", function () {
+    var state = loadState();
+    if (state.opted && Notification.permission === "granted") {
+      state.opted = false; saveState(state); paintButton();
+      note.textContent = "Off on this device. (Browser permission itself can " +
+        "only be revoked in browser site settings.)";
+      return;
+    }
+    // The one and only permission request: inside this tap handler.
+    Notification.requestPermission().then(function (perm) {
+      if (perm === "granted") {
+        state.opted = true; saveState(state);
+        if (window.__daSoon) maybeNotify(window.__daSoon);
+      }
+      paintButton();
+    }).catch(function () { paintButton(); });
+  });
+
+  function jget(u) {
+    return fetch(u, { cache: "no-store" }).then(function (r) {
+      if (!r.ok) throw new Error(u + " " + r.status);
+      return r.json();
+    }).catch(function () { return null; });
+  }
+  Promise.all([jget("data/discovery.json"), jget("data/catalog.json")])
+    .then(function (res) {
+      if (!res[0] && !res[1]) {
+        listEl.innerHTML = "<p>Deadline data UNAVAILABLE right now — " +
+          "nothing invented. The RSS/calendar files may still be reachable above.</p>";
+        return;
+      }
+      var soon = render(collect(res[0], res[1]));
+      window.__daSoon = soon;
+      maybeNotify(soon);
+    });
+  paintButton();
+})();
+</script>
+ </div>
  <div class="grid" style="margin-top:14px">
   <section class="card" id="pipeline"><h2>🗂️ Project Pipeline</h2><p id="pipelineinfo">Your tracked applications stay in this browser only (local storage) — nothing is uploaded.</p><p><a class="btn" href="./#pipeline">Open pipeline &amp; draft generator</a> <a class="btn" href="./apply.html">Application criteria &amp; calculators</a></p></section>
   <section class="card" id="crisis"><h2>❤️ Crisis Watch</h2><p>Positive news first, forgiveness first — a mistake is not a person's whole story. One Front Door: <a href="tel:911">911</a> · <a href="tel:988">988</a> · <a href="tel:211">211</a>.</p><p><a class="btn" href="./care.html">Care, Beacons &amp; Song</a></p><div id="crisisbeacons"></div></section>
@@ -166,10 +384,10 @@ body.reduced *{transition:none!important;animation:none!important}
    <li>✅ Refresh: automatic every 6 hours (configurable steward rotation)</li>
    <li id="lastsync">Last sync: loading…</li></ul></section>
   <section class="card" id="rollout"><h2>🚀 National Rollout</h2><ul id="rolloutlist">
-   <li>✅ Populate beacons for all 50 states + DC + PR — 1,254 registered sources (2026-12-25)</li>
-   <li>✅ Human-verify beacons state by state (listed → connected → human-verified) — 946 human-verified identity/category (2026-12-25)</li>
-   <li>✅ Continuous deadline monitoring — 6-hour Grants.gov discovery snapshots + catalog safe dates; closing-soon status shown in dashboard (no push/email alerts)</li>
-   <li>✅ Coverage scoring (Covered / Thin / Gap) for every state — 52/52 complete packages</li>
+   <li>✅ Populate beacons for all 50 states + DC + PR — 1,260 registered sources (2026-12-25)</li>
+   <li>✅ Human-verify beacons state by state (listed → connected → human-verified) — 1,158 human-verified identity/category, 15 listed with dated failure reasons (2026-12-25)</li>
+   <li>✅ Deadline monitoring &amp; alerts — RSS (alerts.xml) + calendar (deadlines.ics) subscription and optional on-device browser notifications, from discovery snapshots + catalog safe dates; no server push, no email, no account</li>
+   <li>✅ Coverage scoring (Covered / Thin / Gap) for every state — 47 Covered · 5 Thin · 0 Gap, mean 95.2 (2026-12-25)</li>
    <li>✅ Expanded program &amp; documentation templates — Grant Matrix pipeline, criteria library, printable packets</li>
    <li>✅ Full-map dashboard with state + lighthouse layers and mini music player</li></ul></section>
  </div>
@@ -208,7 +426,7 @@ body.reduced *{transition:none!important;animation:none!important}
 "use strict";
 const $=s=>document.querySelector(s), esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
-let DATA={states:[],packages:[],sourcesIndex:null,discovery:{},catalog:null,criteria:null,current:"",currentSources:[],federal:[]};
+let DATA={states:[],packages:[],sourcesIndex:null,discovery:{},catalog:null,criteria:null,current:"",currentSources:[],federal:[],coverage:null};
 let map,stateLayer,lightLayer,baseLayer,locateMarker;
 const US_BOUNDS=[[14.5,-187],[73.5,-58]],CONUS_BOUNDS=[[23.5,-126],[50.5,-65]];
 const reducedMotion=()=>document.body.classList.contains("reduced")||matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -218,14 +436,14 @@ function pkg(code){return DATA.packages.find(p=>p.code===code)}
 function stateRec(code){return DATA.states.find(s=>s.usps===code)}
 async function load(){
  try{
-  const [states,pkgs,srcIdx,disc,cat,crit,fed]=await Promise.all([
+  const [states,pkgs,srcIdx,disc,cat,crit,fed,cov]=await Promise.all([
    jget("data/national/states.json"),jget("data/state-packages/index.json"),
    jget("data/national/sources/index.json").catch(()=>null),
    jget("data/discovery.json").catch(()=>({})),jget("data/catalog.json").catch(()=>null),
-   jget("data/criteria.json").catch(()=>null),jget("data/national/sources/federal.json").catch(()=>null)]);
+   jget("data/criteria.json").catch(()=>null),jget("data/national/sources/federal.json").catch(()=>null),jget("data/coverage-scores.json").catch(()=>null)]);
   DATA.states=states.records||[];DATA.packages=pkgs.packages||[];DATA.sourcesIndex=srcIdx;
   DATA.discovery=disc||{};DATA.catalog=cat;DATA.criteria=crit;
-  DATA.federal=(fed&&(fed.entries||fed.sources||fed.records))||[];
+  DATA.federal=(fed&&(fed.entries||fed.sources||fed.records))||[];DATA.coverage=cov;
   buildSelectors();renderStats();renderStateTable();renderOpps();renderER();initMap();
   const hash=(location.hash||"").replace("#","").toUpperCase();
   const home=store.get("icare-settings",{}).home||"";
@@ -238,7 +456,9 @@ function renderStats(){const t=totals();
  $("#stats").innerHTML=[["52","States + DC + PR"],["3,222","Counties / equivalents"],["32,333","Places"],["36,421","Townships / subdivisions"],[t.sources.toLocaleString(),"Registered sources"],[t.hv.toLocaleString(),"Human-verified beacons"],["944","Grant Matrix records"],["52 / 52","Complete state packages"]].map(x=>'<div class="card"><div class="stat">'+x[0]+'</div>'+x[1]+'</div>').join("");
  const checked=Object.values(DATA.discovery).map(d=>d.checked).filter(Boolean).sort().pop();
  $("#lastsync").textContent="Last sync: "+(checked?new Date(checked).toLocaleString():"UNAVAILABLE");
- $("#coverageinfo").innerHTML="<p>Every state package complete. Coverage scored per category in each package; gaps stay <strong>UNAVAILABLE</strong> with search notes — never invented.</p><p class='small mut'>Baseline corrected 2026-12-25: ledger rows ≠ published packages.</p>";
+ const cov=DATA.coverage;
+ $("#coverageinfo").innerHTML=cov?("<p><strong>"+cov.summary.bands.Covered+" Covered · "+cov.summary.bands.Thin+" Thin · "+(cov.summary.bands.Gap||0)+" Gap</strong> · mean score "+cov.summary.mean+"/100 across 52 jurisdictions.</p><p class='small'>Score = 14 core categories, credit human-verified 1.0 / connected 0.75 / listed 0.5 / unavailable 0. Source-evidence triage only — never proof of facilities, coverage or eligibility. <a href='data/coverage-scores.json'>coverage-scores.json</a></p><p class='small mut'>Thinnest: "+cov.states.slice().sort((a,b)=>a.score-b.score).slice(0,5).map(r=>esc(r.name)+" "+r.score+" ("+r.band+")").join(" · ")+"</p>")
+ :"<p>Coverage scores UNAVAILABLE right now — nothing invented.</p>";
 }
 function buildSelectors(){
  const opts=DATA.packages.slice().sort((a,b)=>a.name.localeCompare(b.name)).map(p=>'<option value="'+p.code+'">'+esc(p.name)+" ("+p.code+")</option>").join("");
