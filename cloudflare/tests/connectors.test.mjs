@@ -1,4 +1,4 @@
-// Connector architecture tests (v2.3.0) — node:test, no network.
+// Connector architecture tests (v2.4.0) — node:test, no network.
 // Run from the repo root:  node --test cloudflare/tests/connectors.test.mjs
 // Imports resolve inside the staged tree (../src/...), so no temp
 // copy is needed: handler.mjs imports only ./connectors.mjs, and
@@ -428,7 +428,7 @@ test("maybeRefreshConnectors runs once, then the 6h guard skips", async () => {
 // ---- handler wiring --------------------------------------------------------------
 
 test("handler serves USA routes + /api alias without D1, version bumped", async () => {
-  assert.equal(SOURCE_VERSION, "2.3.0");
+  assert.equal(SOURCE_VERSION, "2.4.0");
   const handler = createHandler({ catalog, archive: null, jurisdictions: null, fetcher: stubFetcher() });
   for (const path of ["/v1/usa/IN/overview", "/api/usa/IN/overview"]) {
     const res = await handler.fetch(new Request("https://api.example" + path), { ...env }, null);
