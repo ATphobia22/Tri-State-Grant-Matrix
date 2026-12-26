@@ -1,0 +1,32 @@
+{
+ "schema": "icare.state_package.v1",
+ "state_code": "CA",
+ "state_fips": "06",
+ "name": "California",
+ "vintage": "BAS27/Gazetteer-2024",
+ "as_of": "2026-12-25",
+ "county_count": 58,
+ "source_url": "https://tigerweb.geo.census.gov/tigerwebmain/Files/bas27/tigerweb_bas27_county_ca.html",
+ "data_status": "complete",
+ "scope": "Four-file state package: README.md, state.json, counties.json, sources.json",
+ "package_status": "complete",
+ "source_count": 25,
+ "verification_counts": {
+  "connected": 1,
+  "human_verified": 16,
+  "listed": 8
+ },
+ "files": [
+  "README.md",
+  "state.json",
+  "counties.json",
+  "sources.json"
+ ],
+ "origin": "regional builder west-pacific 2026-12-25",
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "one_front_door": {
+  "emergency": "911",
+  "suicide_crisis": "988",
+  "community_services": "211"
+ }
+}

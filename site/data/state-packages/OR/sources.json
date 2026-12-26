@@ -1,0 +1,279 @@
+{
+ "schema": "icare.state_package.sources.v1",
+ "state_code": "OR",
+ "state_fips": "41",
+ "as_of": "2026-12-25",
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "count": 24,
+ "verification_counts": {
+  "connected": 5,
+  "human_verified": 12,
+  "listed": 7
+ },
+ "sources": [
+  {
+   "name": "U.S. Census Bureau TIGERweb — Oregon counties",
+   "url": "https://tigerweb.geo.census.gov/tigerwebmain/Files/bas27/tigerweb_bas27_county_or.html",
+   "purpose": "Official BAS27 GEOIDs for 36 Oregon county-equivalents.",
+   "source_type": "federal_primary",
+   "category": "geography",
+   "verification_level": "connected",
+   "as_of": "2026-11-30",
+   "notes": "BAS27 snapshot as in source-repo state packages; county list cross-checked against live geography registry (2024 Gazetteer) GEOIDs, deduped.",
+   "id": "pkg-or-u-s-census-bureau-tigerweb-oregon-counties"
+  },
+  {
+   "name": "Oregon Department of Emergency Management",
+   "url": "https://oregon.gov/oem",
+   "purpose": "Official Oregon source for emergency management discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "emergency_management",
+   "verification_level": "human_verified",
+   "as_of": "2026-12-25",
+   "notes": "Listed/connected source only; not proof of verified facilities, coverage, or program eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/41.json (as_of 2026-12-25).",
+   "id": "pkg-or-oregon-department-of-emergency-management"
+  },
+  {
+   "name": "Oregon Housing and Community Services",
+   "url": "https://oregon.gov/ohcs",
+   "purpose": "Official Oregon source for housing community discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "housing_community",
+   "verification_level": "human_verified",
+   "as_of": "2026-12-25",
+   "notes": "Listed/connected source only; not proof of verified facilities, coverage, or program eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/41.json (as_of 2026-12-25).",
+   "id": "pkg-or-oregon-housing-and-community-services"
+  },
+  {
+   "name": "Oregon Department of Transportation",
+   "url": "https://www.oregon.gov/odot/",
+   "purpose": "Official Oregon source for transportation discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "transportation",
+   "verification_level": "human_verified",
+   "as_of": "2026-12-25",
+   "notes": "Listed/connected source only; not proof of verified facilities, coverage, or program eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/41.json (as_of 2026-12-25).",
+   "id": "pkg-or-oregon-department-of-transportation"
+  },
+  {
+   "name": "Oregon Department of Environmental Quality",
+   "url": "https://www.oregon.gov/deq/",
+   "purpose": "Official Oregon source for environment water discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "environment_water",
+   "verification_level": "human_verified",
+   "as_of": "2026-12-25",
+   "notes": "Listed/connected source only; not proof of verified facilities, coverage, or program eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/41.json (as_of 2026-12-25).",
+   "id": "pkg-or-oregon-department-of-environmental-quality"
+  },
+  {
+   "name": "Oregon Department of Agriculture",
+   "url": "https://www.oregon.gov/oda/",
+   "purpose": "Official Oregon source for agriculture discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "agriculture",
+   "verification_level": "connected",
+   "as_of": "2026-12-25",
+   "notes": "Listed/connected source only; not proof of verified facilities, coverage, or program eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/41.json (as_of 2026-12-25).",
+   "id": "pkg-or-oregon-department-of-agriculture"
+  },
+  {
+   "name": "Oregon Department of Education",
+   "url": "https://www.oregon.gov/ode/",
+   "purpose": "Official Oregon source for education discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "education",
+   "verification_level": "human_verified",
+   "as_of": "2026-12-25",
+   "notes": "Listed/connected source only; not proof of verified facilities, coverage, or program eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/41.json (as_of 2026-12-25).",
+   "id": "pkg-or-oregon-department-of-education"
+  },
+  {
+   "name": "Oregon Health Authority",
+   "url": "https://www.oregon.gov/oha/",
+   "purpose": "Official Oregon source for health human services discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "health_human_services",
+   "verification_level": "human_verified",
+   "as_of": "2026-12-25",
+   "notes": "Human services counterpart: Oregon Department of Human Services. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/41.json (as_of 2026-12-25).",
+   "id": "pkg-or-oregon-health-authority"
+  },
+  {
+   "name": "Business Oregon (Oregon Business Development Department)",
+   "url": "https://www.oregon.gov/biz/",
+   "purpose": "Official Oregon source for economic development discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "economic_development",
+   "verification_level": "human_verified",
+   "as_of": "2026-12-25",
+   "notes": "Also biz.oregon.gov. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/41.json (as_of 2026-12-25).",
+   "id": "pkg-or-business-oregon-oregon-business-development-department"
+  },
+  {
+   "name": "State Library of Oregon",
+   "url": "https://www.oregon.gov/library/",
+   "purpose": "Official Oregon source for library archives discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "library_archives",
+   "verification_level": "connected",
+   "as_of": "2026-12-25",
+   "notes": "Digital collections at digitalcollections.library.oregon.gov. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/41.json (as_of 2026-12-25).",
+   "id": "pkg-or-state-library-of-oregon"
+  },
+  {
+   "name": "Oregon Department of Energy",
+   "url": "https://www.oregon.gov/energy/",
+   "purpose": "Official Oregon source for energy discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "energy",
+   "verification_level": "human_verified",
+   "as_of": "2026-12-25",
+   "notes": "Listed/connected source only; not proof of verified facilities, coverage, or program eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/41.json (as_of 2026-12-25).",
+   "id": "pkg-or-oregon-department-of-energy"
+  },
+  {
+   "name": "Oregon Broadband Office",
+   "url": "https://www.oregon.gov/biz/programs/Oregon_Broadband_Office/Pages/default.aspx",
+   "purpose": "Official Oregon source for broadband discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "broadband",
+   "verification_level": "human_verified",
+   "as_of": "2026-12-25",
+   "notes": "Portal also described as broadband.oregon.gov in official documents. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/41.json (as_of 2026-12-25).",
+   "id": "pkg-or-oregon-broadband-office"
+  },
+  {
+   "name": "Office of the Governor of Oregon",
+   "url": "https://www.oregon.gov/gov/",
+   "purpose": "Official Oregon source for governor legislature discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "governor_legislature",
+   "verification_level": "connected",
+   "as_of": "2026-12-25",
+   "notes": "Legislature at oregonlegislature.gov. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/41.json (as_of 2026-12-25).",
+   "id": "pkg-or-office-of-the-governor-of-oregon"
+  },
+  {
+   "name": "Oregon Open Data Portal",
+   "url": "https://data.oregon.gov/",
+   "purpose": "Official Oregon source for open data discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "open_data",
+   "verification_level": "connected",
+   "as_of": "2026-12-25",
+   "notes": "Listed/connected source only; not proof of verified facilities, coverage, or program eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/41.json (as_of 2026-12-25).",
+   "id": "pkg-or-oregon-open-data-portal"
+  },
+  {
+   "name": "Nonprofit Association of Oregon",
+   "url": "https://nonprofitoregon.org/",
+   "purpose": "nonprofit association discovery for Oregon. Source identity only; not verified facilities, coverage, or eligibility.",
+   "source_type": "nonprofit_edu",
+   "category": "nonprofit_association",
+   "verification_level": "listed",
+   "as_of": "2026-12-25",
+   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified. Reused deduped from live registry nonprofit-edu/41.json (as_of 2026-12-25).",
+   "id": "pkg-or-nonprofit-association-of-oregon"
+  },
+  {
+   "name": "Oregon State University Extension Service",
+   "url": "https://extension.oregonstate.edu/",
+   "purpose": "extension discovery for Oregon. Source identity only; not verified facilities, coverage, or eligibility.",
+   "source_type": "nonprofit_edu",
+   "category": "extension",
+   "verification_level": "listed",
+   "as_of": "2026-12-25",
+   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass. Reused deduped from live registry nonprofit-edu/41.json (as_of 2026-12-25).",
+   "id": "pkg-or-oregon-state-university-extension-service"
+  },
+  {
+   "name": "Oregon State University",
+   "url": "https://oregonstate.edu/",
+   "purpose": "university grants discovery for Oregon. Source identity only; not verified facilities, coverage, or eligibility.",
+   "source_type": "nonprofit_edu",
+   "category": "university_grants",
+   "verification_level": "listed",
+   "as_of": "2026-12-25",
+   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted. Reused deduped from live registry nonprofit-edu/41.json (as_of 2026-12-25).",
+   "id": "pkg-or-oregon-state-university"
+  },
+  {
+   "name": "211info (Oregon 211)",
+   "url": "https://www.211info.org/about/mission-and-values/",
+   "category": "state_211",
+   "purpose": "Dial 211 for free confidential Oregon community resource referral. Confirm hours and coverage on official page.",
+   "source_type": "state_resource",
+   "verification_level": "human_verified",
+   "notes": "Opened official 211info.org page 2026-12-25; identity/category only.",
+   "as_of": "2026-12-25",
+   "id": "pkg-or-211info-oregon-211"
+  },
+  {
+   "name": "Oregon Community Foundation — Grants",
+   "url": "https://oregoncf.org/grants-and-scholarships/grants",
+   "category": "community_foundation",
+   "purpose": "Statewide community foundation grant discovery; confirm current cycles on official page.",
+   "source_type": "nonprofit_edu",
+   "verification_level": "human_verified",
+   "notes": "Opened official oregoncf.org page 2026-12-25; identity/category only.",
+   "as_of": "2026-12-25",
+   "id": "pkg-or-oregon-community-foundation-grants"
+  },
+  {
+   "name": "United Way of the Columbia-Willamette",
+   "url": "https://www.unitedway-pdx.org/why-give-united-way",
+   "category": "united_way",
+   "purpose": "Regional United Way community investment discovery; confirm service area on official page.",
+   "source_type": "nonprofit_edu",
+   "verification_level": "human_verified",
+   "notes": "Opened official unitedway-pdx.org page 2026-12-25; identity/category only.",
+   "as_of": "2026-12-25",
+   "id": "pkg-or-united-way-of-the-columbia-willamette"
+  },
+  {
+   "name": "USDA Rural Development — Community Facilities",
+   "url": "https://www.rd.usda.gov/programs-services/community-facilities/community-facilities-direct-loan-grant-program",
+   "purpose": "Federal loans/grants for essential community facilities in rural areas.",
+   "source_type": "federal_primary",
+   "category": "federal_grants",
+   "verification_level": "listed",
+   "notes": "Template baseline from complete HI package; not re-opened this pass.",
+   "id": "pkg-or-usda-rural-development-community-facilities",
+   "as_of": "2026-12-25"
+  },
+  {
+   "name": "Grants.gov",
+   "url": "https://www.grants.gov/",
+   "purpose": "Official federal opportunity search.",
+   "source_type": "federal_primary",
+   "category": "federal_grants",
+   "verification_level": "listed",
+   "notes": "Template baseline from complete HI package; not re-opened this pass.",
+   "id": "pkg-or-grants-gov",
+   "as_of": "2026-12-25"
+  },
+  {
+   "name": "988 Suicide & Crisis Lifeline",
+   "url": "https://988lifeline.org/",
+   "purpose": "24/7 free confidential support.",
+   "source_type": "federal_resource",
+   "category": "crisis",
+   "verification_level": "listed",
+   "notes": "Template baseline from complete HI package; not re-opened this pass.",
+   "id": "pkg-or-988-suicide-crisis-lifeline",
+   "as_of": "2026-12-25"
+  },
+  {
+   "name": "United Way 211 National Locator",
+   "url": "https://www.211.org/",
+   "purpose": "National entry to find local 211.",
+   "source_type": "national_resource",
+   "category": "state_211",
+   "verification_level": "listed",
+   "notes": "Template baseline from complete HI package; not re-opened this pass.",
+   "id": "pkg-or-united-way-211-national-locator",
+   "as_of": "2026-12-25"
+  }
+ ]
+}

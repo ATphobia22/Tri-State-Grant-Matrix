@@ -1,0 +1,783 @@
+{
+ "schema": "icare.state_packages.index.v1",
+ "as_of": "2026-12-25",
+ "count": 52,
+ "baseline_correction": "Research-ledger rows are not published packages. Corrected 2026-12-25 baseline: 11 complete, 9 partial/stub (AK AZ CT MA ME NH NV VT WY), 30 states + DC + PR missing in source repo; all 52 completed in this package set.",
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "packages": [
+  {
+   "code": "AK",
+   "name": "Alaska",
+   "fips": "02",
+   "status": "complete",
+   "county_count": 30,
+   "source_count": 24,
+   "verification_counts": {
+    "connected": 1,
+    "listed": 10,
+    "human_verified": 13
+   },
+   "package_path": "data/state-packages/AK/",
+   "dashboard": "/dashboard#AK"
+  },
+  {
+   "code": "AL",
+   "name": "Alabama",
+   "fips": "01",
+   "status": "complete",
+   "county_count": 67,
+   "source_count": 19,
+   "verification_counts": {
+    "human_verified": 14,
+    "listed": 5
+   },
+   "package_path": "data/state-packages/AL/",
+   "dashboard": "/dashboard#AL"
+  },
+  {
+   "code": "AR",
+   "name": "Arkansas",
+   "fips": "05",
+   "status": "complete",
+   "county_count": 75,
+   "source_count": 20,
+   "verification_counts": {
+    "human_verified": 13,
+    "listed": 7
+   },
+   "package_path": "data/state-packages/AR/",
+   "dashboard": "/dashboard#AR"
+  },
+  {
+   "code": "AZ",
+   "name": "Arizona",
+   "fips": "04",
+   "status": "complete",
+   "county_count": 15,
+   "source_count": 25,
+   "verification_counts": {
+    "connected": 1,
+    "listed": 12,
+    "human_verified": 12
+   },
+   "package_path": "data/state-packages/AZ/",
+   "dashboard": "/dashboard#AZ"
+  },
+  {
+   "code": "CA",
+   "name": "California",
+   "fips": "06",
+   "status": "complete",
+   "county_count": 58,
+   "source_count": 25,
+   "verification_counts": {
+    "connected": 1,
+    "human_verified": 16,
+    "listed": 8
+   },
+   "package_path": "data/state-packages/CA/",
+   "dashboard": "/dashboard#CA"
+  },
+  {
+   "code": "CO",
+   "name": "Colorado",
+   "fips": "08",
+   "status": "complete",
+   "county_count": 64,
+   "source_count": 21,
+   "verification_counts": {
+    "unavailable": 1,
+    "human_verified": 12,
+    "listed": 7,
+    "connected": 1
+   },
+   "package_path": "data/state-packages/CO/",
+   "dashboard": "/dashboard#CO"
+  },
+  {
+   "code": "CT",
+   "name": "Connecticut",
+   "fips": "09",
+   "status": "complete",
+   "county_count": 9,
+   "source_count": 18,
+   "verification_counts": {
+    "human_verified": 15,
+    "listed": 3
+   },
+   "package_path": "data/state-packages/CT/",
+   "dashboard": "/dashboard#CT"
+  },
+  {
+   "code": "DC",
+   "name": "District of Columbia",
+   "fips": "11",
+   "status": "complete",
+   "county_count": 1,
+   "source_count": 17,
+   "verification_counts": {
+    "human_verified": 13,
+    "connected": 1,
+    "listed": 3
+   },
+   "package_path": "data/state-packages/DC/",
+   "dashboard": "/dashboard#DC"
+  },
+  {
+   "code": "DE",
+   "name": "Delaware",
+   "fips": "10",
+   "status": "complete",
+   "county_count": 3,
+   "source_count": 17,
+   "verification_counts": {
+    "human_verified": 5,
+    "listed": 10,
+    "connected": 2
+   },
+   "package_path": "data/state-packages/DE/",
+   "dashboard": "/dashboard#DE"
+  },
+  {
+   "code": "FL",
+   "name": "Florida",
+   "fips": "12",
+   "status": "complete",
+   "county_count": 67,
+   "source_count": 18,
+   "verification_counts": {
+    "connected": 2,
+    "human_verified": 9,
+    "listed": 7
+   },
+   "package_path": "data/state-packages/FL/",
+   "dashboard": "/dashboard#FL"
+  },
+  {
+   "code": "GA",
+   "name": "Georgia",
+   "fips": "13",
+   "status": "complete",
+   "county_count": 159,
+   "source_count": 18,
+   "verification_counts": {
+    "connected": 1,
+    "human_verified": 12,
+    "listed": 5
+   },
+   "package_path": "data/state-packages/GA/",
+   "dashboard": "/dashboard#GA"
+  },
+  {
+   "code": "HI",
+   "name": "Hawaii",
+   "fips": "15",
+   "status": "complete",
+   "county_count": 5,
+   "source_count": 19,
+   "verification_counts": {
+    "unavailable": 2,
+    "human_verified": 9,
+    "connected": 3,
+    "listed": 5
+   },
+   "package_path": "data/state-packages/HI/",
+   "dashboard": "/dashboard#HI"
+  },
+  {
+   "code": "IA",
+   "name": "Iowa",
+   "fips": "19",
+   "status": "complete",
+   "county_count": 99,
+   "source_count": 17,
+   "verification_counts": {
+    "human_verified": 14,
+    "listed": 3
+   },
+   "package_path": "data/state-packages/IA/",
+   "dashboard": "/dashboard#IA"
+  },
+  {
+   "code": "ID",
+   "name": "Idaho",
+   "fips": "16",
+   "status": "complete",
+   "county_count": 44,
+   "source_count": 24,
+   "verification_counts": {
+    "connected": 1,
+    "human_verified": 14,
+    "listed": 9
+   },
+   "package_path": "data/state-packages/ID/",
+   "dashboard": "/dashboard#ID"
+  },
+  {
+   "code": "IL",
+   "name": "Illinois",
+   "fips": "17",
+   "status": "complete",
+   "county_count": 102,
+   "source_count": 18,
+   "verification_counts": {
+    "unavailable": 1,
+    "listed": 14,
+    "connected": 3
+   },
+   "package_path": "data/state-packages/IL/",
+   "dashboard": "/dashboard#IL"
+  },
+  {
+   "code": "IN",
+   "name": "Indiana",
+   "fips": "18",
+   "status": "complete",
+   "county_count": 92,
+   "source_count": 19,
+   "verification_counts": {
+    "unavailable": 1,
+    "human_verified": 13,
+    "listed": 5
+   },
+   "package_path": "data/state-packages/IN/",
+   "dashboard": "/dashboard#IN"
+  },
+  {
+   "code": "KS",
+   "name": "Kansas",
+   "fips": "20",
+   "status": "complete",
+   "county_count": 105,
+   "source_count": 20,
+   "verification_counts": {
+    "unavailable": 1,
+    "human_verified": 13,
+    "connected": 1,
+    "listed": 5
+   },
+   "package_path": "data/state-packages/KS/",
+   "dashboard": "/dashboard#KS"
+  },
+  {
+   "code": "KY",
+   "name": "Kentucky",
+   "fips": "21",
+   "status": "complete",
+   "county_count": 120,
+   "source_count": 19,
+   "verification_counts": {
+    "human_verified": 11,
+    "listed": 7,
+    "connected": 1
+   },
+   "package_path": "data/state-packages/KY/",
+   "dashboard": "/dashboard#KY"
+  },
+  {
+   "code": "LA",
+   "name": "Louisiana",
+   "fips": "22",
+   "status": "complete",
+   "county_count": 64,
+   "source_count": 18,
+   "verification_counts": {
+    "connected": 2,
+    "human_verified": 13,
+    "listed": 3
+   },
+   "package_path": "data/state-packages/LA/",
+   "dashboard": "/dashboard#LA"
+  },
+  {
+   "code": "MA",
+   "name": "Massachusetts",
+   "fips": "25",
+   "status": "complete",
+   "county_count": 14,
+   "source_count": 18,
+   "verification_counts": {
+    "human_verified": 14,
+    "listed": 4
+   },
+   "package_path": "data/state-packages/MA/",
+   "dashboard": "/dashboard#MA"
+  },
+  {
+   "code": "MD",
+   "name": "Maryland",
+   "fips": "24",
+   "status": "complete",
+   "county_count": 24,
+   "source_count": 18,
+   "verification_counts": {
+    "human_verified": 14,
+    "listed": 4
+   },
+   "package_path": "data/state-packages/MD/",
+   "dashboard": "/dashboard#MD"
+  },
+  {
+   "code": "ME",
+   "name": "Maine",
+   "fips": "23",
+   "status": "complete",
+   "county_count": 16,
+   "source_count": 18,
+   "verification_counts": {
+    "human_verified": 14,
+    "listed": 4
+   },
+   "package_path": "data/state-packages/ME/",
+   "dashboard": "/dashboard#ME"
+  },
+  {
+   "code": "MI",
+   "name": "Michigan",
+   "fips": "26",
+   "status": "complete",
+   "county_count": 83,
+   "source_count": 18,
+   "verification_counts": {
+    "unavailable": 1,
+    "human_verified": 4,
+    "listed": 12,
+    "connected": 1
+   },
+   "package_path": "data/state-packages/MI/",
+   "dashboard": "/dashboard#MI"
+  },
+  {
+   "code": "MN",
+   "name": "Minnesota",
+   "fips": "27",
+   "status": "complete",
+   "county_count": 87,
+   "source_count": 18,
+   "verification_counts": {
+    "unavailable": 1,
+    "human_verified": 12,
+    "listed": 5
+   },
+   "package_path": "data/state-packages/MN/",
+   "dashboard": "/dashboard#MN"
+  },
+  {
+   "code": "MO",
+   "name": "Missouri",
+   "fips": "29",
+   "status": "complete",
+   "county_count": 115,
+   "source_count": 21,
+   "verification_counts": {
+    "human_verified": 16,
+    "listed": 5
+   },
+   "package_path": "data/state-packages/MO/",
+   "dashboard": "/dashboard#MO"
+  },
+  {
+   "code": "MS",
+   "name": "Mississippi",
+   "fips": "28",
+   "status": "complete",
+   "county_count": 82,
+   "source_count": 18,
+   "verification_counts": {
+    "connected": 3,
+    "human_verified": 10,
+    "listed": 5
+   },
+   "package_path": "data/state-packages/MS/",
+   "dashboard": "/dashboard#MS"
+  },
+  {
+   "code": "MT",
+   "name": "Montana",
+   "fips": "30",
+   "status": "complete",
+   "county_count": 56,
+   "source_count": 20,
+   "verification_counts": {
+    "unavailable": 2,
+    "listed": 11,
+    "human_verified": 7
+   },
+   "package_path": "data/state-packages/MT/",
+   "dashboard": "/dashboard#MT"
+  },
+  {
+   "code": "NC",
+   "name": "North Carolina",
+   "fips": "37",
+   "status": "complete",
+   "county_count": 100,
+   "source_count": 20,
+   "verification_counts": {
+    "human_verified": 14,
+    "connected": 1,
+    "listed": 5
+   },
+   "package_path": "data/state-packages/NC/",
+   "dashboard": "/dashboard#NC"
+  },
+  {
+   "code": "ND",
+   "name": "North Dakota",
+   "fips": "38",
+   "status": "complete",
+   "county_count": 53,
+   "source_count": 21,
+   "verification_counts": {
+    "unavailable": 2,
+    "human_verified": 15,
+    "listed": 4
+   },
+   "package_path": "data/state-packages/ND/",
+   "dashboard": "/dashboard#ND"
+  },
+  {
+   "code": "NE",
+   "name": "Nebraska",
+   "fips": "31",
+   "status": "complete",
+   "county_count": 93,
+   "source_count": 20,
+   "verification_counts": {
+    "unavailable": 2,
+    "human_verified": 14,
+    "listed": 4
+   },
+   "package_path": "data/state-packages/NE/",
+   "dashboard": "/dashboard#NE"
+  },
+  {
+   "code": "NH",
+   "name": "New Hampshire",
+   "fips": "33",
+   "status": "complete",
+   "county_count": 10,
+   "source_count": 19,
+   "verification_counts": {
+    "human_verified": 12,
+    "listed": 6,
+    "unavailable": 1
+   },
+   "package_path": "data/state-packages/NH/",
+   "dashboard": "/dashboard#NH"
+  },
+  {
+   "code": "NJ",
+   "name": "New Jersey",
+   "fips": "34",
+   "status": "complete",
+   "county_count": 21,
+   "source_count": 18,
+   "verification_counts": {
+    "human_verified": 13,
+    "connected": 1,
+    "listed": 4
+   },
+   "package_path": "data/state-packages/NJ/",
+   "dashboard": "/dashboard#NJ"
+  },
+  {
+   "code": "NM",
+   "name": "New Mexico",
+   "fips": "35",
+   "status": "complete",
+   "county_count": 33,
+   "source_count": 19,
+   "verification_counts": {
+    "connected": 1,
+    "human_verified": 12,
+    "listed": 6
+   },
+   "package_path": "data/state-packages/NM/",
+   "dashboard": "/dashboard#NM"
+  },
+  {
+   "code": "NV",
+   "name": "Nevada",
+   "fips": "32",
+   "status": "complete",
+   "county_count": 17,
+   "source_count": 25,
+   "verification_counts": {
+    "connected": 1,
+    "listed": 10,
+    "human_verified": 14
+   },
+   "package_path": "data/state-packages/NV/",
+   "dashboard": "/dashboard#NV"
+  },
+  {
+   "code": "NY",
+   "name": "New York",
+   "fips": "36",
+   "status": "complete",
+   "county_count": 62,
+   "source_count": 18,
+   "verification_counts": {
+    "human_verified": 14,
+    "listed": 4
+   },
+   "package_path": "data/state-packages/NY/",
+   "dashboard": "/dashboard#NY"
+  },
+  {
+   "code": "OH",
+   "name": "Ohio",
+   "fips": "39",
+   "status": "complete",
+   "county_count": 88,
+   "source_count": 19,
+   "verification_counts": {
+    "unavailable": 1,
+    "human_verified": 13,
+    "listed": 5
+   },
+   "package_path": "data/state-packages/OH/",
+   "dashboard": "/dashboard#OH"
+  },
+  {
+   "code": "OK",
+   "name": "Oklahoma",
+   "fips": "40",
+   "status": "complete",
+   "county_count": 77,
+   "source_count": 19,
+   "verification_counts": {
+    "listed": 12,
+    "connected": 1,
+    "human_verified": 6
+   },
+   "package_path": "data/state-packages/OK/",
+   "dashboard": "/dashboard#OK"
+  },
+  {
+   "code": "OR",
+   "name": "Oregon",
+   "fips": "41",
+   "status": "complete",
+   "county_count": 36,
+   "source_count": 24,
+   "verification_counts": {
+    "connected": 5,
+    "human_verified": 12,
+    "listed": 7
+   },
+   "package_path": "data/state-packages/OR/",
+   "dashboard": "/dashboard#OR"
+  },
+  {
+   "code": "PA",
+   "name": "Pennsylvania",
+   "fips": "42",
+   "status": "complete",
+   "county_count": 67,
+   "source_count": 19,
+   "verification_counts": {
+    "human_verified": 14,
+    "listed": 5
+   },
+   "package_path": "data/state-packages/PA/",
+   "dashboard": "/dashboard#PA"
+  },
+  {
+   "code": "PR",
+   "name": "Puerto Rico",
+   "fips": "72",
+   "status": "complete",
+   "county_count": 78,
+   "source_count": 18,
+   "verification_counts": {
+    "human_verified": 13,
+    "connected": 1,
+    "listed": 4
+   },
+   "package_path": "data/state-packages/PR/",
+   "dashboard": "/dashboard#PR"
+  },
+  {
+   "code": "RI",
+   "name": "Rhode Island",
+   "fips": "44",
+   "status": "complete",
+   "county_count": 5,
+   "source_count": 18,
+   "verification_counts": {
+    "human_verified": 11,
+    "connected": 3,
+    "listed": 4
+   },
+   "package_path": "data/state-packages/RI/",
+   "dashboard": "/dashboard#RI"
+  },
+  {
+   "code": "SC",
+   "name": "South Carolina",
+   "fips": "45",
+   "status": "complete",
+   "county_count": 46,
+   "source_count": 18,
+   "verification_counts": {
+    "connected": 1,
+    "human_verified": 13,
+    "listed": 4
+   },
+   "package_path": "data/state-packages/SC/",
+   "dashboard": "/dashboard#SC"
+  },
+  {
+   "code": "SD",
+   "name": "South Dakota",
+   "fips": "46",
+   "status": "complete",
+   "county_count": 66,
+   "source_count": 21,
+   "verification_counts": {
+    "unavailable": 4,
+    "connected": 1,
+    "human_verified": 13,
+    "listed": 3
+   },
+   "package_path": "data/state-packages/SD/",
+   "dashboard": "/dashboard#SD"
+  },
+  {
+   "code": "TN",
+   "name": "Tennessee",
+   "fips": "47",
+   "status": "complete",
+   "county_count": 95,
+   "source_count": 18,
+   "verification_counts": {
+    "connected": 3,
+    "human_verified": 11,
+    "listed": 4
+   },
+   "package_path": "data/state-packages/TN/",
+   "dashboard": "/dashboard#TN"
+  },
+  {
+   "code": "TX",
+   "name": "Texas",
+   "fips": "48",
+   "status": "complete",
+   "county_count": 254,
+   "source_count": 20,
+   "verification_counts": {
+    "unavailable": 1,
+    "human_verified": 15,
+    "listed": 4
+   },
+   "package_path": "data/state-packages/TX/",
+   "dashboard": "/dashboard#TX"
+  },
+  {
+   "code": "UT",
+   "name": "Utah",
+   "fips": "49",
+   "status": "complete",
+   "county_count": 29,
+   "source_count": 20,
+   "verification_counts": {
+    "human_verified": 13,
+    "listed": 6,
+    "connected": 1
+   },
+   "package_path": "data/state-packages/UT/",
+   "dashboard": "/dashboard#UT"
+  },
+  {
+   "code": "VA",
+   "name": "Virginia",
+   "fips": "51",
+   "status": "complete",
+   "county_count": 133,
+   "source_count": 19,
+   "verification_counts": {
+    "human_verified": 16,
+    "listed": 3
+   },
+   "package_path": "data/state-packages/VA/",
+   "dashboard": "/dashboard#VA"
+  },
+  {
+   "code": "VT",
+   "name": "Vermont",
+   "fips": "50",
+   "status": "complete",
+   "county_count": 14,
+   "source_count": 18,
+   "verification_counts": {
+    "connected": 1,
+    "human_verified": 13,
+    "listed": 4
+   },
+   "package_path": "data/state-packages/VT/",
+   "dashboard": "/dashboard#VT"
+  },
+  {
+   "code": "WA",
+   "name": "Washington",
+   "fips": "53",
+   "status": "complete",
+   "county_count": 39,
+   "source_count": 24,
+   "verification_counts": {
+    "connected": 1,
+    "human_verified": 16,
+    "listed": 7
+   },
+   "package_path": "data/state-packages/WA/",
+   "dashboard": "/dashboard#WA"
+  },
+  {
+   "code": "WI",
+   "name": "Wisconsin",
+   "fips": "55",
+   "status": "complete",
+   "county_count": 72,
+   "source_count": 17,
+   "verification_counts": {
+    "unavailable": 1,
+    "human_verified": 13,
+    "listed": 3
+   },
+   "package_path": "data/state-packages/WI/",
+   "dashboard": "/dashboard#WI"
+  },
+  {
+   "code": "WV",
+   "name": "West Virginia",
+   "fips": "54",
+   "status": "complete",
+   "county_count": 55,
+   "source_count": 20,
+   "verification_counts": {
+    "human_verified": 14,
+    "listed": 5,
+    "unavailable": 1
+   },
+   "package_path": "data/state-packages/WV/",
+   "dashboard": "/dashboard#WV"
+  },
+  {
+   "code": "WY",
+   "name": "Wyoming",
+   "fips": "56",
+   "status": "complete",
+   "county_count": 23,
+   "source_count": 20,
+   "verification_counts": {
+    "unavailable": 4,
+    "human_verified": 13,
+    "listed": 3
+   },
+   "package_path": "data/state-packages/WY/",
+   "dashboard": "/dashboard#WY"
+  }
+ ]
+}

@@ -1,0 +1,359 @@
+{
+ "schema": "icare.state_package.counties.v1",
+ "state_code": "CA",
+ "state_fips": "06",
+ "as_of": "2026-12-25",
+ "source": "U.S. Census Bureau BAS27 / 2024 Gazetteer cross-checked",
+ "count": 58,
+ "disclaimer": "Geography/routing only; county type match is never grant eligibility.",
+ "counties": [
+  {
+   "geoid": "06001",
+   "state_fips": "06",
+   "county_fips": "001",
+   "name": "Alameda County"
+  },
+  {
+   "geoid": "06003",
+   "state_fips": "06",
+   "county_fips": "003",
+   "name": "Alpine County"
+  },
+  {
+   "geoid": "06005",
+   "state_fips": "06",
+   "county_fips": "005",
+   "name": "Amador County"
+  },
+  {
+   "geoid": "06007",
+   "state_fips": "06",
+   "county_fips": "007",
+   "name": "Butte County"
+  },
+  {
+   "geoid": "06009",
+   "state_fips": "06",
+   "county_fips": "009",
+   "name": "Calaveras County"
+  },
+  {
+   "geoid": "06011",
+   "state_fips": "06",
+   "county_fips": "011",
+   "name": "Colusa County"
+  },
+  {
+   "geoid": "06013",
+   "state_fips": "06",
+   "county_fips": "013",
+   "name": "Contra Costa County"
+  },
+  {
+   "geoid": "06015",
+   "state_fips": "06",
+   "county_fips": "015",
+   "name": "Del Norte County"
+  },
+  {
+   "geoid": "06017",
+   "state_fips": "06",
+   "county_fips": "017",
+   "name": "El Dorado County"
+  },
+  {
+   "geoid": "06019",
+   "state_fips": "06",
+   "county_fips": "019",
+   "name": "Fresno County"
+  },
+  {
+   "geoid": "06021",
+   "state_fips": "06",
+   "county_fips": "021",
+   "name": "Glenn County"
+  },
+  {
+   "geoid": "06023",
+   "state_fips": "06",
+   "county_fips": "023",
+   "name": "Humboldt County"
+  },
+  {
+   "geoid": "06025",
+   "state_fips": "06",
+   "county_fips": "025",
+   "name": "Imperial County"
+  },
+  {
+   "geoid": "06027",
+   "state_fips": "06",
+   "county_fips": "027",
+   "name": "Inyo County"
+  },
+  {
+   "geoid": "06029",
+   "state_fips": "06",
+   "county_fips": "029",
+   "name": "Kern County"
+  },
+  {
+   "geoid": "06031",
+   "state_fips": "06",
+   "county_fips": "031",
+   "name": "Kings County"
+  },
+  {
+   "geoid": "06033",
+   "state_fips": "06",
+   "county_fips": "033",
+   "name": "Lake County"
+  },
+  {
+   "geoid": "06035",
+   "state_fips": "06",
+   "county_fips": "035",
+   "name": "Lassen County"
+  },
+  {
+   "geoid": "06037",
+   "state_fips": "06",
+   "county_fips": "037",
+   "name": "Los Angeles County"
+  },
+  {
+   "geoid": "06039",
+   "state_fips": "06",
+   "county_fips": "039",
+   "name": "Madera County"
+  },
+  {
+   "geoid": "06041",
+   "state_fips": "06",
+   "county_fips": "041",
+   "name": "Marin County"
+  },
+  {
+   "geoid": "06043",
+   "state_fips": "06",
+   "county_fips": "043",
+   "name": "Mariposa County"
+  },
+  {
+   "geoid": "06045",
+   "state_fips": "06",
+   "county_fips": "045",
+   "name": "Mendocino County"
+  },
+  {
+   "geoid": "06047",
+   "state_fips": "06",
+   "county_fips": "047",
+   "name": "Merced County"
+  },
+  {
+   "geoid": "06049",
+   "state_fips": "06",
+   "county_fips": "049",
+   "name": "Modoc County"
+  },
+  {
+   "geoid": "06051",
+   "state_fips": "06",
+   "county_fips": "051",
+   "name": "Mono County"
+  },
+  {
+   "geoid": "06053",
+   "state_fips": "06",
+   "county_fips": "053",
+   "name": "Monterey County"
+  },
+  {
+   "geoid": "06055",
+   "state_fips": "06",
+   "county_fips": "055",
+   "name": "Napa County"
+  },
+  {
+   "geoid": "06057",
+   "state_fips": "06",
+   "county_fips": "057",
+   "name": "Nevada County"
+  },
+  {
+   "geoid": "06059",
+   "state_fips": "06",
+   "county_fips": "059",
+   "name": "Orange County"
+  },
+  {
+   "geoid": "06061",
+   "state_fips": "06",
+   "county_fips": "061",
+   "name": "Placer County"
+  },
+  {
+   "geoid": "06063",
+   "state_fips": "06",
+   "county_fips": "063",
+   "name": "Plumas County"
+  },
+  {
+   "geoid": "06065",
+   "state_fips": "06",
+   "county_fips": "065",
+   "name": "Riverside County"
+  },
+  {
+   "geoid": "06067",
+   "state_fips": "06",
+   "county_fips": "067",
+   "name": "Sacramento County"
+  },
+  {
+   "geoid": "06069",
+   "state_fips": "06",
+   "county_fips": "069",
+   "name": "San Benito County"
+  },
+  {
+   "geoid": "06071",
+   "state_fips": "06",
+   "county_fips": "071",
+   "name": "San Bernardino County"
+  },
+  {
+   "geoid": "06073",
+   "state_fips": "06",
+   "county_fips": "073",
+   "name": "San Diego County"
+  },
+  {
+   "geoid": "06075",
+   "state_fips": "06",
+   "county_fips": "075",
+   "name": "San Francisco County"
+  },
+  {
+   "geoid": "06077",
+   "state_fips": "06",
+   "county_fips": "077",
+   "name": "San Joaquin County"
+  },
+  {
+   "geoid": "06079",
+   "state_fips": "06",
+   "county_fips": "079",
+   "name": "San Luis Obispo County"
+  },
+  {
+   "geoid": "06081",
+   "state_fips": "06",
+   "county_fips": "081",
+   "name": "San Mateo County"
+  },
+  {
+   "geoid": "06083",
+   "state_fips": "06",
+   "county_fips": "083",
+   "name": "Santa Barbara County"
+  },
+  {
+   "geoid": "06085",
+   "state_fips": "06",
+   "county_fips": "085",
+   "name": "Santa Clara County"
+  },
+  {
+   "geoid": "06087",
+   "state_fips": "06",
+   "county_fips": "087",
+   "name": "Santa Cruz County"
+  },
+  {
+   "geoid": "06089",
+   "state_fips": "06",
+   "county_fips": "089",
+   "name": "Shasta County"
+  },
+  {
+   "geoid": "06091",
+   "state_fips": "06",
+   "county_fips": "091",
+   "name": "Sierra County"
+  },
+  {
+   "geoid": "06093",
+   "state_fips": "06",
+   "county_fips": "093",
+   "name": "Siskiyou County"
+  },
+  {
+   "geoid": "06095",
+   "state_fips": "06",
+   "county_fips": "095",
+   "name": "Solano County"
+  },
+  {
+   "geoid": "06097",
+   "state_fips": "06",
+   "county_fips": "097",
+   "name": "Sonoma County"
+  },
+  {
+   "geoid": "06099",
+   "state_fips": "06",
+   "county_fips": "099",
+   "name": "Stanislaus County"
+  },
+  {
+   "geoid": "06101",
+   "state_fips": "06",
+   "county_fips": "101",
+   "name": "Sutter County"
+  },
+  {
+   "geoid": "06103",
+   "state_fips": "06",
+   "county_fips": "103",
+   "name": "Tehama County"
+  },
+  {
+   "geoid": "06105",
+   "state_fips": "06",
+   "county_fips": "105",
+   "name": "Trinity County"
+  },
+  {
+   "geoid": "06107",
+   "state_fips": "06",
+   "county_fips": "107",
+   "name": "Tulare County"
+  },
+  {
+   "geoid": "06109",
+   "state_fips": "06",
+   "county_fips": "109",
+   "name": "Tuolumne County"
+  },
+  {
+   "geoid": "06111",
+   "state_fips": "06",
+   "county_fips": "111",
+   "name": "Ventura County"
+  },
+  {
+   "geoid": "06113",
+   "state_fips": "06",
+   "county_fips": "113",
+   "name": "Yolo County"
+  },
+  {
+   "geoid": "06115",
+   "state_fips": "06",
+   "county_fips": "115",
+   "name": "Yuba County"
+  }
+ ]
+}

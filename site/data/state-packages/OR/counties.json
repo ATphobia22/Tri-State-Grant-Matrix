@@ -1,0 +1,227 @@
+{
+ "schema": "icare.state_package.counties.v1",
+ "state_code": "OR",
+ "state_fips": "41",
+ "as_of": "2026-12-25",
+ "source": "U.S. Census Bureau BAS27 / 2024 Gazetteer cross-checked",
+ "count": 36,
+ "disclaimer": "Geography/routing only; county type match is never grant eligibility.",
+ "counties": [
+  {
+   "geoid": "41001",
+   "state_fips": "41",
+   "county_fips": "001",
+   "name": "Baker County"
+  },
+  {
+   "geoid": "41003",
+   "state_fips": "41",
+   "county_fips": "003",
+   "name": "Benton County"
+  },
+  {
+   "geoid": "41005",
+   "state_fips": "41",
+   "county_fips": "005",
+   "name": "Clackamas County"
+  },
+  {
+   "geoid": "41007",
+   "state_fips": "41",
+   "county_fips": "007",
+   "name": "Clatsop County"
+  },
+  {
+   "geoid": "41009",
+   "state_fips": "41",
+   "county_fips": "009",
+   "name": "Columbia County"
+  },
+  {
+   "geoid": "41011",
+   "state_fips": "41",
+   "county_fips": "011",
+   "name": "Coos County"
+  },
+  {
+   "geoid": "41013",
+   "state_fips": "41",
+   "county_fips": "013",
+   "name": "Crook County"
+  },
+  {
+   "geoid": "41015",
+   "state_fips": "41",
+   "county_fips": "015",
+   "name": "Curry County"
+  },
+  {
+   "geoid": "41017",
+   "state_fips": "41",
+   "county_fips": "017",
+   "name": "Deschutes County"
+  },
+  {
+   "geoid": "41019",
+   "state_fips": "41",
+   "county_fips": "019",
+   "name": "Douglas County"
+  },
+  {
+   "geoid": "41021",
+   "state_fips": "41",
+   "county_fips": "021",
+   "name": "Gilliam County"
+  },
+  {
+   "geoid": "41023",
+   "state_fips": "41",
+   "county_fips": "023",
+   "name": "Grant County"
+  },
+  {
+   "geoid": "41025",
+   "state_fips": "41",
+   "county_fips": "025",
+   "name": "Harney County"
+  },
+  {
+   "geoid": "41027",
+   "state_fips": "41",
+   "county_fips": "027",
+   "name": "Hood River County"
+  },
+  {
+   "geoid": "41029",
+   "state_fips": "41",
+   "county_fips": "029",
+   "name": "Jackson County"
+  },
+  {
+   "geoid": "41031",
+   "state_fips": "41",
+   "county_fips": "031",
+   "name": "Jefferson County"
+  },
+  {
+   "geoid": "41033",
+   "state_fips": "41",
+   "county_fips": "033",
+   "name": "Josephine County"
+  },
+  {
+   "geoid": "41035",
+   "state_fips": "41",
+   "county_fips": "035",
+   "name": "Klamath County"
+  },
+  {
+   "geoid": "41037",
+   "state_fips": "41",
+   "county_fips": "037",
+   "name": "Lake County"
+  },
+  {
+   "geoid": "41039",
+   "state_fips": "41",
+   "county_fips": "039",
+   "name": "Lane County"
+  },
+  {
+   "geoid": "41041",
+   "state_fips": "41",
+   "county_fips": "041",
+   "name": "Lincoln County"
+  },
+  {
+   "geoid": "41043",
+   "state_fips": "41",
+   "county_fips": "043",
+   "name": "Linn County"
+  },
+  {
+   "geoid": "41045",
+   "state_fips": "41",
+   "county_fips": "045",
+   "name": "Malheur County"
+  },
+  {
+   "geoid": "41047",
+   "state_fips": "41",
+   "county_fips": "047",
+   "name": "Marion County"
+  },
+  {
+   "geoid": "41049",
+   "state_fips": "41",
+   "county_fips": "049",
+   "name": "Morrow County"
+  },
+  {
+   "geoid": "41051",
+   "state_fips": "41",
+   "county_fips": "051",
+   "name": "Multnomah County"
+  },
+  {
+   "geoid": "41053",
+   "state_fips": "41",
+   "county_fips": "053",
+   "name": "Polk County"
+  },
+  {
+   "geoid": "41055",
+   "state_fips": "41",
+   "county_fips": "055",
+   "name": "Sherman County"
+  },
+  {
+   "geoid": "41057",
+   "state_fips": "41",
+   "county_fips": "057",
+   "name": "Tillamook County"
+  },
+  {
+   "geoid": "41059",
+   "state_fips": "41",
+   "county_fips": "059",
+   "name": "Umatilla County"
+  },
+  {
+   "geoid": "41061",
+   "state_fips": "41",
+   "county_fips": "061",
+   "name": "Union County"
+  },
+  {
+   "geoid": "41063",
+   "state_fips": "41",
+   "county_fips": "063",
+   "name": "Wallowa County"
+  },
+  {
+   "geoid": "41065",
+   "state_fips": "41",
+   "county_fips": "065",
+   "name": "Wasco County"
+  },
+  {
+   "geoid": "41067",
+   "state_fips": "41",
+   "county_fips": "067",
+   "name": "Washington County"
+  },
+  {
+   "geoid": "41069",
+   "state_fips": "41",
+   "county_fips": "069",
+   "name": "Wheeler County"
+  },
+  {
+   "geoid": "41071",
+   "state_fips": "41",
+   "county_fips": "071",
+   "name": "Yamhill County"
+  }
+ ]
+}
