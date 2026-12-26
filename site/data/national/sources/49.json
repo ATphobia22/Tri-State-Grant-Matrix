@@ -1,0 +1,283 @@
+{
+ "state": "UT",
+ "state_fips": "49",
+ "as_of": "2026-12-25",
+ "schema": "tristate.sources.v1",
+ "honesty": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+ "entries": [
+  {
+   "id": "us-ut-grants-spoc",
+   "state": "UT",
+   "state_fips": "49",
+   "category": "grants_spoc",
+   "name": "Utah State Clearinghouse, Governor's Office of Planning and Budget",
+   "url": "https://gopb.utah.gov/funding-resources/",
+   "domain": "gopb.utah.gov",
+   "official": true,
+   "discovered_via": "OMB EO 12372 SPOC list via browser.search + official page",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "OMB July 2026 SPOC list. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened gopb.utah.gov/funding-resources/: Utah Governor's Office of Planning and Budget funding portal/federal grants confirms grants_spoc identity/category."
+   }
+  },
+  {
+   "id": "us-ut-emergency-management",
+   "state": "UT",
+   "state_fips": "49",
+   "category": "emergency_management",
+   "name": "Utah Division of Emergency Management",
+   "url": "https://dem.utah.gov/",
+   "domain": "dem.utah.gov",
+   "official": true,
+   "discovered_via": "NEMA pointer + browser.search cross-check to official site",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Utah.gov agency list opened live. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened dem.utah.gov: Utah Division of Emergency Management, Be Ready Utah/EOC confirms identity+emergency_management."
+   }
+  },
+  {
+   "id": "us-ut-housing-community",
+   "state": "UT",
+   "state_fips": "49",
+   "category": "housing_community",
+   "name": "Utah Housing Corporation",
+   "url": "https://www.utahhousingcorp.org/",
+   "domain": "utahhousingcorp.org",
+   "official": true,
+   "discovered_via": "NCSHA directory pointer + browser.search cross-check",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "listed",
+   "notes": "NCSHA HFA; Housing & Community Development in Workforce Services. Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+  },
+  {
+   "id": "us-ut-transportation",
+   "state": "UT",
+   "state_fips": "49",
+   "category": "transportation",
+   "name": "Utah Department of Transportation",
+   "url": "https://www.udot.utah.gov/",
+   "domain": "udot.utah.gov",
+   "official": true,
+   "discovered_via": "AASHTO/state DOT pointer + browser.search cross-check",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened udot.utah.gov: Utah Department of Transportation (UDOT) news/projects confirms identity+transportation."
+   }
+  },
+  {
+   "id": "us-ut-environment-water",
+   "state": "UT",
+   "state_fips": "49",
+   "category": "environment_water",
+   "name": "Utah Department of Environmental Quality",
+   "url": "https://deq.utah.gov/",
+   "domain": "deq.utah.gov",
+   "official": true,
+   "discovered_via": "ECOS member pointer + browser.search cross-check",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "ECOS member agency. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened deq.utah.gov: 'Utah Department of Environmental Quality', air/land/water confirms identity+environment_water."
+   }
+  },
+  {
+   "id": "us-ut-agriculture",
+   "state": "UT",
+   "state_fips": "49",
+   "category": "agriculture",
+   "name": "Utah Department of Agriculture and Food",
+   "url": "https://ag.utah.gov/",
+   "domain": "ag.utah.gov",
+   "official": true,
+   "discovered_via": "NASDA member pointer + browser.search cross-check",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "NASDA member. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened ag.utah.gov: 'Utah Department of Agriculture and Food' confirms identity+agriculture."
+   }
+  },
+  {
+   "id": "us-ut-education",
+   "state": "UT",
+   "state_fips": "49",
+   "category": "education",
+   "name": "Utah State Board of Education",
+   "url": "https://schools.utah.gov/",
+   "domain": "schools.utah.gov",
+   "official": true,
+   "discovered_via": "official state portal/agency directory + browser.search cross-check",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened schools.utah.gov: 'Utah State Board of Education (USBE)', K-12/licensing confirms identity+education."
+   }
+  },
+  {
+   "id": "us-ut-health-human-services",
+   "state": "UT",
+   "state_fips": "49",
+   "category": "health_human_services",
+   "name": "Utah Department of Health and Human Services",
+   "url": "https://dhhs.utah.gov/",
+   "domain": "dhhs.utah.gov",
+   "official": true,
+   "discovered_via": "official state portal/agency directory + browser.search cross-check",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Merged health/human services. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened dhhs.utah.gov: 'Utah Department of Health & Human Services' confirms identity+health_human_services."
+   }
+  },
+  {
+   "id": "us-ut-economic-development",
+   "state": "UT",
+   "state_fips": "49",
+   "category": "economic_development",
+   "name": "Governor's Office of Economic Opportunity",
+   "url": "https://business.utah.gov/",
+   "domain": "business.utah.gov",
+   "official": true,
+   "discovered_via": "official state portal/agency directory + browser.search cross-check",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened business.utah.gov: Utah Governor's Office of Economic Development (GOED) confirms identity+economic_development."
+   }
+  },
+  {
+   "id": "us-ut-library-archives",
+   "state": "UT",
+   "state_fips": "49",
+   "category": "library_archives",
+   "name": "Utah State Library",
+   "url": "https://library.utah.gov/",
+   "domain": "library.utah.gov",
+   "official": true,
+   "discovered_via": "official state portal/agency directory + browser.search cross-check",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "State Archives at archives.utah.gov per agency list. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened library.utah.gov: 'Utah State Library Division', library services/grants confirms identity+library_archives."
+   }
+  },
+  {
+   "id": "us-ut-energy",
+   "state": "UT",
+   "state_fips": "49",
+   "category": "energy",
+   "name": "Utah Office of Energy Development",
+   "url": "https://www.utah.gov/energy/",
+   "domain": "utah.gov",
+   "official": true,
+   "discovered_via": "official state portal/agency directory + browser.search cross-check",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened utah.gov/energy/: Utah Office of Energy Development, state energy plan confirms identity+energy (assets on energy.utah.gov)."
+   }
+  },
+  {
+   "id": "us-ut-broadband",
+   "state": "UT",
+   "state_fips": "49",
+   "category": "broadband",
+   "name": "Utah Broadband Center",
+   "url": "https://broadband.utah.gov/",
+   "domain": "broadband.utah.gov",
+   "official": true,
+   "discovered_via": "official state portal/agency directory + browser.search cross-check",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Within Governor's Office of Economic Opportunity. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened broadband.utah.gov: Utah Broadband Center, statewide broadband strategy confirms identity+broadband."
+   }
+  },
+  {
+   "id": "us-ut-governor-legislature",
+   "state": "UT",
+   "state_fips": "49",
+   "category": "governor_legislature",
+   "name": "Office of the Governor of Utah",
+   "url": "https://governor.utah.gov/",
+   "domain": "governor.utah.gov",
+   "official": true,
+   "discovered_via": "official state portal/agency directory + browser.search cross-check",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Tribal: Utah Division of Indian Affairs (indian.utah.gov) agency-liaison page found. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened governor.utah.gov: 'Governor Spencer J. Cox', Office of the Governor confirms identity+governor_legislature."
+   }
+  },
+  {
+   "id": "us-ut-open-data",
+   "state": "UT",
+   "state_fips": "49",
+   "category": "open_data",
+   "name": "Utah Open Data Catalog",
+   "url": "https://opendata.utah.gov/",
+   "domain": "opendata.utah.gov",
+   "official": true,
+   "discovered_via": "official state portal/agency directory + browser.search cross-check",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Catalog only. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "opendata.utah.gov root fetch returned HTTP 400 page-not-found; opened official utah.gov/about/data.html which links Categories/All Data Sets/Open Data categories to opendata.utah.gov, confirming identity+open_data; root load not confirmed."
+   }
+  }
+ ]
+}

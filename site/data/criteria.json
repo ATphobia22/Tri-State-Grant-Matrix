@@ -1,0 +1,512 @@
+{
+ "as_of": "2026-12-25",
+ "title": "Application Criteria Library — i-CARE GODFirst Edition",
+ "note": "Official sources only; UNAVAILABLE where not verified. Not legal advice; NOFO + award terms control.",
+ "sections": [
+  {
+   "id": "sam-registration",
+   "title": "1. SAM.gov registration, UEI & CAGE",
+   "audience": "both",
+   "items": [
+    {
+     "id": "sam-uei",
+     "title": "Get UEI, then register entity",
+     "body_md": "SAM.gov is free. Register to do business with the U.S. government, update/renew entity registration, check status, and search entity/exclusion records. UEI replaced DUNS; domestic entities get a CAGE code assigned during registration. Keep legal name/address/TIN consistent across SAM, SF-424 and bank/EFT records — mismatches stall validation.",
+     "source_url": "https://www.sam.gov/SAM/",
+     "source_name": "SAM.gov (GSA)",
+     "as_of": "2026-12-25",
+     "verification": "official_source_read"
+    },
+    {
+     "id": "sam-renewal",
+     "title": "Renew annually; stay active through award",
+     "body_md": "Entity registration must be renewed/updated (annual confirmation). Do not let it lapse between submission and award: agencies may deem an applicant not qualified if SAM requirements are unmet when ready to award. Set reminders 60/30/7 days before expiration (operational practice, not a federal deadline). Exact processing time: UNAVAILABLE — start weeks early.",
+     "source_url": "https://sam.gov/content/entity-registration",
+     "source_name": "SAM.gov Entity Registrations",
+     "as_of": "2026-12-25",
+     "verification": "official_source_read"
+    },
+    {
+     "id": "sam-exclusions",
+     "title": "Check exclusions & reps/certs",
+     "body_md": "Search SAM exclusion records for the entity and key partners/subrecipients before applying; complete annual representations/certifications in SAM where required. Reviewer check: UEI on SF-424 = SAM UEI, status Active, expiration after expected award date.",
+     "source_url": "https://www.sam.gov/SAM/",
+     "source_name": "SAM.gov",
+     "as_of": "2026-12-25",
+     "verification": "official_source_read"
+    }
+   ]
+  },
+  {
+   "id": "grants-gov-sf424",
+   "title": "2. Grants.gov Workspace & SF-424 family",
+   "audience": "both",
+   "items": [
+    {
+     "id": "gg-workspace",
+     "title": "Workspace is the submission route",
+     "body_md": "Grants.gov PDF forms in the Forms Repository are samples only and cannot be submitted; complete/submit in Grants.gov Workspace (or the system the NOFO names). Workspace lets a team edit forms simultaneously; Sign and Submit assigns a Grants.gov tracking number.",
+     "source_url": "https://www.grants.gov/forms/forms-repository/sf-424-mandatory-family",
+     "source_name": "Grants.gov Forms Repository",
+     "as_of": "2026-12-25",
+     "verification": "official_source_read"
+    },
+    {
+     "id": "sf424",
+     "title": "SF-424 Application for Federal Assistance",
+     "body_md": "Cover form: applicant, UEI, Assistance Listing, project title/dates, estimated federal/non-federal funding, authorized representative signature. Totals must tie to budget forms.",
+     "source_url": "https://www.nps.gov/subjects/historicpreservationfund/forms.htm",
+     "source_name": "NPS / Grants.gov SF-424 family",
+     "as_of": "2026-12-25",
+     "verification": "official_source_read"
+    },
+    {
+     "id": "sf424ab",
+     "title": "SF-424A budget + SF-424B assurances (non-construction)",
+     "body_md": "SF-424A: budget by object class (personnel, fringe, travel, equipment, supplies, contractual, construction, other, indirect) split federal/non-federal. SF-424B: non-construction assurances certified by authorized representative.",
+     "source_url": "https://www.nps.gov/subjects/historicpreservationfund/forms.htm",
+     "source_name": "NPS forms table",
+     "as_of": "2026-12-25",
+     "verification": "official_source_read"
+    },
+    {
+     "id": "sf424cd",
+     "title": "SF-424C budget + SF-424D assurances (construction)",
+     "body_md": "Use for construction/development work; construction total is included in SF-424A where the NOFO requires both. SF-424D is the construction assurances counterpart to 424B. Follow NOFO: some programs require non-construction OR construction pair, some both.",
+     "source_url": "https://www.nps.gov/subjects/historicpreservationfund/forms.htm",
+     "source_name": "NPS forms table",
+     "as_of": "2026-12-25",
+     "verification": "official_source_read"
+    },
+    {
+     "id": "sf-lll",
+     "title": "SF-LLL lobbying disclosure",
+     "body_md": "Disclosure of Lobbying Activities in SF-424 mandatory family (OMB 4040-0013 in repository listing). File when NOFO/statute requires it; do not assume a dollar trigger — check NOFO. Universal trigger: UNAVAILABLE.",
+     "source_url": "https://www.grants.gov/forms/forms-repository/sf-424-mandatory-family",
+     "source_name": "Grants.gov SF-424 Mandatory Family",
+     "as_of": "2026-12-25",
+     "verification": "official_source_read"
+    }
+   ]
+  },
+  {
+   "id": "nofo-eligibility",
+   "title": "3. NOFO anatomy & eligibility verification",
+   "audience": "both",
+   "items": [
+    {
+     "id": "nofo-sections",
+     "title": "Read in order: eligibility, contents, review",
+     "body_md": "Current NOFOs follow a standard structure (basic information, eligibility, program description, application contents/format, submission, review, award, post-award). Build a checklist from eligibility + contents + review criteria before writing; subscribe for amendments.",
+     "source_url": "https://www.grants.gov/grantsws/rest/opportunity/att/download/355044",
+     "source_name": "Grants.gov NOFO example (HHS)",
+     "as_of": "2026-12-25",
+     "verification": "official_source_read"
+    },
+    {
+     "id": "elig-verify",
+     "title": "Eligibility verification steps",
+     "body_md": "1) Entity type vs eligible list. 2) Geography/population. 3) SAM active + UEI. 4) Cost-share, page, budget caps. 5) Disqualifying/responsiveness factors (late, over cap, wrong entity, missing proof of nonprofit status). Document each with evidence in packet; reviewer screens responsiveness before merit scoring.",
+     "source_url": "https://www.grants.gov/grantsws/rest/opportunity/att/download/355044",
+     "source_name": "Grants.gov NOFO example",
+     "as_of": "2026-12-25",
+     "verification": "official_source_read"
+    },
+    {
+     "id": "nofo-deadline",
+     "title": "Deadline is receipt + validation",
+     "body_md": "Applications commonly due 11:59 p.m. Eastern on stated date; late applications not considered. Validation/rejection notices can arrive 24–48h after receipt — submit days early (see calculator).",
+     "source_url": "https://www.grants.gov/grantsws/rest/opportunity/att/download/355044",
+     "source_name": "Grants.gov NOFO example",
+     "as_of": "2026-12-25",
+     "verification": "official_source_read"
+    }
+   ]
+  },
+  {
+   "id": "budget-match-indirect",
+   "title": "4. Budget, match/cost-share & indirect costs (2 CFR 200)",
+   "audience": "both",
+   "items": [
+    {
+     "id": "allowable",
+     "title": "Allowable, allocable, reasonable, documented",
+     "body_md": "Costs must be necessary/reasonable, allocable, consistently treated, conform to award limits, not double-counted as match for another federal program, and adequately documented (2 CFR 200.403). Budget narrative must justify each line and tie to activities.",
+     "source_url": "https://www.govinfo.gov/content/pkg/CFR-2026-title2-vol01/xhtml/CFR-2026-title2-vol01-part200-subpartF-subjectgroup-id494.html",
+     "source_name": "2 CFR Part 200 (govinfo CFR)",
+     "as_of": "2026-12-25",
+     "verification": "official_source_read"
+    },
+    {
+     "id": "match-rules",
+     "title": "Match / cost-sharing rules",
+     "body_md": "Match counts only if verifiable from records, not used for another federal award, necessary/reasonable, allowable under Subpart E, and conforming to 2 CFR 200.306. Cash and third-party in-kind both possible; in-kind at documented fair market value. Required % is set by statute/NOFO — no universal %: UNAVAILABLE.",
+     "source_url": "https://www.govinfo.gov/content/pkg/CFR-2026-title2-vol01/xhtml/CFR-2026-title2-vol01-part200-subpartF-subjectgroup-id494.html",
+     "source_name": "2 CFR 200.306 via CFR text",
+     "as_of": "2026-12-25",
+     "verification": "official_source_read"
+    },
+    {
+     "id": "indirect-options",
+     "title": "Indirect cost options",
+     "body_md": "Options: (a) federally negotiated rate (NICRA) — agencies must accept it absent statute/regulation; (b) de minimis election if no current negotiated (incl. provisional) rate; (c) agency/statutory cap in NOFO overrides. One-time extension of negotiated rate up to 4 years may be requested (200.414(g)).",
+     "source_url": "https://www.ecfr.gov/current/title-2/section-200.414",
+     "source_name": "eCFR 2 CFR 200.414",
+     "as_of": "2026-12-25",
+     "verification": "official_source_read"
+    },
+    {
+     "id": "de-minimis",
+     "title": "De minimis rate: up to 15% of MTDC",
+     "body_md": "VERIFIED: recipients/subrecipients without a current federal negotiated rate may elect up to 15% of modified total direct costs (MTDC), no documentation to justify, usable indefinitely, must use consistently for all federal awards until negotiating a rate; not for FAR cost-reimbursement contracts issued directly by federal government. Raised from 10% in 2024 revision effective Oct 1, 2024. MTDC includes salaries, fringe, materials/supplies, services, travel, first $50,000 of each subaward; excludes equipment, capital expenditures, patient care, rent, tuition, scholarships/fellowships, participant support, and subaward amounts over $50,000.",
+     "source_url": "https://www.ecfr.gov/current/title-2/section-200.414",
+     "source_name": "eCFR 2 CFR 200.414(f); 200.1 MTDC",
+     "as_of": "2026-12-25",
+     "verification": "official_source_read"
+    }
+   ]
+  },
+  {
+   "id": "logic-evaluation",
+   "title": "5. Logic models & evaluation plans",
+   "audience": "both",
+   "items": [
+    {
+     "id": "logic-model",
+     "title": "Logic model chain",
+     "body_md": "Inputs → activities → outputs (counts) → outcomes (changes) → impact, with assumptions/external factors. HUD example: logic model summarizes narrative, must be consistent with it, with quantifiable goals per activity.",
+     "source_url": "https://archives.hud.gov/funding/2010/icsgnofa.pdf",
+     "source_name": "HUD NOFA logic model (archives.hud.gov)",
+     "as_of": "2026-12-25",
+     "verification": "official_source_read"
+    },
+    {
+     "id": "eval-plan",
+     "title": "Evaluation plan",
+     "body_md": "For each outcome: indicator, baseline, target, data source/tool, frequency, responsible party, and how results trigger course correction. Distinguish outputs from outcomes; reviewer checks measurability and feasibility within period/budget.",
+     "source_url": "https://archives.hud.gov/funding/2010/icsgnofa.pdf",
+     "source_name": "HUD rating factor: evaluation",
+     "as_of": "2026-12-25",
+     "verification": "official_source_read"
+    }
+   ]
+  },
+  {
+   "id": "ehp-review",
+   "title": "6. Environmental / historic review (NEPA, Section 106, ESA)",
+   "audience": "both",
+   "items": [
+    {
+     "id": "ehp-triggers",
+     "title": "EHP review triggers",
+     "body_md": "Federal funding for construction, renovation, ground disturbance, facility retrofit, or work affecting historic properties/habitat triggers environmental & historic preservation review before project initiation. FEMA consolidates NEPA, NHPA, ESA and other authorities into one EHP review; recipients supply project/location info, photos, screening form.",
+     "source_url": "https://www.govinfo.gov/content/pkg/FR-2023-02-07/html/2023-02573.htm",
+     "source_name": "FEMA EHP Screening Form notice (Federal Register)",
+     "as_of": "2026-12-25",
+     "verification": "official_source_read"
+    },
+    {
+     "id": "nepa-106-esa",
+     "title": "NEPA / Section 106 / ESA basics",
+     "body_md": "NEPA: agency considers environmental effects, scaled (categorical exclusion → EA/FONSI → EIS). NHPA Section 106: consider effects on historic properties before approving/funding. ESA: protect listed species/critical habitat; agency consults FWS where impacts possible. Do not start ground-disturbing work before clearance — early start can jeopardize funding.",
+     "source_url": "https://www.govinfo.gov/content/pkg/FR-2023-02-07/html/2023-02573.htm",
+     "source_name": "FEMA EHP authorities",
+     "as_of": "2026-12-25",
+     "verification": "official_source_read"
+    }
+   ]
+  },
+  {
+   "id": "procurement",
+   "title": "7. Procurement standards (2 CFR 200.317–327)",
+   "audience": "both",
+   "items": [
+    {
+     "id": "proc-thresholds",
+     "title": "Verified thresholds (FAR-linked)",
+     "body_md": "2 CFR 200.1 ties thresholds to FAR 2.101. VERIFIED effective Oct 1, 2025: micro-purchase threshold $15,000 (was $10,000); simplified acquisition threshold $350,000 (was $250,000). Entities may set lower thresholds; micro-purchase may be self-certified up to $50,000 annually with documented justification (200.320(a)(1)(iv)); above that needs cognizant agency approval.",
+     "source_url": "https://www.acquisition.gov/threshold-changes",
+     "source_name": "Acquisition.gov FAR threshold changes Oct 1, 2025",
+     "as_of": "2026-12-25",
+     "verification": "official_source_read"
+    },
+    {
+     "id": "proc-methods",
+     "title": "Methods by dollar band",
+     "body_md": "≤ micro: no quotes required if price reasonable + documented, distribute among qualified suppliers. >micro to SAT (small/simplified purchase): price/rate quotations from adequate number of qualified sources. >SAT: formal sealed bids or proposals, public notice, cost/price analysis. Noncompetitive only for listed reasons (single source, emergency, agency approval, inadequate competition, ≤micro).",
+     "source_url": "https://www.acquisition.gov/threshold-changes",
+     "source_name": "2 CFR 200.320; FAR 2.101",
+     "as_of": "2026-12-25",
+     "verification": "official_source_read"
+    },
+    {
+     "id": "proc-file",
+     "title": "Procurement file",
+     "body_md": "Document method, quotes/bids, price reasonableness, conflicts, suspension/debarment check, and contract clauses (Appendix II). Reviewer/auditor reads the file, not intent.",
+     "source_url": "https://www.govinfo.gov/content/pkg/CFR-2026-title2-vol01/xhtml/CFR-2026-title2-vol01-part200-subpartF-subjectgroup-id494.html",
+     "source_name": "2 CFR Part 200",
+     "as_of": "2026-12-25",
+     "verification": "official_source_read"
+    }
+   ]
+  },
+  {
+   "id": "reporting-audit",
+   "title": "8. Reporting & Single Audit",
+   "audience": "both",
+   "items": [
+    {
+     "id": "single-audit",
+     "title": "Single Audit threshold: $1,000,000 expended",
+     "body_md": "VERIFIED: non-federal entity expending $1,000,000 or more in federal awards in its fiscal year must have single or program-specific audit (200.501(a)); below $1,000,000 exempt for that year except 200.503, records still available to agency/pass-through/GAO. Raised from $750,000; applies to fiscal years beginning on/after Oct 1, 2024. Test is expended, not awarded.",
+     "source_url": "https://www.govinfo.gov/content/pkg/CFR-2026-title2-vol01/xhtml/CFR-2026-title2-vol01-part200-subpartF-subjectgroup-id494.html",
+     "source_name": "govinfo CFR Title 2, 200.501 (2026-01-01)",
+     "as_of": "2026-12-25",
+     "verification": "official_source_read"
+    },
+    {
+     "id": "reporting",
+     "title": "Performance/financial reporting",
+     "body_md": "Report per award terms (commonly SF-425 financial, performance/progress reports); frequency set by agency/NOFO — universal schedule UNAVAILABLE. Submit audit reporting package to Federal Audit Clearinghouse within 30 days after auditor report receipt or 9 months after fiscal year-end, whichever earlier (200.512).",
+     "source_url": "https://www.govinfo.gov/content/pkg/CFR-2026-title2-vol01/xhtml/CFR-2026-title2-vol01-part200-subpartF-subjectgroup-id494.html",
+     "source_name": "2 CFR 200.512 via CFR",
+     "as_of": "2026-12-25",
+     "verification": "official_source_read"
+    }
+   ]
+  },
+  {
+   "id": "spoc-12372",
+   "title": "9. State SPOC / Executive Order 12372 routing",
+   "audience": "both",
+   "items": [
+    {
+     "id": "spoc-routing",
+     "title": "Intergovernmental review routing",
+     "body_md": "EO 12372: some programs subject to state intergovernmental review via State Single Point of Contact. Steps: (1) NOFO says program covered? If no, SF-424 item 19 = not covered. (2) State has SPOC and selected program? If no SPOC/not selected, submit directly to agency. (3) If selected, make application available to SPOC by state date and note date on SF-424. Indiana and Kentucky appear on SPOC lists in sources reviewed; current state contact must be re-verified from OMB list before routing.",
+     "source_url": "https://www.whitehouse.gov/wp-content/uploads/2023/06/SPOC-list-as-of-2023.pdf",
+     "source_name": "OMB SPOC list (whitehouse.gov, 2023) — re-verify current",
+     "as_of": "2026-12-25",
+     "verification": "official_source_read"
+    }
+   ]
+  },
+  {
+   "id": "rejection-reasons",
+   "title": "10. Common rejection reasons",
+   "audience": "both",
+   "items": [
+    {
+     "id": "reject-admin",
+     "title": "Administrative / responsiveness rejection",
+     "body_md": "Late receipt, ineligible entity, budget over cap, page-limit/format violations, missing required forms/attachments, inactive SAM, unresponsive to required program elements. These are screened before merit review.",
+     "source_url": "https://www.grants.gov/grantsws/rest/opportunity/att/download/355044",
+     "source_name": "Grants.gov NOFO completeness criteria",
+     "as_of": "2026-12-25",
+     "verification": "official_source_read"
+    },
+    {
+     "id": "reject-tech",
+     "title": "Technical rejection",
+     "body_md": "Grants.gov validation errors, bad attachment filenames/characters, wrong forms version, unsigned/unsubmitted workspace (saved ≠ submitted). Mitigation: submit 72h+ early, keep tracking + validation emails, fix and resubmit before deadline; only last on-time submission counts where NOFO so states.",
+     "source_url": "https://www.grants.gov/grantsws/rest/opportunity/att/download/355044",
+     "source_name": "Grants.gov submission guidance in NOFOs",
+     "as_of": "2026-12-25",
+     "verification": "official_source_read"
+    }
+   ]
+  },
+  {
+   "id": "reviewer-rubric",
+   "title": "11. Reviewer criteria / rubric (public examples)",
+   "audience": "reviewer",
+   "items": [
+    {
+     "id": "rubric-structure",
+     "title": "Rubric mirrors NOFO review section",
+     "body_md": "Reviewers score only published criteria/sub-criteria and weights in Application Review Information; responsiveness screen first, then merit (need, design, capacity, evaluation, budget). Do not invent criteria. Example weights are NOFO-specific — universal rubric UNAVAILABLE.",
+     "source_url": "https://www.grants.gov/grantsws/rest/opportunity/att/download/355044",
+     "source_name": "Grants.gov NOFO review section",
+     "as_of": "2026-12-25",
+     "verification": "official_source_read"
+    },
+    {
+     "id": "rubric-evidence",
+     "title": "Evidence-anchored scoring",
+     "body_md": "Score what is documented: eligibility proof, quantified need with sources, feasible timeline/staffing, measurable outcomes, budget-narrative alignment, match documentation, EHP readiness. Flag inconsistencies across SF-424, budget, narrative, logic model.",
+     "source_url": "https://archives.hud.gov/funding/2010/icsgnofa.pdf",
+     "source_name": "HUD rating factors example",
+     "as_of": "2026-12-25",
+     "verification": "official_source_read"
+    }
+   ]
+  },
+  {
+   "id": "computational-checklists",
+   "title": "12. Computational checklists",
+   "audience": "both",
+   "items": [
+    {
+     "id": "check-match",
+     "title": "Match % checklist",
+     "body_md": "Confirm denominator in NOFO (total project cost vs federal share) before computing — the two give different required match. See calculators.",
+     "source_url": "https://www.govinfo.gov/content/pkg/CFR-2026-title2-vol01/xhtml/CFR-2026-title2-vol01-part200-subpartF-subjectgroup-id494.html",
+     "source_name": "2 CFR 200.306",
+     "as_of": "2026-12-25",
+     "verification": "official_source_read"
+    },
+    {
+     "id": "check-crossfoot",
+     "title": "Budget cross-foot checklist",
+     "body_md": "Row sums = column sums = SF-424 totals = narrative totals; indirect base excludes MTDC exclusions; match lines documented and not double-counted.",
+     "source_url": "https://www.grants.gov/forms/forms-repository/sf-424-mandatory-family",
+     "source_name": "Grants.gov SF-424 family",
+     "as_of": "2026-12-25",
+     "verification": "official_source_read"
+    }
+   ]
+  }
+ ],
+ "calculators": [
+  {
+   "id": "match-percent",
+   "title": "Match % (both denominators)",
+   "formula": "If match = m% of TOTAL: match = federal/(1-m) - federal. If match = m% of FEDERAL: match = federal*m. Actual match % of total = match/(federal+match).",
+   "inputs": [
+    "federal_amount",
+    "match_rate",
+    "denominator: total|federal"
+   ],
+   "example": {
+    "inputs": {
+     "federal_amount": 200000,
+     "match_rate": 0.25,
+     "denominator": "total"
+    },
+    "output": {
+     "total_project_cost": 266667,
+     "required_match": 66667,
+     "note": "200000/0.75=266666.67→266667; match=66667. If 25% of federal instead: match=50000, total=250000 — a $16,667 difference. Confirm denominator in NOFO."
+    }
+   }
+  },
+  {
+   "id": "indirect-de-minimis",
+   "title": "Indirect cost (de minimis 15% MTDC)",
+   "formula": "MTDC = salaries+fringe+supplies+services+travel+min(each subaward,50000); exclude equipment/capital/rent/tuition/participant support/subaward>50k. Indirect = elected_rate (≤0.15) × MTDC.",
+   "inputs": [
+    "salaries",
+    "fringe",
+    "supplies_travel_services",
+    "subawards[]",
+    "excluded_costs",
+    "rate"
+   ],
+   "example": {
+    "inputs": {
+     "salaries": 120000,
+     "fringe": 30000,
+     "supplies_travel_services": 15000,
+     "subaward": 80000,
+     "equipment_excluded": 40000,
+     "rate": 0.15
+    },
+    "output": {
+     "mtdc": 215000,
+     "indirect": 32250,
+     "note": "120000+30000+15000+50000(first 50k of subaward)=215000; ×0.15=32250. Equipment excluded."
+    }
+   }
+  },
+  {
+   "id": "deadline-safe-date",
+   "title": "Deadline safe-date",
+   "formula": "safe_submit = deadline − 3 business days (72h validation buffer); internal_complete = safe_submit − 2 business days for signatures/QA. Convert deadline to local time from Eastern.",
+   "inputs": [
+    "deadline_eastern",
+    "buffer_business_days"
+   ],
+   "example": {
+    "inputs": {
+     "deadline_eastern": "2027-03-01 23:59 ET (Monday)",
+     "buffer_business_days": 3
+    },
+    "output": {
+     "safe_submit": "2027-02-24 (Wednesday, 3 business days prior: Feb 26 Fri, Feb 25 Thu, Feb 24 Wed)",
+     "note": "Illustrative arithmetic only; actual NOFO deadline controls. Verify weekday for real date before use."
+    }
+   }
+  },
+  {
+   "id": "budget-crossfoot",
+   "title": "Budget cross-foot",
+   "formula": "For each object class row: federal+nonfederal=total. Sum(rows)=grand total. Grand total must equal SF-424 total and narrative total; difference must be 0.",
+   "inputs": [
+    "rows[{category,federal,nonfederal}]",
+    "sf424_total"
+   ],
+   "example": {
+    "inputs": {
+     "row_totals": [
+      180000,
+      45000,
+      12000,
+      0,
+      8000,
+      60000,
+      0,
+      5000
+     ],
+     "sf424_total": 310000
+    },
+    "output": {
+     "sum_rows": 310000,
+     "difference": 0,
+     "pass": true,
+     "note": "180000+45000+12000+0+8000+60000+0+5000=310000."
+    }
+   }
+  },
+  {
+   "id": "single-audit-test",
+   "title": "Single Audit test",
+   "formula": "If federal_awards_expended_in_fiscal_year >= 1000000 → single/program-specific audit required (FY beginning on/after 2024-10-01); else exempt that year, records available.",
+   "inputs": [
+    "federal_expended",
+    "fiscal_year_start"
+   ],
+   "example": {
+    "inputs": {
+     "federal_expended": 1040000,
+     "fiscal_year_start": "2025-07-01"
+    },
+    "output": {
+     "audit_required": true,
+     "note": "1040000 ≥ 1000000."
+    }
+   }
+  }
+ ],
+ "templates": [
+  {
+   "id": "project-packet",
+   "title": "DRAFT — Project packet outline",
+   "body_md": "**DRAFT template — not an official form.**\n1. Cover: applicant, UEI, Assistance Listing, NOFO #, deadline (ET), authorized rep.\n2. Eligibility proof checklist. 3. Need (sourced data). 4. Design/activities/timeline. 5. Logic model + evaluation. 6. Budget + narrative + match docs. 7. EHP screening. 8. SPOC routing note. 9. Letters/MOUs. 10. SF-424 family + assurances."
+  },
+  {
+   "id": "budget-worksheet",
+   "title": "DRAFT — Budget worksheet",
+   "body_md": "**DRAFT template.**\n| Category | Federal | Non-federal/match | Total | Basis/justification |\n|---|---:|---:|---:|---|\n| Personnel | | | | FTE × rate |\n| Fringe | | | | % of personnel |\n| Travel | | | | trips × unit cost |\n| Equipment (≥ threshold per 200.1/NOFO) | | | | quotes |\n| Supplies | | | | |\n| Contractual/subawards | | | | procurement method |\n| Construction | | | | SF-424C tie |\n| Other | | | | |\n| Indirect (rate × MTDC base shown) | | | | NICRA or de minimis ≤15% |\n| **TOTAL (cross-foot = SF-424)** | | | | diff must = 0 |"
+  },
+  {
+   "id": "logic-model-table",
+   "title": "DRAFT — Logic model table",
+   "body_md": "**DRAFT template.**\n| Inputs | Activities | Outputs | Short-term outcomes | Long-term outcomes | Indicator / target / source |\n|---|---|---|---|---|---|\n| staff, funds, partners | what you do | counts delivered | changes in knowledge/behavior | conditions improved | measurable, baseline → target |"
+  },
+  {
+   "id": "los-request",
+   "title": "DRAFT — Letter-of-support request",
+   "body_md": "**DRAFT template.** Subject: Support letter request — [project], [NOFO], due [date].\nDear [name]: We are applying to [agency/program] for [purpose, amount, period] serving [population/place]. A letter on your letterhead stating (1) who you are, (2) need you observe, (3) specific support/commitment (not generic praise), (4) contact for verification, by [internal date, ≥5 days before deadline] would strengthen the application. Draft points attached for your editing — please use your own words and sign only what is accurate. Thank you, [applicant, UEI, contact]."
+  }
+ ]
+}

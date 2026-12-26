@@ -1,0 +1,283 @@
+{
+ "state": "OR",
+ "state_fips": "41",
+ "as_of": "2026-12-25",
+ "schema": "tristate.sources.v1",
+ "honesty": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+ "entries": [
+  {
+   "id": "us-or-grants-spoc",
+   "state": "OR",
+   "state_fips": "41",
+   "category": "grants_spoc",
+   "name": null,
+   "url": null,
+   "domain": null,
+   "official": false,
+   "discovered_via": "Oregon SOS Blue Book agency list + Oregon.gov documents + browser.search site:oregon.gov 2026-12-25",
+   "verified_live_date": null,
+   "verification_level": "unavailable",
+   "notes": "OMB EO 12372 SPOC list (July 2026, via DOJ OJP) does not list this jurisdiction; it has chosen not to participate and has no SPOC. Searched official portals and browser.search 2026-12-25."
+  },
+  {
+   "id": "us-or-emergency-management",
+   "state": "OR",
+   "state_fips": "41",
+   "category": "emergency_management",
+   "name": "Oregon Department of Emergency Management",
+   "url": "https://oregon.gov/oem",
+   "domain": "oregon.gov",
+   "official": true,
+   "discovered_via": "Oregon SOS Blue Book agency list + Oregon.gov documents + browser.search site:oregon.gov 2026-12-25",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened oregon.gov/oem: 'Oregon Department of Emergency Management', grants/preparedness confirms identity+emergency_management."
+   }
+  },
+  {
+   "id": "us-or-housing-community",
+   "state": "OR",
+   "state_fips": "41",
+   "category": "housing_community",
+   "name": "Oregon Housing and Community Services",
+   "url": "https://oregon.gov/ohcs",
+   "domain": "oregon.gov",
+   "official": true,
+   "discovered_via": "Oregon SOS Blue Book agency list + Oregon.gov documents + browser.search site:oregon.gov 2026-12-25",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened oregon.gov/ohcs: Oregon Housing and Community Services, stable/affordable housing confirms identity+housing_community."
+   }
+  },
+  {
+   "id": "us-or-transportation",
+   "state": "OR",
+   "state_fips": "41",
+   "category": "transportation",
+   "name": "Oregon Department of Transportation",
+   "url": "https://www.oregon.gov/odot/",
+   "domain": "oregon.gov",
+   "official": true,
+   "discovered_via": "Oregon SOS Blue Book agency list + Oregon.gov documents + browser.search site:oregon.gov 2026-12-25",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened oregon.gov/odot/: 'Oregon Department of Transportation' confirms identity+transportation."
+   }
+  },
+  {
+   "id": "us-or-environment-water",
+   "state": "OR",
+   "state_fips": "41",
+   "category": "environment_water",
+   "name": "Oregon Department of Environmental Quality",
+   "url": "https://www.oregon.gov/deq/",
+   "domain": "oregon.gov",
+   "official": true,
+   "discovered_via": "Oregon SOS Blue Book agency list + Oregon.gov documents + browser.search site:oregon.gov 2026-12-25",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened oregon.gov/deq/: Oregon Department of Environmental Quality, air/land/water protection confirms identity+environment_water."
+   }
+  },
+  {
+   "id": "us-or-agriculture",
+   "state": "OR",
+   "state_fips": "41",
+   "category": "agriculture",
+   "name": "Oregon Department of Agriculture",
+   "url": "https://www.oregon.gov/oda/",
+   "domain": "oregon.gov",
+   "official": true,
+   "discovered_via": "Oregon SOS Blue Book agency list + Oregon.gov documents + browser.search site:oregon.gov 2026-12-25",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened oregon.gov/oda/: loads as 'ODA : State of Oregon' with agricultural disputes contact, but extracted text is thin and does not spell out Department of Agriculture; identity+category only partially read."
+   }
+  },
+  {
+   "id": "us-or-education",
+   "state": "OR",
+   "state_fips": "41",
+   "category": "education",
+   "name": "Oregon Department of Education",
+   "url": "https://www.oregon.gov/ode/",
+   "domain": "oregon.gov",
+   "official": true,
+   "discovered_via": "Oregon SOS Blue Book agency list + Oregon.gov documents + browser.search site:oregon.gov 2026-12-25",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened oregon.gov/ode/: 'Oregon Department of Education' confirms identity+education."
+   }
+  },
+  {
+   "id": "us-or-health-human-services",
+   "state": "OR",
+   "state_fips": "41",
+   "category": "health_human_services",
+   "name": "Oregon Health Authority",
+   "url": "https://www.oregon.gov/oha/",
+   "domain": "oregon.gov",
+   "official": true,
+   "discovered_via": "Oregon SOS Blue Book agency list + Oregon.gov documents + browser.search site:oregon.gov 2026-12-25",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Human services counterpart: Oregon Department of Human Services. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened oregon.gov/oha/: 'Oregon Health Authority', Oregon Health Plan confirms identity+health_human_services."
+   }
+  },
+  {
+   "id": "us-or-economic-development",
+   "state": "OR",
+   "state_fips": "41",
+   "category": "economic_development",
+   "name": "Business Oregon (Oregon Business Development Department)",
+   "url": "https://www.oregon.gov/biz/",
+   "domain": "oregon.gov",
+   "official": true,
+   "discovered_via": "Oregon SOS Blue Book agency list + Oregon.gov documents + browser.search site:oregon.gov 2026-12-25",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Also biz.oregon.gov. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened oregon.gov/biz/: Business Oregon, economic development/grants/loans confirms identity+economic_development."
+   }
+  },
+  {
+   "id": "us-or-library-archives",
+   "state": "OR",
+   "state_fips": "41",
+   "category": "library_archives",
+   "name": "State Library of Oregon",
+   "url": "https://www.oregon.gov/library/",
+   "domain": "oregon.gov",
+   "official": true,
+   "discovered_via": "Oregon SOS Blue Book agency list + Oregon.gov documents + browser.search site:oregon.gov 2026-12-25",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Digital collections at digitalcollections.library.oregon.gov. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened oregon.gov/library/: loads with title 'State Library of Oregon' but extracted body is only the official-website notice; identity read, category content thin."
+   }
+  },
+  {
+   "id": "us-or-energy",
+   "state": "OR",
+   "state_fips": "41",
+   "category": "energy",
+   "name": "Oregon Department of Energy",
+   "url": "https://www.oregon.gov/energy/",
+   "domain": "oregon.gov",
+   "official": true,
+   "discovered_via": "Oregon SOS Blue Book agency list + Oregon.gov documents + browser.search site:oregon.gov 2026-12-25",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened oregon.gov/energy/: Oregon Dept. of Energy (ODOE), energy strategy/incentives confirms identity+energy."
+   }
+  },
+  {
+   "id": "us-or-broadband",
+   "state": "OR",
+   "state_fips": "41",
+   "category": "broadband",
+   "name": "Oregon Broadband Office",
+   "url": "https://www.oregon.gov/biz/programs/Oregon_Broadband_Office/Pages/default.aspx",
+   "domain": "oregon.gov",
+   "official": true,
+   "discovered_via": "Oregon SOS Blue Book agency list + Oregon.gov documents + browser.search site:oregon.gov 2026-12-25",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Portal also described as broadband.oregon.gov in official documents. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened Oregon Broadband Office page: BEAD/broadband deployment grants confirms identity+broadband."
+   }
+  },
+  {
+   "id": "us-or-governor-legislature",
+   "state": "OR",
+   "state_fips": "41",
+   "category": "governor_legislature",
+   "name": "Office of the Governor of Oregon",
+   "url": "https://www.oregon.gov/gov/",
+   "domain": "oregon.gov",
+   "official": true,
+   "discovered_via": "Oregon SOS Blue Book agency list + Oregon.gov documents + browser.search site:oregon.gov 2026-12-25",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Legislature at oregonlegislature.gov. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened oregon.gov/gov/: loads with title 'Governor of Oregon: Governor Tina Kotek' but body extraction is only official-website notice; identity read, content thin."
+   }
+  },
+  {
+   "id": "us-or-open-data",
+   "state": "OR",
+   "state_fips": "41",
+   "category": "open_data",
+   "name": "Oregon Open Data Portal",
+   "url": "https://data.oregon.gov/",
+   "domain": "data.oregon.gov",
+   "official": true,
+   "discovered_via": "Oregon SOS Blue Book agency list + Oregon.gov documents + browser.search site:oregon.gov 2026-12-25",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened data.oregon.gov: loads with title 'Oregon's Open Data Portal' but no readable dataset content extracted; identity read, content thin."
+   }
+  }
+ ]
+}

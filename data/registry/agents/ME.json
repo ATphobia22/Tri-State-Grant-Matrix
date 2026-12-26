@@ -1,0 +1,55 @@
+{
+ "schema": "icare.state-agent.v1",
+ "agent_id": "agent-me",
+ "jurisdiction_code": "ME",
+ "jurisdiction_name": "ME",
+ "state_fips": "23",
+ "role": "state steward: auto-update, verify, propose fixes; human approves",
+ "registry": "site/data/national/sources/23.json",
+ "sources_owned": [
+  "us-me-grants-spoc",
+  "us-me-emergency-management",
+  "us-me-housing-community",
+  "us-me-transportation",
+  "us-me-environment-water",
+  "us-me-agriculture",
+  "us-me-education",
+  "us-me-health-human-services",
+  "us-me-economic-development",
+  "us-me-library-archives",
+  "us-me-energy",
+  "us-me-broadband",
+  "us-me-governor-legislature",
+  "us-me-open-data"
+ ],
+ "schedule": {
+  "cadence_hours": 24,
+  "rotation_slot_utc": 3,
+  "slot_anchor": "slot = (utc_hour // 6) matches rotation_slot_utc",
+  "runtime": "github-actions steward.py (zero-dollar); worker cron dispatcher prepared"
+ },
+ "checks": [
+  "liveness",
+  "redirect_canonical",
+  "content_hash_change",
+  "deadline_scan"
+ ],
+ "auto_fix_policy": "safe canonical redirect only, with evidence; all else human review queue",
+ "counts": {
+  "owned": 14,
+  "registered": 14,
+  "unavailable": 0,
+  "connected": 0,
+  "human_verified": 0,
+  "listed": 14,
+  "broken": 0,
+  "stale": 0
+ },
+ "status": "registered",
+ "last_run": null,
+ "last_verified": null,
+ "next_run_slot_utc": 3,
+ "evidence_log": "site/data/agents/evidence/ME.json",
+ "review_queue": [],
+ "honesty": "Listed/connected is source identity only; never proof of facilities, coverage, or eligibility."
+}

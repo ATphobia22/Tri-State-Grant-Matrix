@@ -1,0 +1,253 @@
+{
+ "state": "AZ",
+ "state_fips": "04",
+ "as_of": "2026-12-25",
+ "schema": "tristate.sources.v1",
+ "honesty": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+ "entries": [
+  {
+   "id": "us-az-grants-spoc",
+   "state": "AZ",
+   "state_fips": "04",
+   "category": "grants_spoc",
+   "name": "Arizona Governor's OSPB Grants and Federal Resources",
+   "url": "https://ospb.az.gov/grants-reporting",
+   "domain": "ospb.az.gov",
+   "official": true,
+   "discovered_via": "OMB EO 12372 SPOC list via browser.search + official page",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "OMB July 2026 SPOC list: OSPB, Office of the Governor. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened ospb.az.gov/grants-reporting: AZ Governor's Strategic Planning & Budgeting grants reporting page confirms grants_spoc identity/category."
+   }
+  },
+  {
+   "id": "us-az-emergency-management",
+   "state": "AZ",
+   "state_fips": "04",
+   "category": "emergency_management",
+   "name": "Arizona Dept. of Emergency and Military Affairs",
+   "url": "https://dema.az.gov/",
+   "domain": "dema.az.gov",
+   "official": true,
+   "discovered_via": "NEMA pointer + browser.search cross-check to official site",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "listed",
+   "notes": "Tribal relations page on dema.az.gov. Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+  },
+  {
+   "id": "us-az-housing-community",
+   "state": "AZ",
+   "state_fips": "04",
+   "category": "housing_community",
+   "name": "Arizona Department of Housing",
+   "url": "https://housing.az.gov/",
+   "domain": "housing.az.gov",
+   "official": true,
+   "discovered_via": "NCSHA directory pointer + browser.search cross-check",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "listed",
+   "notes": "NCSHA lists ADOH as HFA. Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+  },
+  {
+   "id": "us-az-transportation",
+   "state": "AZ",
+   "state_fips": "04",
+   "category": "transportation",
+   "name": "Arizona Department of Transportation",
+   "url": "https://azdot.gov/",
+   "domain": "azdot.gov",
+   "official": true,
+   "discovered_via": "AASHTO/state DOT pointer + browser.search cross-check",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "listed",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+  },
+  {
+   "id": "us-az-environment-water",
+   "state": "AZ",
+   "state_fips": "04",
+   "category": "environment_water",
+   "name": "Arizona Department of Environmental Quality",
+   "url": "https://www.azdeq.gov/",
+   "domain": "azdeq.gov",
+   "official": true,
+   "discovered_via": "ECOS member pointer + browser.search cross-check",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "listed",
+   "notes": "ECOS member agency. Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+  },
+  {
+   "id": "us-az-agriculture",
+   "state": "AZ",
+   "state_fips": "04",
+   "category": "agriculture",
+   "name": "Arizona Department of Agriculture",
+   "url": "https://agriculture.az.gov/",
+   "domain": "agriculture.az.gov",
+   "official": true,
+   "discovered_via": "NASDA member pointer + browser.search cross-check",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "NASDA member. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened agriculture.az.gov: Arizona Department of Agriculture mission/farming-ranching content confirms identity+agriculture."
+   }
+  },
+  {
+   "id": "us-az-education",
+   "state": "AZ",
+   "state_fips": "04",
+   "category": "education",
+   "name": "Arizona Department of Education",
+   "url": "https://www.azed.gov/",
+   "domain": "azed.gov",
+   "official": true,
+   "discovered_via": "official state portal/agency directory + browser.search cross-check",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened azed.gov: Arizona Department of Education, State Superintendent confirms identity+education."
+   }
+  },
+  {
+   "id": "us-az-health-human-services",
+   "state": "AZ",
+   "state_fips": "04",
+   "category": "health_human_services",
+   "name": "Arizona Department of Health Services",
+   "url": "https://www.azdhs.gov/",
+   "domain": "azdhs.gov",
+   "official": true,
+   "discovered_via": "official state portal/agency directory + browser.search cross-check",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "DES administers many human-services programs. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened azdhs.gov: 'Arizona Department of Health Services', public health topics confirms identity+health_human_services."
+   }
+  },
+  {
+   "id": "us-az-economic-development",
+   "state": "AZ",
+   "state_fips": "04",
+   "category": "economic_development",
+   "name": "Arizona Commerce Authority",
+   "url": "https://www.azcommerce.com/",
+   "domain": "azcommerce.com",
+   "official": true,
+   "discovered_via": "official state portal/agency directory + browser.search cross-check",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened azcommerce.com: 'Arizona Commerce Authority', business relocation/expansion confirms identity+economic_development."
+   }
+  },
+  {
+   "id": "us-az-library-archives",
+   "state": "AZ",
+   "state_fips": "04",
+   "category": "library_archives",
+   "name": "Arizona State Library, Archives and Public Records",
+   "url": "https://azlibrary.gov/",
+   "domain": "azlibrary.gov",
+   "official": true,
+   "discovered_via": "official state portal/agency directory + browser.search cross-check",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened azlibrary.gov: 'Arizona State Library', collections/research guides confirms identity+library_archives."
+   }
+  },
+  {
+   "id": "us-az-energy",
+   "state": "AZ",
+   "state_fips": "04",
+   "category": "energy",
+   "name": null,
+   "url": null,
+   "domain": null,
+   "official": false,
+   "discovered_via": "browser.search (association directories, USA.gov/official portals cross-check)",
+   "verified_live_date": null,
+   "verification_level": "unavailable",
+   "notes": "Searched state energy office; functions split (Commerce Authority/Corporation Commission), no standalone official energy-office URL verified in this pass."
+  },
+  {
+   "id": "us-az-broadband",
+   "state": "AZ",
+   "state_fips": "04",
+   "category": "broadband",
+   "name": "Arizona State Broadband Office (ConnectAllAZ)",
+   "url": "https://www.azcommerce.com/broadband/about/",
+   "domain": "azcommerce.com",
+   "official": true,
+   "discovered_via": "official state portal/agency directory + browser.search cross-check",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened azcommerce.com/broadband/about/: Arizona State Broadband Office/ConnectAllAZ/BEAD confirms identity+broadband."
+   }
+  },
+  {
+   "id": "us-az-governor-legislature",
+   "state": "AZ",
+   "state_fips": "04",
+   "category": "governor_legislature",
+   "name": "Office of the Arizona Governor",
+   "url": "https://azgovernor.gov/",
+   "domain": "azgovernor.gov",
+   "official": true,
+   "discovered_via": "official state portal/agency directory + browser.search cross-check",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Tribal: Governor's Office on Tribal Relations (gotr.azgovernor.gov) found in search. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened azgovernor.gov: 'Office of the Arizona Governor Katie Hobbs' confirms identity+governor_legislature."
+   }
+  },
+  {
+   "id": "us-az-open-data",
+   "state": "AZ",
+   "state_fips": "04",
+   "category": "open_data",
+   "name": null,
+   "url": null,
+   "domain": null,
+   "official": false,
+   "discovered_via": "browser.search (association directories, USA.gov/official portals cross-check)",
+   "verified_live_date": null,
+   "verification_level": "unavailable",
+   "notes": "Searched statewide open data portal; AZGeo geospatial clearinghouse found, no general official portal URL verified."
+  }
+ ]
+}

@@ -24,11 +24,36 @@
 // jurisdiction_type applicant-type filter. A type match is a search
 // filter, never an eligibility determination; unreviewed programs
 // (applicant_types: null) are counted and reported, never guessed.
+//
+// i-CARE GODFirst Edition v2.3 adds connector architecture (src/connectors.mjs): anonymous
+// read-only USA aggregation GET /v1/usa/{state}/overview|opportunities|
+// sources (alias /api/usa/...) joining the national source-registry
+// shards with the bundled catalog, plus the single non-GET route
+// POST /v1/sync/{source_id} (admin-token gated, fails closed with
+// 503 until SYNC_ADMIN_TOKEN is set) running the no-auth Grants.gov /
+// OpenFEMA connectors into D1 source_evidence. Cron also refreshes
+// those connectors behind a 6-hour stampede guard. All v2.2 routes
+// and semantics are preserved unchanged.
 
-export const SOURCE_VERSION = "2.2.0";
+import {
+  handleSync,
+  handleUsaOpportunities,
+  handleUsaOverview,
+  handleUsaSources,
+  maybeRefreshConnectors,
+} from "./connectors.mjs";
 
-const SITE = "https://atphobia22.github.io/Tri-State-Grant-Matrix/";
-const ORIGIN = "https://atphobia22.github.io";
+export const SOURCE_VERSION = "2.3.0";
+
+// Frontend + published snapshots live on Cloudflare Pages (free tier).
+// The GitHub repo is private, so GitHub Pages no longer serves the site;
+// Cloudflare Pages deploys site/ from the private repo on every push to
+// main, including the daily monitor-workflow snapshot commits.
+const SITE = "https://tri-state-grant-matrix.pages.dev/";
+const ORIGIN = "https://tri-state-grant-matrix.pages.dev";
+// Legacy GitHub Pages origin stays authorized during the transition so
+// any cached copy of the old frontend keeps working.
+const LEGACY_ORIGIN = "https://atphobia22.github.io";
 const FIPS = ["18129", "18163", "18051", "18173", "17193", "17059", "17185", "21101", "21225"];
 const ACCEPTED = new Set(["REACHABLE", "CHANGED", "BLOCKED", "MISSING", "UNAVAILABLE", "REDIRECT", "PARTIAL", "ACCESS_RESTRICTED", "NOT_FOUND"]);
 const AUDIT_ORIGINS = new Set(["grant_links", "county_archives"]);
@@ -67,11 +92,13 @@ function corsHeaders(request, env) {
     "x-grant-matrix-source": SOURCE_VERSION,
   };
   const origin = request.headers.get("Origin");
-  const authorized = env.PUBLIC_ORIGIN || ORIGIN;
-  if (origin === authorized) {
-    headers["access-control-allow-origin"] = authorized;
-    headers["access-control-allow-methods"] = "GET, HEAD, OPTIONS";
-    headers["access-control-allow-headers"] = "Content-Type";
+  // PUBLIC_ORIGIN may be a comma-separated allowlist.
+  const authorized = String(env.PUBLIC_ORIGIN || ORIGIN + "," + LEGACY_ORIGIN)
+    .split(",").map((o) => o.trim()).filter(Boolean);
+  if (origin && authorized.includes(origin)) {
+    headers["access-control-allow-origin"] = origin;
+    headers["access-control-allow-methods"] = "GET, HEAD, POST, OPTIONS";
+    headers["access-control-allow-headers"] = "Content-Type, Authorization";
     headers["vary"] = "Origin";
   }
   return headers;
@@ -109,6 +136,14 @@ async function first(db, sql, params = []) {
 
 function details(row) {
   return JSON.parse(row.record_json);
+}
+
+function safeDecode(value) {
+  try {
+    return decodeURIComponent(value);
+  } catch {
+    return value; // malformed encoding: downstream validation 404s it
+  }
 }
 
 function validQuery(value, max) {
@@ -218,8 +253,13 @@ function mapAuditRows(origin, raw) {
   return rows;
 }
 
-async function fetchSnapshot(fetcher, path) {
-  const res = await fetcher(SITE + "data/" + path, { headers: { Accept: "application/json" } });
+function siteBase(env) {
+  const base = String(env?.PUBLIC_SITE_URL || SITE);
+  return base.endsWith("/") ? base : base + "/";
+}
+
+async function fetchSnapshot(fetcher, path, env) {
+  const res = await fetcher(siteBase(env) + "data/" + path, { headers: { Accept: "application/json" } });
   if (!res.ok) throw Error("Published snapshot unavailable: " + path);
   const length = Number(res.headers.get("content-length") || 0);
   if (length > MAX_SNAPSHOT_BYTES) throw Error("Published snapshot exceeds byte cap");
@@ -236,14 +276,14 @@ export async function importPublishedAudits(env, fetcher = fetch) {
     { origin: "county_archives", path: "public-records-audit.json" },
   ]) {
     try {
-      const data = await fetchSnapshot(fetcher, entry.path);
+      const data = await fetchSnapshot(fetcher, entry.path, env);
       if (!isValidStamp(data.last_run)) throw Error("Published audit has no dated run");
       const rows = mapAuditRows(entry.origin, data);
       if (!rows.length) throw Error("Empty published source observations");
       const d = env.GRANTS_DB;
       await d
         .prepare("INSERT OR IGNORE INTO audit_runs(origin,observed_at,source_url,entries) VALUES(?,?,?,?)")
-        .bind(entry.origin, data.last_run, SITE + "data/" + entry.path, rows.length)
+        .bind(entry.origin, data.last_run, siteBase(env) + "data/" + entry.path, rows.length)
         .run();
       for (let i = 0; i < rows.length; i += 20) {
         await d.batch(
@@ -269,7 +309,7 @@ export async function importPublishedAudits(env, fetcher = fetch) {
 
 export async function importDiscoverySnapshot(env, fetcher = fetch, now = new Date()) {
   if (!env.GRANTS_DB) throw Error("D1 binding not configured");
-  const snapshot = await fetchSnapshot(fetcher, "discovery.json");
+  const snapshot = await fetchSnapshot(fetcher, "discovery.json", env);
   const rows = filterDiscoverySnapshot(snapshot, now);
   if (!rows.length) throw Error("Discovery snapshot produced no usable opportunities");
   const d = env.GRANTS_DB;
@@ -313,8 +353,9 @@ export async function importDiscoverySnapshot(env, fetcher = fetch, now = new Da
 // re-import of the published snapshots starts via ctx.waitUntil and
 // the current data is served immediately (stale-while-revalidate), so
 // visitors never wait on upstream fetches. No credential is involved:
-// the snapshots are public files on the Pages site, and the GitHub
-// monitor workflows (not this Worker) are what refresh those files.
+// the snapshots are public files on the Cloudflare Pages site, and the
+// GitHub monitor workflows (not this Worker) refresh those files by
+// committing to the private repo, which Pages then redeploys.
 // A per-isolate attempt guard stops visitor stampedes.
 export const REFRESH_AFTER_MS = 6 * 60 * 60 * 1000;
 const REFRESH_ATTEMPT_GUARD_MS = 15 * 60 * 1000;
@@ -368,7 +409,42 @@ export function createHandler({ catalog, archive, jurisdictions = null, fetcher 
   async function handle(request, env, ctx) {
     const path = new URL(request.url);
     if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: corsHeaders(request, env) });
+    // v2.3: the only non-GET route. Admin-token gated inside
+    // handleSync (503 UNAVAILABLE until SYNC_ADMIN_TOKEN is set,
+    // 401 without a matching Bearer token). Every other non-GET/HEAD
+    // request keeps the v2.2 read-only 405.
+    const syncMatch = path.pathname.match(/^\/v1\/sync\/([^/]+)$/);
+    if (syncMatch) {
+      if (request.method !== "POST") return problem(request, env, 405, "Sync requires POST");
+      const sync = await handleSync({
+        sourceId: safeDecode(syncMatch[1]),
+        request,
+        env,
+        fetcher,
+      });
+      return response(request, env, sync.body, sync.status);
+    }
     if (!["GET", "HEAD"].includes(request.method)) return problem(request, env, 405, "Read-only public API");
+    // v2.3 USA aggregation: registry shards (Pages) + bundled
+    // catalog, no D1 required, fail-open per shard. /api/usa/... is
+    // an alias of /v1/usa/... with identical payloads.
+    const usaMatch = path.pathname.match(/^\/(?:v1|api)\/usa\/([^/]+)\/(overview|opportunities|sources)$/);
+    if (usaMatch) {
+      const args = {
+        state: safeDecode(usaMatch[1]),
+        env,
+        fetcher,
+        catalog,
+        params: path.searchParams,
+      };
+      const usa =
+        usaMatch[2] === "overview"
+          ? await handleUsaOverview(args)
+          : usaMatch[2] === "opportunities"
+            ? await handleUsaOpportunities(args)
+            : await handleUsaSources(args);
+      return response(request, env, usa.body, usa.status);
+    }
     if (!env.GRANTS_DB) return problem(request, env, 503, "D1 database binding not configured");
     const db = env.GRANTS_DB;
     try {
@@ -673,7 +749,21 @@ export function createHandler({ catalog, archive, jurisdictions = null, fetcher 
       return handle(request, env, ctx);
     },
     scheduled(_controller, env, ctx) {
-      ctx.waitUntil(runScheduledImports(env));
+      // Existing snapshot imports, plus the v2.3 no-auth connector
+      // refresh (Grants.gov / OpenFEMA -> source_evidence) behind its
+      // own 6-hour stampede guard. allSettled: one failing leg never
+      // blocks the other, and failures are logged, never silent.
+      ctx.waitUntil(
+        Promise.allSettled([
+          runScheduledImports(env),
+          maybeRefreshConnectors(env, ctx, fetcher, { inline: true }),
+        ]).then((results) => {
+          for (const r of results) {
+            if (r.status === "rejected")
+              console.error(JSON.stringify({ event: "scheduled_leg_failed", error: r.reason?.name || "Error" }));
+          }
+        }),
+      );
     },
     handle,
   };

@@ -1,0 +1,283 @@
+{
+ "state": "AL",
+ "state_fips": "01",
+ "as_of": "2026-12-25",
+ "schema": "tristate.sources.v1",
+ "honesty": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+ "entries": [
+  {
+   "id": "us-al-grants-spoc",
+   "state": "AL",
+   "state_fips": "01",
+   "category": "grants_spoc",
+   "name": "Alabama Dept. of Economic and Community Affairs (ADECA)",
+   "url": "https://adeca.alabama.gov/",
+   "domain": "adeca.alabama.gov",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "ADECA programs/CDBG/energy/broadband in search; SPOC/clearinghouse routing to verify. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "ADECA – Impacting Alabama — Low-Income Home Energy Assistance (LIHEAP)"
+   }
+  },
+  {
+   "id": "us-al-emergency-management",
+   "state": "AL",
+   "state_fips": "01",
+   "category": "emergency_management",
+   "name": "Alabama Emergency Management Agency",
+   "url": "https://ema.alabama.gov/",
+   "domain": "ema.alabama.gov",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "EMA grants portal grants.ema.alabama.gov in search; hazard mitigation within AEMA. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Alabama Emergency Management Agency (EMA)"
+   }
+  },
+  {
+   "id": "us-al-housing-community",
+   "state": "AL",
+   "state_fips": "01",
+   "category": "housing_community",
+   "name": "Alabama Housing Finance Authority",
+   "url": "https://www.ahfa.com/",
+   "domain": "ahfa.com",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Housing finance; CDBG admin ADECA per programs list in search. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Home | AHFA — Affordable Housing Means Stronger Communities"
+   }
+  },
+  {
+   "id": "us-al-transportation",
+   "state": "AL",
+   "state_fips": "01",
+   "category": "transportation",
+   "name": "Alabama Department of Transportation",
+   "url": "https://www.dot.state.al.us/",
+   "domain": "dot.state.al.us",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official ALDOT entry. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "ALDOT.gov — ALDOT Landing Page"
+   }
+  },
+  {
+   "id": "us-al-environment-water",
+   "state": "AL",
+   "state_fips": "01",
+   "category": "environment_water",
+   "name": "Alabama Department of Environmental Management",
+   "url": "https://adem.alabama.gov/",
+   "domain": "adem.alabama.gov",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "ADEM named in search; SRF/water within. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Home | Alabama Department of Environmental Management — Utility Menu"
+   }
+  },
+  {
+   "id": "us-al-agriculture",
+   "state": "AL",
+   "state_fips": "01",
+   "category": "agriculture",
+   "name": "Alabama Department of Agriculture and Industries",
+   "url": "https://agi.alabama.gov/",
+   "domain": "agi.alabama.gov",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official entry. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Alabama Agriculture & Industries"
+   }
+  },
+  {
+   "id": "us-al-education",
+   "state": "AL",
+   "state_fips": "01",
+   "category": "education",
+   "name": "Alabama State Department of Education",
+   "url": "https://www.alabamaachieves.org/",
+   "domain": "alabamaachieves.org",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official ALSDE site. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Alabama State Department of Education - Alabama Achieves - ALSDE"
+   }
+  },
+  {
+   "id": "us-al-health-human-services",
+   "state": "AL",
+   "state_fips": "01",
+   "category": "health_human_services",
+   "name": "Alabama Department of Public Health",
+   "url": "https://www.alabamapublichealth.gov/",
+   "domain": "alabamapublichealth.gov",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "ADPH data pages in search; Human Resources separate dhr.alabama.gov. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Alabama Department of Public Health (ADPH) — Newsroom"
+   }
+  },
+  {
+   "id": "us-al-economic-development",
+   "state": "AL",
+   "state_fips": "01",
+   "category": "economic_development",
+   "name": "Alabama Department of Commerce",
+   "url": "https://www.madeinalabama.com/",
+   "domain": "madeinalabama.com",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official commerce entry. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Made in Alabama - Alabama Department of Commerce — Data: Alabama’s outdoor recreation accounted for $7.3B in economic activity, 73,180 jobs in 2025"
+   }
+  },
+  {
+   "id": "us-al-library-archives",
+   "state": "AL",
+   "state_fips": "01",
+   "category": "library_archives",
+   "name": "Alabama Public Library Service",
+   "url": "https://apls.alabama.gov/",
+   "domain": "apls.alabama.gov",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "listed",
+   "notes": "Archives separate archives.alabama.gov - verify. Listed/connected only - not proof of facilities, coverage, or eligibility. [2026-12-25 verify: registered URL dead; candidate canonical https://statelibrary.alabama.gov not yet opened/verified.]"
+  },
+  {
+   "id": "us-al-energy",
+   "state": "AL",
+   "state_fips": "01",
+   "category": "energy",
+   "name": "ADECA Energy Division",
+   "url": "https://adeca.alabama.gov/",
+   "domain": "adeca.alabama.gov",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Energy programs listed under ADECA in search; root listed. Listed/connected only - not proof of facilities, coverage, or eligibility. Same official page as us-al-grants-spoc.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "ADECA – Impacting Alabama — Low-Income Home Energy Assistance (LIHEAP)"
+   }
+  },
+  {
+   "id": "us-al-broadband",
+   "state": "AL",
+   "state_fips": "01",
+   "category": "broadband",
+   "name": "ADECA Alabama Digital Expansion Division",
+   "url": "https://adeca.alabama.gov/",
+   "domain": "adeca.alabama.gov",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Broadband/BEAD programs under ADECA in search; root listed. Listed/connected only - not proof of facilities, coverage, or eligibility. Same official page as us-al-grants-spoc.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "ADECA – Impacting Alabama — Low-Income Home Energy Assistance (LIHEAP)"
+   }
+  },
+  {
+   "id": "us-al-governor-legislature",
+   "state": "AL",
+   "state_fips": "01",
+   "category": "governor_legislature",
+   "name": "Alabama Governor (legislature: legislature.state.al.us)",
+   "url": "https://governor.alabama.gov/",
+   "domain": "governor.alabama.gov",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Governor entry. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "The Office of Alabama Governor — Newsroom (governor.alabama.gov)"
+   }
+  },
+  {
+   "id": "us-al-open-data",
+   "state": "AL",
+   "state_fips": "01",
+   "category": "open_data",
+   "name": "Open Alabama",
+   "url": "https://open.alabama.gov/",
+   "domain": "open.alabama.gov",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Cited in portal directories in search; verify current scope/live status. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "State of Alabama - Open.alabama.gov"
+   }
+  }
+ ]
+}

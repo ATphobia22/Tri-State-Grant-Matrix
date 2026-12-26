@@ -1,0 +1,38 @@
+{
+ "as_of": "2026-12-25",
+ "schema": "icare.nonprofit_edu.v1",
+ "state_fips": "72",
+ "honesty": "Listed/connected/human-verified = source identity only; not verified facilities, coverage, or eligibility.",
+ "entries": [
+  {
+   "id": "np-pr-university-of-puerto-rico-mayaguez",
+   "state_fips": "72",
+   "state_code": "PR",
+   "category": "university_grants",
+   "name": "University of Puerto Rico Mayaguez",
+   "url": "https://www.uprm.edu/",
+   "domain": "www.uprm.edu",
+   "official": false,
+   "sector": "nonprofit_edu",
+   "discovered_via": "APLU Members page (aplu.org/members), opened/read 2026-12-25; land-grant institution gateway",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted."
+  },
+  {
+   "id": "np-pr-united-way-of-puerto-rico",
+   "state_fips": "72",
+   "state_code": "PR",
+   "category": "united_way",
+   "name": "United Way of Puerto Rico",
+   "url": "https://unitedwaypr.org/en/contact-us/",
+   "domain": "unitedwaypr.org",
+   "official": false,
+   "sector": "nonprofit_edu",
+   "discovered_via": "United Way finder / browser.search own-site and Form 990 website results",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Own site grounded in search result (San Juan)."
+  }
+ ]
+}

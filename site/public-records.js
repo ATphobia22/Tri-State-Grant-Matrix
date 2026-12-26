@@ -97,5 +97,29 @@
     }
   }
   byId("records-reload").addEventListener("click", loadPublicRecords);
-  loadPublicRecords();
+  // Lazy-load the registry + audit snapshot (the audit file alone is
+  // ~300 KB decoded) only when this below-the-fold section approaches the
+  // viewport, so first paint on slow connections is not taxed for data the
+  // visitor may never scroll to. The Reload button above always forces a
+  // load, and browsers without IntersectionObserver load immediately, as
+  // before. See docs/enterprise/PUBLIC-READINESS-PERF.md.
+  let recordsStarted = false;
+  const startRecords = () => {
+    if (recordsStarted) return;
+    recordsStarted = true;
+    loadPublicRecords();
+  };
+  const statusEl = byId("records-status");
+  if (statusEl && "IntersectionObserver" in window) {
+    statusEl.textContent = "Public record sources load when this section is viewed, or use Reload sources.";
+    const observer = new IntersectionObserver(entries => {
+      if (entries.some(entry => entry.isIntersecting)) {
+        observer.disconnect();
+        startRecords();
+      }
+    }, { rootMargin: "600px 0px" });
+    observer.observe(statusEl);
+  } else {
+    startRecords();
+  }
 })();

@@ -1,0 +1,290 @@
+{
+ "state": "TN",
+ "state_fips": "47",
+ "as_of": "2026-12-25",
+ "schema": "tristate.sources.v1",
+ "honesty": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+ "entries": [
+  {
+   "id": "us-tn-grants-spoc",
+   "state": "TN",
+   "state_fips": "47",
+   "category": "grants_spoc",
+   "name": "Tennessee Department of Finance and Administration",
+   "url": "https://www.tn.gov/finance.html",
+   "domain": "tn.gov",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "State finance/grants entry; SPOC/clearinghouse routing to verify. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Finance & Administration (F&A) (department identity confirmed; SPOC/grants-clearinghouse function not confirmed in content read)"
+   }
+  },
+  {
+   "id": "us-tn-emergency-management",
+   "state": "TN",
+   "state_fips": "47",
+   "category": "emergency_management",
+   "name": "Tennessee Emergency Management Authority (TEMA)",
+   "url": "https://www.tn.gov/tema.html",
+   "domain": "tn.gov",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "TEMA grants/mitigation pages tn.gov in search (note: Authority, formerly Agency). Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Tennessee Emergency Management Authority — TN Emergency Management Authority (TEMA)"
+   }
+  },
+  {
+   "id": "us-tn-housing-community",
+   "state": "TN",
+   "state_fips": "47",
+   "category": "housing_community",
+   "name": "Tennessee Housing Development Agency",
+   "url": "https://thda.org/",
+   "domain": "thda.org",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Housing finance; CDBG via Dept. of Economic and Community Development. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Tennessee Housing Development Agency » — Guiding you towards your housing goals"
+   }
+  },
+  {
+   "id": "us-tn-transportation",
+   "state": "TN",
+   "state_fips": "47",
+   "category": "transportation",
+   "name": "Tennessee Department of Transportation",
+   "url": "https://mytdot.tn.gov/",
+   "domain": "mytdot.tn.gov",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official TDOT entry on tn.gov. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "TDOT — West Tennessee Construction December 23 – December 30, 2026"
+   },
+   "previous_url": "https://www.tn.gov/tdot.html"
+  },
+  {
+   "id": "us-tn-environment-water",
+   "state": "TN",
+   "state_fips": "47",
+   "category": "environment_water",
+   "name": "Tennessee Dept. of Environment and Conservation",
+   "url": "https://www.tn.gov/environment.html",
+   "domain": "tn.gov",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "SRF/water loans within TDEC per MTAS pointer in search. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Environment and Conservation"
+   }
+  },
+  {
+   "id": "us-tn-agriculture",
+   "state": "TN",
+   "state_fips": "47",
+   "category": "agriculture",
+   "name": "Tennessee Department of Agriculture",
+   "url": "https://www.tn.gov/agriculture.html",
+   "domain": "tn.gov",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official entry on tn.gov. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Tennessee Department of Agriculture - TN.gov — Welcome to the Tennessee Department of Agriculture"
+   }
+  },
+  {
+   "id": "us-tn-education",
+   "state": "TN",
+   "state_fips": "47",
+   "category": "education",
+   "name": "Tennessee Department of Education",
+   "url": "https://www.tn.gov/education.html",
+   "domain": "tn.gov",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official entry on tn.gov. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Education — Tennessee K-12 Education Vision and Priorities (tn.gov/education)"
+   }
+  },
+  {
+   "id": "us-tn-health-human-services",
+   "state": "TN",
+   "state_fips": "47",
+   "category": "health_human_services",
+   "name": "Tennessee Department of Health",
+   "url": "https://www.tn.gov/health.html",
+   "domain": "tn.gov",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Human Services separate tn.gov/humanservices; health data healthdata.tn.gov in search. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Tennessee Department of Health Homepage"
+   }
+  },
+  {
+   "id": "us-tn-economic-development",
+   "state": "TN",
+   "state_fips": "47",
+   "category": "economic_development",
+   "name": "Tennessee Dept. of Economic and Community Development",
+   "url": "https://www.tn.gov/ecd.html",
+   "domain": "tn.gov",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "tn.gov/ecd confirmed in search snippet. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Economic & Community Development (ECD) — Economic and Community Development"
+   }
+  },
+  {
+   "id": "us-tn-library-archives",
+   "state": "TN",
+   "state_fips": "47",
+   "category": "library_archives",
+   "name": "Tennessee State Library and Archives",
+   "url": "https://sos.tn.gov/tsla",
+   "domain": "sos.tn.gov",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "sos.tn.gov/tsla research databases page in search. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "TSLA | Tennessee Secretary of State — Library & Archives"
+   }
+  },
+  {
+   "id": "us-tn-energy",
+   "state": "TN",
+   "state_fips": "47",
+   "category": "energy",
+   "name": "Tennessee Office of Energy Programs (TDEC)",
+   "url": "https://www.tn.gov/environment.html",
+   "domain": "tn.gov",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Energy programs within TDEC; root listed. Listed/connected only - not proof of facilities, coverage, or eligibility. Same official page as us-tn-environment-water.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Environment and Conservation — Tennessee Department of Environment & Conservation (parent root; Energy listed as program area, Office of Energy Programs not named)"
+   }
+  },
+  {
+   "id": "us-tn-broadband",
+   "state": "TN",
+   "state_fips": "47",
+   "category": "broadband",
+   "name": "Tennessee Broadband Office (ECD)",
+   "url": "https://www.tn.gov/ecd.html",
+   "domain": "tn.gov",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Broadband office within ECD per NCSL pointer in search; root listed. Listed/connected only - not proof of facilities, coverage, or eligibility. Same official page as us-tn-economic-development.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Economic & Community Development (ECD) (parent department root; Broadband Office not named in content read)"
+   }
+  },
+  {
+   "id": "us-tn-governor-legislature",
+   "state": "TN",
+   "state_fips": "47",
+   "category": "governor_legislature",
+   "name": "Tennessee Governor (legislature: capitol.tn.gov)",
+   "url": "https://www.tn.gov/governor.html",
+   "domain": "tn.gov",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "tn.gov/governor news page in search. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Governor — Governor's Office"
+   }
+  },
+  {
+   "id": "us-tn-open-data",
+   "state": "TN",
+   "state_fips": "47",
+   "category": "open_data",
+   "name": "TNMap Open Data (GIS)",
+   "url": "https://tn-tnmap.opendata.arcgis.com/",
+   "domain": "tn-tnmap.opendata.arcgis.com",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Cited in portal directories in search; GIS scope, plus healthdata.tn.gov - no general portal confirmed. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "State of Tennessee Downloadable GIS Data"
+   }
+  }
+ ]
+}

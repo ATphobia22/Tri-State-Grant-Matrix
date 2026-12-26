@@ -1,0 +1,68 @@
+{
+ "as_of": "2026-12-25",
+ "schema": "icare.nonprofit_edu.v1",
+ "state_fips": "05",
+ "honesty": "Listed/connected/human-verified = source identity only; not verified facilities, coverage, or eligibility.",
+ "entries": [
+  {
+   "id": "np-ar-university-of-arkansas-fort-smith-center-for-economic-develo",
+   "state_fips": "05",
+   "state_code": "AR",
+   "category": "nonprofit_association",
+   "name": "University of Arkansas-Fort Smith Center for Economic Development",
+   "url": "https://uafs.edu/",
+   "domain": "uafs.edu",
+   "official": false,
+   "sector": "nonprofit_edu",
+   "discovered_via": "National Council of Nonprofits state-association directory (councilofnonprofits.org/find-your-state-association), opened/read 2026-12-25",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified."
+  },
+  {
+   "id": "np-ar-university-of-arkansas-cooperative-extension-service",
+   "state_fips": "05",
+   "state_code": "AR",
+   "category": "extension",
+   "name": "University of Arkansas Cooperative Extension Service",
+   "url": "https://www.uaex.uada.edu/",
+   "domain": "www.uaex.uada.edu",
+   "official": false,
+   "sector": "nonprofit_edu",
+   "discovered_via": "USDA NIFA Land-grant University Website Directory (Extension filter), opened/read 2026-12-25; supplementary state extension lists in search results",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass."
+  },
+  {
+   "id": "np-ar-university-of-arkansas",
+   "state_fips": "05",
+   "state_code": "AR",
+   "category": "university_grants",
+   "name": "University of Arkansas",
+   "url": "https://www.uark.edu/",
+   "domain": "www.uark.edu",
+   "official": false,
+   "sector": "nonprofit_edu",
+   "discovered_via": "APLU Members page (aplu.org/members), opened/read 2026-12-25; land-grant institution gateway",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted."
+  },
+  {
+   "id": "np-ar-heart-of-arkansas-united-way",
+   "state_fips": "05",
+   "state_code": "AR",
+   "category": "united_way",
+   "name": "Heart of Arkansas United Way",
+   "url": "https://heartaruw.org/",
+   "domain": "heartaruw.org",
+   "official": false,
+   "sector": "nonprofit_edu",
+   "discovered_via": "United Way finder / browser.search own-site and Form 990 website results",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Domain grounded in search result (Little Rock, capital region)."
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "schema": "icare.state-agent.v1",
+ "agent_id": "agent-mi",
+ "jurisdiction_code": "MI",
+ "jurisdiction_name": "MI",
+ "state_fips": "26",
+ "role": "state steward: auto-update, verify, propose fixes; human approves",
+ "registry": "site/data/national/sources/26.json",
+ "sources_owned": [
+  "us-mi-grants-spoc",
+  "us-mi-emergency-management",
+  "us-mi-housing-community",
+  "us-mi-transportation",
+  "us-mi-environment-water",
+  "us-mi-agriculture",
+  "us-mi-education",
+  "us-mi-health-human-services",
+  "us-mi-economic-development",
+  "us-mi-library-archives",
+  "us-mi-energy",
+  "us-mi-broadband",
+  "us-mi-governor-legislature",
+  "us-mi-open-data"
+ ],
+ "schedule": {
+  "cadence_hours": 24,
+  "rotation_slot_utc": 2,
+  "slot_anchor": "slot = (utc_hour // 6) matches rotation_slot_utc",
+  "runtime": "github-actions steward.py (zero-dollar); worker cron dispatcher prepared"
+ },
+ "checks": [
+  "liveness",
+  "redirect_canonical",
+  "content_hash_change",
+  "deadline_scan"
+ ],
+ "auto_fix_policy": "safe canonical redirect only, with evidence; all else human review queue",
+ "counts": {
+  "owned": 14,
+  "registered": 13,
+  "unavailable": 1,
+  "connected": 1,
+  "human_verified": 0,
+  "listed": 12,
+  "broken": 0,
+  "stale": 0
+ },
+ "status": "registered",
+ "last_run": null,
+ "last_verified": null,
+ "next_run_slot_utc": 2,
+ "evidence_log": "site/data/agents/evidence/MI.json",
+ "review_queue": [],
+ "honesty": "Listed/connected is source identity only; never proof of facilities, coverage, or eligibility."
+}

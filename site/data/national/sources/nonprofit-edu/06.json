@@ -1,0 +1,68 @@
+{
+ "as_of": "2026-12-25",
+ "schema": "icare.nonprofit_edu.v1",
+ "state_fips": "06",
+ "honesty": "Listed/connected/human-verified = source identity only; not verified facilities, coverage, or eligibility.",
+ "entries": [
+  {
+   "id": "np-ca-california-association-of-nonprofits",
+   "state_fips": "06",
+   "state_code": "CA",
+   "category": "nonprofit_association",
+   "name": "California Association of Nonprofits",
+   "url": "https://calnonprofits.org/",
+   "domain": "calnonprofits.org",
+   "official": false,
+   "sector": "nonprofit_edu",
+   "discovered_via": "National Council of Nonprofits state-association directory (councilofnonprofits.org/find-your-state-association), opened/read 2026-12-25",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified."
+  },
+  {
+   "id": "np-ca-university-of-california-division-of-agriculture-and-natural",
+   "state_fips": "06",
+   "state_code": "CA",
+   "category": "extension",
+   "name": "University of California Division of Agriculture and Natural Resources, Cooperative Extension",
+   "url": "https://ucanr.edu/",
+   "domain": "ucanr.edu",
+   "official": false,
+   "sector": "nonprofit_edu",
+   "discovered_via": "USDA NIFA Land-grant University Website Directory (Extension filter), opened/read 2026-12-25; supplementary state extension lists in search results",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass."
+  },
+  {
+   "id": "np-ca-university-of-california-berkeley",
+   "state_fips": "06",
+   "state_code": "CA",
+   "category": "university_grants",
+   "name": "University of California, Berkeley",
+   "url": "https://www.berkeley.edu/",
+   "domain": "www.berkeley.edu",
+   "official": false,
+   "sector": "nonprofit_edu",
+   "discovered_via": "APLU Members page (aplu.org/members), opened/read 2026-12-25; land-grant institution gateway",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted."
+  },
+  {
+   "id": "np-ca-united-ways-of-california",
+   "state_fips": "06",
+   "state_code": "CA",
+   "category": "united_way",
+   "name": "United Ways of California",
+   "url": "https://unitedwaysca.org/westernregional/",
+   "domain": "unitedwaysca.org",
+   "official": false,
+   "sector": "nonprofit_edu",
+   "discovered_via": "United Way finder / browser.search own-site and Form 990 website results",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "State association site grounded in search result."
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "schema": "icare.state-agent.v1",
+ "agent_id": "agent-wy",
+ "jurisdiction_code": "WY",
+ "jurisdiction_name": "WY",
+ "state_fips": "56",
+ "role": "state steward: auto-update, verify, propose fixes; human approves",
+ "registry": "site/data/national/sources/56.json",
+ "sources_owned": [
+  "us-wy-grants-spoc",
+  "us-wy-emergency-management",
+  "us-wy-housing-community",
+  "us-wy-transportation",
+  "us-wy-environment-water",
+  "us-wy-agriculture",
+  "us-wy-education",
+  "us-wy-health-human-services",
+  "us-wy-economic-development",
+  "us-wy-library-archives",
+  "us-wy-energy",
+  "us-wy-broadband",
+  "us-wy-governor-legislature",
+  "us-wy-open-data"
+ ],
+ "schedule": {
+  "cadence_hours": 24,
+  "rotation_slot_utc": 2,
+  "slot_anchor": "slot = (utc_hour // 6) matches rotation_slot_utc",
+  "runtime": "github-actions steward.py (zero-dollar); worker cron dispatcher prepared"
+ },
+ "checks": [
+  "liveness",
+  "redirect_canonical",
+  "content_hash_change",
+  "deadline_scan"
+ ],
+ "auto_fix_policy": "safe canonical redirect only, with evidence; all else human review queue",
+ "counts": {
+  "owned": 14,
+  "registered": 12,
+  "unavailable": 2,
+  "connected": 0,
+  "human_verified": 0,
+  "listed": 12,
+  "broken": 0,
+  "stale": 0
+ },
+ "status": "registered",
+ "last_run": null,
+ "last_verified": null,
+ "next_run_slot_utc": 2,
+ "evidence_log": "site/data/agents/evidence/WY.json",
+ "review_queue": [],
+ "honesty": "Listed/connected is source identity only; never proof of facilities, coverage, or eligibility."
+}

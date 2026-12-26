@@ -1,0 +1,289 @@
+{
+ "state": "NJ",
+ "state_fips": "34",
+ "as_of": "2026-12-25",
+ "schema": "tristate.sources.v1",
+ "honesty": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+ "entries": [
+  {
+   "id": "us-nj-grants-spoc",
+   "state": "NJ",
+   "state_fips": "34",
+   "category": "grants_spoc",
+   "name": "New Jersey Treasury Grants Management — State Grants",
+   "url": "https://www.nj.gov/treasury/grants-management/opportunities/state",
+   "domain": "nj.gov",
+   "official": true,
+   "discovered_via": "browser.search state grant portal/SPOC site-restricted queries",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Statewide listing; source states it is not comprehensive and Grants Office does not award grants. SAGE is the grant management system.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "State Grants; NJ Treasury Grants Management page content"
+   }
+  },
+  {
+   "id": "us-nj-emergency-management",
+   "state": "NJ",
+   "state_fips": "34",
+   "category": "emergency_management",
+   "name": "New Jersey Office of Emergency Management (NJOEM)",
+   "url": "https://www.nj.gov/njoem/about-us/",
+   "domain": "nj.gov",
+   "official": true,
+   "discovered_via": "browser.search + NEMA/state directory pointer",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "About Us | NJOEM; New Jersey Office of Emergency Management"
+   }
+  },
+  {
+   "id": "us-nj-housing-community",
+   "state": "NJ",
+   "state_fips": "34",
+   "category": "housing_community",
+   "name": "New Jersey Department of Community Affairs (DCA)",
+   "url": "https://www.nj.gov/dca/",
+   "domain": "nj.gov",
+   "official": true,
+   "discovered_via": "browser.search CDBG administrator + NCSHA pointer",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Housing/community affairs incl. CDBG-relevant programs; NJ Housing and Mortgage Finance Agency is affiliated/separate.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "New Jersey Department of Community Affairs | Home Page"
+   }
+  },
+  {
+   "id": "us-nj-transportation",
+   "state": "NJ",
+   "state_fips": "34",
+   "category": "transportation",
+   "name": "New Jersey Department of Transportation (NJDOT)",
+   "url": "https://www.nj.gov/transportation/",
+   "domain": "nj.gov",
+   "official": true,
+   "discovered_via": "browser.search + AASHTO/NASTO pointer",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Page fetched no extractable text; search cross-check nj.gov/transportation is NJDOT"
+   }
+  },
+  {
+   "id": "us-nj-environment-water",
+   "state": "NJ",
+   "state_fips": "34",
+   "category": "environment_water",
+   "name": "New Jersey Department of Environmental Protection (NJDEP)",
+   "url": "https://dep.nj.gov",
+   "domain": "dep.nj.gov",
+   "official": true,
+   "discovered_via": "browser.search + ECOS/EPA pointer",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Environment/water; check NJDEP/NJ Infrastructure Bank for SRF.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "NJDEP | New Jersey Department of Environmental Protection"
+   }
+  },
+  {
+   "id": "us-nj-agriculture",
+   "state": "NJ",
+   "state_fips": "34",
+   "category": "agriculture",
+   "name": "New Jersey Department of Agriculture",
+   "url": "https://www.nj.gov/agriculture/",
+   "domain": "nj.gov",
+   "official": true,
+   "discovered_via": "browser.search + NASDA/NEASDA pointer",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Department of Agriculture (New Jersey)"
+   }
+  },
+  {
+   "id": "us-nj-education",
+   "state": "NJ",
+   "state_fips": "34",
+   "category": "education",
+   "name": "New Jersey Department of Education",
+   "url": "https://www.nj.gov/education/",
+   "domain": "nj.gov",
+   "official": true,
+   "discovered_via": "browser.search state education agency",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "New Jersey Department of Education - Home Page"
+   }
+  },
+  {
+   "id": "us-nj-health-human-services",
+   "state": "NJ",
+   "state_fips": "34",
+   "category": "health_human_services",
+   "name": "New Jersey Department of Human Services",
+   "url": "https://www.nj.gov/humanservices/",
+   "domain": "nj.gov",
+   "official": true,
+   "discovered_via": "browser.search state health/human services agency",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Department of Health (nj.gov/health) is separate.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "New Jersey Department of Human Services"
+   }
+  },
+  {
+   "id": "us-nj-economic-development",
+   "state": "NJ",
+   "state_fips": "34",
+   "category": "economic_development",
+   "name": "New Jersey Economic Development Authority (NJEDA)",
+   "url": "https://www.njeda.gov/",
+   "domain": "njeda.gov",
+   "official": true,
+   "discovered_via": "browser.search state economic development agency",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "State economic development authority.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Welcome to NJEDA; New Jersey Economic Development Authority"
+   }
+  },
+  {
+   "id": "us-nj-library-archives",
+   "state": "NJ",
+   "state_fips": "34",
+   "category": "library_archives",
+   "name": "New Jersey State Library",
+   "url": "https://www.njstatelib.org/",
+   "domain": "njstatelib.org",
+   "official": true,
+   "discovered_via": "browser.search state library agency directory",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Your NJ State Library | NJ State Library"
+   }
+  },
+  {
+   "id": "us-nj-energy",
+   "state": "NJ",
+   "state_fips": "34",
+   "category": "energy",
+   "name": "New Jersey Board of Public Utilities (NJBPU)",
+   "url": "https://www.nj.gov/bpu/",
+   "domain": "nj.gov",
+   "official": true,
+   "discovered_via": "browser.search state energy office",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Energy/utility regulation incl. Clean Energy Program.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Board of Public Utilities; New Jersey Board of Public Utilities energy mission"
+   }
+  },
+  {
+   "id": "us-nj-broadband",
+   "state": "NJ",
+   "state_fips": "34",
+   "category": "broadband",
+   "name": "New Jersey Office of Broadband Connectivity (NJBPU) — BEAD",
+   "url": "https://www.nj.gov/connect/grants/bead",
+   "domain": "nj.gov",
+   "official": true,
+   "discovered_via": "browser.search broadband/BEAD office",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Office of Broadband Connectivity within NJBPU administers BEAD.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Broadband Equity, Access and Deployment (BEAD) NJ Connect"
+   }
+  },
+  {
+   "id": "us-nj-governor-legislature",
+   "state": "NJ",
+   "state_fips": "34",
+   "category": "governor_legislature",
+   "name": "New Jersey Legislature",
+   "url": "https://www.njleg.state.nj.us",
+   "domain": "njleg.state.nj.us",
+   "official": true,
+   "discovered_via": "browser.search governor/legislature official site",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Governor's office via nj.gov.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "NJ Legislature"
+   }
+  },
+  {
+   "id": "us-nj-open-data",
+   "state": "NJ",
+   "state_fips": "34",
+   "category": "open_data",
+   "name": "NJ Open Data",
+   "url": "https://data.nj.gov/",
+   "domain": "data.nj.gov",
+   "official": true,
+   "discovered_via": "browser.search open-data portal",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Statewide open data site (NJ OIT).",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Open Data Portal | NJOIT Open Data Center (title)"
+   }
+  }
+ ]
+}

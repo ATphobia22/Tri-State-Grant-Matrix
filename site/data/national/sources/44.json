@@ -1,0 +1,289 @@
+{
+ "state": "RI",
+ "state_fips": "44",
+ "as_of": "2026-12-25",
+ "schema": "tristate.sources.v1",
+ "honesty": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+ "entries": [
+  {
+   "id": "us-ri-grants-spoc",
+   "state": "RI",
+   "state_fips": "44",
+   "category": "grants_spoc",
+   "name": "Rhode Island Grants Management Office — State Grant Funding Opportunities",
+   "url": "https://controller.admin.ri.gov/grants-management/state-rhode-island-grant-funding-opportunities",
+   "domain": "controller.admin.ri.gov",
+   "official": true,
+   "discovered_via": "browser.search state grant portal/SPOC site-restricted queries",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Statewide listing of current agency funding opportunities; applications through eCivis GMS. Opened live 2026-12-25.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "State of Rhode Island Grant Funding Opportunities; Grants Management Office"
+   }
+  },
+  {
+   "id": "us-ri-emergency-management",
+   "state": "RI",
+   "state_fips": "44",
+   "category": "emergency_management",
+   "name": "Rhode Island Emergency Management Agency (RIEMA)",
+   "url": "https://riema.ri.gov",
+   "domain": "riema.ri.gov",
+   "official": true,
+   "discovered_via": "browser.search + NEMA/state directory pointer",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Welcome | Emergency Management Agency (RIEMA, Rhode Island)"
+   }
+  },
+  {
+   "id": "us-ri-housing-community",
+   "state": "RI",
+   "state_fips": "44",
+   "category": "housing_community",
+   "name": "Rhode Island Executive Office of Housing",
+   "url": "https://housing.ri.gov",
+   "domain": "housing.ri.gov",
+   "official": true,
+   "discovered_via": "browser.search CDBG administrator + NCSHA pointer",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Housing/community development incl. CDBG consolidated planning with RIHousing, the housing finance agency.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Welcome | Executive Office of Housing (Rhode Island)"
+   }
+  },
+  {
+   "id": "us-ri-transportation",
+   "state": "RI",
+   "state_fips": "44",
+   "category": "transportation",
+   "name": "Rhode Island Department of Transportation (RIDOT)",
+   "url": "https://www.dot.ri.gov",
+   "domain": "dot.ri.gov",
+   "official": true,
+   "discovered_via": "browser.search + AASHTO/NASTO pointer",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Home - Rhode Island Department of Transportation (RIDOT)"
+   }
+  },
+  {
+   "id": "us-ri-environment-water",
+   "state": "RI",
+   "state_fips": "44",
+   "category": "environment_water",
+   "name": "Rhode Island Department of Environmental Management (DEM)",
+   "url": "https://dem.ri.gov/",
+   "domain": "dem.ri.gov",
+   "official": true,
+   "discovered_via": "browser.search + ECOS/EPA pointer",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Environment/water; check DEM/Rhode Island Infrastructure Bank for SRF.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Welcome | Rhode Island Department of Environmental Management"
+   }
+  },
+  {
+   "id": "us-ri-agriculture",
+   "state": "RI",
+   "state_fips": "44",
+   "category": "agriculture",
+   "name": "Rhode Island DEM — Division of Agriculture",
+   "url": "https://dem.ri.gov/",
+   "domain": "dem.ri.gov",
+   "official": true,
+   "discovered_via": "browser.search + NASDA/NEASDA pointer",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Agriculture division housed within DEM; same domain as environment entry. Same official page as us-ri-environment-water.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Same DEM homepage as environment entry; Division of Agriculture not shown in page text read"
+   }
+  },
+  {
+   "id": "us-ri-education",
+   "state": "RI",
+   "state_fips": "44",
+   "category": "education",
+   "name": "Rhode Island Department of Education (RIDE)",
+   "url": "https://www.ride.ri.gov/",
+   "domain": "ride.ri.gov",
+   "official": true,
+   "discovered_via": "browser.search state education agency",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Home | RI Department of Education"
+   }
+  },
+  {
+   "id": "us-ri-health-human-services",
+   "state": "RI",
+   "state_fips": "44",
+   "category": "health_human_services",
+   "name": "Rhode Island Department of Human Services",
+   "url": "https://dhs.ri.gov/",
+   "domain": "dhs.ri.gov",
+   "official": true,
+   "discovered_via": "browser.search state health/human services agency",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Executive Office of Health and Human Services is the umbrella; Department of Health (health.ri.gov) is separate.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Welcome | RI Department of Human Services"
+   }
+  },
+  {
+   "id": "us-ri-economic-development",
+   "state": "RI",
+   "state_fips": "44",
+   "category": "economic_development",
+   "name": "Rhode Island Commerce Corporation",
+   "url": "https://commerceri.com",
+   "domain": "commerceri.com",
+   "official": true,
+   "discovered_via": "browser.search state economic development agency",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Quasi-public economic development agency on non-.gov domain.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Rhode Island Commerce; state economic development agency"
+   }
+  },
+  {
+   "id": "us-ri-library-archives",
+   "state": "RI",
+   "state_fips": "44",
+   "category": "library_archives",
+   "name": "Rhode Island Office of Library and Information Services (OLIS)",
+   "url": "https://olis.ri.gov/",
+   "domain": "olis.ri.gov",
+   "official": true,
+   "discovered_via": "browser.search state library agency directory",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "State library agency.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Home: Office of Library and Information Services (Rhode Island OLIS)"
+   }
+  },
+  {
+   "id": "us-ri-energy",
+   "state": "RI",
+   "state_fips": "44",
+   "category": "energy",
+   "name": "Rhode Island Office of Energy Resources",
+   "url": "http://www.energy.ri.gov/index.php",
+   "domain": "energy.ri.gov",
+   "official": true,
+   "discovered_via": "browser.search state energy office",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "URL as printed in RI.gov directory results; verify current homepage before operational use.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Welcome | Rhode Island Office of Energy Resources (http url as registered)"
+   }
+  },
+  {
+   "id": "us-ri-broadband",
+   "state": "RI",
+   "state_fips": "44",
+   "category": "broadband",
+   "name": "ConnectRI — Rhode Island Commerce Broadband",
+   "url": "https://commerceri.com/broadband",
+   "domain": "commerceri.com",
+   "official": true,
+   "discovered_via": "browser.search broadband/BEAD office",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Commerce Corporation is BEAD administering agency; ConnectRI is its broadband effort.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Page fetched but no extractable text; search cross-check: CommerceRI.com/broadband is ConnectRI broadband info"
+   }
+  },
+  {
+   "id": "us-ri-governor-legislature",
+   "state": "RI",
+   "state_fips": "44",
+   "category": "governor_legislature",
+   "name": "Office of the Governor — Rhode Island",
+   "url": "https://governor.ri.gov/",
+   "domain": "governor.ri.gov",
+   "official": true,
+   "discovered_via": "browser.search governor/legislature official site",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Legislature: Rhode Island General Assembly at rilegislature.gov.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Welcome to the Office of Governor Dan McKee, State of Rhode Island"
+   }
+  },
+  {
+   "id": "us-ri-open-data",
+   "state": "RI",
+   "state_fips": "44",
+   "category": "open_data",
+   "name": "Rhode Island Transparency Portal",
+   "url": "https://www.transparency.ri.gov/",
+   "domain": "transparency.ri.gov",
+   "official": true,
+   "discovered_via": "browser.search open-data portal",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Financial transparency portal. No current general statewide dataset open-data portal confirmed; older ri.gov/data references not used.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Open returned JS-enable wall; search cross-check State of Rhode Island Transparency Portal"
+   }
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "as_of": "2026-12-25",
+ "schema": "icare.nonprofit_edu.v1",
+ "state_fips": "50",
+ "honesty": "Listed/connected/human-verified = source identity only; not verified facilities, coverage, or eligibility.",
+ "entries": [
+  {
+   "id": "np-vt-common-good-vermont",
+   "state_fips": "50",
+   "state_code": "VT",
+   "category": "nonprofit_association",
+   "name": "Common Good Vermont",
+   "url": "https://commongoodvt.org/",
+   "domain": "commongoodvt.org",
+   "official": false,
+   "sector": "nonprofit_edu",
+   "discovered_via": "National Council of Nonprofits state-association directory (councilofnonprofits.org/find-your-state-association), opened/read 2026-12-25",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified."
+  },
+  {
+   "id": "np-vt-university-of-vermont-extension",
+   "state_fips": "50",
+   "state_code": "VT",
+   "category": "extension",
+   "name": "University of Vermont Extension",
+   "url": "https://www.uvm.edu/extension/",
+   "domain": "www.uvm.edu",
+   "official": false,
+   "sector": "nonprofit_edu",
+   "discovered_via": "USDA NIFA Land-grant University Website Directory (Extension filter), opened/read 2026-12-25; supplementary state extension lists in search results",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass."
+  },
+  {
+   "id": "np-vt-university-of-vermont-office-of-the-vice-president-for-resea",
+   "state_fips": "50",
+   "state_code": "VT",
+   "category": "university_grants",
+   "name": "University of Vermont Office of the Vice President for Research",
+   "url": "https://www.uvm.edu/ovpr/leadership-and-staff",
+   "domain": "www.uvm.edu",
+   "official": false,
+   "sector": "nonprofit_edu",
+   "discovered_via": "browser.search: uvm.edu OVPR",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "OVPR leads research enterprise for Vermont land-grant university per search result."
+  }
+ ]
+}
