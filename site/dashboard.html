@@ -33,18 +33,18 @@ main{padding:16px;max-width:1500px;width:100%;margin:auto}
 .card h2,.card h3{margin-top:0}.mut{color:var(--mut)}.small{font-size:.88rem}
 .frontdoor{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.frontdoor a{text-align:center;color:#fff;text-decoration:none;border-radius:12px;padding:14px 6px;font-weight:800;font-size:1.3rem;min-height:64px}
 .fd911{background:#b3261e}.fd988{background:#5b3a9e}.fd211{background:#0e6e8c}.frontdoor small{display:block;font-size:.8rem;font-weight:600}
-#map{height:min(68vh,620px);min-height:420px;border-radius:14px;border:2px solid var(--navy2);z-index:0;background:#dcebf5}
+#map{height:min(62vh,560px);min-height:380px;background:linear-gradient(160deg,#eaf4fb,#cfe6f5 55%,#bcdcf2);border-radius:14px;border:2px solid var(--navy2);z-index:0;background:#dcebf5}
 #map:fullscreen{height:100%;border-radius:0}
 .leaflet-container{font:inherit}
 .leaflet-control-attribution{font-size:10px!important;background:#ffffffcc!important;color:#333}
 .lh-icon{background:none;border:0}
-.lh-pin{position:relative;width:24px;height:24px;border-radius:50% 50% 50% 4px;transform:rotate(-45deg);background:var(--navy);border:2px solid #ffd75e;box-shadow:0 2px 6px #0007;display:flex;align-items:center;justify-content:center}
-.lh-pin svg{transform:rotate(45deg);width:14px;height:14px}
+.lh-pin{position:relative;width:19px;height:19px;border-radius:50% 50% 50% 4px;transform:rotate(-45deg);background:var(--navy);border:2px solid #ffd75e;box-shadow:0 2px 6px #0007;display:flex;align-items:center;justify-content:center}
+.lh-pin svg{transform:rotate(45deg);width:11px;height:11px}
 .lh-pin.hv{background:#0d3b2e}.lh-pin.conn{background:#6b4e00}.lh-pin.list{background:#3d4c5c}.lh-pin.unav{background:#7a1f1a}
 .lh-count{position:absolute;top:-7px;right:-9px;transform:rotate(45deg);background:#ffd75e;color:#14202e;border:1.5px solid var(--navy);border-radius:99px;font-size:10px;font-weight:800;line-height:1;padding:2px 5px}
 .lh-cluster{background:none;border:0}
-.lh-cluster div{width:38px;height:38px;border-radius:50%;background:var(--navy);border:2.5px solid #ffd75e;color:#fff;font-weight:800;font-size:13px;display:flex;align-items:center;justify-content:center;box-shadow:0 3px 8px #0008}
-.state-tip{font-weight:700}
+.lh-cluster div{width:27px;height:27px;border-radius:50%;background:var(--navy);border:2.5px solid #ffd75e;color:#fff;font-weight:800;font-size:11px;display:flex;align-items:center;justify-content:center;box-shadow:0 3px 8px #0008}
+.state-tip{font-weight:700}.state-label{background:none;border:0;box-shadow:none;font-size:9px;font-weight:800;color:#0b2a4a;text-shadow:0 1px 2px #fff,0 -1px 2px #fff,1px 0 2px #fff,-1px 0 2px #fff;pointer-events:none}.state-label:before{display:none}.inset-label{background:#ffffffd9;border:1px solid #0b2a4a;border-radius:4px;font-size:9px;font-weight:800;color:#0b2a4a;padding:1px 4px}.inset-label:before{display:none}
 .mapsearch{flex:1 1 200px;min-width:160px}
 details.legendbox{margin-top:8px}details.legendbox summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
 .mapwrap{position:relative}.maptools{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0;align-items:center}
@@ -67,7 +67,7 @@ dialog label{display:block;margin:12px 0}
 .er{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px}.er div{border:1.5px solid var(--navy2);border-radius:10px;padding:10px;background:var(--card)}
 footer{padding:20px;text-align:center;color:var(--mut)}
 #packet{display:none}
-@media(max-width:820px){.shell{grid-template-columns:1fr}.side{position:static;height:auto}.side nav{display:grid;grid-template-columns:1fr 1fr}#map{height:52vh;min-height:360px}.maptools{display:grid;grid-template-columns:1fr 1fr;gap:6px}.maptools .mapsearch{grid-column:1/-1}.maptools label{display:flex;flex-direction:column;font-size:.85rem;font-weight:700}.maptools button,.maptools select{width:100%}}
+@media(max-width:820px){.shell{grid-template-columns:1fr}.side{position:static;height:auto}.side nav{display:grid;grid-template-columns:1fr 1fr}#map{height:min(88vw,380px);min-height:280px}.maptools{display:grid;grid-template-columns:1fr 1fr;gap:6px}.maptools .mapsearch{grid-column:1/-1}.maptools label{display:flex;flex-direction:column;font-size:.85rem;font-weight:700}.maptools button,.maptools select{width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 body.reduced *{transition:none!important;animation:none!important}
 @media print{body{background:#fff;color:#000}.topbar,.side,.player,.maptools,footer,#appmain{display:none!important}#packet{display:block!important;font-size:11pt}#packet h1{font-size:20pt}#packet table{font-size:9.5pt}.pagebreak{page-break-before:always}}
@@ -117,13 +117,13 @@ body.reduced *{transition:none!important;animation:none!important}
 
  <section class="card mapwrap" id="mapsec" aria-labelledby="maph" style="margin-top:14px">
   <h2 id="maph">🗺️ Full Map — States &amp; Lighthouse Layers</h2>
-  <p class="small mut">Click a state to open its dashboard. Lighthouse markers show registered sources at approximate state-level positions (state center offsets) — identity/category evidence only, never proof of facilities, coverage or eligibility. Basemap © OpenStreetMap contributors (ODbL); state boundaries U.S. Census Bureau cartographic boundaries (public domain) via us-atlas (ISC).</p>
+  <p class="small mut">Click a state to open its dashboard. Lighthouse markers show registered sources at approximate state-level positions (state center offsets) — identity/category evidence only, never proof of facilities, coverage or eligibility. Alaska, Hawaii and Puerto Rico are shown as scaled insets (standard U.S. map presentation) so every state fills the frame — inset positions are for display, approximate. Basemap © OpenStreetMap contributors (ODbL); state boundaries U.S. Census Bureau cartographic boundaries (public domain) via us-atlas (ISC).</p>
   <div class="maptools" role="group" aria-label="Map search, layers and filters">
    <input type="search" id="mapsearch" class="mapsearch" list="mapplaces" placeholder="Search state — or city in selected state…" aria-label="Search state, or city within the selected state">
    <datalist id="mapplaces"></datalist>
    <button type="button" id="lyrStates" aria-pressed="true">States</button>
    <button type="button" id="lyrLights" aria-pressed="true">🗼 Lighthouses</button>
-   <label>Basemap <select id="basemap"><option value="light">Light (OSM)</option><option value="terrain">Terrain (OpenTopoMap)</option><option value="dark">Dark (OSM)</option><option value="none">None</option></select></label>
+   <label>Basemap <select id="basemap"><option value="none">Clean (no tiles)</option><option value="light">Light (OSM)</option><option value="terrain">Terrain (OpenTopoMap)</option><option value="dark">Dark (OSM)</option></select></label>
    <label>Category <select id="catfilter"><option value="">All categories</option></select></label>
    <label>Verification <select id="verfilter"><option value="">All levels</option><option value="human_verified">Human-verified</option><option value="connected">Connected</option><option value="listed">Listed</option><option value="unavailable">Unavailable</option></select></label>
    <button type="button" id="locateme">📍 Locate me</button>
@@ -428,7 +428,18 @@ const $=s=>document.querySelector(s), esc=s=>String(s??"").replace(/[&<>"']/g,c=
 const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 let DATA={states:[],packages:[],sourcesIndex:null,discovery:{},catalog:null,criteria:null,current:"",currentSources:[],federal:[],coverage:null};
 let map,stateLayer,lightLayer,baseLayer,locateMarker;
-const US_BOUNDS=[[14.5,-187],[73.5,-58]],CONUS_BOUNDS=[[23.5,-126],[50.5,-65]];
+const US_BOUNDS=[[18.6,-126.8],[50.2,-64.2]],CONUS_BOUNDS=[[23.5,-126],[50.5,-65]];
+/* Albers-style inset display transform: AK/HI/PR scaled+translated into inset
+   boxes below CONUS so the whole United States fills the frame at any aspect.
+   Display positions approximate; data/evidence unchanged. */
+const INSETS={AK:{s:.30,from:[-154,61.5],to:[-117.5,24.6],label:"AK · inset",box:[[20.9,-126.2],[28.2,-108.8]]},
+ HI:{s:1.35,from:[-157.5,20.6],to:[-102.5,23.2],label:"HI · inset",box:[[20.6,-107.2],[25.8,-97.8]]},
+ PR:{s:2.1,from:[-66.45,18.2],to:[-72.5,21.4],label:"PR · inset",box:[[19.9,-76.8],[22.9,-68.2]]}};
+function dispPt(code,lat,lon){const t=INSETS[code];if(!t)return[lat,lon];
+ if(lon>0)lon-=360;return[t.to[1]+(lat-t.from[1])*t.s,t.to[0]+(lon-t.from[0])*t.s]}
+function dispGeo(g){g.features.forEach(f=>{const t=INSETS[f.properties.usps];if(!t)return;
+ const walk=c=>{if(typeof c[0]==="number"){const d=dispPt(f.properties.usps,c[1],c[0]);c[0]=d[1];c[1]=d[0]}else c.forEach(walk)};
+ walk(f.geometry.coordinates)});return g}
 const reducedMotion=()=>document.body.classList.contains("reduced")||matchMedia("(prefers-reduced-motion: reduce)").matches;
 async function jget(u){const r=await fetch(u,{cache:"no-store"});if(!r.ok)throw new Error(u+" "+r.status);return r.json()}
 function vlabel(v){return {human_verified:'<span class="pill hv">✓ Human-verified</span>',connected:'<span class="pill conn">Connected</span>',listed:'<span class="pill list">Listed</span>',unavailable:'<span class="pill unav">UNAVAILABLE</span>'}[v]||esc(v)}
@@ -474,12 +485,12 @@ function renderStateTable(filter=""){
  document.querySelectorAll("[data-state]").forEach(a=>a.addEventListener("click",e=>{e.preventDefault();selectState(a.dataset.state)}));
 }
 const LH_SVG='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#ffd75e" d="M12 2l1.8 3.2H10.2L12 2zm-2.4 4.6h4.8l.7 3H9l.6-3zM9.4 11h5.2l1 9H8.4l1-9zm-6-5l4.6 1.8-.7 1.7L3.4 6zm18 0l-4.7 3.5-.7-1.7L20.6 6z"/></svg>';
-function lhIcon(cls,count){return L.divIcon({className:"lh-icon",iconSize:[24,24],iconAnchor:[12,22],popupAnchor:[0,-20],
+function lhIcon(cls,count){return L.divIcon({className:"lh-icon",iconSize:[19,19],iconAnchor:[10,17],popupAnchor:[0,-20],
  html:'<div class="lh-pin '+cls+'">'+LH_SVG+(count?'<span class="lh-count">'+count+"</span>":"")+"</div>"})}
 function stateStyle(f){const p=pkg(f.properties.usps),sel=DATA.current===f.properties.usps;
  const hv=p?((p.verification_counts||{}).human_verified||0)/Math.max(1,p.source_count):0;
  return{color:sel?"#c99700":"#0b2a4a",weight:sel?3.5:1.1,opacity:1,
-  fillColor:hv>=.7?"#177245":hv>=.5?"#7fb069":"#e0c341",fillOpacity:sel?.78:.62}}
+  fillColor:hv>=.7?"#177245":hv>=.5?"#7fb069":"#e0c341",fillOpacity:sel?.88:.78}}
 function refreshStateStyles(){if(stateLayer)stateLayer.setStyle(stateStyle)}
 function fixAntimeridian(g){const walk=c=>{if(typeof c[0]==="number"){if(c[0]>0)c[0]-=360}else c.forEach(walk)};
  g.features.forEach(f=>{if(f.properties.usps==="AK")walk(f.geometry.coordinates)});return g}
@@ -490,21 +501,28 @@ const BASEMAPS={
 function setBasemap(kind){if(!map)return;if(baseLayer){map.removeLayer(baseLayer);baseLayer=null}
  if(kind!=="none"){baseLayer=BASEMAPS[kind]();baseLayer.addTo(map);baseLayer.bringToBack()}
  map.getPane("tilePane").style.filter=kind==="dark"?"invert(90%) hue-rotate(180deg) brightness(.85) contrast(.9)":""}
-function fitUS(){if(map)map.fitBounds(US_BOUNDS,{padding:[2,2],animate:!reducedMotion()})}
+function fitUS(){if(map)map.fitBounds(US_BOUNDS,{padding:[0,0],animate:!reducedMotion()})}
 function initMap(){
  if(!window.L){$("#mapstatus").textContent="Map library UNAVAILABLE — use the accessible state list below.";return}
- map=L.map("map",{scrollWheelZoom:true,worldCopyJump:false,minZoom:1.5,maxZoom:16,zoomSnap:0,zoomDelta:.5,wheelPxPerZoomLevel:90,
-  maxBounds:[[-5,-195],[85,-40]],maxBoundsViscosity:.85,zoomControl:true,attributionControl:true});
+ map=L.map("map",{scrollWheelZoom:true,worldCopyJump:false,minZoom:2,maxZoom:16,zoomSnap:0,zoomDelta:.5,wheelPxPerZoomLevel:90,
+  maxBounds:[[12,-140],[58,-52]],maxBoundsViscosity:.85,zoomControl:true,attributionControl:true});
  fitUS();setBasemap($("#basemap").value);
  $("#mapplaces").innerHTML=DATA.packages.map(p=>'<option value="'+esc(p.name)+' ('+p.code+')"></option>').join("");
  jget("data/us-states.geojson").then(g=>{
-  stateLayer=L.geoJSON(fixAntimeridian(g),{style:stateStyle,
+  stateLayer=L.geoJSON(dispGeo(g),{style:stateStyle,
    onEachFeature:(f,l)=>{const p=pkg(f.properties.usps);
-    l.bindTooltip("<strong>"+esc(f.properties.name)+"</strong>"+(p?"<br>"+p.source_count+" sources · "+((p.verification_counts||{}).human_verified||0)+" human-verified":""),{sticky:true,className:"state-tip"});
     l.bindPopup("<strong>"+esc(f.properties.name)+"</strong><br>"+(p?p.county_count+" counties · "+p.source_count+" sources · "+((p.verification_counts||{}).human_verified||0)+" human-verified":"")+'<br><button type="button" onclick="selectState(\''+f.properties.usps+'\')">Open dashboard</button>');
     l.on({click:()=>selectState(f.properties.usps),
      mouseover:()=>{if(DATA.current!==f.properties.usps)l.setStyle({weight:2.5,color:"#0e7c7b",fillOpacity:.68})},
      mouseout:()=>refreshStateStyles()});}}).addTo(map);
+  for(const code in INSETS){const t=INSETS[code];
+   L.rectangle(t.box,{color:"#0b2a4a",weight:1.2,dashArray:"4 3",fillColor:"#ffffff",fillOpacity:.55,interactive:false}).addTo(map);
+   L.tooltip({permanent:true,direction:"center",className:"inset-label",interactive:false})
+    .setLatLng([t.box[0][0]+.7,(t.box[0][1]+t.box[1][1])/2]).setContent(t.label).addTo(map)}
+  const BIG=["CA","TX","MT","AZ","NV","CO","OR","WY","MI","MN","UT","ID","KS","NE","SD","ND","MO","FL","WI","GA","IL","IA","NY","NC","AR","AL","LA","MS","PA","OH","VA","TN","KY","IN","ME","SC","OK","NM","WA"];
+  stateLayer.eachLayer(l=>{const c=l.feature.properties.usps;
+   if(BIG.includes(c))
+    l.bindTooltip(c,{permanent:true,direction:"center",className:"state-label",interactive:false})});
   if($("#lyrStates").getAttribute("aria-pressed")!=="true")map.removeLayer(stateLayer);
   drawLights();zoomToCurrent(false);
  }).catch(e=>{$("#mapstatus").textContent="State boundaries UNAVAILABLE ("+e.message+") — state list below still works."});
@@ -514,24 +532,24 @@ function zoomToCurrent(animate=true){if(!map)return;
  let done=false;
  if(stateLayer)stateLayer.eachLayer(l=>{if(l.feature&&l.feature.properties.usps===DATA.current){
   map.fitBounds(l.getBounds(),{padding:[24,24],maxZoom:DATA.current==="PR"?9:7,animate:animate&&!reducedMotion()});done=true}});
- if(!done){const rec=stateRec(DATA.current);if(rec)map.setView([rec.lat,rec.lon],DATA.current==="AK"?4:6)}}
+ if(!done){const rec=stateRec(DATA.current);if(rec)map.setView(dispPt(DATA.current,rec.lat,rec.lon),DATA.current==="AK"?4:6)}}
 function jitter(seed,i){let h=0;for(const c of seed)h=(h*31+c.charCodeAt(0))%997;const a=(h+i*47)%360*Math.PI/180,r=.45+((h+i*13)%60)/55;return[Math.sin(a)*r*.7,Math.cos(a)*r]}
 function drawLights(){
  if(!map||!window.L)return; if(lightLayer)lightLayer.remove();
- lightLayer=L.markerClusterGroup?L.markerClusterGroup({maxClusterRadius:34,spiderfyOnMaxZoom:true,showCoverageOnHover:false,zoomToBoundsOnClick:true,disableClusteringAtZoom:7,
-  iconCreateFunction:c=>L.divIcon({className:"lh-cluster",iconSize:[38,38],html:"<div>"+c.getChildCount()+"</div>"})}):L.layerGroup();
+ lightLayer=L.markerClusterGroup?L.markerClusterGroup({maxClusterRadius:innerWidth<600?56:42,spiderfyOnMaxZoom:true,showCoverageOnHover:false,zoomToBoundsOnClick:true,disableClusteringAtZoom:7,
+  iconCreateFunction:c=>L.divIcon({className:"lh-cluster",iconSize:[27,27],html:"<div>"+c.getChildCount()+"</div>"})}):L.layerGroup();
  const cat=$("#catfilter").value,ver=$("#verfilter").value;let n=0;
  if(DATA.current&&DATA.currentSources.length){
   const rec=stateRec(DATA.current);
   DATA.currentSources.filter(s=>(!cat||s.category===cat)&&(!ver||s.verification_level===ver)).forEach((s,i)=>{
    if(!rec)return;const j=jitter(s.id||s.name,i);n++;
    const cls={human_verified:"hv",connected:"conn",listed:"list",unavailable:"unav"}[s.verification_level]||"list";
-   L.marker([rec.lat+j[0],rec.lon+j[1]],{icon:lhIcon(cls),title:s.name,keyboard:true})
+   L.marker(dispPt(DATA.current,rec.lat+j[0],rec.lon+j[1]),{icon:lhIcon(cls),title:s.name,keyboard:true})
     .bindPopup("🗼 <strong>"+esc(s.name)+"</strong><br>"+esc(s.category)+" · "+esc(s.verification_level)+'<br><a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.domain||s.url)+"</a><br><span class='small'>Approximate state-level position. Identity/category evidence only.</span>")
     .addTo(lightLayer);});
  }else{
   for(const p of DATA.packages){const rec=stateRec(p.code);if(!rec)continue;n++;
-   L.marker([rec.lat,rec.lon],{icon:lhIcon("hv",p.source_count),title:p.name+" — "+p.source_count+" lighthouse sources",keyboard:true})
+   L.marker(dispPt(p.code,rec.lat,rec.lon),{icon:lhIcon("hv",p.source_count),title:p.name+" — "+p.source_count+" lighthouse sources",keyboard:true})
     .bindPopup("🗼 <strong>"+esc(p.name)+"</strong><br>"+p.source_count+" lighthouse sources · "+((p.verification_counts||{}).human_verified||0)+' human-verified<br><button type="button" onclick="selectState(\''+p.code+'\')">Open state</button>')
     .addTo(lightLayer);}
  }
