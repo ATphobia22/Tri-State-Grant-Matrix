@@ -4,17 +4,18 @@
  "state_fips": "08",
  "name": "Colorado",
  "vintage": "BAS27/Gazetteer-2024",
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "county_count": 64,
  "source_url": "https://tigerweb.geo.census.gov/tigerwebmain/Files/bas27/tigerweb_bas27_county_co.html",
  "data_status": "complete",
  "scope": "Four-file state package: README.md, state.json, counties.json, sources.json",
  "package_status": "complete",
- "source_count": 39,
+ "source_count": 43,
  "verification_counts": {
   "unavailable": 1,
   "human_verified": 37,
-  "connected": 1
+  "connected": 1,
+  "listed": 4
  },
  "files": [
   "README.md",

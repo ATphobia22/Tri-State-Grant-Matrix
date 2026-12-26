@@ -2,11 +2,12 @@
  "schema": "icare.state_package.sources.v1",
  "state_code": "ME",
  "state_fips": "23",
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 35,
+ "count": 37,
  "verification_counts": {
-  "human_verified": 35
+  "human_verified": 36,
+  "listed": 1
  },
  "sources": [
   {
@@ -770,6 +771,45 @@
     "verifier": "agent-review",
     "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
     "evidence": "Fetched official homepage 2026-12-25; page title 'Maine Youth Action Network' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon2-me-nami-maine",
+   "state": "ME",
+   "state_fips": "23",
+   "category": "recovery",
+   "name": "NAMI Maine",
+   "url": "http://namimaine.org",
+   "domain": "namimaine.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; NAMI state list",
+   "verification_level": "listed",
+   "notes": "NAMI state list | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (recovery) — NAMI Maine",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-me-project-relief-maine",
+   "state": "ME",
+   "state_fips": "23",
+   "category": "mutual_aid",
+   "name": "Project Relief Maine",
+   "url": "https://projectreliefme.com/",
+   "domain": "projectreliefme.com",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; official site in search, mutual aid collective",
+   "verification_level": "human_verified",
+   "notes": "Official homepage opened 2026-12-26: Black immigrant-led mutual aid collective based in Maine | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (mutual aid) — Project Relief Maine",
+   "address": null,
+   "as_of": "2026-12-26",
+   "verified_live_date": "2026-12-26",
+   "verification": {
+    "verified_at": "2026-12-26",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official homepage opened 2026-12-26: Black immigrant-led mutual aid collective based in Maine"
    }
   }
  ]

@@ -2,13 +2,13 @@
  "schema": "icare.state_package.sources.v1",
  "state_code": "NC",
  "state_fips": "37",
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 36,
+ "count": 40,
  "verification_counts": {
-  "human_verified": 29,
+  "human_verified": 31,
   "connected": 1,
-  "listed": 6
+  "listed": 8
  },
  "sources": [
   {
@@ -519,12 +519,12 @@
    "domain": "ymcatriangle.org",
    "official": false,
    "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Official domain evidenced in browser.search results/directories for this organization; direct fetch returned HTTP 403 (bot/Cloudflare block), so not upgraded. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "verified_live_date": "2026-12-26",
+   "verification_level": "human_verified",
+   "notes": "Official domain evidenced in browser.search results/directories for this organization; direct fetch returned HTTP 403 (bot/Cloudflare block), so not upgraded. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate. | 2026-12-26 listed re-open sample: Opened 2026-12-26: YMCA of the Triangle, 19 locations across the Triangle, youth/after-school/camp programs. Identity/category evidence only — never proof of facilities, coverage, or eligibility.",
    "purpose": "Community beacon (ymca ywca) — YMCA of the Triangle",
    "address": null,
-   "as_of": "2026-12-25",
+   "as_of": "2026-12-26",
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
@@ -726,12 +726,12 @@
    "domain": "ncchurches.org",
    "official": false,
    "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Official domain evidenced in browser.search results/directories for this organization; direct fetch returned HTTP 403 (bot/Cloudflare block), so not upgraded. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "verified_live_date": "2026-12-26",
+   "verification_level": "human_verified",
+   "notes": "Official domain evidenced in browser.search results/directories for this organization; direct fetch returned HTTP 403 (bot/Cloudflare block), so not upgraded. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate. | 2026-12-26 listed re-open sample: Opened 2026-12-26: North Carolina Council of Churches; mobilizes faith communities. Identity/category evidence only — never proof of facilities, coverage, or eligibility.",
    "purpose": "Community beacon (faith community) — North Carolina Council of Churches",
    "address": null,
-   "as_of": "2026-12-25",
+   "as_of": "2026-12-26",
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
@@ -784,6 +784,70 @@
     "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
     "evidence": "Official page loaded (HTTP 200); page title: 'Veterans Bridge Home' confirms identity/category."
    }
+  },
+  {
+   "id": "beacon2-nc-nami-north-carolina",
+   "state": "NC",
+   "state_fips": "37",
+   "category": "recovery",
+   "name": "NAMI North Carolina",
+   "url": "http://naminc.org",
+   "domain": "naminc.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; NAMI state list",
+   "verification_level": "listed",
+   "notes": "NAMI state list | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (recovery) — NAMI North Carolina",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-nc-the-arc-of-north-carolina",
+   "state": "NC",
+   "state_fips": "37",
+   "category": "disability",
+   "name": "The Arc of North Carolina",
+   "url": "https://www.arcnc.org/",
+   "domain": "www.arcnc.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; official site",
+   "verification_level": "listed",
+   "notes": "official site | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (disability) — The Arc of North Carolina",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-nc-north-carolina-head-start-association",
+   "state": "NC",
+   "state_fips": "37",
+   "category": "childcare",
+   "name": "North Carolina Head Start Association",
+   "url": "https://www.headstartnc.org",
+   "domain": "www.headstartnc.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; STN directory",
+   "verification_level": "listed",
+   "notes": "STN directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (childcare) — North Carolina Head Start Association",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-nc-jewish-federation-of-greater-charlotte",
+   "state": "NC",
+   "state_fips": "37",
+   "category": "faith_community",
+   "name": "Jewish Federation of Greater Charlotte",
+   "url": "https://www.jewishcharlotte.org",
+   "domain": "www.jewishcharlotte.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; JFNA directory",
+   "verification_level": "listed",
+   "notes": "JFNA directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Jewish Federation of Greater Charlotte",
+   "address": null,
+   "as_of": "2026-12-26"
   }
  ]
 }

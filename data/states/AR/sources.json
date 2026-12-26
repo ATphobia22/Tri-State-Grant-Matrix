@@ -2,13 +2,13 @@
  "schema": "icare.state_package.sources.v1",
  "state_code": "AR",
  "state_fips": "05",
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 44,
+ "count": 49,
  "verification_counts": {
-  "human_verified": 42,
+  "human_verified": 43,
   "connected": 1,
-  "listed": 1
+  "listed": 5
  },
  "sources": [
   {
@@ -507,7 +507,7 @@
    "discovered_via": "SBDC/SBA directory",
    "verified_live_date": null,
    "verification_level": "listed",
-   "notes": "SBA resource-partner material lists ASBTDC lead center locations/services; network homepage not opened, lead-center URL used. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open attempted: HTTP 404 at registered deep link. Kept listed; not retried.",
+   "notes": "SBA resource-partner material lists ASBTDC lead center locations/services; network homepage not opened, lead-center URL used. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open attempted: HTTP 404 at registered deep link. Kept listed; not retried. | 2026-12-26 listed re-open sample: Re-open 2026-12-26 returned HTTP 404 for this exact URL. Keep listed; find current ASBTDC lead-center URL before any upgrade. Identity/category evidence only — never proof of facilities, coverage, or eligibility.",
    "purpose": "SBDC",
    "as_of": "2026-12-25"
   },
@@ -992,6 +992,93 @@
     "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
     "evidence": "Official homepage: free/public access to knowledge, strengthening community."
    }
+  },
+  {
+   "id": "beacon2-ar-nami-arkansas",
+   "state": "AR",
+   "state_fips": "05",
+   "category": "recovery",
+   "name": "NAMI Arkansas",
+   "url": "https://namiarkansas.org/",
+   "domain": "namiarkansas.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; NAMI directory website www.namiarkansas.org",
+   "verification_level": "listed",
+   "notes": "NAMI directory website www.namiarkansas.org | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (recovery) — NAMI Arkansas",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-ar-arkansas-head-start-association",
+   "state": "AR",
+   "state_fips": "05",
+   "category": "childcare",
+   "name": "Arkansas Head Start Association",
+   "url": "https://www.arheadstart.org",
+   "domain": "www.arheadstart.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; STN directory + official bylaws domain",
+   "verification_level": "listed",
+   "notes": "STN directory + official bylaws domain | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (childcare) — Arkansas Head Start Association",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-ar-jewish-federation-of-arkansas",
+   "state": "AR",
+   "state_fips": "05",
+   "category": "faith_community",
+   "name": "Jewish Federation of Arkansas",
+   "url": "https://www.jewisharkansas.org",
+   "domain": "www.jewisharkansas.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; JFNA directory",
+   "verification_level": "human_verified",
+   "notes": "Official homepage opened 2026-12-26: Jewish Federation of Arkansas official website | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Jewish Federation of Arkansas",
+   "address": null,
+   "as_of": "2026-12-26",
+   "verified_live_date": "2026-12-26",
+   "verification": {
+    "verified_at": "2026-12-26",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official homepage opened 2026-12-26: Jewish Federation of Arkansas official website"
+   }
+  },
+  {
+   "id": "beacon2-ar-habitat-for-humanity-of-central-arkansas",
+   "state": "AR",
+   "state_fips": "05",
+   "category": "housing_community",
+   "name": "Habitat for Humanity of Central Arkansas",
+   "url": "https://www.habitatcentralar.org/",
+   "domain": "www.habitatcentralar.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; listing website",
+   "verification_level": "listed",
+   "notes": "listing website | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (housing) — Habitat for Humanity of Central Arkansas",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-ar-area-agency-on-aging-of-northwest-arkansas",
+   "state": "AR",
+   "state_fips": "05",
+   "category": "senior_center",
+   "name": "Area Agency on Aging of Northwest Arkansas",
+   "url": "https://aaanwar.org",
+   "domain": "aaanwar.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; AR DHS AAA directory aaanwar.org",
+   "verification_level": "listed",
+   "notes": "AR DHS AAA directory aaanwar.org | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (senior center) — Area Agency on Aging of Northwest Arkansas",
+   "address": null,
+   "as_of": "2026-12-26"
   }
  ]
 }

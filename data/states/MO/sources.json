@@ -2,13 +2,13 @@
  "schema": "icare.state_package.sources.v1",
  "state_code": "MO",
  "state_fips": "29",
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 34,
+ "count": 37,
  "verification_counts": {
   "human_verified": 26,
   "connected": 7,
-  "listed": 1
+  "listed": 4
  },
  "sources": [
   {
@@ -733,6 +733,54 @@
     "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
     "evidence": "Directory listings: housing/supportive services for people experiencing homelessness; official domain ppcsinc.org Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Home - Peter &amp; Paul Community Services')."
    }
+  },
+  {
+   "id": "beacon2-mo-nami-missouri",
+   "state": "MO",
+   "state_fips": "29",
+   "category": "recovery",
+   "name": "NAMI Missouri",
+   "url": "https://namimissouri.org/",
+   "domain": "namimissouri.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; NAMI affiliate directory",
+   "verification_level": "listed",
+   "notes": "NAMI affiliate directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (recovery) — NAMI Missouri",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-mo-missouri-head-start-association",
+   "state": "MO",
+   "state_fips": "29",
+   "category": "childcare",
+   "name": "Missouri Head Start Association",
+   "url": "https://www.moheadstart.org",
+   "domain": "www.moheadstart.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; STN directory",
+   "verification_level": "listed",
+   "notes": "STN directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (childcare) — Missouri Head Start Association",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-mo-cair-missouri",
+   "state": "MO",
+   "state_fips": "29",
+   "category": "faith_community",
+   "name": "CAIR Missouri",
+   "url": "https://cair-mo.org",
+   "domain": "cair-mo.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; CAIR chapters directory",
+   "verification_level": "listed",
+   "notes": "CAIR chapters directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — CAIR Missouri",
+   "address": null,
+   "as_of": "2026-12-26"
   }
  ]
 }

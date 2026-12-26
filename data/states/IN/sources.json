@@ -4,11 +4,11 @@
  "state_fips": "18",
  "as_of": "2026-12-26",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 33,
+ "count": 36,
  "verification_counts": {
   "human_verified": 25,
   "connected": 6,
-  "listed": 2
+  "listed": 5
  },
  "sources": [
   {
@@ -708,6 +708,54 @@
     "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
     "evidence": "Opened https://point-township-church.atphobia22.workers.dev/ 2026-12-26: page title and content confirm 'Point Township Church of the Nazarene', a church family in the Mount Vernon, Indiana area, Wesleyan-Holiness tradition of the Church of the Nazarene."
    }
+  },
+  {
+   "id": "beacon2-in-nami-indiana",
+   "state": "IN",
+   "state_fips": "18",
+   "category": "recovery",
+   "name": "NAMI Indiana",
+   "url": "http://www.namiindiana.org",
+   "domain": "www.namiindiana.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; NAMI state list",
+   "verification_level": "listed",
+   "notes": "NAMI state list | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (recovery) — NAMI Indiana",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-in-indiana-head-start-association",
+   "state": "IN",
+   "state_fips": "18",
+   "category": "childcare",
+   "name": "Indiana Head Start Association",
+   "url": "https://www.indianaheadstart.org",
+   "domain": "www.indianaheadstart.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; STN directory",
+   "verification_level": "listed",
+   "notes": "STN directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (childcare) — Indiana Head Start Association",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-in-habitat-for-humanity-of-evansville",
+   "state": "IN",
+   "state_fips": "18",
+   "category": "housing_community",
+   "name": "Habitat for Humanity of Evansville",
+   "url": "https://www.evansvillehabitat.org",
+   "domain": "www.evansvillehabitat.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; Habitat affiliate finder",
+   "verification_level": "listed",
+   "notes": "Habitat affiliate finder | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (housing) — Habitat for Humanity of Evansville",
+   "address": null,
+   "as_of": "2026-12-26"
   }
  ]
 }

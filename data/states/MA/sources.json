@@ -2,12 +2,12 @@
  "schema": "icare.state_package.sources.v1",
  "state_code": "MA",
  "state_fips": "25",
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 36,
+ "count": 40,
  "verification_counts": {
   "human_verified": 33,
-  "listed": 2,
+  "listed": 6,
   "connected": 1
  },
  "sources": [
@@ -455,7 +455,7 @@
    "discovered_via": "mass.gov official directories (MEMA 2-1-1, options counseling)",
    "verified_live_date": null,
    "verification_level": "listed",
-   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Snippet: largest funder of Massachusetts civil legal aid; help page directories to regional organizations (MLAC itself does not give advice). Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open attempted: robot/bot challenge screen. Kept listed; not retried.",
+   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Snippet: largest funder of Massachusetts civil legal aid; help page directories to regional organizations (MLAC itself does not give advice). Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open attempted: robot/bot challenge screen. Kept listed; not retried. | 2026-12-26 listed re-open sample: Opened 2026-12-26 only to a robot-challenge screen for mlac.org; identity/category not confirmed from page content. Keep listed. Identity/category evidence only — never proof of facilities, coverage, or eligibility.",
    "purpose": "legal_aid",
    "as_of": "2026-12-25"
   },
@@ -802,6 +802,70 @@
     "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
     "evidence": "Fetched official homepage 2026-12-25; page title 'Boys & Girls Clubs of Boston | Youth Programs in Boston' confirms identity and category."
    }
+  },
+  {
+   "id": "beacon2-ma-nami-massachusetts",
+   "state": "MA",
+   "state_fips": "25",
+   "category": "recovery",
+   "name": "NAMI Massachusetts",
+   "url": "http://www.namimass.org",
+   "domain": "www.namimass.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; NAMI state list",
+   "verification_level": "listed",
+   "notes": "NAMI state list | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (recovery) — NAMI Massachusetts",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-ma-the-arc-of-massachusetts",
+   "state": "MA",
+   "state_fips": "25",
+   "category": "disability",
+   "name": "The Arc of Massachusetts",
+   "url": "https://thearcofmass.org/",
+   "domain": "thearcofmass.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; official site in search",
+   "verification_level": "listed",
+   "notes": "official site in search | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (disability) — The Arc of Massachusetts",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-ma-massachusetts-head-start-association",
+   "state": "MA",
+   "state_fips": "25",
+   "category": "childcare",
+   "name": "Massachusetts Head Start Association",
+   "url": "https://www.massheadstart.org",
+   "domain": "www.massheadstart.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; STN directory",
+   "verification_level": "listed",
+   "notes": "STN directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (childcare) — Massachusetts Head Start Association",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-ma-cair-massachusetts",
+   "state": "MA",
+   "state_fips": "25",
+   "category": "faith_community",
+   "name": "CAIR Massachusetts",
+   "url": "https://cairma.org",
+   "domain": "cairma.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; CAIR chapters directory",
+   "verification_level": "listed",
+   "notes": "CAIR chapters directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — CAIR Massachusetts",
+   "address": null,
+   "as_of": "2026-12-26"
   }
  ]
 }

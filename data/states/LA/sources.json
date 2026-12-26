@@ -2,12 +2,13 @@
  "schema": "icare.state_package.sources.v1",
  "state_code": "LA",
  "state_fips": "22",
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 42,
+ "count": 45,
  "verification_counts": {
   "connected": 4,
-  "human_verified": 38
+  "human_verified": 38,
+  "listed": 3
  },
  "sources": [
   {
@@ -932,6 +933,54 @@
     "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
     "evidence": "Official tribal FAQ page: reservation near Charenton off Hwy 90 between Lafayette and New Orleans; sovereign nation; museum named."
    }
+  },
+  {
+   "id": "beacon2-la-nami-louisiana",
+   "state": "LA",
+   "state_fips": "22",
+   "category": "recovery",
+   "name": "NAMI Louisiana",
+   "url": "https://namilouisiana.org/",
+   "domain": "namilouisiana.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; NAMI affiliate directory; other source said site would not load Nov2026",
+   "verification_level": "listed",
+   "notes": "NAMI affiliate directory; other source said site would not load Nov2026 | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (recovery) — NAMI Louisiana",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-la-the-arc-of-louisiana",
+   "state": "LA",
+   "state_fips": "22",
+   "category": "disability",
+   "name": "The Arc of Louisiana",
+   "url": "https://www.thearcla.org/resourceslinks/disability-resources/developmental-disabilities/",
+   "domain": "www.thearcla.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; official page in search",
+   "verification_level": "listed",
+   "notes": "official page in search | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (disability) — The Arc of Louisiana",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-la-louisiana-head-start-association",
+   "state": "LA",
+   "state_fips": "22",
+   "category": "childcare",
+   "name": "Louisiana Head Start Association",
+   "url": "https://www.louisianaheadstart.org",
+   "domain": "www.louisianaheadstart.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; STN directory",
+   "verification_level": "listed",
+   "notes": "STN directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (childcare) — Louisiana Head Start Association",
+   "address": null,
+   "as_of": "2026-12-26"
   }
  ]
 }

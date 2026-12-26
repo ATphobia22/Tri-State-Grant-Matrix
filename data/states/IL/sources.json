@@ -2,14 +2,14 @@
  "schema": "icare.state_package.sources.v1",
  "state_code": "IL",
  "state_fips": "17",
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 32,
+ "count": 36,
  "verification_counts": {
   "unavailable": 1,
-  "human_verified": 20,
+  "human_verified": 22,
   "connected": 8,
-  "listed": 3
+  "listed": 5
  },
  "sources": [
   {
@@ -575,12 +575,12 @@
    "domain": "www.bgcc.org",
    "official": false,
    "discovered_via": "browser.search Boys & Girls Clubs query",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Official domain incl. handbook PDFs in search results | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "verified_live_date": "2026-12-26",
+   "verification_level": "human_verified",
+   "notes": "Official domain incl. handbook PDFs in search results | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate. | 2026-12-26 listed re-open sample: Opened 2026-12-26: Boys & Girls Clubs of Chicago; after-school programs for Chicago children/teens. Identity/category evidence only — never proof of facilities, coverage, or eligibility.",
    "purpose": "Community beacon (youth) — Boys & Girls Clubs of Chicago",
    "address": null,
-   "as_of": "2026-12-25",
+   "as_of": "2026-12-26",
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
@@ -656,6 +656,77 @@
     "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
     "evidence": "Official library domain/path in search results Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Harold Washington Library Center | Chicago Public Library')."
    }
+  },
+  {
+   "id": "beacon2-il-nami-illinois",
+   "state": "IL",
+   "state_fips": "17",
+   "category": "recovery",
+   "name": "NAMI Illinois",
+   "url": "https://namiillinois.org/",
+   "domain": "namiillinois.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; NAMI affiliate directory",
+   "verification_level": "listed",
+   "notes": "NAMI affiliate directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (recovery) — NAMI Illinois",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-il-the-arc-of-illinois",
+   "state": "IL",
+   "state_fips": "17",
+   "category": "disability",
+   "name": "The Arc of Illinois",
+   "url": "https://www.thearcofil.org/",
+   "domain": "www.thearcofil.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; official site in search",
+   "verification_level": "human_verified",
+   "notes": "Official homepage opened 2026-12-26: The Arc of Illinois disability advocacy | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (disability) — The Arc of Illinois",
+   "address": null,
+   "as_of": "2026-12-26",
+   "verified_live_date": "2026-12-26",
+   "verification": {
+    "verified_at": "2026-12-26",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official homepage opened 2026-12-26: The Arc of Illinois disability advocacy"
+   }
+  },
+  {
+   "id": "beacon2-il-illinois-head-start-association",
+   "state": "IL",
+   "state_fips": "17",
+   "category": "childcare",
+   "name": "Illinois Head Start Association",
+   "url": "https://ilheadstart.org",
+   "domain": "ilheadstart.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; STN directory",
+   "verification_level": "listed",
+   "notes": "STN directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (childcare) — Illinois Head Start Association",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-il-cair-chicago",
+   "state": "IL",
+   "state_fips": "17",
+   "category": "faith_community",
+   "name": "CAIR-Chicago",
+   "url": "https://cairchicago.org",
+   "domain": "cairchicago.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; CAIR chapters directory",
+   "verification_level": "listed",
+   "notes": "CAIR chapters directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — CAIR-Chicago",
+   "address": null,
+   "as_of": "2026-12-26"
   }
  ]
 }

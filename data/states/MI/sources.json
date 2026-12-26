@@ -2,14 +2,14 @@
  "schema": "icare.state_package.sources.v1",
  "state_code": "MI",
  "state_fips": "26",
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 31,
+ "count": 35,
  "verification_counts": {
   "unavailable": 1,
   "human_verified": 22,
   "connected": 7,
-  "listed": 1
+  "listed": 5
  },
  "sources": [
   {
@@ -633,6 +633,70 @@
     "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
     "evidence": "Official homepage snippet: serving veterans/military families statewide; address in footer snippet Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('American Legion Department of Michigan — Serving Michigan&#x27;s Veterans')."
    }
+  },
+  {
+   "id": "beacon2-mi-nami-michigan",
+   "state": "MI",
+   "state_fips": "26",
+   "category": "recovery",
+   "name": "NAMI Michigan",
+   "url": "http://namimi.org",
+   "domain": "namimi.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; NAMI state list",
+   "verification_level": "listed",
+   "notes": "NAMI state list | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (recovery) — NAMI Michigan",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-mi-michigan-head-start-association",
+   "state": "MI",
+   "state_fips": "26",
+   "category": "childcare",
+   "name": "Michigan Head Start Association",
+   "url": "https://www.michheadstart.org",
+   "domain": "www.michheadstart.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; STN directory",
+   "verification_level": "listed",
+   "notes": "STN directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (childcare) — Michigan Head Start Association",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-mi-jewish-federation-of-metropolitan-detroit",
+   "state": "MI",
+   "state_fips": "26",
+   "category": "faith_community",
+   "name": "Jewish Federation of Metropolitan Detroit",
+   "url": "https://www.thisisfederation.org",
+   "domain": "www.thisisfederation.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; JFNA directory",
+   "verification_level": "listed",
+   "notes": "JFNA directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Jewish Federation of Metropolitan Detroit",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-mi-cair-michigan",
+   "state": "MI",
+   "state_fips": "26",
+   "category": "faith_community",
+   "name": "CAIR Michigan",
+   "url": "https://cairmichigan.org",
+   "domain": "cairmichigan.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; CAIR chapters directory",
+   "verification_level": "listed",
+   "notes": "CAIR chapters directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — CAIR Michigan",
+   "address": null,
+   "as_of": "2026-12-26"
   }
  ]
 }
