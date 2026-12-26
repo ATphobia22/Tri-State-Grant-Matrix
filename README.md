@@ -618,3 +618,11 @@ When in doubt, rely on the awarding agency's current notice, official program of
 **Project:** i-CARE GODFirst Edition — United States Grant Matrix  
 **Geographic scope:** Posey, Vanderburgh, Gibson, Warrick (Indiana); White, Gallatin, Wabash (Illinois); Henderson, Union (Kentucky).  
 **Public application:** https://tri-state-grant-matrix.pages.dev/
+
+## Dedication
+
+> Dedicated to my Parents Bill and Beverly Tucker, my Point Township Community and Church Family. Without them showing me Gods Love, Mercy, and Grace, I would have never been able to become the creative person I am today. Unconditional Love, Patience, and Forgiveness shined thru them like the Lighthouses God intended them to be and I AM grateful for them and I will never forget where I came from and appreciate the time they gave me to grow, make mistakes, learn, and heal.
+>
+> Everything ive coded and tried to do with any of the software projects I'm doing hopefully is a direct reflection of there lights still shining bright thru me!
+>
+> — Anthony John Tucker

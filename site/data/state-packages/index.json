@@ -1,6 +1,6 @@
 {
  "schema": "icare.state_packages.index.v1",
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "count": 52,
  "baseline_correction": "Research-ledger rows are not published packages. Corrected 2026-12-25 baseline: 11 complete, 9 partial/stub (AK AZ CT MA ME NH NV VT WY), 30 states + DC + PR missing in source repo; all 52 completed in this package set.",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
@@ -235,9 +235,9 @@
    "fips": "18",
    "status": "complete",
    "county_count": 92,
-   "source_count": 32,
+   "source_count": 33,
    "verification_counts": {
-    "human_verified": 24,
+    "human_verified": 25,
     "connected": 6,
     "listed": 2
    },
@@ -791,5 +791,17 @@
   "added": 661,
   "categories": "church, faith_community, nonprofit, community_center, ymca_ywca, youth, senior_center, library, food_bank, shelter, recovery, veterans, mutual_aid, other (tribal/Native official)",
   "honesty": "Identity/category evidence only; all traditions welcome, faith never a service gate."
+ },
+ "point_township_church_2026_12_26": {
+  "added": 1,
+  "name": "Point Township Church of the Nazarene (\"The Point of Grace\")",
+  "state": "IN",
+  "category": "church",
+  "url": "https://point-township-church.atphobia22.workers.dev/",
+  "verification_level": "human_verified",
+  "totals": {
+   "sources": 1922,
+   "human_verified": 1634
+  }
  }
 }

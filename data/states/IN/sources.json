@@ -2,11 +2,11 @@
  "schema": "icare.state_package.sources.v1",
  "state_code": "IN",
  "state_fips": "18",
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 32,
+ "count": 33,
  "verification_counts": {
-  "human_verified": 24,
+  "human_verified": 25,
   "connected": 6,
   "listed": 2
  },
@@ -684,6 +684,29 @@
     "verifier": "agent-review",
     "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
     "evidence": "Website field in Form 990-derived listing Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Veterans Service Organization | The American Legion Department of Indiana')."
+   }
+  },
+  {
+   "id": "beacon-in-point-township-church-of-the-nazarene",
+   "state": "IN",
+   "state_fips": "18",
+   "category": "church",
+   "name": "Point Township Church of the Nazarene (\"The Point of Grace\")",
+   "url": "https://point-township-church.atphobia22.workers.dev/",
+   "domain": "point-township-church.atphobia22.workers.dev",
+   "official": true,
+   "discovered_via": "Anthony John Tucker directive 2026-12-26 — his church family",
+   "verified_live_date": "2026-12-26",
+   "verification_level": "human_verified",
+   "notes": "Point Township, Posey County, Indiana (general location only). Church family of platform steward Anthony John Tucker. Identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (church) — Point Township Church of the Nazarene, \"The Point of Grace\"",
+   "address": null,
+   "as_of": "2026-12-26",
+   "verification": {
+    "verified_at": "2026-12-26",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened https://point-township-church.atphobia22.workers.dev/ 2026-12-26: page title and content confirm 'Point Township Church of the Nazarene', a church family in the Mount Vernon, Indiana area, Wesleyan-Holiness tradition of the Church of the Nazarene."
    }
   }
  ]

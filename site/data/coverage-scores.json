@@ -1,7 +1,7 @@
 {
  "schema": "icare.coverage_scores.v1",
- "as_of": "2026-12-25",
- "generated_from": "state packages after 2026-12-25 beacon deep search (1,921 sources, 1,633 human-verified); core-category formula unchanged",
+ "as_of": "2026-12-26",
+ "generated_from": "state packages after 2026-12-25 beacon deep search + 2026-12-26 Point Township Church beacon (1,922 sources, 1,634 human-verified); core-category formula unchanged",
  "formula": {
   "basis": "14 core categories per state/DC/PR, best verification level per category in state package",
   "credit": {
@@ -826,9 +826,9 @@
   }
  ],
  "beacon_layer": {
-  "total_sources": 1921,
-  "human_verified": 1633,
+  "total_sources": 1922,
+  "human_verified": 1634,
   "added_2026_12_25": 661,
-  "note": "Community beacons (churches/faith, nonprofits, community centers, YMCA/YWCA, youth, senior, library, food bank, shelter, recovery, veterans, mutual aid) added every state; identity/category evidence only."
+  "note": "Community beacons (churches/faith, nonprofits, community centers, YMCA/YWCA, youth, senior, library, food bank, shelter, recovery, veterans, mutual aid) added every state; identity/category evidence only. Point Township Church of the Nazarene (\"The Point of Grace\"), Indiana, added 2026-12-26 at Anthony John Tucker's direction, human-verified identity/category."
  }
 }
