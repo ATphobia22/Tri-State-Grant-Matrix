@@ -43,7 +43,7 @@ Open the actual Worker URL shown by Cloudflare, rather than a guessed address. C
 - /v1/records → source registry with county and authority.
 - /v1/programs?county=18129 → Indiana/federal pathways only, not a legal eligibility ruling.
 - /v1/audits/latest → dated audit receipts after the scheduled Cloudflare import.
-- Verify browser CORS access from https://atphobia22.github.io .
+- Verify browser CORS access from https://tri-state-grant-matrix.pages.dev .
 
 **Only after these checks pass**, enter the real Worker HTTPS base URL as api_base_url in **site/data/backend.json**, commit it, and verify the GitHub Pages website says Live verified database catalog connected. If Cloudflare goes down, the site still uses the static daily-reviewed snapshots.
 

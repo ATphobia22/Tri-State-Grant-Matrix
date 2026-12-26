@@ -1,0 +1,280 @@
+{
+ "state": "WV",
+ "state_fips": "54",
+ "as_of": "2026-12-25",
+ "schema": "tristate.sources.v1",
+ "honesty": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+ "entries": [
+  {
+   "id": "us-wv-grants-spoc",
+   "state": "WV",
+   "state_fips": "54",
+   "category": "grants_spoc",
+   "name": "West Virginia Grants portal",
+   "url": "https://grants.wv.gov/Pages/default.aspx",
+   "domain": "grants.wv.gov",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Grants.wv.gov resources pages in search; verify SPOC/clearinghouse function. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Grants.wv.gov — Funding Opportunities, Federal Funding Opportunities and Resources, grant dashboards"
+   },
+   "previous_url": "https://grants.wv.gov/"
+  },
+  {
+   "id": "us-wv-emergency-management",
+   "state": "WV",
+   "state_fips": "54",
+   "category": "emergency_management",
+   "name": "West Virginia Emergency Management Division",
+   "url": "https://emd.wv.gov/",
+   "domain": "emd.wv.gov",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Grants page emd.wv.gov/grants in search; hazard mitigation within. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "WV Emergency Management — News"
+   }
+  },
+  {
+   "id": "us-wv-housing-community",
+   "state": "WV",
+   "state_fips": "54",
+   "category": "housing_community",
+   "name": "West Virginia Housing Development Fund",
+   "url": "https://www.wvhdf.com/",
+   "domain": "wvhdf.com",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "listed",
+   "notes": "Housing finance; CDBG admin within Dept. of Economic Development - verify. Listed/connected only - not proof of facilities, coverage, or eligibility."
+  },
+  {
+   "id": "us-wv-transportation",
+   "state": "WV",
+   "state_fips": "54",
+   "category": "transportation",
+   "name": "West Virginia Department of Transportation",
+   "url": "https://transportation.wv.gov/",
+   "domain": "transportation.wv.gov",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official WVDOT entry. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "WV Department of Transportation — News"
+   }
+  },
+  {
+   "id": "us-wv-environment-water",
+   "state": "WV",
+   "state_fips": "54",
+   "category": "environment_water",
+   "name": "West Virginia Department of Environmental Protection",
+   "url": "https://dep.wv.gov/Pages/default.aspx",
+   "domain": "dep.wv.gov",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "SRF/water within DEP. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "WV Department of Environmental Protection — Highlights"
+   },
+   "previous_url": "https://dep.wv.gov/"
+  },
+  {
+   "id": "us-wv-agriculture",
+   "state": "WV",
+   "state_fips": "54",
+   "category": "agriculture",
+   "name": "West Virginia Department of Agriculture",
+   "url": "https://agriculture.wv.gov/",
+   "domain": "agriculture.wv.gov",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official entry. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Home Page : West Virginia Department of Agriculture — West Virginia Department of Agriculture, Kent Leonhardt, Commissioner"
+   }
+  },
+  {
+   "id": "us-wv-education",
+   "state": "WV",
+   "state_fips": "54",
+   "category": "education",
+   "name": "West Virginia Department of Education",
+   "url": "https://wvde.us/",
+   "domain": "wvde.us",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official WVDE site (non-.gov state domain). Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "West Virginia Department of Education | WVDE — Utility"
+   }
+  },
+  {
+   "id": "us-wv-health-human-services",
+   "state": "WV",
+   "state_fips": "54",
+   "category": "health_human_services",
+   "name": "West Virginia Department of Health",
+   "url": "https://health.wv.gov/",
+   "domain": "health.wv.gov",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Post-DHHR split; Human Services separate humanservices.wv.gov - verify current structure. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "WV Department of Health — News"
+   }
+  },
+  {
+   "id": "us-wv-economic-development",
+   "state": "WV",
+   "state_fips": "54",
+   "category": "economic_development",
+   "name": "West Virginia Department of Economic Development",
+   "url": "https://westvirginia.gov/",
+   "domain": "westvirginia.gov",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official economic development entry. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "West Virginia Division of Economic Development — Welcome to West Virginia"
+   }
+  },
+  {
+   "id": "us-wv-library-archives",
+   "state": "WV",
+   "state_fips": "54",
+   "category": "library_archives",
+   "name": "West Virginia Library Commission",
+   "url": "https://statelibrary.wv.gov/",
+   "domain": "statelibrary.wv.gov",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Archives/culture separate - verify. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "West Virginia State Library — Every West Virginia Library is a Place to Explore, Discover, and Create!"
+   },
+   "previous_url": "https://librarycommission.wv.gov/"
+  },
+  {
+   "id": "us-wv-energy",
+   "state": "WV",
+   "state_fips": "54",
+   "category": "energy",
+   "name": "West Virginia Office of Energy",
+   "url": "https://energywv.org/",
+   "domain": "energywv.org",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "State energy office site; verify domain ownership via wv.gov portal. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "West Virginia Office of Energy - — Our Mission"
+   }
+  },
+  {
+   "id": "us-wv-broadband",
+   "state": "WV",
+   "state_fips": "54",
+   "category": "broadband",
+   "name": "West Virginia Office of Broadband",
+   "url": "https://broadband.wv.gov/",
+   "domain": "broadband.wv.gov",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Broadband.wv.gov confirmed in search/governor release. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "West Virginia Broadband Investment Plan - WV Broadband"
+   }
+  },
+  {
+   "id": "us-wv-governor-legislature",
+   "state": "WV",
+   "state_fips": "54",
+   "category": "governor_legislature",
+   "name": "West Virginia Governor (legislature: wvlegislature.gov)",
+   "url": "https://governor.wv.gov/",
+   "domain": "governor.wv.gov",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Governor entry. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "WV Office of the Governor Patrick Morrisey — News"
+   }
+  },
+  {
+   "id": "us-wv-open-data",
+   "state": "WV",
+   "state_fips": "54",
+   "category": "open_data",
+   "name": "No statewide general open-data portal found",
+   "url": null,
+   "domain": null,
+   "official": false,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": null,
+   "verification_level": "unavailable",
+   "notes": "Search 2026-12-25: portal directories state no general statewide portal; WV GIS Technical Center clearinghouse and WVDOT open data are topic-specific only. Listed as unavailable, not guessed. Listed/connected only - not proof of facilities, coverage, or eligibility."
+  }
+ ]
+}

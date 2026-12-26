@@ -1,19 +1,40 @@
-# Tri-State River Valley Grant Matrix
+# i-CARE GODFirst Edition — National Community Care & Grant Development Platform
 
-**Find funding pathways. Research official sources. Organize a local project. Prepare an application draft.**
+<p align="center"><img src="site/icons/icon.svg" alt="i-CARE GODFirst Edition app icon — golden lighthouse beacon over the United States" width="160" height="160"></p>
 
-The Tri-State River Valley Grant Matrix is a free, public-interest grant research and project-planning application for the Ohio–Wabash River Valley region of **Indiana, Illinois, and Kentucky**. It brings a curated funding catalog, county-aware discovery, official government resource links, local project tracking, application-draft generation, cost-share arithmetic, public-meeting source indexes, and source-monitoring evidence into one browser-based workspace.
+**God First. Love · Grace · Mercy. Care for every community — every state, county, township, and city. Find funding pathways, research official sources, organize a local project, prepare an application draft.**
 
-- **Live application:** https://atphobia22.github.io/Tri-State-Grant-Matrix/
+i-CARE GODFirst Edition is a free, public-interest national community care and grant development platform for **every state, county, township, and city** — 52 states/DC/Puerto Rico, 3,222 counties, 32,333 places, 36,421 townships/subdivisions, 808 registered source entries (728 state pathways, 34 federal, 46 supplemental), 620 human-verified beacons (591 state + 29 federal), 201 nonprofit/.edu resources, and 944 United States Grant Matrix records. Its **United States Grant Matrix** module (https://tri-state-grant-matrix.pages.dev/us-grant-matrix.html) covers all 52 states/DC/PR in one matrix — federal opportunities, 728 state grant pathways, and the 101-program curated catalog retained as the verified-depth subset for the nine-county Ohio–Wabash home region of **Indiana, Illinois, and Kentucky** — alongside the national dashboard, lighthouses, and USA source routes. See `docs/enterprise/US-GRANT-MATRIX.md`. (The repository now lives at https://github.com/ATphobia22/i-CARE-GODFirst-USA; the former Tri-State-Grant-Matrix URL redirects there.) It brings a curated funding catalog, county-aware discovery, official government resource links, local project tracking, application-draft generation, cost-share arithmetic, public-meeting source indexes, and source-monitoring evidence into one browser-based workspace.
+
+- **Live application:** https://tri-state-grant-matrix.pages.dev/
+- **United States Grant Matrix module:** https://tri-state-grant-matrix.pages.dev/us-grant-matrix.html
 - **Public API readiness:** https://tri-state-grants-api.atphobia22.workers.dev/readyz
-- **Repository:** https://github.com/ATphobia22/Tri-State-Grant-Matrix
-- **Issues / corrections / source suggestions:** https://github.com/ATphobia22/Tri-State-Grant-Matrix/issues
-- **Deployment history:** https://github.com/ATphobia22/Tri-State-Grant-Matrix/actions/workflows/pages.yml
+- **Repository:** https://github.com/ATphobia22/i-CARE-GODFirst-USA
+- **Issues / corrections / source suggestions:** https://github.com/ATphobia22/i-CARE-GODFirst-USA/issues
+- **Deployment history:** https://github.com/ATphobia22/i-CARE-GODFirst-USA/actions/workflows/cloudflare.yml
 
 > **Important:** This is an independent research and preparation tool. It is not a government agency, grant administrator, legal or engineering adviser, eligibility determination service, award database, or application-submission portal. A listing is a research lead—not proof that a program is open, that an applicant qualifies, or that funds are available. The current official notice and awarding agency control.
 
+## About
+
+**i-CARE GODFirst Edition** is a free, open-source (GPL-3.0) national community care and grant development platform stewarded by **Anthony John Tucker**. Its goal: no community left behind — every state, county, township, and city gets the same free access to official grant sources, care resources, application criteria, and preparation tools, whatever its size or finances. God First · Love · Grace · Mercy — all are welcome; there is no belief test to use it.
+
+**Current verified counts (live indexes, 2026-12-25):** 52 states/DC/Puerto Rico, 3,222 counties, 32,333 places, 36,421 townships/subdivisions, 808 registered source entries (728 state pathways, 34 federal, 46 supplemental), 620 human-verified beacons (591 state + 29 federal), 201 nonprofit/.edu resources, and 944 United States Grant Matrix records. Counts are re-verified from the live data indexes before publication; missing data is labeled UNAVAILABLE, never invented.
+
+**Capabilities in brief:** national dashboard with a complete view for every state/DC/PR; Lighthouses registry of official state/federal sources; United States Grant Matrix (federal opportunities + state pathways + curated catalog); Application Criteria Library with calculators and draft templates; nonprofit/.edu resource layer; per-state steward agents that check sources and timestamp evidence; crisis doors (911 / 988 / 211); installable on phone and desktop screens — see [Help & Install](https://tri-state-grant-matrix.pages.dev/help).
+
+**GODFirst AI Guardrails (summary):** technology informs people, it never silently governs them — human authority remains final. Evidence is labeled (listed / connected / human-verified / UNAVAILABLE); a listing or API response is never proof of facilities, coverage, or eligibility; no fabricated data; eligibility and deadlines are verified in the current official NOFO; substantive changes need human review; private data stays private. Full text: [GODFirst AI Guardrails](#godfirst-ai-guardrails) and `docs/enterprise/GODFIRST-AI-GUARDRAILS.md`.
+
+**Honest limits:** this is a research and preparation platform, not a government agency, eligibility determination, or submission portal. Listed ≠ verified; verify eligibility, deadlines, and amounts with the awarding agency and current NOFO.
+
 ## Contents
 
+- [About](#about)
+- [How to use](#how-to-use)
+- [Install on your screen](#install-on-your-screen)
+- [Capabilities, features & functions](#capabilities-features--functions)
+- [GODFirst AI Guardrails](#godfirst-ai-guardrails)
+- [Goals](#goals)
 - [Who should use the Matrix](#who-should-use-the-matrix)
 - [Geographic coverage](#geographic-coverage)
 - [What is included](#what-is-included)
@@ -28,6 +49,94 @@ The Tri-State River Valley Grant Matrix is a free, public-interest grant researc
 - [Developer setup and verification](#developer-setup-and-verification)
 - [Repository map](#repository-map)
 - [Known limitations and responsible use](#known-limitations-and-responsible-use)
+
+## Public quickstart
+
+No account, payment, or installation is required. Pick the door that fits
+what you came to do:
+
+| I want to… | Go to |
+|---|---|
+| Find grants for my county (nine-county home region) and prepare a draft | [Home — Find grants](https://tri-state-grant-matrix.pages.dev/) |
+| See my state or the whole nation at a glance | [Dashboard](https://tri-state-grant-matrix.pages.dev/dashboard) |
+| Find official state/federal sources ("lighthouses") | [Lighthouses](https://tri-state-grant-matrix.pages.dev/lighthouses) |
+| Browse federal + every state's grant pathways in one matrix | [United States Grant Matrix](https://tri-state-grant-matrix.pages.dev/us-grant-matrix) |
+| Learn application criteria, match/indirect-cost math, and templates | [Application Criteria Library](https://tri-state-grant-matrix.pages.dev/apply) |
+| Check whether the public API is up | [API readiness](https://tri-state-grants-api.atphobia22.workers.dev/readyz) |
+| Correct a grant fact, a source link, or report an accessibility barrier | [Open an issue](https://github.com/ATphobia22/i-CARE-GODFirst-USA/issues/new/choose) — facts need the agency's own page as source |
+| Contribute code, data, curation, or translation | [CONTRIBUTING.md](CONTRIBUTING.md) (owner-only write; contributions arrive as issues and fork pull requests) |
+
+On a small phone or slow connection, start with your state on the
+Dashboard or Lighthouses page rather than an "all states" view, and see
+[docs/enterprise/PUBLIC-READINESS-PERF.md](docs/enterprise/PUBLIC-READINESS-PERF.md)
+for measured page weights and the zero-dollar free-tier guardrails.
+
+> **Important:** This is an independent research and preparation tool. It is not a government agency, grant administrator, legal or engineering adviser, eligibility determination service, award database, or application-submission portal. A listing is a research lead—not proof that a program is open, that an applicant qualifies, or that funds are available. The current official notice and awarding agency control.
+
+## How to use
+
+A plain-language, step-by-step version of this section is published on the site itself: **[Help & Install](https://tri-state-grant-matrix.pages.dev/help)** (`site/help.html`). The short path:
+
+1. **Pick your community.** Use the jurisdiction picker (state → county → township/city) on the [home page](https://tri-state-grant-matrix.pages.dev/), [Dashboard](https://tri-state-grant-matrix.pages.dev/dashboard), or [US Grant Matrix](https://tri-state-grant-matrix.pages.dev/us-grant-matrix). The picker is a research filter — it narrows state pathways to your state and keeps federal pathways visible; it does not decide eligibility.
+2. **Find a pathway.** Search by project topic (`water`, `flood`, `fire`, `broadband`, `roads`, …) and narrow by sector, funding stage, and jurisdiction. On the Dashboard you also get care resources, beacons, crisis doors (911 / 988 / 211), and active opportunities by state; in [Lighthouses](https://tri-state-grant-matrix.pages.dev/lighthouses) you can search the registry of official state and federal sources directly.
+3. **Open the official source.** Every promising result links to the agency's own program page and forms/guidance. Eligibility, deadlines, match, registrations, and submission rules live in the agency's current notice (NOFO) — read them there. A listing is a research lead, never proof of eligibility.
+4. **Track and prepare.** Add program/county pairs to **My pipeline**, work the preparation checklist, use the [Apply criteria library](https://tri-state-grant-matrix.pages.dev/apply) (SAM.gov, SF-424, NOFO anatomy, budgets, match, indirect costs, procurement, Single Audit, calculators with formulas shown, draft templates), generate a draft narrative/budget from your verified project facts, and model cost-share splits as labeled scenarios.
+5. **Back up and submit officially.** Export your pipeline and drafts (they live only in your browser). Submit the real application only through the awarding agency's authorized system, with your own credentials.
+
+## Install on your screen
+
+i-CARE GODFirst Edition is an installable web app — no app store, no account, no payment. Installing puts the lighthouse icon on your screen and opens the platform full-screen; it unlocks nothing and gates nothing, and updates arrive automatically when you reopen it online.
+
+- **iPhone/iPad (Safari):** open [tri-state-grant-matrix.pages.dev](https://tri-state-grant-matrix.pages.dev/) in Safari → tap **Share** → **Add to Home Screen** → **Add**. (Apple requires these manual steps; there is no automatic prompt, and it must be Safari, not an in-app browser.)
+- **Android (Chrome):** open the site in Chrome → tap **Install app** if prompted, or **⋮ menu → Install app / Add to Home screen** → confirm.
+- **Desktop (Chrome/Edge):** open the site → click the **install icon** in the address bar (or menu → **Install i-CARE GODFirst Edition**) → **Install**. Long-press/right-click the installed icon for Dashboard / Grant Matrix / Apply / Help shortcuts where supported.
+
+**Offline, honestly:** after a connected visit, loaded pages and published snapshots may open from cache and your on-device pipeline/drafts remain available. Live opportunity feeds, fresh source checks, agency websites, and application submission require a network connection; anything that cannot load is labeled **UNAVAILABLE** rather than presented as current.
+
+## Capabilities, features & functions
+
+| Module / capability | Function |
+|---|---|
+| Home / Find grants | Keyword search + county, jurisdiction, sector, and funding-stage filters over the curated catalog; official program and forms links on every result. |
+| Dashboard | Care resources, beacons, crisis doors (911/988/211), active opportunities (live Grants.gov when available, dated snapshot otherwise), coverage and source-status evidence by state. |
+| Lighthouses | Searchable registry of official state and federal grant sources for every state, DC, and Puerto Rico, linking to the agency source itself. |
+| US Grant Matrix | Federal opportunities and state grant pathways for all 52 states/DC/PR in one matrix, down to county/township/city where recorded; deepest verified catalog in the nine-county Ohio–Wabash home region. |
+| Apply criteria library | SAM.gov, SF-424, NOFO anatomy, budgets, match, indirect costs, procurement, Single Audit, calculators with formulas shown, printable/copyable draft templates. |
+| Jurisdiction picker | State → county → township/city research filtering that keeps federal pathways visible. |
+| Pipeline & drafts | Track program/county pairs through preparation stages with a review checklist; document generator for draft narratives/budgets; export/backup. Stored on-device only. |
+| Cost-share calculator | Illustrative federal/state/local funding-split scenarios with arithmetic shown. |
+| Public-meeting records | Index of official county meeting archives and observed document links (home-region counties). |
+| Source monitoring & audit | Published link checks, change flags, and timestamps — reachable is never dressed up as verified. |
+| Installable web app | Home-screen/desktop install on iPhone, Android, and desktop; app shortcuts; limited offline reading from cache. |
+| Accessibility | Small-phone (375px) layouts, visible keyboard focus, landmarks and skip links, plain-language evidence labels. |
+
+Deliberately **not** provided: eligibility determinations, application submission, agency-portal login, funding guarantees, or a substitute for engineering, legal, financial, or grant-writing review.
+
+## GODFirst AI Guardrails
+
+The guardrails exist so this platform **informs people and never silently governs them**: Evidence → Validation → Context → Analysis → **Human Decision** → Outcome. In brief:
+
+- **Human authority is final** — publishing, outreach, and submission require explicit human decisions; automation observes and flags, it does not decide.
+- **Evidence is labeled** — **OBSERVED** (seen in an official source), **DERIVED** (computed from observed data), **SCENARIO** (what-if model), **UNAVAILABLE** (we do not have it — shown honestly, never as zero or a guess). A visualization is never evidence.
+- **No fabricated data** — figures, deadlines, and rules come from government/primary sources or are labeled UNAVAILABLE.
+- **Listed ≠ verified eligibility** — a listing/connection is a research lead; eligibility is verified only against the awarding agency's current notice, by a human.
+- **Human approval gates** — drafts stay drafts until a human promotes them; silence is not approval.
+- **All are welcome; no belief gate** — "GODFirst" names the builder's dedication (God First, Love, Grace, Mercy), never a test for who may be served.
+- **Privacy: no accounts** — drafts and pipeline stay in your browser; no analytics or tracking scripts.
+- **Federated credentials stay federated** — you sign in to SAM.gov/Grants.gov/agency portals with your own credentials on their sites; this platform never asks for, stores, or replays them and never submits in your name.
+- **Open and ownable** — GPL-3.0, standard web technology, no token gates or lock-in.
+
+Full text: [`docs/enterprise/GODFIRST-AI-GUARDRAILS.md`](docs/enterprise/GODFIRST-AI-GUARDRAILS.md).
+
+## Goals
+
+- **No one left behind** — a small township with a part-time clerk gets the same quality of grant-research tooling as a big city with a grants department.
+- **Every state, county, township and city, equal capability** — one platform, the same honest labels, past, present, and future.
+- **Care first, funding second** — crisis doors and care resources stand beside grant pathways, because people come before projects.
+- **Zero-dollar** — free to use, install, inspect, and copy; no paywall between a community and public information about public money.
+- **Open source as conviction (GPL-3.0)** — inspectable and reusable, so the capability outlives any one builder, vendor, or administration.
+- **Truth as a core pillar** — real data with real provenance, or an honest "unavailable."
+- **Generational protection** — build what outlasts us, for children and grandchildren.
 
 ## Who should use the Matrix
 
@@ -84,7 +193,7 @@ The published project inventory has documented **101 funding pathways**, **23 go
 
 ## Getting started
 
-1. Open the **[live Grant Matrix](https://atphobia22.github.io/Tri-State-Grant-Matrix/)** in Safari, Chrome, Edge, or another modern browser.
+1. Open the **[live Grant Matrix](https://tri-state-grant-matrix.pages.dev/)** in Safari, Chrome, Edge, or another modern browser.
 2. Select **Find grants**.
 3. Choose one of the nine counties, or leave county unselected to search across the catalog's geographic scope.
 4. Enter a search phrase such as `water`, `wastewater`, `roads`, `flood`, `fire`, `broadband`, or a project/program name.
@@ -369,7 +478,7 @@ The Matrix links to original government sources. Examples include:
 | Audit receipt import | Imports bounded, deduplicated published audit observations into Cloudflare D1. | Worker Cron daily at 15:30 UTC |
 | Website catalog/API read | The browser requests the read-only API when available and uses published static files as fallback. | On page load/reload |
 
-Schedules are configured automation times, not guarantees of third-party availability or successful completion. Review the latest successful timestamps and the [GitHub Actions history](https://github.com/ATphobia22/Tri-State-Grant-Matrix/actions).
+Schedules are configured automation times, not guarantees of third-party availability or successful completion. Review the latest successful timestamps and the [GitHub Actions history](https://github.com/ATphobia22/i-CARE-GODFirst-USA/actions).
 
 The curated catalog is source-controlled. Automated link checks do not silently change program descriptions, award amounts, applicant eligibility, or closing dates. A detected change is a review lead for a human maintainer.
 
@@ -440,8 +549,8 @@ The monitor is designed around the approved source registry and produces source-
 The GitHub Actions workflow **Deploy nine-county grant portal** runs on relevant pushes to `main`, successful completion of the configured audit workflows, or manual dispatch. It checks out `main`, installs the specified Python and Node runtimes, runs the frontend and Python tests, uploads `site/` as the Pages artifact, and deploys it to GitHub Pages.
 
 - Workflow: [pages.yml](.github/workflows/pages.yml)
-- Actions: https://github.com/ATphobia22/Tri-State-Grant-Matrix/actions
-- Public root: https://atphobia22.github.io/Tri-State-Grant-Matrix/
+- Actions: https://github.com/ATphobia22/i-CARE-GODFirst-USA/actions
+- Public root: https://tri-state-grant-matrix.pages.dev/
 
 For API/backend development, inspect the Worker and database migration files in the repository before changing routes or schema. Keep the browser adapter, Worker response contracts, D1 migrations, tests, and `site/data/backend.json` aligned. Never put credentials or private applicant records in the static frontend.
 
@@ -485,4 +594,4 @@ When in doubt, rely on the awarding agency's current notice, official program of
 
 **Project:** Tri-State River Valley Grant Matrix  
 **Geographic scope:** Posey, Vanderburgh, Gibson, Warrick (Indiana); White, Gallatin, Wabash (Illinois); Henderson, Union (Kentucky).  
-**Public application:** https://atphobia22.github.io/Tri-State-Grant-Matrix/
+**Public application:** https://tri-state-grant-matrix.pages.dev/

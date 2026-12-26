@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>United States Grant Matrix | i-CARE GODFirst Edition — Every State, County, Township &amp; City</title>
+<meta name="description" content="United States Grant Matrix module inside i-CARE GODFirst Edition: federal opportunities, state grant pathways for all 52 states/DC/PR, and the verified-depth catalog — every county, township and city. God First, Love, Grace, Mercy.">
+<link rel="canonical" href="https://tri-state-grant-matrix.pages.dev/us-grant-matrix">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="i-CARE GODFirst Edition">
+<meta property="og:title" content="United States Grant Matrix | i-CARE GODFirst Edition — Every State, County, Township &amp; City">
+<meta property="og:description" content="United States Grant Matrix module inside i-CARE GODFirst Edition: federal opportunities, state grant pathways for all 52 states/DC/PR, and the verified-depth catalog — every county, township and city. God First, Love, Grace, Mercy.">
+<meta property="og:url" content="https://tri-state-grant-matrix.pages.dev/us-grant-matrix">
+
+<meta name="twitter:title" content="United States Grant Matrix | i-CARE GODFirst Edition — Every State, County, Township &amp; City">
+<meta name="twitter:description" content="United States Grant Matrix module inside i-CARE GODFirst Edition: federal opportunities, state grant pathways for all 52 states/DC/PR, and the verified-depth catalog — every county, township and city. God First, Love, Grace, Mercy.">
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./icons/icon.svg"><meta property="og:image" content="https://tri-state-grant-matrix.pages.dev/icons/icon.svg"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#103c39">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'self' https://tri-state-grants-api.atphobia22.workers.dev; img-src 'self' data:; base-uri 'self'; form-action 'self'">
+<style>
+:root{color-scheme:light;font:16px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--ink:#183b38;--muted:#546b67;--deep:#102f33;--green:#176d59;--line:#cdded7;--gold:#f3c873;--card:#fff;--shadow:0 8px 32px #163a3510}
+*{box-sizing:border-box}body{margin:0;background:#f3f7f5;color:var(--ink)}button,input,select{font:inherit}a{color:#075c6b;text-underline-offset:2px}button{cursor:pointer}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+header{background:var(--deep);color:#fff;padding:19px max(20px,calc((100% - 1260px)/2));display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:.055em}.mark{display:grid;place-items:center;width:42px;height:42px;background:#1a5953;border-radius:12px;color:#b0dfc6;font-size:25px}
+.logo small{display:block;font-size:10px;font-weight:500;letter-spacing:.11em;color:#bcd8cf}header nav a{color:#dff3e8;font-weight:700}
+main{max-width:1320px;margin:0 auto;padding:24px 22px 90px}h1{font-size:clamp(28px,4vw,44px);line-height:1.14;letter-spacing:-.03em;margin:8px 0}h2{font-size:22px;letter-spacing:-.02em}h3{font-size:17px;margin:0 0 8px}
+.eyebrow{font-size:12px;font-weight:800;color:var(--green);text-transform:uppercase;letter-spacing:.14em}.lead{font-size:18px;color:#33524c;max-width:920px}
+.small{font-size:12px;color:var(--muted)}.notice{background:#fffaeb;border:1px solid #ecd6a0;color:#735319;padding:12px 15px;border-radius:11px;font-size:13px;margin:14px 0}
+.stat-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin:18px 0}.stat{background:#fff;border:1px solid #d5e3dc;border-radius:14px;padding:16px;box-shadow:var(--shadow)}.stat b{display:block;font-size:26px}.stat span{font-size:12px;color:var(--muted);font-weight:700}
+.panel{border:1px solid #d5e3dc;border-radius:16px;background:var(--card);box-shadow:var(--shadow);padding:20px;margin:16px 0}
+.controls{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:12px;margin:16px 0}.controls label{font-size:12px;font-weight:750;color:#476c62;display:block}
+.controls input,.controls select{width:100%;margin-top:5px;border:1px solid #bbd3c8;border-radius:9px;padding:11px 12px;min-height:48px;color:var(--ink);background:#fff}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px}.grant-card{background:#fff;border:1px solid #d5e3dc;border-radius:14px;padding:16px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:8px}
+.meta{display:flex;flex-wrap:wrap;gap:6px}.pill{font-size:11px;font-weight:800;border:1px solid var(--line);border-radius:999px;padding:3px 9px;background:#f0f6f2}
+.pill.open{background:#e2f4e8;color:#0f5c40}.pill.closing{background:#fff3d6;color:#7a5200}.pill.closed{background:#f6e3de;color:#8a3a28}.pill.pathway{background:#e6eef8;color:#274b73}.pill.unavail{background:#eee;color:#666}
+.details{background:#f6faf7;border-radius:8px;padding:10px;font-size:12px}.details a{overflow-wrap:anywhere}
+.action{display:inline-block;border:1px solid #bbd6c7;border-radius:9px;background:#fff;color:#155c4a;padding:9px 12px;font-size:12px;font-weight:780;text-decoration:none}
+.action.primary{background:var(--green);border-color:var(--green);color:#fff}.toolrow{display:flex;gap:8px;flex-wrap:wrap;margin:15px 0;align-items:center}
+.geo-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}.geo-grid button{border:1px solid var(--line);background:#fff;border-radius:10px;padding:10px;text-align:left;font-weight:700}
+footer{max-width:1320px;margin:0 auto;padding:0 22px 60px}
+@media(max-width:980px){.controls{grid-template-columns:1fr 1fr}.stat-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:680px){main{padding:16px 13px 60px}.controls,.card-grid{grid-template-columns:1fr}.stat-grid{grid-template-columns:1fr 1fr}header{padding:14px}}
+</style><link rel="stylesheet" href="./a11y.css"></head>
+<body><a class="skip-link" href="#main">Skip to main content</a>
+<header><div class="logo"><span class="mark" aria-hidden="true">≋</span><div>i-CARE GODFirst Edition<small>NATIONAL COMMUNITY CARE &amp; GRANT DEVELOPMENT · LOVE · GRACE · MERCY</small></div></div>
+<nav aria-label="Platform"><a href="./index.html">Home</a> · <a href="./dashboard.html">Dashboard</a> · <a href="./apply.html">Application Criteria</a> · <a href="./lighthouses.html">Lighthouses</a> · <a href="./us-grant-matrix.html" aria-current="page">United States Grant Matrix</a></nav></header>
+<main id="main" tabindex="-1">
+<div class="eyebrow">God First · Every state · Every county · Every township · Every city</div>
+<h1>United States Grant Matrix</h1>
+<p class="lead">The national grant module inside i-CARE GODFirst Edition — federal opportunities, state grant pathways for <strong>all 52 states, DC &amp; Puerto Rico</strong>, and the verified-depth catalog, in one matrix for every county, township, city, town, village, utility, and public-service department. No community left behind, whatever its size or finances. Technology informs people; it never silently governs them — human authority remains final.</p>
+<div class="stat-grid" id="usgm-stats" aria-live="polite">
+<div class="stat"><b>52</b><span>States, DC &amp; Puerto Rico</span></div>
+<div class="stat"><b id="st-records">—</b><span>Matrix records</span></div>
+<div class="stat"><b id="st-fed">—</b><span>Federal opportunities</span></div>
+<div class="stat"><b id="st-path">—</b><span>State pathways</span></div>
+<div class="stat"><b id="st-cur">—</b><span>Curated programs</span></div>
+</div>
+<div class="notice"><strong>Evidence caution.</strong> Listed or connected is not verified. Pathway records are official doors to check on a cadence — they carry no deadline or amount unless an official source published one. Eligibility shown is examples only; verify eligibility, geography, deadlines, and amounts in the current NOFO / agency guidance. The 101-program curated catalog is the verified-depth subset (federal + Indiana, Illinois, Kentucky home region) integrated into this same matrix.</div>
+
+<section class="panel" aria-labelledby="usgm-find">
+<h2 id="usgm-find">Find funding anywhere in America</h2>
+<div class="controls">
+<label>Search programs, agencies, topics<input id="usgm-q" type="search" placeholder="flood, housing, wastewater, broadband…"></label>
+<label>Scope<select id="usgm-scope" aria-label="Scope"><option value="ALL">All — federal + every state</option><option value="US">Federal only</option></select></label>
+<label>Category<select id="usgm-cat"><option value="">All categories</option></select></label>
+<label>Sort<select id="usgm-sort"><option value="opportunity">Opportunities first</option><option value="deadline">Deadline soonest</option><option value="title">Title A–Z</option></select></label>
+</div>
+<div class="toolrow"><span class="small" id="usgm-summary" role="status" aria-live="polite">Loading United States Grant Matrix…</span>
+<a class="action" id="usgm-dashboard" href="./dashboard.html">Open state dashboard</a>
+<a class="action" href="./lighthouses.html">Lighthouses</a></div>
+<div class="card-grid" id="usgm-cards" aria-live="polite"></div>
+<div class="toolrow"><button class="action primary" id="usgm-more" type="button">Show more</button></div>
+</section>
+
+<section class="panel" aria-labelledby="usgm-geo">
+<h2 id="usgm-geo">Your county, township, or city</h2>
+<p class="small">National geography: 3,222 counties &amp; county-equivalents, 32,333 places, 36,421 townships &amp; subdivisions (U.S. Census Bureau 2024 Gazetteer). Pick a state to open its dashboard and geography shards; the 120-unit Tri-State jurisdiction picker (county → city/town/village/township applicant-type filter) remains on the <a href="./index.html#grant-matrix">home page</a>. A type match is not eligibility — verify in the NOFO.</p>
+<div class="geo-grid" id="usgm-states"></div>
+</section>
+</main>
+<footer class="small">United States Grant Matrix module · i-CARE GODFirst Edition — God First, all are welcome. Data: Grants.gov discovery, state &amp; federal lighthouse registry, curated catalog; generated shards with SHA-256 manifest under <code>data/us-grant-matrix/</code>. Listed/connected is not verified eligibility. Check each live official notice before applying.<nav aria-label="Help and legal"><a href="./help.html">Help &amp; Install</a> · <a href="./privacy.html">Privacy</a> · <a href="./terms.html">Terms &amp; disclaimer</a></nav></footer>
+<script src="./us-grant-matrix.js"></script>
+</body></html>

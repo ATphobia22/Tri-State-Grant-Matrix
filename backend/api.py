@@ -11,7 +11,7 @@ from .storage import connect
 
 app = FastAPI(title="Tri-State Grant Matrix API", version="1.0.0",
     description="Read-only public grant discovery, provenance and nine-county coverage. Discoveries are not eligibility determinations.")
-ORIGINS = [v.strip().rstrip("/") for v in os.getenv("PUBLIC_ORIGINS","https://atphobia22.github.io").split(",") if v.strip()]
+ORIGINS = [v.strip().rstrip("/") for v in os.getenv("PUBLIC_ORIGINS","https://tri-state-grant-matrix.pages.dev,https://atphobia22.github.io").split(",") if v.strip()]
 app.add_middleware(CORSMiddleware, allow_origins=ORIGINS, allow_methods=["GET"], allow_headers=["Content-Type"])
 
 def require_admin(token):

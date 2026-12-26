@@ -214,9 +214,22 @@
     };
     var meta = countyMeta(api.data, unit.county_fips);
     var routing = routingNote(unit, meta);
+    var official = "";
+    if (unit.official_website) {
+      official += " Official website: " + unit.official_website;
+    }
+    if (unit.city_hall) {
+      official += " City Hall: " + unit.city_hall.address + ", " +
+        unit.city_hall.phone + ", " + unit.city_hall.hours + ".";
+    }
+    if (Array.isArray(unit.grant_routing) && unit.grant_routing.length) {
+      official += " Grant-routing offices verified " + unit.as_of +
+        " from the official city site are in the jurisdiction data" +
+        " (grant_routing) and docs/mount-vernon-civicplus.md.";
+    }
     setNote(
       unit.name + " (" + TYPE_LABELS[unit.type] + ", " + unit.county + " County, " + unit.state + "). " +
-      HONESTY_LABEL + (routing ? " " + routing : ""));
+      HONESTY_LABEL + (routing ? " " + routing : "") + official);
   }
 
   // Called by the page when its own county filter changes, so the two

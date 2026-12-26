@@ -56,6 +56,29 @@ class JurisdictionsContract(unittest.TestCase):
                 self.assertEqual(c["townships"], [], c["name"])
                 self.assertTrue(c["note"], c["name"])
 
+    def test_mount_vernon_official_source_enrichment(self):
+        # City of Mount Vernon CivicPlus site verified 2026-12-24
+        # (docs/mount-vernon-civicplus.md). Routing facts only —
+        # never programs/deadlines/eligibility inferred from city pages.
+        unit = next(u for u in self.data["jurisdictions"]
+                    if u["id"] == "in-posey-city-mount-vernon")
+        self.assertEqual(unit["official_website"],
+                         "https://in-mountvernon.civicplus.com/")
+        self.assertEqual(unit["as_of"], "2026-12-24")
+        self.assertIn("520 Main St.", unit["city_hall"]["address"])
+        self.assertTrue(unit["city_hall"]["source_url"].startswith(
+            "https://in-mountvernon.civicplus.com/"))
+        self.assertTrue(unit["grant_routing"])
+        for row in unit["grant_routing"]:
+            self.assertTrue(row["topic"] and row["office"] and row["detail"])
+            self.assertTrue(row["source_url"].startswith(
+                "https://in-mountvernon.civicplus.com/"), row)
+        # Floodplain routing must stay honestly unavailable: the city
+        # site publishes no floodplain administrator/NFIP page.
+        storm = next(r for r in unit["grant_routing"]
+                     if "storm" in r["topic"])
+        self.assertIn("UNAVAILABLE", storm["detail"])
+
     def test_catalog_applicant_types_contract(self):
         for p in self.catalog["programs"]:
             self.assertIn("applicant_types", p,

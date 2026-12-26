@@ -1,0 +1,266 @@
+{
+  "schema": "tristate.connector-registry.v1",
+  "manifest_type": "registry_index",
+  "generated_at": "2026-12-25T23:09:37Z",
+  "as_of": "2026-12-25",
+  "honesty": "Catalog/API/search success is not proof of verified facilities, coverage, or eligibility. Confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on any source. evidence_label reflects registry verification only (connected=OBSERVED, listed=DERIVED, unavailable=UNAVAILABLE); missing sources stay UNAVAILABLE and are never invented.",
+  "provenance": "local copy of live registry shards (--shards-dir .../shards)",
+  "counts": {
+    "states": 52,
+    "state_registry_entries": 728,
+    "state_registered": 702,
+    "state_unavailable": 26,
+    "supplemental_sources": 1,
+    "state_sources_total": 729,
+    "federal_sources": 34,
+    "federal_registered": 33,
+    "federal_unavailable": 1,
+    "total_sources": 763
+  },
+  "by_connector": {
+    "census": 1,
+    "generic_rest": 1,
+    "grants_gov": 1,
+    "manual_review": 758,
+    "openfema": 1,
+    "usaspending": 1
+  },
+  "by_evidence_label": {
+    "DERIVED": 683,
+    "OBSERVED": 53,
+    "UNAVAILABLE": 27
+  },
+  "by_verification_level": {
+    "connected": 53,
+    "listed": 683,
+    "unavailable": 27
+  },
+  "by_connection_status": {
+    "manual_review": 731,
+    "not_connected": 1,
+    "ready_no_auth": 4,
+    "unavailable": 27
+  },
+  "dedupe_report": {
+    "duplicate_source_ids": [],
+    "shared_url_groups": [
+      {
+        "registry_url": "https://accd.vermont.gov",
+        "source_ids": [
+          "us-vt-economic-development",
+          "us-vt-housing-community"
+        ],
+        "disposition": "kept: one official agency legitimately serves multiple categories; entries have distinct source_ids and are not duplicates"
+      },
+      {
+        "registry_url": "https://adeca.alabama.gov/",
+        "source_ids": [
+          "us-al-broadband",
+          "us-al-energy",
+          "us-al-grants-spoc"
+        ],
+        "disposition": "kept: one official agency legitimately serves multiple categories; entries have distinct source_ids and are not duplicates"
+      },
+      {
+        "registry_url": "https://dced.pa.gov",
+        "source_ids": [
+          "us-pa-economic-development",
+          "us-pa-housing-community"
+        ],
+        "disposition": "kept: one official agency legitimately serves multiple categories; entries have distinct source_ids and are not duplicates"
+      },
+      {
+        "registry_url": "https://dem.ri.gov/",
+        "source_ids": [
+          "us-ri-agriculture",
+          "us-ri-environment-water"
+        ],
+        "disposition": "kept: one official agency legitimately serves multiple categories; entries have distinct source_ids and are not duplicates"
+      },
+      {
+        "registry_url": "https://dnrec.delaware.gov/",
+        "source_ids": [
+          "us-de-energy",
+          "us-de-environment-water"
+        ],
+        "disposition": "kept: one official agency legitimately serves multiple categories; entries have distinct source_ids and are not duplicates"
+      },
+      {
+        "registry_url": "https://doee.dc.gov/",
+        "source_ids": [
+          "us-dc-agriculture",
+          "us-dc-energy",
+          "us-dc-environment-water"
+        ],
+        "disposition": "kept: one official agency legitimately serves multiple categories; entries have distinct source_ids and are not duplicates"
+      },
+      {
+        "registry_url": "https://oklahoma.gov/governor",
+        "source_ids": [
+          "us-ok-governor-legislature",
+          "us-ok-grants-spoc"
+        ],
+        "disposition": "kept: one official agency legitimately serves multiple categories; entries have distinct source_ids and are not duplicates"
+      },
+      {
+        "registry_url": "https://www.deq.nc.gov/",
+        "source_ids": [
+          "us-nc-energy",
+          "us-nc-environment-water"
+        ],
+        "disposition": "kept: one official agency legitimately serves multiple categories; entries have distinct source_ids and are not duplicates"
+      },
+      {
+        "registry_url": "https://www.fdacs.gov/",
+        "source_ids": [
+          "us-fl-agriculture",
+          "us-fl-energy"
+        ],
+        "disposition": "kept: one official agency legitimately serves multiple categories; entries have distinct source_ids and are not duplicates"
+      },
+      {
+        "registry_url": "https://www.floridacommerce.com/",
+        "source_ids": [
+          "us-fl-broadband",
+          "us-fl-economic-development"
+        ],
+        "disposition": "kept: one official agency legitimately serves multiple categories; entries have distinct source_ids and are not duplicates"
+      },
+      {
+        "registry_url": "https://www.mississippi.org/",
+        "source_ids": [
+          "us-ms-economic-development",
+          "us-ms-energy"
+        ],
+        "disposition": "kept: one official agency legitimately serves multiple categories; entries have distinct source_ids and are not duplicates"
+      },
+      {
+        "registry_url": "https://www.tn.gov/ecd.html",
+        "source_ids": [
+          "us-tn-broadband",
+          "us-tn-economic-development"
+        ],
+        "disposition": "kept: one official agency legitimately serves multiple categories; entries have distinct source_ids and are not duplicates"
+      },
+      {
+        "registry_url": "https://www.tn.gov/environment.html",
+        "source_ids": [
+          "us-tn-energy",
+          "us-tn-environment-water"
+        ],
+        "disposition": "kept: one official agency legitimately serves multiple categories; entries have distinct source_ids and are not duplicates"
+      },
+      {
+        "registry_url": "https://www.wyomingbusiness.org/",
+        "source_ids": [
+          "us-wy-broadband",
+          "us-wy-economic-development"
+        ],
+        "disposition": "kept: one official agency legitimately serves multiple categories; entries have distinct source_ids and are not duplicates"
+      }
+    ],
+    "duplicates_removed": 0,
+    "note": "No entries removed. Shared registry URLs are one agency serving multiple categories (distinct source_ids); supplemental sources are checked against existing source_ids and URLs before being added."
+  },
+  "supplemental_sources": [
+    {
+      "source_id": "us-ga-dbhdd-health-human-services",
+      "jurisdiction_code": "GA",
+      "name": "Georgia Department of Behavioral Health and Developmental Disabilities (DBHDD)",
+      "base_url": "https://dbhdd.georgia.gov/"
+    }
+  ],
+  "files": {
+    "federal": [
+      "federal/americorps.json",
+      "federal/arc.json",
+      "federal/census_tigerweb.json",
+      "federal/data_gov.json",
+      "federal/delta_regional_authority.json",
+      "federal/denali_commission.json",
+      "federal/dept_of_education_grants.json",
+      "federal/doe_funding.json",
+      "federal/doi_grants.json",
+      "federal/dol_grants.json",
+      "federal/dot_discretionary_grants.json",
+      "federal/eda.json",
+      "federal/eo_12372_spoc_directory.json",
+      "federal/epa_grants_srf.json",
+      "federal/fcc_usac_universal_service.json",
+      "federal/fema_openfema.json",
+      "federal/grants_gov.json",
+      "federal/great_lakes_authority.json",
+      "federal/hhs_grants.json",
+      "federal/hrsa_grants.json",
+      "federal/hud_grants_cdbg.json",
+      "federal/imls_grants.json",
+      "federal/nea_grants.json",
+      "federal/neh_grants.json",
+      "federal/northern_border_regional_commission.json",
+      "federal/ntia_broadband_bead.json",
+      "federal/sam_gov.json",
+      "federal/sba_funding.json",
+      "federal/southeast_crescent_regional_commission.json",
+      "federal/southwest_border_regional_commission.json",
+      "federal/treasury_cdfi_fund.json",
+      "federal/usa_gov_agency_directory.json",
+      "federal/usaspending.json",
+      "federal/usda_rural_development.json"
+    ],
+    "states": [
+      "states/AK.json",
+      "states/AL.json",
+      "states/AR.json",
+      "states/AZ.json",
+      "states/CA.json",
+      "states/CO.json",
+      "states/CT.json",
+      "states/DC.json",
+      "states/DE.json",
+      "states/FL.json",
+      "states/GA.json",
+      "states/HI.json",
+      "states/IA.json",
+      "states/ID.json",
+      "states/IL.json",
+      "states/IN.json",
+      "states/KS.json",
+      "states/KY.json",
+      "states/LA.json",
+      "states/MA.json",
+      "states/MD.json",
+      "states/ME.json",
+      "states/MI.json",
+      "states/MN.json",
+      "states/MO.json",
+      "states/MS.json",
+      "states/MT.json",
+      "states/NC.json",
+      "states/ND.json",
+      "states/NE.json",
+      "states/NH.json",
+      "states/NJ.json",
+      "states/NM.json",
+      "states/NV.json",
+      "states/NY.json",
+      "states/OH.json",
+      "states/OK.json",
+      "states/OR.json",
+      "states/PA.json",
+      "states/PR.json",
+      "states/RI.json",
+      "states/SC.json",
+      "states/SD.json",
+      "states/TN.json",
+      "states/TX.json",
+      "states/UT.json",
+      "states/VA.json",
+      "states/VT.json",
+      "states/WA.json",
+      "states/WI.json",
+      "states/WV.json",
+      "states/WY.json"
+    ]
+  },
+  "notes": "target_tables are proposed logical targets for connector output (FundingOpportunity / AwardRecord / ProgramCatalog / JurisdictionReference / SourceEvidence), not a claim that any table is populated. env_key_name values are variable NAMES only; no secret values are stored in these manifests."
+}

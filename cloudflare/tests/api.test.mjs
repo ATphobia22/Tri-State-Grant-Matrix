@@ -123,7 +123,7 @@ test("daily ingestion uses only committed audit URLs and keeps dates, errors, so
  links:{"https://www.fema.gov/test":{checked_at:stamp,status:"REACHABLE",http_status:200,fingerprint:"a".repeat(64)}}};
  const county={last_run:stamp,changes:[],sources:{"posey-meetings":{source_id:"posey-meetings",checked_at:stamp,status:"ACCESS_RESTRICTED",url:"https://www.poseycountyin.gov/meetings/",http_status:403,content_sha256:null,error_type:"HTTPError"}}};
  const fakeFetch=async url=>{
-  assert.ok(url.startsWith("https://atphobia22.github.io/Tri-State-Grant-Matrix/data/"));
+  assert.ok(url.startsWith("https://tri-state-grant-matrix.pages.dev/data/"));
   const payload=url.endsWith("public-records-audit.json")?county:grant;
   return new Response(JSON.stringify(payload),{status:200,headers:{"content-type":"application/json"}});
  };
@@ -150,7 +150,8 @@ test("configuration binds the actual non-placeholder D1 database ID without cred
  assert.match(cfg.d1_databases[0].database_id,/^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i);
  assert.notEqual(cfg.d1_databases[0].database_id,"00000000-0000-0000-0000-000000000000");
  assert.equal(cfg.d1_databases[0].database_name,"tri-state-grant-matrix");
- assert.equal(cfg.vars.PUBLIC_ORIGIN,"https://atphobia22.github.io");
+ assert.equal(cfg.vars.PUBLIC_ORIGIN,"https://tri-state-grant-matrix.pages.dev,https://atphobia22.github.io");
+ assert.equal(cfg.vars.PUBLIC_SITE_URL,"https://tri-state-grant-matrix.pages.dev/");
  assert.ok(cfg.triggers.crons.length>0);
 });
 

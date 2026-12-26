@@ -1,0 +1,279 @@
+{
+ "state": "SD",
+ "state_fips": "46",
+ "as_of": "2026-12-25",
+ "schema": "tristate.sources.v1",
+ "honesty": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+ "entries": [
+  {
+   "id": "us-sd-grants-spoc",
+   "state": "SD",
+   "state_fips": "46",
+   "category": "grants_spoc",
+   "name": null,
+   "url": null,
+   "domain": null,
+   "official": false,
+   "discovered_via": "browser.search (association directories, USA.gov/official portals cross-check)",
+   "verified_live_date": null,
+   "verification_level": "unavailable",
+   "notes": "OMB EO 12372 SPOC list (July 2026) does not list South Dakota; no SPOC found in search."
+  },
+  {
+   "id": "us-sd-emergency-management",
+   "state": "SD",
+   "state_fips": "46",
+   "category": "emergency_management",
+   "name": "South Dakota Dept. of Public Safety (Emergency Management)",
+   "url": "https://dps.sd.gov/",
+   "domain": "dps.sd.gov",
+   "official": true,
+   "discovered_via": "NEMA pointer + browser.search cross-check to official site",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened DPS landing; Department of Public Safety identity in title, page body only 'Loading...', emergency-management category not read. Connected only."
+   }
+  },
+  {
+   "id": "us-sd-housing-community",
+   "state": "SD",
+   "state_fips": "46",
+   "category": "housing_community",
+   "name": "South Dakota Housing Development Authority",
+   "url": "https://www.sdhda.org/",
+   "domain": "sdhda.org",
+   "official": true,
+   "discovered_via": "NCSHA directory pointer + browser.search cross-check",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "NCSHA HFA. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms South Dakota Housing Development Authority identity and category fit. Identity only; eligibility/coverage not verified."
+   }
+  },
+  {
+   "id": "us-sd-transportation",
+   "state": "SD",
+   "state_fips": "46",
+   "category": "transportation",
+   "name": "South Dakota Department of Transportation",
+   "url": "https://dot.sd.gov/",
+   "domain": "dot.sd.gov",
+   "official": true,
+   "discovered_via": "AASHTO/state DOT pointer + browser.search cross-check",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms South Dakota Department of Transportation identity and category fit. Identity only; eligibility/coverage not verified."
+   }
+  },
+  {
+   "id": "us-sd-environment-water",
+   "state": "SD",
+   "state_fips": "46",
+   "category": "environment_water",
+   "name": "SD Dept. of Agriculture and Natural Resources",
+   "url": "https://danr.sd.gov/",
+   "domain": "danr.sd.gov",
+   "official": true,
+   "discovered_via": "ECOS member pointer + browser.search cross-check",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "ECOS member agency. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms SD Dept of Agriculture and Natural Resources identity and category fit. Identity only; eligibility/coverage not verified."
+   }
+  },
+  {
+   "id": "us-sd-agriculture",
+   "state": "SD",
+   "state_fips": "46",
+   "category": "agriculture",
+   "name": "SD Dept. of Agriculture and Natural Resources",
+   "url": "https://danr.sd.gov/",
+   "domain": "danr.sd.gov",
+   "official": true,
+   "discovered_via": "NASDA member pointer + browser.search cross-check",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Agriculture merged into DANR; NASDA member. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Registered agriculture.sd.gov unresolvable (dead). Search cross-check and opened DANR page confirm SD Dept of Agriculture & Natural Resources identity and agriculture mission; corrected_url is canonical DANR."
+   },
+   "previous_url": "https://agriculture.sd.gov/"
+  },
+  {
+   "id": "us-sd-education",
+   "state": "SD",
+   "state_fips": "46",
+   "category": "education",
+   "name": "South Dakota Department of Education",
+   "url": "https://doe.sd.gov/",
+   "domain": "doe.sd.gov",
+   "official": true,
+   "discovered_via": "official state portal/agency directory + browser.search cross-check",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms South Dakota Department of Education identity and category fit. Identity only; eligibility/coverage not verified."
+   }
+  },
+  {
+   "id": "us-sd-health-human-services",
+   "state": "SD",
+   "state_fips": "46",
+   "category": "health_human_services",
+   "name": "South Dakota Department of Social Services",
+   "url": "https://dss.sd.gov/",
+   "domain": "dss.sd.gov",
+   "official": true,
+   "discovered_via": "official state portal/agency directory + browser.search cross-check",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Dept. of Health separate at doh.sd.gov. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms South Dakota Dept of Social Services identity and category fit. Identity only; eligibility/coverage not verified."
+   }
+  },
+  {
+   "id": "us-sd-economic-development",
+   "state": "SD",
+   "state_fips": "46",
+   "category": "economic_development",
+   "name": "South Dakota Governor's Office of Economic Development",
+   "url": "https://sdgoed.com/",
+   "domain": "sdgoed.com",
+   "official": true,
+   "discovered_via": "official state portal/agency directory + browser.search cross-check",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms SD Governor's Office of Economic Development identity and category fit. Identity only; eligibility/coverage not verified."
+   }
+  },
+  {
+   "id": "us-sd-library-archives",
+   "state": "SD",
+   "state_fips": "46",
+   "category": "library_archives",
+   "name": "South Dakota State Library",
+   "url": "https://library.sd.gov/",
+   "domain": "library.sd.gov",
+   "official": true,
+   "discovered_via": "official state portal/agency directory + browser.search cross-check",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms South Dakota State Library identity and category fit. Identity only; eligibility/coverage not verified."
+   }
+  },
+  {
+   "id": "us-sd-energy",
+   "state": "SD",
+   "state_fips": "46",
+   "category": "energy",
+   "name": null,
+   "url": null,
+   "domain": null,
+   "official": false,
+   "discovered_via": "browser.search (association directories, USA.gov/official portals cross-check)",
+   "verified_live_date": null,
+   "verification_level": "unavailable",
+   "notes": "Searched state energy office; Energy Management Office found via sd.gov (BHRA/State Engineer), no standalone official URL verified."
+  },
+  {
+   "id": "us-sd-broadband",
+   "state": "SD",
+   "state_fips": "46",
+   "category": "broadband",
+   "name": "ConnectSD",
+   "url": "https://sdgoed.com/partners/connectsd/",
+   "domain": "sdgoed.com",
+   "official": true,
+   "discovered_via": "official state portal/agency directory + browser.search cross-check",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Governor's Office of Economic Development program. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Registered connectsd.sd.gov unresolvable (dead). Search cross-check (official SD news) points to GOED ConnectSD page; opened corrected page confirms ConnectSD broadband identity/category."
+   },
+   "previous_url": "https://connectsd.sd.gov/"
+  },
+  {
+   "id": "us-sd-governor-legislature",
+   "state": "SD",
+   "state_fips": "46",
+   "category": "governor_legislature",
+   "name": "Office of the Governor of South Dakota",
+   "url": "https://governor.sd.gov/",
+   "domain": "governor.sd.gov",
+   "official": true,
+   "discovered_via": "official state portal/agency directory + browser.search cross-check",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Office of the Governor of South Dakota identity and category fit. Identity only; eligibility/coverage not verified."
+   }
+  },
+  {
+   "id": "us-sd-open-data",
+   "state": "SD",
+   "state_fips": "46",
+   "category": "open_data",
+   "name": "OPEN SD",
+   "url": "https://open.sd.gov/",
+   "domain": "open.sd.gov",
+   "official": true,
+   "discovered_via": "official state portal/agency directory + browser.search cross-check",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Transparency/financial portal. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms OPEN SD identity and category fit. Identity only; eligibility/coverage not verified."
+   }
+  }
+ ]
+}

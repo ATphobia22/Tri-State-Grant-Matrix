@@ -1,0 +1,80 @@
+name: Grant correction
+description: A program listing is wrong, stale, or missing — with the official source that proves it.
+title: "[Grant correction] "
+labels: ["grant-correction", "needs-source-review"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping every community get accurate information.
+        Facts need primary sources: cite the funding agency's own page or
+        notice, not a summary of it. Unverifiable stays UNAVAILABLE — it is
+        never guessed. This project never determines eligibility; only the
+        awarding agency does. Please do not post personal data, credentials,
+        bank records, or unsubmitted applications in this public issue.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of correction is this?
+      options:
+        - Existing program fact is wrong (deadline, match, applicant type, link…)
+        - Existing program is closed / superseded
+        - Program is missing and should be added
+        - Duplicate or mis-categorized program
+    validations:
+      required: true
+  - type: input
+    id: program
+    attributes:
+      label: Program name (and program ID if shown on the card)
+      placeholder: "e.g. FEMA Flood Mitigation Assistance (FEMA-FMA-2026)"
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Where did you see it?
+      description: Page URL on the live site, if applicable.
+      placeholder: "https://tri-state-grant-matrix.pages.dev/us-grant-matrix"
+  - type: textarea
+    id: current
+    attributes:
+      label: What does the Matrix currently say?
+    validations:
+      required: true
+  - type: textarea
+    id: correct
+    attributes:
+      label: What should it say instead?
+    validations:
+      required: true
+  - type: input
+    id: source-url
+    attributes:
+      label: Primary source URL (funding agency page or official notice)
+      placeholder: "https://www.fema.gov/…"
+    validations:
+      required: true
+  - type: input
+    id: retrieved
+    attributes:
+      label: Date you retrieved that source (YYYY-MM-DD)
+      placeholder: "2026-12-25"
+    validations:
+      required: true
+  - type: textarea
+    id: quote
+    attributes:
+      label: Exact quote or section of the source that supports the correction
+      description: A short quote helps the reviewer verify without hunting.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I cited the primary agency source, not a third-party summary.
+          required: true
+        - label: I understand a listing is a research lead, not proof of eligibility or funding.
+          required: true
+        - label: This issue contains no personal data, credentials, or unsubmitted application material.
+          required: true

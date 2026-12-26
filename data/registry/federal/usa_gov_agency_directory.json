@@ -1,0 +1,31 @@
+{
+  "schema": "tristate.connector-registry.v1",
+  "manifest_type": "federal_source",
+  "generated_at": "2026-12-25T23:09:37Z",
+  "as_of": "2026-12-25",
+  "honesty": "Catalog/API/search success is not proof of verified facilities, coverage, or eligibility. Confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on any source. evidence_label reflects registry verification only (connected=OBSERVED, listed=DERIVED, unavailable=UNAVAILABLE); missing sources stay UNAVAILABLE and are never invented.",
+  "source_id": "us-fed-usa-gov-agency-directory",
+  "jurisdiction_code": "US",
+  "jurisdiction_fips": "00",
+  "category": "grants_spoc",
+  "name": "USA.gov A-Z Index of U.S. Government Departments and Agencies",
+  "base_url": "https://www.usa.gov/agency-index",
+  "registry_url": "https://www.usa.gov/agency-index",
+  "auth_type": "none",
+  "env_key_name": null,
+  "refresh_hours": 24,
+  "target_tables": [
+    "FundingOpportunity",
+    "SourceEvidence"
+  ],
+  "connector": "manual_review",
+  "verification_level": "connected",
+  "evidence_label": "OBSERVED",
+  "connection_status": "manual_review",
+  "supplemental": false,
+  "official": true,
+  "discovered_via": "browser.search + browser.open 2026-12-25 (agency-index page)",
+  "verified_live_date": "2026-12-25",
+  "notes": "No verified no-auth API known for this source; manual review of the official page. Listing is not proof of coverage or eligibility.",
+  "registry_notes": "Opportunity: cross-check lighthouse — official directory of federal departments/agencies with websites and contact routes, used to verify agency identities in this registry alongside the Grants.gov agency list. Coverage: whole federal government; a directory listing is not a funding opportunity. Honesty caveat: listed/connected only; catalog/API/search success is not proof of verified facilities, coverage, or eligibility — confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on it."
+}

@@ -1,0 +1,80 @@
+# USA source refresh — registry-driven connectors (ADR 0004)
+#
+# Runs the Python connectors + snapshot builder every 6 hours and commits
+# changed snapshots under site/data/connectors/. The commit message must
+# NEVER contain [skip ci]: Cloudflare Pages honors that suffix and would
+# skip deploying the new snapshots (root cause of the 2026-12-24 stale
+# snapshot freeze). Zero-dollar: GitHub Actions free tier, no paid services.
+#
+# Secrets: FED_* / STATE_<XX>_* values come from Actions secrets only.
+# An unset secret is an honest state — that connector reports
+# UNAVAILABLE / not_connected (e.g. SAM.gov until FED_SAM_GOV_API_KEY is
+# added). SYNC_ADMIN_TOKEN is a Worker secret and is NOT used here.
+name: USA source refresh
+
+on:
+  schedule:
+    # Every 6 hours, offset from the top of the hour to avoid the
+    # scheduler rush. Times are UTC.
+    - cron: "23 */6 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Run connectors and builder but do not commit snapshots"
+        type: boolean
+        default: false
+
+# Snapshot commits are the only write this workflow performs.
+permissions:
+  contents: write
+
+# Never let two refreshes race; queue instead of cancelling so a manual
+# run cannot silently kill a scheduled one (or vice versa).
+concurrency:
+  group: usa-source-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    name: Refresh connector snapshots
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Run Python connectors
+        env:
+          # Names only in the repo; values live in Actions secrets.
+          # Empty/unset => connector reports UNAVAILABLE (not_connected).
+          FED_SAM_GOV_API_KEY: ${{ secrets.FED_SAM_GOV_API_KEY }}
+          # Add STATE_<XX>_* secrets here, one line each, as state
+          # manifests declare keyed connectors. Never hard-code a value.
+        run: python scripts/connectors/run_refresh.py
+
+      - name: Regenerate registry manifests from live source registry
+        run: python scripts/connectors/build_registry_manifests.py
+
+      - name: Commit changed snapshots (no [skip ci] — Pages must deploy)
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.dry_run != true }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data/connectors data/registry
+          if git diff --cached --quiet; then
+            echo "No snapshot changes; nothing to commit."
+            exit 0
+          fi
+          git commit -m "chore(connectors): refresh USA source snapshots"
+          git push
+
+      - name: Dry-run summary
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run == true }}
+        run: |
+          echo "Dry run: connectors + builder completed; snapshots not committed."
+          git status --short site/data/connectors data/registry || true

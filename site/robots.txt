@@ -1,0 +1,7 @@
+# i-CARE GODFirst Edition — free, open, public.
+# All public pages and published data shards may be crawled.
+# Listed/connected is not verified eligibility; the agency notice controls.
+User-agent: *
+Allow: /
+
+Sitemap: https://tri-state-grant-matrix.pages.dev/sitemap.xml

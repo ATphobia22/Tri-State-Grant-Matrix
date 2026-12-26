@@ -1,0 +1,283 @@
+{
+ "state": "KS",
+ "state_fips": "20",
+ "as_of": "2026-12-25",
+ "schema": "tristate.sources.v1",
+ "honesty": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+ "entries": [
+  {
+   "id": "us-ks-grants-spoc",
+   "state": "KS",
+   "state_fips": "20",
+   "category": "grants_spoc",
+   "name": "No Kansas SPOC — EO 12372 non-participating",
+   "url": null,
+   "domain": null,
+   "official": false,
+   "discovered_via": "browser.search SPOC/grants coordination query; federal SPOC notices",
+   "verified_live_date": null,
+   "verification_level": "unavailable",
+   "notes": "Searched Kansas SPOC, EO 12372, and grants coordination (incl. Department of Administration). Federal Register/HHS notices list Kansas among jurisdictions that elected not to participate in the EO 12372 process; no current official Kansas SPOC/grants-coordination page found. Listing only; no coverage/eligibility verified."
+  },
+  {
+   "id": "us-ks-emergency-management",
+   "state": "KS",
+   "state_fips": "20",
+   "category": "emergency_management",
+   "name": "Kansas Division of Emergency Management (KDEM), Adjutant General's Department",
+   "url": "https://www.kansastag.gov/403/About-KDEM",
+   "domain": "kansastag.gov",
+   "official": true,
+   "discovered_via": "Kansas KanView agency listing + browser.open live check",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Page opened live 2026-12-25. Listing only; no coverage/eligibility verified.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Kansas Division of Emergency Management identity and category fit. Identity only; eligibility/coverage not verified."
+   }
+  },
+  {
+   "id": "us-ks-housing-community",
+   "state": "KS",
+   "state_fips": "20",
+   "category": "housing_community",
+   "name": "Kansas Housing Resources Corporation (KHRC)",
+   "url": "http://kshousingcorp.org/",
+   "domain": "kshousingcorp.org",
+   "official": true,
+   "discovered_via": "Kansas KanView agency listing",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official per KanView state agency listing, on a .org domain (not .gov). Listing only.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Kansas Housing Resources Corporation identity and category fit. Identity only; eligibility/coverage not verified."
+   }
+  },
+  {
+   "id": "us-ks-transportation",
+   "state": "KS",
+   "state_fips": "20",
+   "category": "transportation",
+   "name": "Kansas Department of Transportation (KDOT)",
+   "url": "https://www.ksdot.gov/",
+   "domain": "ksdot.gov",
+   "official": true,
+   "discovered_via": "Kansas KanView agency listing + browser.search",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Listing only.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Kansas Department of Transportation identity and category fit. Identity only; eligibility/coverage not verified."
+   }
+  },
+  {
+   "id": "us-ks-environment-water",
+   "state": "KS",
+   "state_fips": "20",
+   "category": "environment_water",
+   "name": "Kansas Department of Health and Environment (KDHE)",
+   "url": "https://www.kdhe.ks.gov/",
+   "domain": "kdhe.ks.gov",
+   "official": true,
+   "discovered_via": "Kansas KanView agency listing + browser.search",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Kansas Water Office (https://kwo.ks.gov/ per KanView) is the separate water agency. Listing only.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Kansas Dept of Health and Environment identity and category fit. Identity only; eligibility/coverage not verified."
+   }
+  },
+  {
+   "id": "us-ks-agriculture",
+   "state": "KS",
+   "state_fips": "20",
+   "category": "agriculture",
+   "name": "Kansas Department of Agriculture",
+   "url": "https://agriculture.ks.gov/",
+   "domain": "agriculture.ks.gov",
+   "official": true,
+   "discovered_via": "Kansas KanView agency listing + browser.search",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Listing only.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Kansas Department of Agriculture identity and category fit. Identity only; eligibility/coverage not verified."
+   }
+  },
+  {
+   "id": "us-ks-education",
+   "state": "KS",
+   "state_fips": "20",
+   "category": "education",
+   "name": "Kansas State Department of Education (KSDE)",
+   "url": "https://www.ksde.gov/",
+   "domain": "ksde.gov",
+   "official": true,
+   "discovered_via": "Kansas KanView agency listing + browser.search",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Domain migrated from ksde.org to ksde.gov (Jan 2025 per search results). Listing only.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Kansas State Department of Education identity and category fit. Identity only; eligibility/coverage not verified."
+   }
+  },
+  {
+   "id": "us-ks-health-human-services",
+   "state": "KS",
+   "state_fips": "20",
+   "category": "health_human_services",
+   "name": "Kansas Department for Children and Families (DCF)",
+   "url": "https://www.dcf.ks.gov/Pages/Default.aspx",
+   "domain": "dcf.ks.gov",
+   "official": true,
+   "discovered_via": "Kansas KanView agency listing + browser.search",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Human services entry point; KDHE covers health and KDADS aging/disability services. Listing only.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Kansas Dept for Children and Families identity and category fit. Identity only; eligibility/coverage not verified."
+   }
+  },
+  {
+   "id": "us-ks-economic-development",
+   "state": "KS",
+   "state_fips": "20",
+   "category": "economic_development",
+   "name": "Kansas Department of Commerce",
+   "url": "https://www.kansascommerce.gov/",
+   "domain": "kansascommerce.gov",
+   "official": true,
+   "discovered_via": "Kansas KanView agency listing + browser.search",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Listing only.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Kansas Department of Commerce identity and category fit. Identity only; eligibility/coverage not verified."
+   }
+  },
+  {
+   "id": "us-ks-library-archives",
+   "state": "KS",
+   "state_fips": "20",
+   "category": "library_archives",
+   "name": "State Library of Kansas",
+   "url": "https://library.ks.gov/",
+   "domain": "library.ks.gov",
+   "official": true,
+   "discovered_via": "Kansas KanView agency listing + browser.search",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Archives/historical records sit with Kansas Historical Society (https://www.kansashistory.gov/ per KanView). Listing only.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms State Library of Kansas identity and category fit. Identity only; eligibility/coverage not verified."
+   }
+  },
+  {
+   "id": "us-ks-energy",
+   "state": "KS",
+   "state_fips": "20",
+   "category": "energy",
+   "name": "Kansas Corporation Commission (KCC)",
+   "url": "https://kcc.ks.gov/",
+   "domain": "kcc.ks.gov",
+   "official": true,
+   "discovered_via": "Kansas KanView agency listing + browser.search",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Regulates energy infrastructure, oil/gas, utilities; hosts State Energy Program. Listing only.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened KCC homepage; commission identity confirmed, extracted content did not confirm energy category. Connected only."
+   }
+  },
+  {
+   "id": "us-ks-broadband",
+   "state": "KS",
+   "state_fips": "20",
+   "category": "broadband",
+   "name": "Kansas Office of Broadband Development (KOBD), Department of Commerce",
+   "url": "https://www.kansascommerce.gov/officeofbroadbanddevelopment/",
+   "domain": "kansascommerce.gov",
+   "official": true,
+   "discovered_via": "browser.search agency-name query",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "URL shown verbatim in search results. Listing only; coverage not verified.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Kansas Office of Broadband Development identity and category fit. Identity only; eligibility/coverage not verified."
+   }
+  },
+  {
+   "id": "us-ks-governor-legislature",
+   "state": "KS",
+   "state_fips": "20",
+   "category": "governor_legislature",
+   "name": "Kansas Office of the Governor",
+   "url": "https://www.governor.ks.gov/",
+   "domain": "governor.ks.gov",
+   "official": true,
+   "discovered_via": "browser.search agency-name query + Kansas KanView agency listing",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Governor site moved from governor.kansas.gov to www.governor.ks.gov (announced Dec 2024). Legislature entry point: https://kslegislature.gov/li/ (KanView). Listing only.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms Kansas Office of the Governor identity and category fit. Identity only; eligibility/coverage not verified."
+   }
+  },
+  {
+   "id": "us-ks-open-data",
+   "state": "KS",
+   "state_fips": "20",
+   "category": "open_data",
+   "name": "KanView — State of Kansas Transparency Portal",
+   "url": "https://kanview.ks.gov/",
+   "domain": "kanview.ks.gov",
+   "official": true,
+   "discovered_via": "Kansas KanView agency listing opened live + browser.search",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "KanView site opened live 2026-12-25 (agency listing page). Financial transparency portal with downloadable data under Kansas Taxpayer Transparency Act; no general-purpose data.kansas.gov portal found. Catalog presence is not proof of completeness. Listing only.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened registered official URL; page title/content confirms KanView Transparency Portal identity and category fit. Identity only; eligibility/coverage not verified."
+   }
+  }
+ ]
+}

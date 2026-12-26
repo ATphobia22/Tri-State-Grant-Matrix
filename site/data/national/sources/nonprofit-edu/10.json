@@ -1,0 +1,53 @@
+{
+ "as_of": "2026-12-25",
+ "schema": "icare.nonprofit_edu.v1",
+ "state_fips": "10",
+ "honesty": "Listed/connected/human-verified = source identity only; not verified facilities, coverage, or eligibility.",
+ "entries": [
+  {
+   "id": "np-de-delaware-alliance-for-nonprofit-advancement",
+   "state_fips": "10",
+   "state_code": "DE",
+   "category": "nonprofit_association",
+   "name": "Delaware Alliance for Nonprofit Advancement",
+   "url": "https://delawarenonprofit.org/",
+   "domain": "delawarenonprofit.org",
+   "official": false,
+   "sector": "nonprofit_edu",
+   "discovered_via": "National Council of Nonprofits state-association directory (councilofnonprofits.org/find-your-state-association), opened/read 2026-12-25",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified."
+  },
+  {
+   "id": "np-de-university-of-delaware-cooperative-extension",
+   "state_fips": "10",
+   "state_code": "DE",
+   "category": "extension",
+   "name": "University of Delaware Cooperative Extension",
+   "url": "https://www.udel.edu/extension/",
+   "domain": "www.udel.edu",
+   "official": false,
+   "sector": "nonprofit_edu",
+   "discovered_via": "USDA NIFA Land-grant University Website Directory (Extension filter), opened/read 2026-12-25; supplementary state extension lists in search results",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass."
+  },
+  {
+   "id": "np-de-university-of-delaware",
+   "state_fips": "10",
+   "state_code": "DE",
+   "category": "university_grants",
+   "name": "University of Delaware",
+   "url": "https://www.udel.edu/",
+   "domain": "www.udel.edu",
+   "official": false,
+   "sector": "nonprofit_edu",
+   "discovered_via": "APLU Members page (aplu.org/members), opened/read 2026-12-25; land-grant institution gateway",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted."
+  }
+ ]
+}

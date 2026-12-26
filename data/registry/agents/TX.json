@@ -1,0 +1,55 @@
+{
+ "schema": "icare.state-agent.v1",
+ "agent_id": "agent-tx",
+ "jurisdiction_code": "TX",
+ "jurisdiction_name": "TX",
+ "state_fips": "48",
+ "role": "state steward: auto-update, verify, propose fixes; human approves",
+ "registry": "site/data/national/sources/48.json",
+ "sources_owned": [
+  "us-tx-grants-spoc",
+  "us-tx-emergency-management",
+  "us-tx-housing-community",
+  "us-tx-transportation",
+  "us-tx-environment-water",
+  "us-tx-agriculture",
+  "us-tx-education",
+  "us-tx-health-human-services",
+  "us-tx-economic-development",
+  "us-tx-library-archives",
+  "us-tx-energy",
+  "us-tx-broadband",
+  "us-tx-governor-legislature",
+  "us-tx-open-data"
+ ],
+ "schedule": {
+  "cadence_hours": 24,
+  "rotation_slot_utc": 3,
+  "slot_anchor": "slot = (utc_hour // 6) matches rotation_slot_utc",
+  "runtime": "github-actions steward.py (zero-dollar); worker cron dispatcher prepared"
+ },
+ "checks": [
+  "liveness",
+  "redirect_canonical",
+  "content_hash_change",
+  "deadline_scan"
+ ],
+ "auto_fix_policy": "safe canonical redirect only, with evidence; all else human review queue",
+ "counts": {
+  "owned": 14,
+  "registered": 13,
+  "unavailable": 1,
+  "connected": 1,
+  "human_verified": 0,
+  "listed": 12,
+  "broken": 0,
+  "stale": 0
+ },
+ "status": "registered",
+ "last_run": null,
+ "last_verified": null,
+ "next_run_slot_utc": 3,
+ "evidence_log": "site/data/agents/evidence/TX.json",
+ "review_queue": [],
+ "honesty": "Listed/connected is source identity only; never proof of facilities, coverage, or eligibility."
+}

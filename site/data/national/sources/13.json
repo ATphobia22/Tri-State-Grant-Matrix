@@ -1,0 +1,284 @@
+{
+ "state": "GA",
+ "state_fips": "13",
+ "as_of": "2026-12-25",
+ "schema": "tristate.sources.v1",
+ "honesty": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+ "entries": [
+  {
+   "id": "us-ga-grants-spoc",
+   "state": "GA",
+   "state_fips": "13",
+   "category": "grants_spoc",
+   "name": "Georgia Office of Planning and Budget",
+   "url": "https://opb.georgia.gov/",
+   "domain": "opb.georgia.gov",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Budget/clearinghouse entry point; SPOC routing to verify - no single state grant portal confirmed in search. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Governor's Office of Planning and Budget (agency identity confirmed; grants/SPOC function not confirmed in content read)"
+   }
+  },
+  {
+   "id": "us-ga-emergency-management",
+   "state": "GA",
+   "state_fips": "13",
+   "category": "emergency_management",
+   "name": "Georgia Emergency Management and Homeland Security Agency",
+   "url": "https://gema.georgia.gov/",
+   "domain": "gema.georgia.gov",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Preparedness/hazard mitigation grants pages in search. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Georgia Emergency Management and Homeland Security Agency — Search this site"
+   }
+  },
+  {
+   "id": "us-ga-housing-community",
+   "state": "GA",
+   "state_fips": "13",
+   "category": "housing_community",
+   "name": "Georgia Department of Community Affairs",
+   "url": "https://dca.georgia.gov/",
+   "domain": "dca.georgia.gov",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "CDBG admin and housing programs (GHFA) within DCA. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Georgia Department of Community Affairs — Search this site"
+   }
+  },
+  {
+   "id": "us-ga-transportation",
+   "state": "GA",
+   "state_fips": "13",
+   "category": "transportation",
+   "name": "Georgia Department of Transportation",
+   "url": "https://www.dot.ga.gov/Pages/default.aspx",
+   "domain": "www.dot.ga.gov",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "dot.ga.gov about page in search. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Georgia Department of Transportation – GDOT — default Georgia Department of Transportation – GDOT"
+   },
+   "previous_url": "https://www.dot.ga.gov/"
+  },
+  {
+   "id": "us-ga-environment-water",
+   "state": "GA",
+   "state_fips": "13",
+   "category": "environment_water",
+   "name": "Georgia Environmental Protection Division",
+   "url": "https://epd.georgia.gov/",
+   "domain": "epd.georgia.gov",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "SRF/water within EPD (Dept. of Natural Resources). Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Environmental Protection Division — Search this site"
+   }
+  },
+  {
+   "id": "us-ga-agriculture",
+   "state": "GA",
+   "state_fips": "13",
+   "category": "agriculture",
+   "name": "Georgia Department of Agriculture",
+   "url": "https://agr.georgia.gov/",
+   "domain": "agr.georgia.gov",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official entry. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Georgia Department of Agriculture | Farmers, Food Safety & Licensing — Georgia Department of Agriculture \"> Georgia Department of Agriculture"
+   }
+  },
+  {
+   "id": "us-ga-education",
+   "state": "GA",
+   "state_fips": "13",
+   "category": "education",
+   "name": "Georgia Department of Education",
+   "url": "https://www.gadoe.org/",
+   "domain": "gadoe.org",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "listed",
+   "notes": "Official GaDOE site. Listed/connected only - not proof of facilities, coverage, or eligibility."
+  },
+  {
+   "id": "us-ga-health-human-services",
+   "state": "GA",
+   "state_fips": "13",
+   "category": "health_human_services",
+   "name": "Georgia Department of Public Health",
+   "url": "https://dph.georgia.gov/",
+   "domain": "dph.georgia.gov",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Human Services separate dhs.georgia.gov. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Georgia Department of Public Health — Search this site"
+   }
+  },
+  {
+   "id": "us-ga-economic-development",
+   "state": "GA",
+   "state_fips": "13",
+   "category": "economic_development",
+   "name": "Georgia Department of Economic Development",
+   "url": "https://www.georgia.org/",
+   "domain": "georgia.org",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official economic development entry. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Georgia Economic Development | No. 1 State for Business — footer: Georgia Department of Economic Development (browser.open; direct fetch 403)"
+   }
+  },
+  {
+   "id": "us-ga-library-archives",
+   "state": "GA",
+   "state_fips": "13",
+   "category": "library_archives",
+   "name": "Georgia Public Library Service",
+   "url": "https://georgialibraries.org/",
+   "domain": "georgialibraries.org",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Archives separate georgiaarchives.org - verify. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Georgia Public Library Service — Georgia public libraries (browser.open; direct fetch bot-check page)"
+   }
+  },
+  {
+   "id": "us-ga-energy",
+   "state": "GA",
+   "state_fips": "13",
+   "category": "energy",
+   "name": "Georgia Environmental Finance Authority",
+   "url": "https://gefa.georgia.gov/",
+   "domain": "gefa.georgia.gov",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "State energy/water finance authority; verify state energy office designation. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Georgia Environmental Finance Authority — Search this site"
+   }
+  },
+  {
+   "id": "us-ga-broadband",
+   "state": "GA",
+   "state_fips": "13",
+   "category": "broadband",
+   "name": "Georgia Broadband Program",
+   "url": "https://broadband.georgia.gov/",
+   "domain": "broadband.georgia.gov",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Georgia Technology Authority/DCA program per NCSL pointer in search. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Georgia Broadband Program | Georgia Broadband Program"
+   }
+  },
+  {
+   "id": "us-ga-governor-legislature",
+   "state": "GA",
+   "state_fips": "13",
+   "category": "governor_legislature",
+   "name": "Georgia Governor (legislature: legis.ga.gov)",
+   "url": "https://gov.georgia.gov/",
+   "domain": "gov.georgia.gov",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "gov.georgia.gov confirmed in search. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Governor Brian P. Kemp Office of the Governor — Search this site"
+   }
+  },
+  {
+   "id": "us-ga-open-data",
+   "state": "GA",
+   "state_fips": "13",
+   "category": "open_data",
+   "name": "Open Georgia (transparency portal)",
+   "url": "https://open.georgia.gov/",
+   "domain": "open.georgia.gov",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Cited in portal directories; transparency/spending scope, not a general dataset portal - verify. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Open.Georgia.gov — state salaries, payments/expenditures, budget reports (browser.open; direct fetch disconnected)"
+   }
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "schema": "icare.state-agent.v1",
+ "agent_id": "agent-ma",
+ "jurisdiction_code": "MA",
+ "jurisdiction_name": "MA",
+ "state_fips": "25",
+ "role": "state steward: auto-update, verify, propose fixes; human approves",
+ "registry": "site/data/national/sources/25.json",
+ "sources_owned": [
+  "us-ma-grants-spoc",
+  "us-ma-emergency-management",
+  "us-ma-housing-community",
+  "us-ma-transportation",
+  "us-ma-environment-water",
+  "us-ma-agriculture",
+  "us-ma-education",
+  "us-ma-health-human-services",
+  "us-ma-economic-development",
+  "us-ma-library-archives",
+  "us-ma-energy",
+  "us-ma-broadband",
+  "us-ma-governor-legislature",
+  "us-ma-open-data"
+ ],
+ "schedule": {
+  "cadence_hours": 24,
+  "rotation_slot_utc": 1,
+  "slot_anchor": "slot = (utc_hour // 6) matches rotation_slot_utc",
+  "runtime": "github-actions steward.py (zero-dollar); worker cron dispatcher prepared"
+ },
+ "checks": [
+  "liveness",
+  "redirect_canonical",
+  "content_hash_change",
+  "deadline_scan"
+ ],
+ "auto_fix_policy": "safe canonical redirect only, with evidence; all else human review queue",
+ "counts": {
+  "owned": 14,
+  "registered": 14,
+  "unavailable": 0,
+  "connected": 0,
+  "human_verified": 0,
+  "listed": 14,
+  "broken": 0,
+  "stale": 0
+ },
+ "status": "registered",
+ "last_run": null,
+ "last_verified": null,
+ "next_run_slot_utc": 1,
+ "evidence_log": "site/data/agents/evidence/MA.json",
+ "review_queue": [],
+ "honesty": "Listed/connected is source identity only; never proof of facilities, coverage, or eligibility."
+}

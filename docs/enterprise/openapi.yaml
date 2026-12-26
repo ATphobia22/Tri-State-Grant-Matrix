@@ -1,0 +1,694 @@
+openapi: 3.1.0
+info:
+  title: i-CARE GODFirst Edition API
+  version: 2.3.0
+  description: |
+    Read-only API for the i-CARE GODFirst Edition platform (Tri-State Grant Matrix) (Worker v2.3.0):
+    101 programs, 120 jurisdictions, 9 counties across IN/KY/IL,
+    catalog as_of 2026-12-19. Zero-dollar, open, equal capability
+    for every state/county/township/city.
+
+    v2.3.0 adds USA aggregation for all 50 states + DC + PR
+    (GET /v1/usa/{state}/overview|opportunities|sources; the
+    /api/usa/{state}/... routes are aliases with identical payloads)
+    joining the national source-registry shards with the bundled
+    catalog, plus one admin-gated write route,
+    POST /v1/sync/{source_id}, running the no-auth Grants.gov /
+    OpenFEMA connectors into D1 source_evidence. Sync fails closed:
+    503 UNAVAILABLE until the SYNC_ADMIN_TOKEN secret is configured,
+    401 without a matching Bearer token. Every other route remains
+    anonymous and read-only.
+
+    ELIGIBILITY SEMANTICS: `eligibility_verified: false` means the catalog
+    records that a program may apply to a jurisdiction type. It is NOT an
+    eligibility determination. Only the funding agency determines
+    eligibility. Consumers must not present results as eligibility
+    decisions. See AI-GOVERNANCE.md section 4.
+
+    PROVENANCE: facts carry OBSERVED / DERIVED / SCENARIO / UNAVAILABLE
+    labels; missing data is UNAVAILABLE, never zero or invented.
+  contact:
+    name: i-CARE GODFirst Edition (owner @ATphobia22)
+  license:
+    name: See repository LICENSE
+servers:
+  - url: https://tri-state-grant-matrix.pages.dev
+    description: Production (Cloudflare Pages + Worker)
+paths:
+  /version:
+    get:
+      operationId: getVersion
+      summary: Worker and catalog version
+      responses:
+        '200':
+          description: Version information
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Version'
+  /readyz:
+    get:
+      operationId: getReadiness
+      summary: Readiness probe
+      responses:
+        '200':
+          description: Service ready
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Readiness'
+        '503':
+          description: Service not ready (e.g., database unavailable)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /v1/catalog:
+    get:
+      operationId: getCatalog
+      summary: Catalog metadata and summary counts
+      responses:
+        '200':
+          description: Catalog metadata
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Catalog'
+  /v1/programs:
+    get:
+      operationId: listPrograms
+      summary: List grant programs, optionally filtered
+      parameters:
+        - name: county
+          in: query
+          required: false
+          description: County name or identifier to filter programs relevant to that county.
+          schema:
+            type: string
+        - name: jurisdiction_type
+          in: query
+          required: false
+          description: Jurisdiction type filter (e.g., county, township, city, town, village, special district). Exact enum follows the catalog; unknown values return an empty list or 400.
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Programs matching the filters
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ProgramList'
+        '400':
+          description: Invalid filter value
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /v1/jurisdictions:
+    get:
+      operationId: listJurisdictions
+      summary: List jurisdictions in coverage (every county/township/city is listed, even with zero current program matches)
+      responses:
+        '200':
+          description: Jurisdictions
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/JurisdictionList'
+  /v1/discover:
+    get:
+      operationId: discover
+      summary: Discover programs relevant to a jurisdiction (transparent criteria; not an eligibility determination)
+      parameters:
+        - name: county
+          in: query
+          required: false
+          schema:
+            type: string
+        - name: jurisdiction_type
+          in: query
+          required: false
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Discovery results with eligibility_verified false semantics
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ProgramList'
+  /v1/opportunities:
+    get:
+      operationId: listOpportunities
+      summary: List current opportunities (open or upcoming program cycles)
+      responses:
+        '200':
+          description: Opportunities
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/OpportunityList'
+  /v1/audits/latest:
+    get:
+      operationId: getLatestAudit
+      summary: Latest catalog freshness/quality audit
+      parameters:
+        - name: origin
+          in: query
+          required: false
+          description: Origin identifier the audit was run against/for, where supported.
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Latest audit
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Audit'
+        '404':
+          description: No audit available yet
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /v1/usa/{state}/overview:
+    get:
+      operationId: getUsaStateOverview
+      summary: State overview — registry shard + federal shard + catalog counts (alias /api/usa/{state}/overview)
+      parameters:
+        - $ref: '#/components/parameters/UsaState'
+      responses:
+        '200':
+          description: Aggregated state overview with provenance; last_checked is the registry as_of
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/UsaOverview'
+        '404':
+          description: Unknown state code / FIPS
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /v1/usa/{state}/opportunities:
+    get:
+      operationId: listUsaStateOpportunities
+      summary: Catalog programs for a state (federal scope + curated state scope for IN/IL/KY; alias /api/usa/{state}/opportunities)
+      parameters:
+        - $ref: '#/components/parameters/UsaState'
+        - name: scope
+          in: query
+          required: false
+          description: FED or the state code. A scope filter is not an eligibility decision.
+          schema:
+            type: string
+        - name: sector
+          in: query
+          required: false
+          schema:
+            type: string
+        - name: q
+          in: query
+          required: false
+          schema:
+            type: string
+        - name: limit
+          in: query
+          required: false
+          schema:
+            type: integer
+            default: 100
+            maximum: 200
+        - name: offset
+          in: query
+          required: false
+          schema:
+            type: integer
+            default: 0
+      responses:
+        '200':
+          description: Programs plus state/federal source entry points; catalog_state_programs_status UNAVAILABLE outside IN/IL/KY
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/UsaOpportunities'
+        '404':
+          description: Unknown state code / FIPS
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /v1/usa/{state}/sources:
+    get:
+      operationId: listUsaStateSources
+      summary: National source-registry entries for a state plus federal entries (alias /api/usa/{state}/sources)
+      parameters:
+        - $ref: '#/components/parameters/UsaState'
+      responses:
+        '200':
+          description: Registry entries with verification_level and provenance (connected=OBSERVED, listed=DERIVED, unavailable=UNAVAILABLE)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/UsaSources'
+        '404':
+          description: Unknown state code / FIPS
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /v1/sync/{source_id}:
+    post:
+      operationId: syncConnectorSource
+      summary: Run one no-auth connector (grants_gov | openfema) into D1 source_evidence — admin only, the only non-GET route
+      security:
+        - syncAdminToken: []
+      parameters:
+        - name: source_id
+          in: path
+          required: true
+          schema:
+            type: string
+            enum: [grants_gov, openfema]
+        - name: keyword
+          in: query
+          required: false
+          description: Grants.gov keyword (grants_gov only). Query params may also be sent as a JSON body, which overrides.
+          schema:
+            type: string
+        - name: state
+          in: query
+          required: false
+          description: Two-letter state filter (openfema only).
+          schema:
+            type: string
+        - name: limit
+          in: query
+          required: false
+          description: Rows to fetch, capped at 100.
+          schema:
+            type: integer
+            default: 25
+            maximum: 100
+      responses:
+        '200':
+          description: Sync counts, normalized items, and SourceEvidence rows (status OK, or PARTIAL when D1 evidence write is unavailable)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/SyncResult'
+        '401':
+          description: Missing or wrong Authorization Bearer token
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '404':
+          description: Unknown source_id
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '502':
+          description: Upstream connector fetch failed (status UNAVAILABLE)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '503':
+          description: SYNC_ADMIN_TOKEN not configured — sync disabled, fails closed (status UNAVAILABLE)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+components:
+  securitySchemes:
+    syncAdminToken:
+      type: http
+      scheme: bearer
+      description: Worker secret SYNC_ADMIN_TOKEN. Unset means sync returns 503 UNAVAILABLE.
+  parameters:
+    UsaState:
+      name: state
+      in: path
+      required: true
+      description: Two-letter state code incl. DC/PR, or 2-digit state FIPS (e.g. IN or 18).
+      schema:
+        type: string
+        pattern: '^[A-Za-z]{2}$|^[0-9]{2}$'
+  schemas:
+    Version:
+      type: object
+      properties:
+        version:
+          type: string
+          example: 2.3.0
+        catalog_as_of:
+          type: string
+          format: date
+          example: '2026-12-19'
+      additionalProperties: true
+    Readiness:
+      type: object
+      properties:
+        ready:
+          type: boolean
+        checks:
+          type: object
+          additionalProperties: true
+      additionalProperties: true
+    Catalog:
+      type: object
+      properties:
+        as_of:
+          type: string
+          format: date
+          example: '2026-12-19'
+        program_count:
+          type: integer
+          example: 101
+        jurisdiction_count:
+          type: integer
+          example: 120
+        opportunity_count:
+          type: integer
+          example: 74
+        warnings:
+          type: array
+          items:
+            type: string
+          example: []
+      additionalProperties: true
+    Provenance:
+      type: string
+      enum: [OBSERVED, DERIVED, SCENARIO, UNAVAILABLE]
+      description: OBSERVED = seen at authoritative source; DERIVED = computed from observed by a stated method; SCENARIO = illustrative; UNAVAILABLE = not published or not verified.
+    Program:
+      type: object
+      properties:
+        id:
+          type: string
+        name:
+          type: string
+        agency:
+          type: string
+        level:
+          type: string
+          enum: [federal, state, local]
+        jurisdiction_types:
+          type: array
+          items:
+            type: string
+        counties:
+          type: array
+          items:
+            type: string
+        deadline:
+          type: [string, 'null']
+          description: ISO date/datetime as stated by the source, or null when UNAVAILABLE or rolling. Never invented.
+        source_url:
+          type: string
+          format: uri
+        eligibility_verified:
+          type: boolean
+          const: false
+          description: Always false. The catalog records possible applicability by jurisdiction type; only the funding agency determines eligibility.
+        provenance:
+          $ref: '#/components/schemas/Provenance'
+        as_of:
+          type: string
+          format: date
+      additionalProperties: true
+    ProgramList:
+      type: object
+      properties:
+        programs:
+          type: array
+          items:
+            $ref: '#/components/schemas/Program'
+        as_of:
+          type: string
+          format: date
+      additionalProperties: true
+    Jurisdiction:
+      type: object
+      properties:
+        id:
+          type: string
+        name:
+          type: string
+        type:
+          type: string
+          description: e.g., county, township, city, town, village
+        county:
+          type: string
+        state:
+          type: string
+          description: Two-letter state code (currently IN, KY, IL)
+      additionalProperties: true
+    JurisdictionList:
+      type: object
+      properties:
+        jurisdictions:
+          type: array
+          items:
+            $ref: '#/components/schemas/Jurisdiction'
+        as_of:
+          type: string
+          format: date
+      additionalProperties: true
+    Opportunity:
+      type: object
+      properties:
+        id:
+          type: string
+        program_id:
+          type: string
+        title:
+          type: string
+        deadline:
+          type: [string, 'null']
+        source_url:
+          type: string
+          format: uri
+        eligibility_verified:
+          type: boolean
+          const: false
+        provenance:
+          $ref: '#/components/schemas/Provenance'
+      additionalProperties: true
+    OpportunityList:
+      type: object
+      properties:
+        opportunities:
+          type: array
+          items:
+            $ref: '#/components/schemas/Opportunity'
+        as_of:
+          type: string
+          format: date
+      additionalProperties: true
+    Audit:
+      type: object
+      properties:
+        as_of:
+          type: string
+          format: date
+        warnings:
+          type: array
+          items:
+            type: string
+        program_count:
+          type: integer
+        jurisdiction_count:
+          type: integer
+        opportunity_count:
+          type: integer
+      additionalProperties: true
+    UsaBase:
+      type: object
+      properties:
+        state:
+          type: string
+          example: IN
+        state_name:
+          type: string
+          example: Indiana
+        state_fips:
+          type: string
+          example: '18'
+        last_checked:
+          type: [string, 'null']
+          format: date
+          description: Registry shard as_of — when sources were last curated/verified, not request time. Null when the shard is UNAVAILABLE.
+        registry_as_of:
+          type: [string, 'null']
+          format: date
+        catalog_as_of:
+          type: [string, 'null']
+          format: date
+        retrieved_at:
+          type: string
+          format: date-time
+        eligibility_verified:
+          type: boolean
+          const: false
+        provenance:
+          $ref: '#/components/schemas/Provenance'
+        evidence_label:
+          $ref: '#/components/schemas/Provenance'
+      additionalProperties: true
+    UsaOverview:
+      allOf:
+        - $ref: '#/components/schemas/UsaBase'
+        - type: object
+          properties:
+            counts:
+              type: object
+              additionalProperties: true
+              description: Includes catalog_state_programs (null + status UNAVAILABLE outside curated IN/IL/KY — never an invented zero).
+            unavailable_categories:
+              type: array
+              items:
+                type: string
+            next_deadlines:
+              type: array
+              items:
+                type: object
+                additionalProperties: true
+    UsaOpportunities:
+      allOf:
+        - $ref: '#/components/schemas/UsaBase'
+        - type: object
+          properties:
+            total:
+              type: integer
+            items:
+              type: array
+              items:
+                $ref: '#/components/schemas/Program'
+            source_entry_points:
+              type: array
+              items:
+                $ref: '#/components/schemas/RegistrySource'
+            catalog_state_programs_status:
+              type: string
+              enum: [OBSERVED, UNAVAILABLE]
+            scope_filter_is_eligibility_decision:
+              type: boolean
+              const: false
+    RegistrySource:
+      type: object
+      properties:
+        id:
+          type: string
+        state:
+          type: string
+        state_fips:
+          type: string
+        category:
+          type: string
+        name:
+          type: [string, 'null']
+        url:
+          type: [string, 'null']
+          description: Null when verification_level is unavailable — never a guessed link.
+        official:
+          type: boolean
+        verification_level:
+          type: string
+          enum: [connected, listed, unavailable]
+        verified_live_date:
+          type: [string, 'null']
+          format: date
+        provenance:
+          $ref: '#/components/schemas/Provenance'
+        eligibility_verified:
+          type: boolean
+          const: false
+      additionalProperties: true
+    UsaSources:
+      allOf:
+        - $ref: '#/components/schemas/UsaBase'
+        - type: object
+          properties:
+            total:
+              type: integer
+            state_sources:
+              type: array
+              items:
+                $ref: '#/components/schemas/RegistrySource'
+            federal_sources:
+              type: array
+              items:
+                $ref: '#/components/schemas/RegistrySource'
+    SourceEvidence:
+      type: object
+      description: One observation row (D1 table source_evidence). Never an eligibility determination.
+      properties:
+        id:
+          type: string
+        source_id:
+          type: string
+          enum: [grants_gov, openfema]
+        jurisdiction_code:
+          type: [string, 'null']
+        source_url:
+          type: [string, 'null']
+          format: uri
+        verified_at:
+          type: string
+          format: date-time
+        notes:
+          type: [string, 'null']
+        evidence_label:
+          $ref: '#/components/schemas/Provenance'
+        eligibility_verified:
+          type: boolean
+          const: false
+      additionalProperties: true
+    SyncResult:
+      type: object
+      properties:
+        status:
+          type: string
+          enum: [OK, PARTIAL, UNAVAILABLE, UNAUTHORIZED]
+        source_id:
+          type: string
+        fetched_at:
+          type: string
+          format: date-time
+        counts:
+          type: object
+          properties:
+            upstream_hit_count:
+              type: [integer, 'null']
+            fetched:
+              type: integer
+            normalized:
+              type: integer
+            evidence_rows:
+              type: integer
+            evidence_written:
+              type: integer
+        d1:
+          type: object
+          additionalProperties: true
+          description: Honest persistence report — configured/written/note; PARTIAL when the table or binding is missing.
+        evidence:
+          type: array
+          items:
+            $ref: '#/components/schemas/SourceEvidence'
+        eligibility_verified:
+          type: boolean
+          const: false
+      additionalProperties: true
+    Error:
+      type: object
+      properties:
+        error:
+          type: string
+        message:
+          type: string
+      additionalProperties: true

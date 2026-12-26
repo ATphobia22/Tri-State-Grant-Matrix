@@ -1,0 +1,277 @@
+{
+ "state": "ID",
+ "state_fips": "16",
+ "as_of": "2026-12-25",
+ "schema": "tristate.sources.v1",
+ "honesty": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+ "entries": [
+  {
+   "id": "us-id-grants-spoc",
+   "state": "ID",
+   "state_fips": "16",
+   "category": "grants_spoc",
+   "name": null,
+   "url": null,
+   "domain": null,
+   "official": false,
+   "discovered_via": "browser.search (association directories, USA.gov/official portals cross-check)",
+   "verified_live_date": null,
+   "verification_level": "unavailable",
+   "notes": "OMB EO 12372 SPOC list (July 2026) does not list Idaho; no SPOC found in search."
+  },
+  {
+   "id": "us-id-emergency-management",
+   "state": "ID",
+   "state_fips": "16",
+   "category": "emergency_management",
+   "name": "Idaho Office of Emergency Management",
+   "url": "https://ioem.idaho.gov/",
+   "domain": "ioem.idaho.gov",
+   "official": true,
+   "discovered_via": "NEMA pointer + browser.search cross-check to official site",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened ioem.idaho.gov: Idaho Office of Emergency Management, preparedness/grants confirms identity+emergency_management."
+   }
+  },
+  {
+   "id": "us-id-housing-community",
+   "state": "ID",
+   "state_fips": "16",
+   "category": "housing_community",
+   "name": "Idaho Housing and Finance Association",
+   "url": "https://www.idahohousing.com/",
+   "domain": "idahohousing.com",
+   "official": true,
+   "discovered_via": "NCSHA directory pointer + browser.search cross-check",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "NCSHA HFA. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened idahohousing.com: Idaho Housing and Finance Association, home loans/affordable housing confirms identity+housing_community."
+   }
+  },
+  {
+   "id": "us-id-transportation",
+   "state": "ID",
+   "state_fips": "16",
+   "category": "transportation",
+   "name": "Idaho Transportation Department",
+   "url": "https://itd.idaho.gov/",
+   "domain": "itd.idaho.gov",
+   "official": true,
+   "discovered_via": "AASHTO/state DOT pointer + browser.search cross-check",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened itd.idaho.gov: 'Idaho Transportation Department', highway projects confirms identity+transportation."
+   }
+  },
+  {
+   "id": "us-id-environment-water",
+   "state": "ID",
+   "state_fips": "16",
+   "category": "environment_water",
+   "name": "Idaho Department of Environmental Quality",
+   "url": "https://www.deq.idaho.gov/",
+   "domain": "deq.idaho.gov",
+   "official": true,
+   "discovered_via": "ECOS member pointer + browser.search cross-check",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "ECOS member agency. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened deq.idaho.gov: Idaho Department of Environmental Quality, air/land/water confirms identity+environment_water."
+   }
+  },
+  {
+   "id": "us-id-agriculture",
+   "state": "ID",
+   "state_fips": "16",
+   "category": "agriculture",
+   "name": "Idaho State Department of Agriculture",
+   "url": "https://agri.idaho.gov/",
+   "domain": "agri.idaho.gov",
+   "official": true,
+   "discovered_via": "NASDA member pointer + browser.search cross-check",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "NASDA member. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened agri.idaho.gov: 'Idaho State Department of Agriculture' confirms identity+agriculture."
+   }
+  },
+  {
+   "id": "us-id-education",
+   "state": "ID",
+   "state_fips": "16",
+   "category": "education",
+   "name": "Idaho State Department of Education",
+   "url": "https://www.sde.idaho.gov/",
+   "domain": "sde.idaho.gov",
+   "official": true,
+   "discovered_via": "official state portal/agency directory + browser.search cross-check",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened sde.idaho.gov: Idaho Department of Education, State Superintendent confirms identity+education."
+   }
+  },
+  {
+   "id": "us-id-health-human-services",
+   "state": "ID",
+   "state_fips": "16",
+   "category": "health_human_services",
+   "name": "Idaho Department of Health and Welfare",
+   "url": "https://healthandwelfare.idaho.gov/",
+   "domain": "healthandwelfare.idaho.gov",
+   "official": true,
+   "discovered_via": "official state portal/agency directory + browser.search cross-check",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened healthandwelfare.idaho.gov: Idaho Department of Health and Welfare, Medicaid/SNAP confirms identity+health_human_services."
+   }
+  },
+  {
+   "id": "us-id-economic-development",
+   "state": "ID",
+   "state_fips": "16",
+   "category": "economic_development",
+   "name": "Idaho Department of Commerce",
+   "url": "https://commerce.idaho.gov/",
+   "domain": "commerce.idaho.gov",
+   "official": true,
+   "discovered_via": "official state portal/agency directory + browser.search cross-check",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened commerce.idaho.gov: Idaho Commerce, business locate/expand/relocate confirms identity+economic_development."
+   }
+  },
+  {
+   "id": "us-id-library-archives",
+   "state": "ID",
+   "state_fips": "16",
+   "category": "library_archives",
+   "name": "Idaho Commission for Libraries",
+   "url": "https://libraries.idaho.gov/",
+   "domain": "libraries.idaho.gov",
+   "official": true,
+   "discovered_via": "official state portal/agency directory + browser.search cross-check",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened libraries.idaho.gov: Idaho Commission for Libraries, grants/digital resources confirms identity+library_archives."
+   }
+  },
+  {
+   "id": "us-id-energy",
+   "state": "ID",
+   "state_fips": "16",
+   "category": "energy",
+   "name": "Idaho Governor's Office of Energy and Mineral Resources",
+   "url": "https://oemr.idaho.gov/",
+   "domain": "oemr.idaho.gov",
+   "official": true,
+   "discovered_via": "official state portal/agency directory + browser.search cross-check",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened oemr.idaho.gov: Idaho Governor's Office of Energy and Mineral Resources confirms identity+energy."
+   }
+  },
+  {
+   "id": "us-id-broadband",
+   "state": "ID",
+   "state_fips": "16",
+   "category": "broadband",
+   "name": "Idaho Office of Broadband",
+   "url": "https://commerce.idaho.gov/broadband/",
+   "domain": "commerce.idaho.gov",
+   "official": true,
+   "discovered_via": "official state portal/agency directory + browser.search cross-check",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Dept. of Commerce. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened commerce.idaho.gov/broadband/: Link Up Idaho / Idaho Office of Broadband, BEAD confirms identity+broadband."
+   }
+  },
+  {
+   "id": "us-id-governor-legislature",
+   "state": "ID",
+   "state_fips": "16",
+   "category": "governor_legislature",
+   "name": "Office of the Governor of Idaho",
+   "url": "https://gov.idaho.gov/",
+   "domain": "gov.idaho.gov",
+   "official": true,
+   "discovered_via": "official state portal/agency directory + browser.search cross-check",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened gov.idaho.gov: Office of the Governor, Governor Brad Little confirms identity+governor_legislature."
+   }
+  },
+  {
+   "id": "us-id-open-data",
+   "state": "ID",
+   "state_fips": "16",
+   "category": "open_data",
+   "name": "Idaho Geospatial Office Open Data Hub",
+   "url": "https://gis-idaho.hub.arcgis.com/",
+   "domain": "gis-idaho.hub.arcgis.com",
+   "official": true,
+   "discovered_via": "official state portal/agency directory + browser.search cross-check",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "listed",
+   "notes": "Geospatial hub; catalog only. Listed/connected only; not proof of verified facilities, coverage, or eligibility."
+  }
+ ]
+}

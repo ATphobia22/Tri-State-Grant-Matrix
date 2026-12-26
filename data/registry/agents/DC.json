@@ -1,0 +1,55 @@
+{
+ "schema": "icare.state-agent.v1",
+ "agent_id": "agent-dc",
+ "jurisdiction_code": "DC",
+ "jurisdiction_name": "DC",
+ "state_fips": "11",
+ "role": "state steward: auto-update, verify, propose fixes; human approves",
+ "registry": "site/data/national/sources/11.json",
+ "sources_owned": [
+  "us-dc-grants-spoc",
+  "us-dc-emergency-management",
+  "us-dc-housing-community",
+  "us-dc-transportation",
+  "us-dc-environment-water",
+  "us-dc-agriculture",
+  "us-dc-education",
+  "us-dc-health-human-services",
+  "us-dc-economic-development",
+  "us-dc-library-archives",
+  "us-dc-energy",
+  "us-dc-broadband",
+  "us-dc-governor-legislature",
+  "us-dc-open-data"
+ ],
+ "schedule": {
+  "cadence_hours": 24,
+  "rotation_slot_utc": 0,
+  "slot_anchor": "slot = (utc_hour // 6) matches rotation_slot_utc",
+  "runtime": "github-actions steward.py (zero-dollar); worker cron dispatcher prepared"
+ },
+ "checks": [
+  "liveness",
+  "redirect_canonical",
+  "content_hash_change",
+  "deadline_scan"
+ ],
+ "auto_fix_policy": "safe canonical redirect only, with evidence; all else human review queue",
+ "counts": {
+  "owned": 14,
+  "registered": 14,
+  "unavailable": 0,
+  "connected": 0,
+  "human_verified": 0,
+  "listed": 14,
+  "broken": 0,
+  "stale": 0
+ },
+ "status": "registered",
+ "last_run": null,
+ "last_verified": null,
+ "next_run_slot_utc": 0,
+ "evidence_log": "site/data/agents/evidence/DC.json",
+ "review_queue": [],
+ "honesty": "Listed/connected is source identity only; never proof of facilities, coverage, or eligibility."
+}

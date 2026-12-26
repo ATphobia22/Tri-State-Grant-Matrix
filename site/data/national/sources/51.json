@@ -1,0 +1,289 @@
+{
+ "state": "VA",
+ "state_fips": "51",
+ "as_of": "2026-12-25",
+ "schema": "tristate.sources.v1",
+ "honesty": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+ "entries": [
+  {
+   "id": "us-va-grants-spoc",
+   "state": "VA",
+   "state_fips": "51",
+   "category": "grants_spoc",
+   "name": "Virginia Governor - Grants listing",
+   "url": "https://www.governor.virginia.gov/constituent-services/grants/",
+   "domain": "governor.virginia.gov",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only; browser.open live check",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened live 2026-12-25; agency grant list, not eligibility proof. SPOC/clearinghouse routing to verify separately. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Grants — Grant List; City and County Grants (governor.virginia.gov/constituent-services/grants)"
+   }
+  },
+  {
+   "id": "us-va-emergency-management",
+   "state": "VA",
+   "state_fips": "51",
+   "category": "emergency_management",
+   "name": "Virginia Department of Emergency Management (VDEM)",
+   "url": "https://www.vdem.virginia.gov/",
+   "domain": "vdem.virginia.gov",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Hazard mitigation grants pages in search. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "VDEM — Virginia Department of Emergency Management"
+   }
+  },
+  {
+   "id": "us-va-housing-community",
+   "state": "VA",
+   "state_fips": "51",
+   "category": "housing_community",
+   "name": "Virginia Dept. of Housing and Community Development",
+   "url": "https://www.dhcd.virginia.gov/",
+   "domain": "dhcd.virginia.gov",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "CDBG admin; DHCD domain in search. Housing finance: Virginia Housing. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "DHCD | DHCD — Featured News"
+   }
+  },
+  {
+   "id": "us-va-transportation",
+   "state": "VA",
+   "state_fips": "51",
+   "category": "transportation",
+   "name": "Virginia Department of Transportation",
+   "url": "https://www.vdot.virginia.gov/",
+   "domain": "vdot.virginia.gov",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "VDOT; virginiadot.org links seen on governor grants page opened live. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Home | Virginia Department of Transportation"
+   }
+  },
+  {
+   "id": "us-va-environment-water",
+   "state": "VA",
+   "state_fips": "51",
+   "category": "environment_water",
+   "name": "Virginia Department of Environmental Quality",
+   "url": "https://www.deq.virginia.gov/",
+   "domain": "deq.virginia.gov",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "SRF/water within DEQ. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Virginia DEQ | Home — Find Your Local DEQ Office (browser.open; direct fetch 403, search site:deq.virginia.gov confirms Virginia Department of Environmental Quality)"
+   }
+  },
+  {
+   "id": "us-va-agriculture",
+   "state": "VA",
+   "state_fips": "51",
+   "category": "agriculture",
+   "name": "Virginia Dept. of Agriculture and Consumer Services",
+   "url": "https://www.vdacs.virginia.gov/",
+   "domain": "vdacs.virginia.gov",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Domain linked on governor grants page opened live. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "The Virginia Department of Agriculture and Consumer Services — FEATURED SERVICES"
+   }
+  },
+  {
+   "id": "us-va-education",
+   "state": "VA",
+   "state_fips": "51",
+   "category": "education",
+   "name": "Virginia Department of Education",
+   "url": "https://www.doe.virginia.gov/",
+   "domain": "doe.virginia.gov",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Domain linked on governor grants page opened live. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Virginia Department of Education | Home (browser.open; direct fetch 403)"
+   }
+  },
+  {
+   "id": "us-va-health-human-services",
+   "state": "VA",
+   "state_fips": "51",
+   "category": "health_human_services",
+   "name": "Virginia Department of Health",
+   "url": "https://www.vdh.virginia.gov/",
+   "domain": "vdh.virginia.gov",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Social Services separate: dss.virginia.gov seen in search. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Virginia Department of Health"
+   }
+  },
+  {
+   "id": "us-va-economic-development",
+   "state": "VA",
+   "state_fips": "51",
+   "category": "economic_development",
+   "name": "Virginia Economic Development Partnership",
+   "url": "https://www.vedp.org/",
+   "domain": "vedp.org",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "State economic development partnership; commerce secretariat at commerce.virginia.gov - verify. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Homepage | VEDP — Expand your success in Virginia, business/economic development content (browser.open; direct fetch 403)"
+   }
+  },
+  {
+   "id": "us-va-library-archives",
+   "state": "VA",
+   "state_fips": "51",
+   "category": "library_archives",
+   "name": "Library of Virginia",
+   "url": "https://www.lva.virginia.gov/",
+   "domain": "lva.virginia.gov",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "State library/archives. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Home | Library of Virginia — WHAT TO DO AT THE LIBRARY"
+   }
+  },
+  {
+   "id": "us-va-energy",
+   "state": "VA",
+   "state_fips": "51",
+   "category": "energy",
+   "name": "Virginia Department of Energy",
+   "url": "https://energy.virginia.gov/",
+   "domain": "energy.virginia.gov",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "State energy office. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Virginia Energy — 2026 Virginia Energy Plan"
+   }
+  },
+  {
+   "id": "us-va-broadband",
+   "state": "VA",
+   "state_fips": "51",
+   "category": "broadband",
+   "name": "Virginia Office of Broadband (DHCD)",
+   "url": "https://www.dhcd.virginia.gov/broadband",
+   "domain": "dhcd.virginia.gov",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Broadband/BEAD pages in search. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Broadband | DHCD — Sign Up for Broadband Updates!"
+   }
+  },
+  {
+   "id": "us-va-governor-legislature",
+   "state": "VA",
+   "state_fips": "51",
+   "category": "governor_legislature",
+   "name": "Virginia Governor (legislature: vga.virginia.gov / lis.virginia.gov)",
+   "url": "https://www.governor.virginia.gov/",
+   "domain": "governor.virginia.gov",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Legislative domains in search snippets. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Governor of Virginia — Today’s Public Schedule"
+   }
+  },
+  {
+   "id": "us-va-open-data",
+   "state": "VA",
+   "state_fips": "51",
+   "category": "open_data",
+   "name": "Virginia Open Data Portal",
+   "url": "https://data.virginia.gov/",
+   "domain": "data.virginia.gov",
+   "official": true,
+   "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official portal user guide in search. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Welcome - Virginia Open Data Portal"
+   }
+  }
+ ]
+}

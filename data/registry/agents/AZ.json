@@ -1,0 +1,55 @@
+{
+ "schema": "icare.state-agent.v1",
+ "agent_id": "agent-az",
+ "jurisdiction_code": "AZ",
+ "jurisdiction_name": "AZ",
+ "state_fips": "04",
+ "role": "state steward: auto-update, verify, propose fixes; human approves",
+ "registry": "site/data/national/sources/04.json",
+ "sources_owned": [
+  "us-az-grants-spoc",
+  "us-az-emergency-management",
+  "us-az-housing-community",
+  "us-az-transportation",
+  "us-az-environment-water",
+  "us-az-agriculture",
+  "us-az-education",
+  "us-az-health-human-services",
+  "us-az-economic-development",
+  "us-az-library-archives",
+  "us-az-energy",
+  "us-az-broadband",
+  "us-az-governor-legislature",
+  "us-az-open-data"
+ ],
+ "schedule": {
+  "cadence_hours": 24,
+  "rotation_slot_utc": 2,
+  "slot_anchor": "slot = (utc_hour // 6) matches rotation_slot_utc",
+  "runtime": "github-actions steward.py (zero-dollar); worker cron dispatcher prepared"
+ },
+ "checks": [
+  "liveness",
+  "redirect_canonical",
+  "content_hash_change",
+  "deadline_scan"
+ ],
+ "auto_fix_policy": "safe canonical redirect only, with evidence; all else human review queue",
+ "counts": {
+  "owned": 14,
+  "registered": 12,
+  "unavailable": 2,
+  "connected": 0,
+  "human_verified": 0,
+  "listed": 12,
+  "broken": 0,
+  "stale": 0
+ },
+ "status": "registered",
+ "last_run": null,
+ "last_verified": null,
+ "next_run_slot_utc": 2,
+ "evidence_log": "site/data/agents/evidence/AZ.json",
+ "review_queue": [],
+ "honesty": "Listed/connected is source identity only; never proof of facilities, coverage, or eligibility."
+}

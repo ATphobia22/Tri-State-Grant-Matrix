@@ -1,0 +1,68 @@
+{
+ "as_of": "2026-12-25",
+ "schema": "icare.nonprofit_edu.v1",
+ "state_fips": "13",
+ "honesty": "Listed/connected/human-verified = source identity only; not verified facilities, coverage, or eligibility.",
+ "entries": [
+  {
+   "id": "np-ga-gwinnett-coalition",
+   "state_fips": "13",
+   "state_code": "GA",
+   "category": "nonprofit_association",
+   "name": "Gwinnett Coalition",
+   "url": "https://gwinnettcoalition.org/",
+   "domain": "gwinnettcoalition.org",
+   "official": false,
+   "sector": "nonprofit_edu",
+   "discovered_via": "National Council of Nonprofits state-association directory (councilofnonprofits.org/find-your-state-association), opened/read 2026-12-25",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified."
+  },
+  {
+   "id": "np-ga-university-of-georgia-extension",
+   "state_fips": "13",
+   "state_code": "GA",
+   "category": "extension",
+   "name": "University of Georgia Extension",
+   "url": "https://extension.uga.edu/",
+   "domain": "extension.uga.edu",
+   "official": false,
+   "sector": "nonprofit_edu",
+   "discovered_via": "USDA NIFA Land-grant University Website Directory (Extension filter), opened/read 2026-12-25; supplementary state extension lists in search results",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass."
+  },
+  {
+   "id": "np-ga-the-university-of-georgia",
+   "state_fips": "13",
+   "state_code": "GA",
+   "category": "university_grants",
+   "name": "The University of Georgia",
+   "url": "https://www.uga.edu/",
+   "domain": "www.uga.edu",
+   "official": false,
+   "sector": "nonprofit_edu",
+   "discovered_via": "APLU Members page (aplu.org/members), opened/read 2026-12-25; land-grant institution gateway",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted."
+  },
+  {
+   "id": "np-ga-united-way-of-greater-atlanta",
+   "state_fips": "13",
+   "state_code": "GA",
+   "category": "united_way",
+   "name": "United Way of Greater Atlanta",
+   "url": "https://www.unitedwayatlanta.org/",
+   "domain": "www.unitedwayatlanta.org",
+   "official": false,
+   "sector": "nonprofit_edu",
+   "discovered_via": "United Way finder / browser.search own-site and Form 990 website results",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Domain grounded in Form 990 search result (Atlanta, capital)."
+  }
+ ]
+}
