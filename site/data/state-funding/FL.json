@@ -1,0 +1,212 @@
+{
+ "schema": "icare.state_funding.v1",
+ "platform": "i-CARE GODFirst Edition",
+ "state": "FL",
+ "state_name": "Florida",
+ "state_fips": "12",
+ "as_of": "2026-12-26",
+ "honesty": "Listed/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing deadline = UNAVAILABLE with published cadence, never invented. Revolving-loan programs (e.g. SRF) are loans, not grants.",
+ "count": 7,
+ "verification_counts": {
+  "human_verified": 7
+ },
+ "funding_type_counts": {
+  "formula_grant": 3,
+  "revolving_loan": 2,
+  "discretionary_grant": 2
+ },
+ "geography": {
+  "counties": 67,
+  "places": 956,
+  "subdivisions": 316,
+  "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+  "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+ },
+ "programs": [
+  {
+   "id": "fl-bead",
+   "state": "FL",
+   "program": "Broadband Equity, Access, and Deployment (BEAD) Program",
+   "agency": "FloridaCommerce, Office of Broadband",
+   "funding_type": "formula_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "UNAVAILABLE (supplemental deployment round)",
+   "amount": null,
+   "url": "https://floridajobs.org/rural/broadband",
+   "category": "broadband",
+   "evidence_note": "Opened official FloridaCommerce broadband page describing BEAD supplemental deployment round and future Benefit of the Bargain round; eligibility/amount not stated on landing page.",
+   "verification": "human_verified",
+   "category_group": "broadband",
+   "funding_label": "Grant (formula)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "fl-cwsrf",
+   "state": "FL",
+   "program": "Clean Water State Revolving Fund (CWSRF)",
+   "agency": "Florida Department of Environmental Protection (FDEP), Division of Water Restoration Assistance",
+   "funding_type": "revolving_loan",
+   "eligible_applicants": [
+    "local government",
+    "municipality",
+    "county",
+    "authority"
+   ],
+   "deadline": null,
+   "cadence": "requests accepted throughout year; priorities at fiscal-year start and quarterly",
+   "amount": null,
+   "url": "https://floridadep.gov/wra/srf/content/cwsrf-program",
+   "category": "water_wastewater_srf",
+   "evidence_note": "Opened official FDEP page/fact sheet: low-interest loans for wastewater, stormwater, reuse, nonpoint source; small disadvantaged communities may get grant/principal-forgiveness assistance tied to a CWSRF loan. Revolving LOAN.",
+   "verification": "human_verified",
+   "category_group": "water_srf",
+   "funding_label": "Loan (revolving / SRF) — not a grant",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "fl-dwsrf",
+   "state": "FL",
+   "program": "Drinking Water State Revolving Fund (DWSRF)",
+   "agency": "Florida Department of Environmental Protection (FDEP)",
+   "funding_type": "revolving_loan",
+   "eligible_applicants": [
+    "local government",
+    "private utility"
+   ],
+   "deadline": null,
+   "cadence": "requests throughout year; annual priority cycle; principal-forgiveness prioritized August and February",
+   "amount": null,
+   "url": "https://floridadep.gov/wra/srf/content/dwsrf-program",
+   "category": "water_wastewater_srf",
+   "evidence_note": "Opened official FDEP page/fact sheet: low-interest loans for public water facilities; small disadvantaged communities may receive 20-90% principal forgiveness. Revolving LOAN.",
+   "verification": "human_verified",
+   "category_group": "water_srf",
+   "funding_label": "Loan (revolving / SRF) — not a grant",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "fl-hmgp",
+   "state": "FL",
+   "program": "Hazard Mitigation Grant Program (HMGP)",
+   "agency": "Florida Division of Emergency Management (FDEM), Bureau of Mitigation",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "UNAVAILABLE (post-disaster)",
+   "amount": null,
+   "url": "https://www.floridadisaster.org/mitigation",
+   "category": "hazard_mitigation",
+   "evidence_note": "Opened official FDEM page: Bureau administers HMGP, Pre-Disaster Mitigation, Flood Mitigation Assistance and Hurricane Loss Mitigation Program; no eligibility list on page.",
+   "verification": "human_verified",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "fl-resilient-florida",
+   "state": "FL",
+   "program": "Resilient Florida Program",
+   "agency": "Florida Department of Environmental Protection (FDEP)",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "county",
+    "municipality",
+    "special district with specific responsibilities",
+    "regional resilience entity"
+   ],
+   "deadline": null,
+   "cadence": "annual application cycle",
+   "amount": null,
+   "url": "https://floridadep.gov/rcp/resilient-florida-program/content/resilient-florida-program-applicants",
+   "category": "coastal_resilience",
+   "evidence_note": "Opened official FDEP applicants page: grants for vulnerability analysis/planning and adaptation/mitigation implementation for flooding and sea-level rise; 2026 portal was 2026-07-01 to 2026-09-01.",
+   "verification": "human_verified",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "fl-ship",
+   "state": "FL",
+   "program": "State Housing Initiatives Partnership (SHIP)",
+   "agency": "Florida Housing Finance Corporation",
+   "funding_type": "formula_grant",
+   "eligible_applicants": [
+    "county",
+    "city",
+    "local government"
+   ],
+   "deadline": null,
+   "cadence": "population-based formula allocation",
+   "amount": "minimum allocation $350,000 per county",
+   "url": "https://www.floridahousing.org/programs/special-programs/ship---state-housing-initiatives-partnership-program",
+   "category": "housing",
+   "evidence_note": "Opened official Florida Housing page: funds distributed to all 67 counties and 55 cities for affordable housing for very-low/low/moderate-income families; local housing assistance plan required.",
+   "verification": "human_verified",
+   "category_group": "housing_cdbg",
+   "funding_label": "Grant (formula)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "fl-small-cities-cdbg",
+   "state": "FL",
+   "program": "Small Cities Community Development Block Grant Program",
+   "agency": "FloridaCommerce",
+   "funding_type": "formula_grant",
+   "eligible_applicants": [
+    "city under 50,000 not in entitlement program",
+    "county under 200,000",
+    "city over 50,000 that opted out of urban entitlement"
+   ],
+   "deadline": "2027-01-22",
+   "cadence": "annual application cycle",
+   "amount": "FloridaCommerce receives $18-$26 million annually from HUD for subgrants",
+   "url": "https://floridajobs.org/community-development/small-cities-and-rural-communities",
+   "category": "housing_cdbg",
+   "evidence_note": "Opened official FloridaCommerce page: FFY2025 cycle opened 2026-11-13, closes 2027-01-22; Neighborhood Revitalization, Housing Rehabilitation, Commercial Revitalization, Economic Development. Formula to state, competitive subgrants.",
+   "verification": "human_verified",
+   "category_group": "housing_cdbg",
+   "funding_label": "Grant (formula)",
+   "deadline_label": "2027-01-22",
+   "existing_refs": [
+    {
+     "layer": "ledger-source",
+     "id": "state.FL.commerce.cdbg-small-cities",
+     "title": "Florida Small Cities Community Development Block Grant Program",
+     "url": "https://www.floridajobs.org/community-development/small-cities-and-rural-communities"
+    },
+    {
+     "layer": "ledger-opp",
+     "id": "opportunity.FL.FFY2026.small-cities-CDBG",
+     "title": "Florida FFY2026 Small Cities Community Development Block Grant",
+     "url": "https://www.floridajobs.org/community-development/small-cities-and-rural-communities"
+    }
+   ],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  }
+ ]
+}

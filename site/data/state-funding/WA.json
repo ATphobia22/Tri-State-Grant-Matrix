@@ -1,0 +1,178 @@
+{
+ "schema": "icare.state_funding.v1",
+ "platform": "i-CARE GODFirst Edition",
+ "state": "WA",
+ "state_name": "Washington",
+ "state_fips": "53",
+ "as_of": "2026-12-26",
+ "honesty": "Listed/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing deadline = UNAVAILABLE with published cadence, never invented. Revolving-loan programs (e.g. SRF) are loans, not grants.",
+ "count": 6,
+ "verification_counts": {
+  "human_verified": 6
+ },
+ "funding_type_counts": {
+  "formula_grant": 3,
+  "mixed": 1,
+  "discretionary_grant": 2
+ },
+ "geography": {
+  "counties": 39,
+  "places": 639,
+  "subdivisions": 242,
+  "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+  "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+ },
+ "programs": [
+  {
+   "id": "wa-bead-program",
+   "state": "WA",
+   "program": "Broadband Equity, Access, and Deployment (BEAD) Program",
+   "agency": "Washington State Broadband Office / Department of Commerce",
+   "funding_type": "formula_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "Program planning/implementation as announced by State Broadband Office",
+   "amount": null,
+   "url": "https://www.commerce.wa.gov/wsbo/bead/",
+   "category": "broadband",
+   "evidence_note": "Opened official Commerce/WSBO page 2026-12-26; page is general/planning-era and does not state applicant eligibility or Washington amount, so both UNAVAILABLE/null rather than importing figures from separate releases. Gap: stale/general source.",
+   "verification": "human_verified",
+   "category_group": "broadband",
+   "funding_label": "Grant (formula)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "wa-community-development-block-grants",
+   "state": "WA",
+   "program": "Community Development Block Grants (CDBG)",
+   "agency": "Washington Department of Commerce",
+   "funding_type": "formula_grant",
+   "eligible_applicants": [
+    "Small rural cities/towns not entitled to direct HUD CDBG",
+    "Counties not entitled to direct HUD CDBG"
+   ],
+   "deadline": null,
+   "cadence": "Applications ongoing as funds available",
+   "amount": "Anticipates $11 million from HUD annual allocation; general-purpose maximum up to $2 million",
+   "url": "https://www.commerce.wa.gov/cdbg/",
+   "category": "housing/CDBG / rural community",
+   "evidence_note": "Opened official Commerce page 2026-12-26. Special districts, housing authorities, community action agencies, economic development councils, nonprofits, and Indian tribes are not direct applicants but may be subrecipients/partners.",
+   "verification": "human_verified",
+   "category_group": "housing_cdbg",
+   "funding_label": "Grant (formula)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "wa-drinking-water-state-revolving-fund",
+   "state": "WA",
+   "program": "Drinking Water State Revolving Fund (DWSRF)",
+   "agency": "Washington Department of Health",
+   "funding_type": "mixed",
+   "eligible_applicants": [
+    "Publicly (municipal) owned drinking water systems",
+    "Privately owned drinking water systems",
+    "Cities, towns, counties, public utility districts, water districts, and federally recognized tribes (consolidation feasibility grants)"
+   ],
+   "deadline": null,
+   "cadence": "Construction/lead service line applications scored after Nov. 30 each year; planning/engineering year-round",
+   "amount": null,
+   "url": "https://doh.wa.gov/community-and-environment/drinking-water/water-system-assistance/drinking-water-state-revolving-fund-dwsrf",
+   "category": "drought/water SRF / health",
+   "evidence_note": "Opened official DOH page 2026-12-26 (page crawl dated 2026-07-26): planning/engineering loans, planning grants, low-interest construction loans, partial loan forgiveness in some cases, principal-forgiveness subsidy for disadvantaged communities. Loan vs grant distinguished.",
+   "verification": "human_verified",
+   "category_group": "water_srf",
+   "funding_label": "Mixed grant + loan",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "wa-hazard-mitigation-assistance-grants",
+   "state": "WA",
+   "program": "Hazard Mitigation Assistance Grants",
+   "agency": "Washington Emergency Management Division",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "State governments",
+    "Local governments",
+    "Federally recognized tribal governments",
+    "Private nonprofit organizations in some cases"
+   ],
+   "deadline": null,
+   "cadence": "New rounds expected to be announced in fall (per page)",
+   "amount": null,
+   "url": "https://mil.wa.gov/hazard-mitigation-grants",
+   "category": "EMA/hazard mitigation",
+   "evidence_note": "Opened official WA EMD page 2026-12-26. Tribal governments may apply separately from Washington. No current amount or ISO deadline stated.",
+   "verification": "human_verified",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "wa-specialty-crop-block-grant-program",
+   "state": "WA",
+   "program": "Specialty Crop Block Grant Program",
+   "agency": "Washington State Department of Agriculture",
+   "funding_type": "formula_grant",
+   "eligible_applicants": [
+    "Industry associations",
+    "Producer groups",
+    "Commodity commissions",
+    "Nonprofit organizations",
+    "For-profit organizations",
+    "Local/state/federal government entities",
+    "Educational institutions"
+   ],
+   "deadline": "2027-02-05",
+   "cadence": "FY2027 two-phase competitive process; concept proposals closed Nov. 2, 2026",
+   "amount": "Estimated $4.7 million for FY2027",
+   "url": "https://agr.wa.gov/scbgp",
+   "category": "agriculture",
+   "evidence_note": "Opened official WSDA page 2026-12-26. Deadline is for invited full grant proposals only. Federal formula/block funds subawarded competitively.",
+   "verification": "human_verified",
+   "category_group": "agriculture",
+   "funding_label": "Grant (formula)",
+   "deadline_label": "2027-02-05",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "wa-volunteer-fire-assistance-phase-i",
+   "state": "WA",
+   "program": "Volunteer Fire Assistance Phase I Grant Program",
+   "agency": "Washington Department of Natural Resources",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "Established Washington fire districts/departments with at least 70% volunteer membership serving rural area/community population 10,000 or less (or larger community including such rural service)",
+    "Federally recognized tribal entities meeting same criteria"
+   ],
+   "deadline": null,
+   "cadence": "Annual/periodic; 2026 orders Feb. 17-Mar. 31, 2026 (past)",
+   "amount": "Maximum order $3,300; equipment at 50% reduced cost",
+   "url": "https://dnr.wa.gov/sites/default/files/2026-01/rp_fire_phase_one_grant_requirements_2026.pdf",
+   "category": "wildfire / rural fire capacity",
+   "evidence_note": "Opened official DNR 2026 requirements PDF 2026-12-26. 2026 window past, so deadline null.",
+   "verification": "human_verified",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  }
+ ]
+}

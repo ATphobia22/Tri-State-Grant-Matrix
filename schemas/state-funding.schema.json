@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "icare.state_funding.v1",
+  "title": "State funding programs shard (i-CARE GODFirst Edition)",
+  "type": "object",
+  "required": ["schema", "state", "state_name", "state_fips", "as_of", "count", "programs"],
+  "properties": {
+    "schema": {"const": "icare.state_funding.v1"},
+    "state": {"type": "string", "pattern": "^[A-Z]{2}$"},
+    "state_name": {"type": "string"},
+    "state_fips": {"type": "string", "pattern": "^[0-9]{2}$"},
+    "as_of": {"type": "string", "format": "date"},
+    "count": {"type": "integer", "minimum": 6},
+    "programs": {
+      "type": "array", "minItems": 6,
+      "items": {
+        "type": "object",
+        "required": ["id", "state", "program", "agency", "funding_type",
+                     "eligible_applicants", "deadline", "cadence", "amount",
+                     "url", "category", "evidence_note", "verification"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^[a-z]{2}-[a-z0-9-]+$"},
+          "state": {"type": "string", "pattern": "^[A-Z]{2}$"},
+          "program": {"type": "string", "minLength": 1},
+          "agency": {"type": "string", "minLength": 1},
+          "funding_type": {"enum": ["discretionary_grant", "formula_grant",
+                                    "revolving_loan", "mixed", "credit"]},
+          "eligible_applicants": {"type": "array", "items": {"type": "string"}},
+          "deadline": {"type": ["string", "null"], "format": "date"},
+          "cadence": {"type": ["string", "null"]},
+          "amount": {"type": ["string", "null"]},
+          "url": {"type": "string", "pattern": "^https?://"},
+          "category": {"type": "string"},
+          "category_group": {"type": "string"},
+          "funding_label": {"type": "string"},
+          "evidence_note": {"type": "string"},
+          "verification": {"enum": ["human_verified", "listed"]},
+          "eligibility_verified": {"const": false}
+        }
+      }
+    }
+  }
+}

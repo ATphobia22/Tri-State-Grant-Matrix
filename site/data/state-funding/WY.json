@@ -1,0 +1,166 @@
+{
+ "schema": "icare.state_funding.v1",
+ "platform": "i-CARE GODFirst Edition",
+ "state": "WY",
+ "state_name": "Wyoming",
+ "state_fips": "56",
+ "as_of": "2026-12-26",
+ "honesty": "Listed/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing deadline = UNAVAILABLE with published cadence, never invented. Revolving-loan programs (e.g. SRF) are loans, not grants.",
+ "count": 6,
+ "verification_counts": {
+  "human_verified": 5,
+  "listed": 1
+ },
+ "funding_type_counts": {
+  "formula_grant": 3,
+  "revolving_loan": 1,
+  "discretionary_grant": 2
+ },
+ "geography": {
+  "counties": 23,
+  "places": 205,
+  "subdivisions": 71,
+  "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+  "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+ },
+ "programs": [
+  {
+   "id": "wy-bead-program",
+   "state": "WY",
+   "program": "Broadband Equity, Access, and Deployment (BEAD) Program",
+   "agency": "Wyoming Business Council / Wyoming Broadband Office",
+   "funding_type": "formula_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "Deployment/permitting phase as of Sept. 30, 2026; quarterly permitting roundtables through program",
+   "amount": "Total BEAD awards $182.2 million; matching funds $61.6 million; combined approximately $244 million; 61 projects, 10 awardees, 32,361 locations",
+   "url": "https://broadband.wyomingbusiness.org/wybeadpermitting/",
+   "category": "broadband",
+   "evidence_note": "Opened official Wyoming BEAD permitting page 2026-12-26 (updated 2026-12-16, data as of Sept. 30, 2026). Applicant eligibility not stated, so UNAVAILABLE.",
+   "verification": "human_verified",
+   "category_group": "broadband",
+   "funding_label": "Grant (formula)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "wy-community-development-block-grant",
+   "state": "WY",
+   "program": "Community Development Block Grant",
+   "agency": "Wyoming Community Development Authority",
+   "funding_type": "formula_grant",
+   "eligible_applicants": [
+    "Wyoming non-entitlement units of general local government, including any city, county, or town (Cheyenne entitlement excluded)"
+   ],
+   "deadline": null,
+   "cadence": "Annual competitive statewide application process; remaining funds may roll to additional period or next cycle",
+   "amount": null,
+   "url": "https://www.wyomingcda.com/wp-content/uploads/2024/07/WCDA-CDBG-POLICY-PROCDURE-MANUAL-FINAL_7.26.24.pdf",
+   "category": "housing/CDBG / rural community",
+   "evidence_note": "Opened official WCDA CDBG policy/procedure manual (July 2024) 2026-12-26. Non-entitlement: counties under 200,000 minus entitlement cities, municipalities under 50,000. Amount not stated in opened text.",
+   "verification": "human_verified",
+   "category_group": "housing_cdbg",
+   "funding_label": "Grant (formula)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "wy-drinking-water-state-revolving-fund",
+   "state": "WY",
+   "program": "Drinking Water State Revolving Fund",
+   "agency": "Wyoming Office of State Lands and Investments",
+   "funding_type": "revolving_loan",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "Ongoing loan program; project/application requirements via Wyoming DEQ",
+   "amount": null,
+   "url": "https://lands.wyo.gov/grants-loans/srf-programs/drinking-water-state-revolving-funds",
+   "category": "drought/water SRF",
+   "evidence_note": "Opened official OSLI page 2026-12-26: DWSRF awards loans for drinking water systems/source protection, treatment, storage, transmission/distribution. Applicant types and principal forgiveness not stated, so UNAVAILABLE and revolving_loan.",
+   "verification": "human_verified",
+   "category_group": "water_srf",
+   "funding_label": "Loan (revolving / SRF) — not a grant",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "wy-hazard-mitigation-assistance-grants",
+   "state": "WY",
+   "program": "Hazard Mitigation Assistance Grants (HMGP, HMGP-Post Fire, Flood Mitigation Assistance)",
+   "agency": "Wyoming Office of Homeland Security",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "HMGP upon Presidential Disaster Declaration (multiple periods possible); HMGP-Post Fire upon Fire Management Assistance Grant; FMA annual, usually fall; Notices of Interest accepted anytime",
+   "amount": null,
+   "url": "https://hls.wyo.gov/grants/hma",
+   "category": "EMA/hazard mitigation",
+   "evidence_note": "Opened official Wyoming HLS page 2026-12-26. Page describes programs/priorities but does not enumerate eligible applicant types or amounts, so UNAVAILABLE/null; no ISO deadline confirmed on page.",
+   "verification": "human_verified",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "wy-specialty-crop-block-grant-program",
+   "state": "WY",
+   "program": "Specialty Crop Block Grant Program",
+   "agency": "Wyoming Department of Agriculture",
+   "funding_type": "formula_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "Annual competitive; FY2026 deadline Mar. 9, 2026 (past)",
+   "amount": "Estimated up to $340,000 available contingent on USDA funding; competitive awards up to $24,500 for one-year projects",
+   "url": "https://agriculture.wy.gov/corecode/uploads/document6/uploaded_pdfs/corecode/2025%20specialty%20crop%20block%20grant%20manual_1779.pdf",
+   "category": "agriculture",
+   "evidence_note": "Listed from official WDA manual search-result evidence 2026-12-26; page open failed HTTP 429 and was not retried, so eligibility not verified and left UNAVAILABLE. Verification=listed.",
+   "verification": "listed",
+   "category_group": "agriculture",
+   "funding_label": "Grant (formula)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "wy-western-states-wildland-urban-interface-grant",
+   "state": "WY",
+   "program": "Western States Wildland Urban Interface Grant",
+   "agency": "Wyoming State Forestry Division",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "Applications closed for 2026; periodic competitive rounds",
+   "amount": "Request no more than $300,000; 50/50 match required",
+   "url": "https://wsfd.wyo.gov/program-grant/western-states-wildland-urban-interface-grant/",
+   "category": "wildfire/watershed",
+   "evidence_note": "Opened official WSFD page 2026-12-26 with USDA Forest Service State and Private Forestry. Reimbursable assistance; eligible applicant types not stated on page, so UNAVAILABLE.",
+   "verification": "human_verified",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  }
+ ]
+}

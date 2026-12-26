@@ -1,0 +1,180 @@
+{
+ "schema": "icare.state_funding.v1",
+ "platform": "i-CARE GODFirst Edition",
+ "state": "ID",
+ "state_name": "Idaho",
+ "state_fips": "16",
+ "as_of": "2026-12-26",
+ "honesty": "Listed/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing deadline = UNAVAILABLE with published cadence, never invented. Revolving-loan programs (e.g. SRF) are loans, not grants.",
+ "count": 6,
+ "verification_counts": {
+  "human_verified": 6
+ },
+ "funding_type_counts": {
+  "formula_grant": 3,
+  "mixed": 1,
+  "discretionary_grant": 2
+ },
+ "geography": {
+  "counties": 44,
+  "places": 236,
+  "subdivisions": 170,
+  "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+  "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+ },
+ "programs": [
+  {
+   "id": "id-bead-program",
+   "state": "ID",
+   "program": "Broadband Equity, Access, and Deployment (BEAD) Program",
+   "agency": "Idaho Office of Broadband / Link Up Idaho",
+   "funding_type": "formula_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "Final Proposal approved Dec. 19, 2025; Notice of Award Jan. 26, 2026; implementation/subgrant agreement phase",
+   "amount": "Idaho awarded $583 million; $583.2 million BEAD Final Proposal",
+   "url": "https://linkup.idaho.gov/broadband-equity-access-and-deployment-bead-program/",
+   "category": "broadband",
+   "evidence_note": "Opened official Link Up Idaho page 2026-12-26 (updated 2026-12-04). BEAD applicant eligibility not stated (separate regional planning grant eligibility not used), so UNAVAILABLE.",
+   "verification": "human_verified",
+   "category_group": "broadband",
+   "funding_label": "Grant (formula)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "id-community-development-block-grant",
+   "state": "ID",
+   "program": "Community Development Block Grant",
+   "agency": "Idaho Commerce",
+   "funding_type": "formula_grant",
+   "eligible_applicants": [
+    "Incorporated cities with population under 50,000",
+    "Counties with population under 50,000"
+   ],
+   "deadline": null,
+   "cadence": "Category deadlines recur annually (e.g., job creation third Monday Mar/Jun/Sep/Dec; senior/community centers first Friday March; public facilities/downtown Friday before Thanksgiving; parks third Monday September)",
+   "amount": "Typically about $8 million annually from HUD; category grant limits $150,000-$500,000",
+   "url": "https://commerce.idaho.gov/communities/grants/cdbg/",
+   "category": "housing/CDBG / rural community",
+   "evidence_note": "Opened official Idaho Commerce page 2026-12-26. Special service providers (fire districts, senior centers, water/sewer districts) must be sponsored by a city/county; entitlement cities do not qualify.",
+   "verification": "human_verified",
+   "category_group": "housing_cdbg",
+   "funding_label": "Grant (formula)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "id-drinking-water-and-wastewater-funding",
+   "state": "ID",
+   "program": "Drinking Water and Wastewater Funding (Grants and State Revolving Fund Loans)",
+   "agency": "Idaho Department of Environmental Quality",
+   "funding_type": "mixed",
+   "eligible_applicants": [
+    "Eligible public drinking water systems",
+    "Entities building or repairing wastewater treatment facilities"
+   ],
+   "deadline": null,
+   "cadence": "FY2028 Letters of Interest now available (training Nov. 9, 2026); no LOI deadline date stated on page",
+   "amount": null,
+   "url": "https://www.deq.idaho.gov/funding/grants-and-loans/",
+   "category": "drought/water SRF",
+   "evidence_note": "Opened official DEQ page 2026-12-26 (updated 2026-12-08): federal/state grants and low-interest loans, including FY28 DWSRF and CWSRF LOI forms and separate planning grants. Mixed because page covers both grants and SRF loans; loan vs grant distinguished in note.",
+   "verification": "human_verified",
+   "category_group": "water_srf",
+   "funding_label": "Mixed grant + loan",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "id-hazard-mitigation-grant-program",
+   "state": "ID",
+   "program": "Hazard Mitigation Grant Program (HMGP)",
+   "agency": "Idaho Office of Emergency Management",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "State governments",
+    "Local governments",
+    "Indian tribes or other tribal organizations",
+    "Certain private non-profit organizations"
+   ],
+   "deadline": null,
+   "cadence": "Only following a Presidential disaster declaration",
+   "amount": null,
+   "url": "https://ioem.idaho.gov/grants/disaster-grants/hazard-mitigation-grant-program-hmgp/",
+   "category": "EMA/hazard mitigation",
+   "evidence_note": "Opened official IOEM page 2026-12-26 (updated 2026-04-14). Stafford Act Section 404 long-term mitigation after major disaster declaration.",
+   "verification": "human_verified",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "id-specialty-crop-block-grant-program",
+   "state": "ID",
+   "program": "Specialty Crop Block Grant Program",
+   "agency": "Idaho State Department of Agriculture",
+   "funding_type": "formula_grant",
+   "eligible_applicants": [
+    "Non-profit organizations",
+    "Local government entities",
+    "State government entities",
+    "Federal government entities",
+    "For-profit organizations",
+    "Universities"
+   ],
+   "deadline": null,
+   "cadence": "Annual competitive solicitation; 2026 deadline Mar. 8, 2026 (past)",
+   "amount": "No minimum/maximum request; past average grant $50,000-$100,000",
+   "url": "https://agri.idaho.gov/wp-content/uploads/marketing/grants/2026-SCBG-Application-Guidelines_FINAL.pdf",
+   "category": "agriculture",
+   "evidence_note": "Opened official ISDA 2026 guidelines PDF 2026-12-26. USDA AMS funds allocated to states, passed through as competitive grants.",
+   "verification": "human_verified",
+   "category_group": "agriculture",
+   "funding_label": "Grant (formula)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "id-western-state-fire-managers-program",
+   "state": "ID",
+   "program": "Western State Fire Managers Program",
+   "agency": "Idaho Department of Lands",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "State agencies",
+    "County agencies",
+    "Local agencies",
+    "Non-profit 501(c)(3) organizations",
+    "Tribes",
+    "Educational institutions"
+   ],
+   "deadline": null,
+   "cadence": "RFPs announced annually fall/winter, deadline late winter/early spring",
+   "amount": null,
+   "url": "https://www.idl.idaho.gov/about-forestry/forestry-fire-grants/western-state-fire-managers/",
+   "category": "wildfire/watershed",
+   "evidence_note": "Opened official IDL page 2026-12-26 (FY27 RFP heading). USDA Forest Service funded, IDL administered; individual private landowners not eligible directly; projects must be in CWPP/hazard mitigation plan or equivalent.",
+   "verification": "human_verified",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  }
+ ]
+}

@@ -1,0 +1,200 @@
+{
+ "schema": "icare.state_funding.v1",
+ "platform": "i-CARE GODFirst Edition",
+ "state": "TX",
+ "state_name": "Texas",
+ "state_fips": "48",
+ "as_of": "2026-12-26",
+ "honesty": "Listed/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing deadline = UNAVAILABLE with published cadence, never invented. Revolving-loan programs (e.g. SRF) are loans, not grants.",
+ "count": 7,
+ "verification_counts": {
+  "human_verified": 7
+ },
+ "funding_type_counts": {
+  "formula_grant": 3,
+  "discretionary_grant": 2,
+  "revolving_loan": 2
+ },
+ "geography": {
+  "counties": 254,
+  "places": 1863,
+  "subdivisions": 862,
+  "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+  "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+ },
+ "programs": [
+  {
+   "id": "tx-bead",
+   "state": "TX",
+   "program": "Broadband Equity, Access, and Deployment (BEAD) Program",
+   "agency": "Texas Comptroller of Public Accounts, Broadband Development Office",
+   "funding_type": "formula_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "UNAVAILABLE (supplemental round)",
+   "amount": "Texas allocated up to $3.3 billion",
+   "url": "http://comptroller.texas.gov/programs/broadband/funding/bead/",
+   "category": "broadband",
+   "evidence_note": "Opened official Comptroller page: federal IIJA BEAD funding for deployment, mapping, adoption, planning; applicant eligibility list not stated on page.",
+   "verification": "human_verified",
+   "category_group": "broadband",
+   "funding_label": "Grant (formula)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "tx-coastal-management-grant",
+   "state": "TX",
+   "program": "Texas Coastal Management Program (CMP) Grant",
+   "agency": "Texas General Land Office (GLO)",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "annual grant cycle",
+   "amount": null,
+   "url": "https://www.glo.texas.gov/coastal/protecting-coast/funding-opportunities",
+   "category": "coastal_resilience",
+   "evidence_note": "Opened official GLO page: competitive NOAA/GOMESA-funded coastal projects; Cycle 32 closed, Cycle 33 applications to begin spring 2027; eligibility list not stated.",
+   "verification": "human_verified",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "tx-cwsrf",
+   "state": "TX",
+   "program": "Clean Water State Revolving Fund (CWSRF) Loan Program",
+   "agency": "Texas Water Development Board (TWDB)",
+   "funding_type": "revolving_loan",
+   "eligible_applicants": [
+    "city",
+    "county",
+    "district",
+    "river authority",
+    "designated management agency",
+    "authorized Indian tribal organization",
+    "public/private entity proposing nonpoint-source or estuary project"
+   ],
+   "deadline": null,
+   "cadence": "annual solicitation December-March; Project Information Forms accepted at other times",
+   "amount": null,
+   "url": "https://www.twdb.texas.gov/financial/programs/CWSRF/",
+   "category": "water_wastewater_srf",
+   "evidence_note": "Opened official TWDB page: below-market/0% loans with limited principal forgiveness for wastewater, reuse, stormwater. Revolving LOAN, not a grant program.",
+   "verification": "human_verified",
+   "category_group": "water_srf",
+   "funding_label": "Loan (revolving / SRF) — not a grant",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "tx-dwsrf",
+   "state": "TX",
+   "program": "Drinking Water State Revolving Fund (DWSRF) Loan Program",
+   "agency": "Texas Water Development Board (TWDB)",
+   "funding_type": "revolving_loan",
+   "eligible_applicants": [
+    "publicly owned community water system",
+    "privately owned community water system",
+    "nonprofit water supply corporation",
+    "nonprofit non-community public water system"
+   ],
+   "deadline": null,
+   "cadence": "annual solicitation December-March; Project Information Forms accepted at other times",
+   "amount": null,
+   "url": "https://www.twdb.texas.gov/financial/programs/DWSRF/index.asp",
+   "category": "water_wastewater_srf",
+   "evidence_note": "Opened official TWDB page: low-cost loans and limited principal forgiveness for drinking-water infrastructure. Revolving LOAN.",
+   "verification": "human_verified",
+   "category_group": "water_srf",
+   "funding_label": "Loan (revolving / SRF) — not a grant",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "tx-hmgp",
+   "state": "TX",
+   "program": "Hazard Mitigation Grant Program (HMGP)",
+   "agency": "Texas Division of Emergency Management (TDEM), Hazard Mitigation Section",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "local jurisdictions with a FEMA-approved local hazard mitigation plan"
+   ],
+   "deadline": null,
+   "cadence": "UNAVAILABLE (disaster-opportunity-based)",
+   "amount": null,
+   "url": "https://tdem.texas.gov/mitigation/hazard-mitigation-section",
+   "category": "hazard_mitigation",
+   "evidence_note": "Opened official TDEM page 2026-12-26: TDEM manages FEMA mitigation grants through HMGP and BRIC; local jurisdictions may apply when funding opportunities are available.",
+   "verification": "human_verified",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "tx-home",
+   "state": "TX",
+   "program": "HOME Investment Partnerships Program",
+   "agency": "Texas Department of Housing and Community Affairs (TDHCA)",
+   "funding_type": "formula_grant",
+   "eligible_applicants": [
+    "unit of general local government",
+    "public housing authority",
+    "nonprofit"
+   ],
+   "deadline": null,
+   "cadence": "annual allocation",
+   "amount": null,
+   "url": "https://www.tdhca.texas.gov/programs/home-investment-partnerships-program",
+   "category": "housing",
+   "evidence_note": "Opened official TDHCA page: HUD-funded, administered for Texas primarily in rural areas; 95% reserved for non-participating jurisdictions, 5% for persons with disabilities statewide.",
+   "verification": "human_verified",
+   "category_group": "housing_cdbg",
+   "funding_label": "Grant (formula)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "tx-txcdbg",
+   "state": "TX",
+   "program": "Texas Community Development Block Grant Program (TxCDBG)",
+   "agency": "Texas Department of Agriculture (TDA)",
+   "funding_type": "formula_grant",
+   "eligible_applicants": [
+    "non-entitlement city under 50,000 population",
+    "non-entitlement county with non-metropolitan population under 200,000"
+   ],
+   "deadline": null,
+   "cadence": "UNAVAILABLE",
+   "amount": null,
+   "url": "https://www.texasagriculture.gov/CDBG",
+   "category": "housing_cdbg",
+   "evidence_note": "Opened official TDA page: CDBG for viable communities, decent housing and economic opportunities principally for low- to moderate-income persons. Federal formula allocation to state; state subawards competitive.",
+   "verification": "human_verified",
+   "category_group": "housing_cdbg",
+   "funding_label": "Grant (formula)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  }
+ ]
+}

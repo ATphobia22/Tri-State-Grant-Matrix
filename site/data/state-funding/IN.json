@@ -1,0 +1,278 @@
+{
+ "schema": "icare.state_funding.v1",
+ "platform": "i-CARE GODFirst Edition",
+ "state": "IN",
+ "state_name": "Indiana",
+ "state_fips": "18",
+ "as_of": "2026-12-26",
+ "honesty": "Listed/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing deadline = UNAVAILABLE with published cadence, never invented. Revolving-loan programs (e.g. SRF) are loans, not grants.",
+ "count": 8,
+ "verification_counts": {
+  "human_verified": 8
+ },
+ "funding_type_counts": {
+  "revolving_loan": 3,
+  "discretionary_grant": 5
+ },
+ "geography": {
+  "counties": 92,
+  "places": 976,
+  "subdivisions": 1012,
+  "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+  "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+ },
+ "programs": [
+  {
+   "id": "in-clean-water-srf-loan",
+   "state": "IN",
+   "program": "Indiana Clean Water State Revolving Fund Loan Program",
+   "agency": "Indiana Finance Authority",
+   "funding_type": "revolving_loan",
+   "eligible_applicants": [
+    "city",
+    "town",
+    "county"
+   ],
+   "deadline": null,
+   "cadence": "UNAVAILABLE",
+   "amount": null,
+   "url": "https://www.in.gov/ifa/srf/wastewater/",
+   "category": "water SRF",
+   "evidence_note": "Opened official page: LOAN program for wastewater projects, 20-year fixed-rate terms (up to 35 years for qualifying projects); cities, towns and counties listed. Not a grant.",
+   "verification": "human_verified",
+   "category_group": "water_srf",
+   "funding_label": "Loan (revolving / SRF) — not a grant",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "in-development-fund-loan",
+   "state": "IN",
+   "program": "Indiana Affordable Housing and Community Development Fund — Development Fund Loan",
+   "agency": "Indiana Housing and Community Development Authority",
+   "funding_type": "revolving_loan",
+   "eligible_applicants": [
+    "nonprofit"
+   ],
+   "deadline": null,
+   "cadence": "with LIHTC funding rounds",
+   "amount": 500000,
+   "url": "https://www.in.gov/ihcda/files/2026-2027-Schedule-J-Procedures-for-Accessing-Development-Fund-Loan-Draft-1.pdf",
+   "category": "housing/CDBG",
+   "evidence_note": "Opened official 2026-2027 QAP Schedule J draft: fund established 1989 for affordable housing/community economic development financing; any LIHTC applicant may request a loan and at least 50% must be allocated to 501(c)(3) nonprofit corporations. Amount is the maximum per application/project. This is a loan, not a grant.",
+   "verification": "human_verified",
+   "category_group": "housing_cdbg",
+   "funding_label": "Loan (revolving / SRF) — not a grant",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "in-drinking-water-srf-loan",
+   "state": "IN",
+   "program": "Indiana Drinking Water State Revolving Fund Loan Program",
+   "agency": "Indiana Finance Authority",
+   "funding_type": "revolving_loan",
+   "eligible_applicants": [
+    "city",
+    "town",
+    "county",
+    "nonprofit"
+   ],
+   "deadline": null,
+   "cadence": "UNAVAILABLE",
+   "amount": null,
+   "url": "https://www.in.gov/ifa/srf/drinking-water",
+   "category": "water SRF",
+   "evidence_note": "Opened official page: LOAN program, fixed-rate 20-year loans (up to 35 years for qualifying projects); eligible entities listed include cities, towns, counties, regional water districts, and privately-owned and not-for-profit facilities. Not a grant.",
+   "verification": "human_verified",
+   "category_group": "water_srf",
+   "funding_label": "Loan (revolving / SRF) — not a grant",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "in-grow-rural-health-transformation",
+   "state": "IN",
+   "program": "Indiana GROW / Rural Health Transformation Program Regional Grants",
+   "agency": "Indiana Family and Social Services Administration and Indiana Department of Health",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "five-year program",
+   "amount": null,
+   "url": "https://www.in.gov/grow-rural-health/",
+   "category": "health",
+   "evidence_note": "Opened official page: state-administered Rural Health Transformation regional grants; page states nearly $209 million for year two and nearly $416 million for the first two years (approximate, so amount left null). No permitted applicant types stated on the page.",
+   "verification": "human_verified",
+   "category_group": "health",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "in-idhs-flood-mitigation-assistance",
+   "state": "IN",
+   "program": "IDHS Flood Mitigation Assistance / Mitigation",
+   "agency": "Indiana Department of Homeland Security",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": "2027-01-08",
+   "cadence": "annual application period",
+   "amount": null,
+   "url": "https://www.in.gov/dhs/emergency-management-and-preparedness/mitigation-and-recovery/",
+   "category": "EMA/hazard",
+   "evidence_note": "Opened official page: IDHS stops accepting project proposals at 4 p.m. ET on 2027-01-08; federal share at least 75% with 25% local match. Page refers to communities/local governments without a specific permitted applicant list.",
+   "verification": "human_verified",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "2027-01-08",
+   "existing_refs": [
+    {
+     "layer": "matrix:curated_program",
+     "id": "IN-IDHS-SWIFT26",
+     "title": "Indiana IDHS Swift Current Preapplication FY2026",
+     "url": "https://www.in.gov/dhs/emergency-management-and-preparedness/mitigation-and-recovery/"
+    },
+    {
+     "layer": "catalog",
+     "id": "IN-IDHS-SWIFT26",
+     "title": "Indiana IDHS Swift Current Preapplication FY2026",
+     "url": "https://www.in.gov/dhs/emergency-management-and-preparedness/mitigation-and-recovery/"
+    }
+   ],
+   "already_in_matrix": true,
+   "eligibility_verified": false
+  },
+  {
+   "id": "in-image-cost-share",
+   "state": "IN",
+   "program": "IMAGE Cost Share Program (Indiana Management of Agriculture Enhancements)",
+   "agency": "Indiana State Department of Agriculture",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "competitive ranking / pilot",
+   "amount": null,
+   "url": "https://www.in.gov/isda/divisions/soil-conservation/image-cost-share-program",
+   "category": "agriculture",
+   "evidence_note": "Opened official page: applications opened 2026-07-01 with no closing date stated; reimbursement up to 75% of eligible costs through Clean Water Indiana funding; pilot counties include Posey, Gibson, Vanderburgh and Warrick. Applicants are producers, so no permitted type is stated.",
+   "verification": "human_verified",
+   "category_group": "agriculture",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "in-indiana-connectivity-program",
+   "state": "IN",
+   "program": "Indiana Connectivity Program",
+   "agency": "Indiana Broadband Office / OCRA",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "rounds; addresses published at least every three months",
+   "amount": 4800,
+   "url": "https://www.in.gov/indianabroadband/indiana-connectivity-program/",
+   "category": "broadband",
+   "evidence_note": "Opened official page: state-funded grant for locations below 100/20 Mbps; unserved/underserved home and business locations register and ISPs bid, so no permitted applicant type is stated. Amount is the statutory per-passing cap; Round 18 announced 2026-09-23 awarded $133,943 for 28 addresses.",
+   "verification": "human_verified",
+   "category_group": "broadband",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [
+    {
+     "layer": "matrix:state_pathway",
+     "id": "us-in-broadband",
+     "title": "Indiana Broadband Office, Indiana Connectivity Program",
+     "url": "https://www.in.gov/indianabroadband/indiana-connectivity-program/"
+    },
+    {
+     "layer": "matrix:curated_program",
+     "id": "IN-IBO-ICP",
+     "title": "Indiana Connectivity Program",
+     "url": "https://www.in.gov/indianabroadband/indiana-connectivity-program/"
+    },
+    {
+     "layer": "catalog",
+     "id": "IN-IBO-ICP",
+     "title": "Indiana Connectivity Program",
+     "url": "https://www.in.gov/indianabroadband/indiana-connectivity-program/"
+    },
+    {
+     "layer": "catalog-docs",
+     "id": "IN-IBO-ICP",
+     "title": "Indiana Connectivity Program",
+     "url": "https://www.in.gov/indianabroadband/indiana-connectivity-program/"
+    },
+    {
+     "layer": "beacon:IN",
+     "id": "us-in-broadband",
+     "title": "Indiana Broadband Office, Indiana Connectivity Program",
+     "url": "https://www.in.gov/indianabroadband/indiana-connectivity-program/"
+    }
+   ],
+   "already_in_matrix": true,
+   "eligibility_verified": false
+  },
+  {
+   "id": "in-ocra-cdbg-planning-grants",
+   "state": "IN",
+   "program": "OCRA CDBG Planning Grants",
+   "agency": "Indiana Office of Community and Rural Affairs (OCRA)",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "competitive grant cycles",
+   "amount": null,
+   "url": "https://www.in.gov/ocra/cdbg/planning-grants",
+   "category": "housing/CDBG",
+   "evidence_note": "Opened official page: leverages HUD CDBG for long-term community planning; updated process effective first round of 2027, Cycle 1 opens Feb. 2027 with no exact current deadline; maximum depends on planning type, minimum local match 8%. Page says communities without listing permitted applicant types.",
+   "verification": "human_verified",
+   "category_group": "housing_cdbg",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [
+    {
+     "layer": "matrix:curated_program",
+     "id": "IN-OCRA-PLAN",
+     "title": "Indiana OCRA CDBG Planning Grants",
+     "url": "https://www.in.gov/ocra/cdbg/planning-grants/"
+    },
+    {
+     "layer": "catalog",
+     "id": "IN-OCRA-PLAN",
+     "title": "Indiana OCRA CDBG Planning Grants",
+     "url": "https://www.in.gov/ocra/cdbg/planning-grants/"
+    },
+    {
+     "layer": "catalog-docs",
+     "id": "IN-OCRA-PLAN",
+     "title": "Indiana OCRA CDBG Planning Grants",
+     "url": "https://www.in.gov/ocra/cdbg/planning-grants/"
+    }
+   ],
+   "already_in_matrix": true,
+   "eligibility_verified": false
+  }
+ ]
+}

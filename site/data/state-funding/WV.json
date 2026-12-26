@@ -1,0 +1,191 @@
+{
+ "schema": "icare.state_funding.v1",
+ "platform": "i-CARE GODFirst Edition",
+ "state": "WV",
+ "state_name": "West Virginia",
+ "state_fips": "54",
+ "as_of": "2026-12-26",
+ "honesty": "Listed/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing deadline = UNAVAILABLE with published cadence, never invented. Revolving-loan programs (e.g. SRF) are loans, not grants.",
+ "count": 7,
+ "verification_counts": {
+  "listed": 5,
+  "human_verified": 2
+ },
+ "funding_type_counts": {
+  "mixed": 1,
+  "discretionary_grant": 4,
+  "revolving_loan": 2
+ },
+ "geography": {
+  "counties": 55,
+  "places": 439,
+  "subdivisions": 225,
+  "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+  "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+ },
+ "programs": [
+  {
+   "id": "wv-affordable-housing-fund",
+   "state": "WV",
+   "program": "Affordable Housing Fund Program",
+   "agency": "West Virginia Housing Development Fund",
+   "funding_type": "mixed",
+   "eligible_applicants": [
+    "nonprofit"
+   ],
+   "deadline": null,
+   "cadence": "continual for non-RFP repayable products; RFP for some forgivable products",
+   "amount": "No single project more than $250,000 AHF forgivable funding; no applicant more than $300,000 undisbursed AHF at one time",
+   "url": "https://www.wvhdf.com/wp-content/uploads/2026/02/AHF-Guide-2.2024.pdf",
+   "category": "housing_cdbg",
+   "evidence_note": "Listed from AHF guide PDF snippet: local governments/housing authorities and nonprofit 501(c)(3) housing organizations; repayable or forgivable loan products, hence mixed.",
+   "verification": "listed",
+   "category_group": "housing_cdbg",
+   "funding_label": "Mixed grant + loan",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "wv-bead",
+   "state": "WV",
+   "program": "Broadband Equity, Access, and Deployment (BEAD) Program",
+   "agency": "Department of Economic Development, Office of Broadband",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "nonprofit"
+   ],
+   "deadline": null,
+   "cadence": "Final Proposal submitted; provisional awardees announced",
+   "amount": "$1.21 billion BEAD allocation to West Virginia; deployment subgrants approximately half in Final Proposal",
+   "url": "https://broadband.wv.gov/wp-content/uploads/2025/07/WV-BoB-Program-Procedures-For-Publication.pdf",
+   "category": "broadband",
+   "evidence_note": "Listed from official procedures PDF snippet: eligible cooperatives, nonprofit organizations, PPPs, private companies, utilities, public utility districts or local governments; supplemental challenge postponed/TBD, not a grant deadline.",
+   "verification": "listed",
+   "category_group": "broadband",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "wv-cdbg",
+   "state": "WV",
+   "program": "Community Development Block Grant",
+   "agency": "West Virginia Community Advancement and Development / Department of Economic Development",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "county",
+    "city",
+    "town"
+   ],
+   "deadline": null,
+   "cadence": "competitive rounds",
+   "amount": null,
+   "url": "https://www.wvcad.org/infrastructure/community-development-block-grant",
+   "category": "housing_cdbg",
+   "evidence_note": "Opened WVCAD page: grants to local governments (towns, cities and counties) not receiving direct HUD CDBG; secondary FY2026 deadline/amount not used without official confirmation.",
+   "verification": "human_verified",
+   "category_group": "housing_cdbg",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "wv-cdbg-mitigation",
+   "state": "WV",
+   "program": "Community Development Block Grant - Mitigation (CDBG-MIT)",
+   "agency": "Department of Economic Development, Community Advancement and Development",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "nonprofit"
+   ],
+   "deadline": null,
+   "cadence": "rounds at least once a year until funding awarded (older portal snippet)",
+   "amount": "Infrastructure maximum $10,000,000; planning maximum $250,000",
+   "url": "https://grants.wv.gov/grants/Pages/grantdetails.aspx?grantid=95",
+   "category": "flood_mitigation",
+   "evidence_note": "Listed from grants portal snippet: local governments, RPDCs, PSDs, higher education, state agencies and non-profits in 12 named counties; Round 2 deadline 2022-06-30 stale, current status needs confirmation.",
+   "verification": "listed",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "wv-clean-water-srf",
+   "state": "WV",
+   "program": "Clean Water State Revolving Fund Assistance",
+   "agency": "Department of Environmental Protection, Division of Water and Waste Management",
+   "funding_type": "revolving_loan",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "annual Intended Use Plan / loan process",
+   "amount": null,
+   "url": "https://grants.wv.gov/grants/Pages/grantdetails.aspx?grantid=78",
+   "category": "water_srf",
+   "evidence_note": "Listed from grants portal snippet: local governments and Public Service Districts; low-interest loan, agriculture water quality loan and on-site systems loan programs; portal due date not page-verified, deadline null.",
+   "verification": "listed",
+   "category_group": "water_srf",
+   "funding_label": "Loan (revolving / SRF) — not a grant",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "wv-drinking-water-revolving-fund",
+   "state": "WV",
+   "program": "Drinking Water Treatment Revolving Fund (DWSRF)",
+   "agency": "Department of Environmental Protection (transferred from Bureau for Public Health effective 2023-07-01)",
+   "funding_type": "revolving_loan",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "annual Intended Use Plan",
+   "amount": null,
+   "url": "https://dep.wv.gov/WWE/programs/SRF/Pages/default.aspx",
+   "category": "water_srf",
+   "evidence_note": "Opened DEP combined SRF page: DWTRF administration transferred to DEP July 1, 2023, collaborating with Office of Environmental Health Services; eligible enum types not stated for drinking water entry.",
+   "verification": "human_verified",
+   "category_group": "water_srf",
+   "funding_label": "Loan (revolving / SRF) — not a grant",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "wv-historic-preservation-development-grant",
+   "state": "WV",
+   "program": "Historic Preservation Development Grant Program",
+   "agency": "State Historic Preservation Office, Division of Culture and History",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "nonprofit"
+   ],
+   "deadline": "2027-03-31",
+   "cadence": "annual; online submission by March 31 each year",
+   "amount": "No grant less than $1,000",
+   "url": "https://wvculture.org/wp-content/uploads/2025/12/Development-Grant-Program-Guidelines-dec2025.pdf",
+   "category": "historic_preservation",
+   "evidence_note": "Listed from Dec 2025 guidelines PDF snippet: state/local agency, not-for-profit, private citizen, for-profit, education institution or Certified Local Governments; recurring March 31 deadline gives next date 2027-03-31 as of 2026-12-26.",
+   "verification": "listed",
+   "category_group": "historic_preservation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "2027-03-31",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  }
+ ]
+}

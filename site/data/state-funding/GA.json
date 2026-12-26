@@ -1,0 +1,206 @@
+{
+ "schema": "icare.state_funding.v1",
+ "platform": "i-CARE GODFirst Edition",
+ "state": "GA",
+ "state_name": "Georgia",
+ "state_fips": "13",
+ "as_of": "2026-12-26",
+ "honesty": "Listed/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing deadline = UNAVAILABLE with published cadence, never invented. Revolving-loan programs (e.g. SRF) are loans, not grants.",
+ "count": 7,
+ "verification_counts": {
+  "human_verified": 7
+ },
+ "funding_type_counts": {
+  "formula_grant": 2,
+  "discretionary_grant": 2,
+  "revolving_loan": 2,
+  "mixed": 1
+ },
+ "geography": {
+  "counties": 159,
+  "places": 675,
+  "subdivisions": 586,
+  "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+  "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+ },
+ "programs": [
+  {
+   "id": "ga-bead",
+   "state": "GA",
+   "program": "Broadband Equity, Access, and Deployment (BEAD) Program",
+   "agency": "Georgia Technology Authority (GTA)",
+   "funding_type": "formula_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "UNAVAILABLE",
+   "amount": "more than $1.3 billion NTIA grant funds",
+   "url": "https://gta.georgia.gov/policies-and-programs/broadband/funding/bead-program",
+   "category": "broadband",
+   "evidence_note": "Opened official GTA page: BEAD broadband grants for remaining unserved/underserved locations; eligibility list not stated.",
+   "verification": "human_verified",
+   "category_group": "broadband",
+   "funding_label": "Grant (formula)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "ga-cdbg",
+   "state": "GA",
+   "program": "Community Development Block Grant (CDBG) Annual Competition",
+   "agency": "Georgia Department of Community Affairs (DCA)",
+   "funding_type": "formula_grant",
+   "eligible_applicants": [
+    "unit of general local government (excluding metropolitan cities and urban counties)"
+   ],
+   "deadline": null,
+   "cadence": "annual competition",
+   "amount": "maximum $1,000,000 Single-Activity; $1,500,000 Multi-Activity",
+   "url": "https://dca.georgia.gov/financing-tools/infrastructure/community-development-block-grants-cdbg/annual-cdbg-competition",
+   "category": "housing_cdbg",
+   "evidence_note": "Opened official DCA page: housing, public facilities, health/head-start buildings, economic development benefiting low/moderate-income persons. Formula to state, competitive annual subawards.",
+   "verification": "human_verified",
+   "category_group": "housing_cdbg",
+   "funding_label": "Grant (formula)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [
+    {
+     "layer": "ledger-source",
+     "id": "state.GA.dca.cdbg",
+     "title": "Georgia Annual Community Development Block Grant Competition",
+     "url": "https://dca.georgia.gov/financing-tools/infrastructure/community-development-block-grants-cdbg/annual-cdbg-competition"
+    }
+   ],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "ga-coastal-incentive-grant",
+   "state": "GA",
+   "program": "Coastal Incentive Grant (CIG) Program",
+   "agency": "Georgia Department of Natural Resources, Coastal Resources Division",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "eligible local government",
+    "regional commission",
+    "state-affiliated research/educational institution",
+    "state agency excluding GA DNR"
+   ],
+   "deadline": "2027-02-12",
+   "cadence": "annual",
+   "amount": null,
+   "url": "https://coastalgadnr.org/CIG/application",
+   "category": "coastal_resilience",
+   "evidence_note": "Opened official GA DNR page: competitive NOAA pass-through subgrants in 11-county coastal service area; 2027-02-12 is invitation-only full-application deadline (pre-applications were due 2026-12-04).",
+   "verification": "human_verified",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "2027-02-12",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "ga-cwsrf",
+   "state": "GA",
+   "program": "Clean Water State Revolving Fund (CWSRF)",
+   "agency": "Georgia Environmental Finance Authority (GEFA)",
+   "funding_type": "revolving_loan",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "UNAVAILABLE",
+   "amount": null,
+   "url": "https://gefa.georgia.gov/clean-water-state-revolving-fund",
+   "category": "water_wastewater_srf",
+   "evidence_note": "Opened official GEFA page: federally funded loan program for wastewater/pollution prevention, low-interest loans up to 30 years; eligibility not stated. Revolving LOAN.",
+   "verification": "human_verified",
+   "category_group": "water_srf",
+   "funding_label": "Loan (revolving / SRF) — not a grant",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "ga-dwsrf",
+   "state": "GA",
+   "program": "Drinking Water State Revolving Fund (DWSRF)",
+   "agency": "Georgia Environmental Finance Authority (GEFA)",
+   "funding_type": "revolving_loan",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "UNAVAILABLE",
+   "amount": null,
+   "url": "https://gefa.georgia.gov/drinking-water-state-revolving-fund",
+   "category": "water_wastewater_srf",
+   "evidence_note": "Opened official GEFA page: federally funded loan program for drinking-water infrastructure, low-interest loans up to 40 years; eligibility not stated. Revolving LOAN.",
+   "verification": "human_verified",
+   "category_group": "water_srf",
+   "funding_label": "Loan (revolving / SRF) — not a grant",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "ga-hmgp",
+   "state": "GA",
+   "program": "Hazard Mitigation Grant Program (HMGP)",
+   "agency": "Georgia Emergency Management and Homeland Security Agency (GEMA/HS)",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "public agency",
+    "state government",
+    "local government",
+    "certain private nonprofit organization/institution providing essential services"
+   ],
+   "deadline": null,
+   "cadence": "rolling pre-applications (post-disaster)",
+   "amount": null,
+   "url": "https://gema.georgia.gov/hazard-mitigation-grant-program",
+   "category": "hazard_mitigation",
+   "evidence_note": "Opened official GEMA/HS page: Stafford Act Section 404 funds after disaster; federally approved mitigation plan required; federal share up to 75%.",
+   "verification": "human_verified",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "ga-onegeorgia-workforce-housing",
+   "state": "GA",
+   "program": "OneGeorgia Equity Fund - Workforce Housing Initiative",
+   "agency": "Georgia Department of Community Affairs (DCA) / OneGeorgia Authority",
+   "funding_type": "mixed",
+   "eligible_applicants": [
+    "city",
+    "county",
+    "consolidated government",
+    "local/regional/state authority",
+    "private developer including nonprofit and community housing development organization (loans)"
+   ],
+   "deadline": null,
+   "cadence": "quarterly applications (second Friday of January, April, July, October)",
+   "amount": "infrastructure grants up to $2,500,000; construction finance up to $1,000,000",
+   "url": "https://dca.georgia.gov/financing-tools/infrastructure/onegeorgia-authority/equity-fund/workforce-housing-initiative",
+   "category": "housing_rural_development",
+   "evidence_note": "Opened official DCA page: Equity Fund provides grants, loans and combinations; workforce-housing funds competitively awarded.",
+   "verification": "human_verified",
+   "category_group": "housing_cdbg",
+   "funding_label": "Mixed grant + loan",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "schema": "icare.state_funding.v1",
+ "platform": "i-CARE GODFirst Edition",
+ "state": "CO",
+ "state_name": "Colorado",
+ "state_fips": "08",
+ "as_of": "2026-12-26",
+ "honesty": "Listed/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing deadline = UNAVAILABLE with published cadence, never invented. Revolving-loan programs (e.g. SRF) are loans, not grants.",
+ "count": 6,
+ "verification_counts": {
+  "listed": 5,
+  "human_verified": 1
+ },
+ "funding_type_counts": {
+  "formula_grant": 2,
+  "discretionary_grant": 3,
+  "mixed": 1
+ },
+ "geography": {
+  "counties": 64,
+  "places": 482,
+  "subdivisions": 209,
+  "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+  "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+ },
+ "programs": [
+  {
+   "id": "co-bead-program",
+   "state": "CO",
+   "program": "Broadband Equity, Access, and Deployment (BEAD) Program",
+   "agency": "Colorado Broadband Office",
+   "funding_type": "formula_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "Final proposal/implementation phase as announced",
+   "amount": "$420.6 million final BEAD funding approved for Colorado (NTIA)",
+   "url": "https://broadband.colorado.gov/bead",
+   "category": "broadband",
+   "evidence_note": "Listed from official Colorado Broadband Office search-result evidence 2026-12-26; page open failed HTTP 429, not retried. Applicant eligibility not established (challenge-process eligibility not converted to applicant eligibility), so UNAVAILABLE.",
+   "verification": "listed",
+   "category_group": "broadband",
+   "funding_label": "Grant (formula)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "co-building-resilient-infrastructure-and-communities",
+   "state": "CO",
+   "program": "Building Resilient Infrastructure and Communities (BRIC), FY2024-2025",
+   "agency": "Colorado Division of Homeland Security and Emergency Management",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "Local governments",
+    "Special districts"
+   ],
+   "deadline": null,
+   "cadence": "FY2024-2025 cycle; draft/final deadlines June/July 2026 (past)",
+   "amount": "Colorado $2 million state allocation for projects/scoping plus $1 million building-code allocation; maximum federal amount per project $20 million; federal cost share generally 75%",
+   "url": "https://dhsem.colorado.gov/press-release/dhsem-announces-a-mitigation-funding-opportunity",
+   "category": "EMA/hazard mitigation",
+   "evidence_note": "Opened official DHSEM press release dated Mar. 31, 2026 (crawl 2026-05-03) on 2026-12-26. Cycle deadlines past, so deadline null.",
+   "verification": "human_verified",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "co-climate-resilience-grant-program",
+   "state": "CO",
+   "program": "Climate Resilience Grant Program",
+   "agency": "Colorado Department of Agriculture",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "Farmers and ranchers",
+    "Other individuals / individual land stewards",
+    "Tribal and local government including conservation districts (Equipment & Infrastructure track)",
+    "501(c)(3) organizations (Equipment & Infrastructure track)",
+    "University extension/field offices (Equipment & Infrastructure track)"
+   ],
+   "deadline": null,
+   "cadence": "2027 round closed Nov. 23, 2026 (past)",
+   "amount": "Equipment & Infrastructure: maximum $30,000, $250,000 total. Comprehensive: maximum $150,000, $1.4 million total",
+   "url": "https://ag.colorado.gov/conservation/agricultural-drought-and-climate-resilience-office-adcro/climate-resilience-grant",
+   "category": "agriculture / drought resilience",
+   "evidence_note": "Listed from official CDA search-result evidence 2026-12-26; page open failed HTTP 429, not retried.",
+   "verification": "listed",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "co-community-development-block-grant-public-facilities",
+   "state": "CO",
+   "program": "Community Development Block Grant - Public Facilities",
+   "agency": "Colorado Department of Local Affairs, Division of Local Government",
+   "funding_type": "formula_grant",
+   "eligible_applicants": [
+    "Units of general local government (city, county, or other municipality) in non-entitlement areas",
+    "Local governments applying on behalf of nonprofits"
+   ],
+   "deadline": null,
+   "cadence": "Annual/periodic competitive rounds as announced",
+   "amount": "Maximum construction grant $600,000",
+   "url": "https://dlg.colorado.gov/community-development-block-grant-cdbg",
+   "category": "housing/CDBG",
+   "evidence_note": "Listed from official DLG search-result evidence 2026-12-26; page open failed with HTTP 429 and was not retried per instruction, so verification=listed.",
+   "verification": "listed",
+   "category_group": "housing_cdbg",
+   "funding_label": "Grant (formula)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "co-forest-restoration-and-wildfire-risk-mitigation",
+   "state": "CO",
+   "program": "Forest Restoration and Wildfire Risk Mitigation (FRWRM) Grant Program",
+   "agency": "Colorado State Forest Service",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "Community groups",
+    "Fire protection districts",
+    "Tribes/tribal organizations",
+    "Utilities",
+    "Nonprofit organizations"
+   ],
+   "deadline": null,
+   "cadence": "Periodic competitive round; applications due Oct. 8, 2026 (past)",
+   "amount": "$7.04 million grant pool; state can fund up to 50% or 75% depending on project",
+   "url": "https://csfs.colostate.edu/2026/08/03/7-04-million-in-grant-funds-available-to-reduce-wildfire-risk-2/",
+   "category": "wildfire/watershed",
+   "evidence_note": "Listed from official CSFS search-result evidence 2026-12-26; page open failed HTTP 429, not retried. Eligible list is 'among eligible' per source summary.",
+   "verification": "listed",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "co-state-revolving-fund",
+   "state": "CO",
+   "program": "Drinking Water Revolving Fund / State Revolving Fund",
+   "agency": "Colorado Department of Public Health and Environment with DOLA and Colorado Water Resources and Power Development Authority",
+   "funding_type": "mixed",
+   "eligible_applicants": [
+    "Government recipients",
+    "Nonprofit recipients (private nonprofits eligible for planning grants and loans, not design/engineering grants or principal forgiveness)"
+   ],
+   "deadline": null,
+   "cadence": "Annual Intended Use Plan / project eligibility process",
+   "amount": null,
+   "url": "https://cdphe.colorado.gov/state-revolving-fund-information",
+   "category": "drought/water SRF",
+   "evidence_note": "Listed from official CDPHE search-result evidence 2026-12-26; page open failed HTTP 429, not retried. Grant and loan funding both indicated, hence mixed; loan vs grant distinguished.",
+   "verification": "listed",
+   "category_group": "water_srf",
+   "funding_label": "Mixed grant + loan",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  }
+ ]
+}

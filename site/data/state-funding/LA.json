@@ -1,0 +1,217 @@
+{
+ "schema": "icare.state_funding.v1",
+ "platform": "i-CARE GODFirst Edition",
+ "state": "LA",
+ "state_name": "Louisiana",
+ "state_fips": "22",
+ "as_of": "2026-12-26",
+ "honesty": "Listed/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing deadline = UNAVAILABLE with published cadence, never invented. Revolving-loan programs (e.g. SRF) are loans, not grants.",
+ "count": 8,
+ "verification_counts": {
+  "listed": 6,
+  "human_verified": 2
+ },
+ "funding_type_counts": {
+  "formula_grant": 4,
+  "discretionary_grant": 2,
+  "revolving_loan": 2
+ },
+ "geography": {
+  "counties": 64,
+  "places": 489,
+  "subdivisions": 576,
+  "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+  "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+ },
+ "programs": [
+  {
+   "id": "la-cdbg",
+   "state": "LA",
+   "program": "Community Development Block Grant (CDBG) Programs",
+   "agency": "Louisiana Office of Community Development (OCD/LGA)",
+   "funding_type": "formula_grant",
+   "eligible_applicants": [
+    "local government",
+    "non-entitlement local government"
+   ],
+   "deadline": null,
+   "cadence": "UNAVAILABLE",
+   "amount": null,
+   "url": "https://doa.la.gov/doa/ocd-lga/cdbg-and-cdbg-cv/lcdbg-cv/",
+   "category": "housing_cdbg",
+   "evidence_note": "Official LA DOA page found via search (not opened): CDBG subprograms incl. Public Facilities (sewer, potable water, streets), Clearance, Economic Development, Make a Difference for non-entitlement local governments. Formula to state, competitive subawards.",
+   "verification": "listed",
+   "category_group": "housing_cdbg",
+   "funding_label": "Grant (formula)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "la-cpra-parish-matching",
+   "state": "LA",
+   "program": "CPRA Parish Matching Program",
+   "agency": "Louisiana Coastal Protection and Restoration Authority (CPRA)",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "coastal zone parish (parish-led project)"
+   ],
+   "deadline": null,
+   "cadence": "annual RFP",
+   "amount": "FY27 total $5,000,000 GOMESA (per FY27 RFP material in search snippet)",
+   "url": "https://coastal.la.gov/parish-matching-program",
+   "category": "coastal_resilience",
+   "evidence_note": "Official CPRA page found via search (not opened): GOMESA matching funds for parish-led coastal restoration/resilience, drainage, non-structural and federal-grant match projects; FY27 proposals were due Dec 2026 (past as of 2026-12-26).",
+   "verification": "listed",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "la-cwsrf",
+   "state": "LA",
+   "program": "Clean Water State Revolving Fund (CWSRF)",
+   "agency": "Louisiana Department of Environmental Quality (LDEQ)",
+   "funding_type": "revolving_loan",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "pre-applications accepted throughout year",
+   "amount": null,
+   "url": "https://www.deq.louisiana.gov/page/clean-water-state-revolving-fund",
+   "category": "water_wastewater_srf",
+   "evidence_note": "Official LDEQ program page referenced in official LDEQ news found via search (not opened): low-interest loans for Clean Water Act compliance projects. Revolving LOAN.",
+   "verification": "listed",
+   "category_group": "water_srf",
+   "funding_label": "Loan (revolving / SRF) — not a grant",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "la-dwrlf",
+   "state": "LA",
+   "program": "Drinking Water Revolving Loan Fund (DWRLF)",
+   "agency": "Louisiana Department of Health (LDH), Office of Public Health",
+   "funding_type": "revolving_loan",
+   "eligible_applicants": [
+    "public water system"
+   ],
+   "deadline": null,
+   "cadence": "annual funding plan / Intended Use Plan",
+   "amount": null,
+   "url": "https://ldh.la.gov/page/drinking-water-revolving-loan-fund-program-dwrlf",
+   "category": "water_wastewater_srf",
+   "evidence_note": "Opened official LDH page page 2026-12-26: low-interest loans and technical assistance to public water systems, EPA capitalization grants matched 20% by state. Revolving LOAN.",
+   "verification": "human_verified",
+   "category_group": "water_srf",
+   "funding_label": "Loan (revolving / SRF) — not a grant",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "la-gumbo-2-bead",
+   "state": "LA",
+   "program": "GUMBO 2.0 (BEAD)",
+   "agency": "Louisiana Office of Broadband Development and Connectivity (ConnectLA)",
+   "funding_type": "formula_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "UNAVAILABLE (supplemental round)",
+   "amount": "NTIA allocated $1.36 billion to Louisiana",
+   "url": "https://connect.la.gov/bead",
+   "category": "broadband",
+   "evidence_note": "Official ConnectLA page found via search (not opened): BEAD-backed; Benefit of the Bargain provisional awards $442,455,499 for 127,108 locations; eligibility list not in snippet.",
+   "verification": "listed",
+   "category_group": "broadband",
+   "funding_label": "Grant (formula)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "la-hmgp",
+   "state": "LA",
+   "program": "Hazard Mitigation Grant Program (HMGP)",
+   "agency": "Governor's Office of Homeland Security and Emergency Preparedness (GOHSEP)",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "UNAVAILABLE (post-disaster)",
+   "amount": null,
+   "url": "https://gohsep.la.gov/recovery/hazard-mitigation",
+   "category": "hazard_mitigation",
+   "evidence_note": "Official GOHSEP page found via search (not opened): FEMA HMA/HMGP post-disaster Section 404 mitigation - elevation, acquisition/buyout, drainage, safe rooms, wind retrofit; eligibility list not confirmed on that page snippet.",
+   "verification": "listed",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "la-home",
+   "state": "LA",
+   "program": "HOME Investment Partnerships Program",
+   "agency": "Louisiana Housing Corporation (LHC)",
+   "funding_type": "formula_grant",
+   "eligible_applicants": [
+    "affordable housing developer"
+   ],
+   "deadline": null,
+   "cadence": "Notice of Funding Availability / UNAVAILABLE",
+   "amount": null,
+   "url": "https://www.lhc.la.gov/funding-opportunities",
+   "category": "housing",
+   "evidence_note": "Official LHC page found via search (not opened): HOME Rental Housing Program provides loans to affordable housing developers and direct rental assistance; LHC administers HOME for Louisiana via NOFA. Formula allocation; project assistance may be loan-like.",
+   "verification": "listed",
+   "category_group": "housing_cdbg",
+   "funding_label": "Grant (formula)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "la-lgap",
+   "state": "LA",
+   "program": "Local Government Assistance Program (LGAP)",
+   "agency": "Louisiana Division of Administration, Office of Community Development (OCD/LGA)",
+   "funding_type": "formula_grant",
+   "eligible_applicants": [
+    "municipality (non-entitlement)",
+    "parish (non-entitlement)",
+    "village",
+    "town",
+    "city"
+   ],
+   "deadline": null,
+   "cadence": "annual application period",
+   "amount": "FY2025-2026 ceilings: villages up to $25,000, towns up to $35,000, cities up to $50,000, parishes up to $100,000; per-parish allocation $60,000",
+   "url": "https://www.doa.la.gov/doa/ocd-lga/lgap-and-cwef-programs/local-government-assistance-program",
+   "category": "rural_community_development",
+   "evidence_note": "Opened official LA DOA page page 2026-12-26: fire/sewer/water/government buildings/police/roads/drainage/equipment; FY2025-2026 applications were 2025-11-03 to 2026-02-28 (past). Per-parish allocation with application.",
+   "verification": "human_verified",
+   "category_group": "rural_community",
+   "funding_label": "Grant (formula)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  }
+ ]
+}

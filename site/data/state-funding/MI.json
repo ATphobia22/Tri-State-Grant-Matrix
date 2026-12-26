@@ -1,0 +1,195 @@
+{
+ "schema": "icare.state_funding.v1",
+ "platform": "i-CARE GODFirst Edition",
+ "state": "MI",
+ "state_name": "Michigan",
+ "state_fips": "26",
+ "as_of": "2026-12-26",
+ "honesty": "Listed/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing deadline = UNAVAILABLE with published cadence, never invented. Revolving-loan programs (e.g. SRF) are loans, not grants.",
+ "count": 7,
+ "verification_counts": {
+  "human_verified": 7
+ },
+ "funding_type_counts": {
+  "discretionary_grant": 6,
+  "revolving_loan": 1
+ },
+ "geography": {
+  "counties": 83,
+  "places": 745,
+  "subdivisions": 1580,
+  "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+  "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+ },
+ "programs": [
+  {
+   "id": "mi-bric-hazard-mitigation",
+   "state": "MI",
+   "program": "Michigan BRIC Hazard Mitigation",
+   "agency": "Michigan State Police, Emergency Management and Homeland Security Division",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "annual / fiscal-year BRIC round",
+   "amount": null,
+   "url": "https://www.michigan.gov/mspnewsroom/news-releases/2026/04/02/msp-announces-opening-of-hazard-mitigation-grant-program-for-local-communities",
+   "category": "EMA/hazard",
+   "evidence_note": "Opened official 2026-04-02 release for the FY2025 BRIC opening: state agencies, tribal governments and local governments eligible (local types not specified); most grants are 75% federal / 25% non-federal.",
+   "verification": "human_verified",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "mi-egle-state-revolving-fund",
+   "state": "MI",
+   "program": "Michigan EGLE State Revolving Fund",
+   "agency": "Michigan Department of Environment, Great Lakes, and Energy",
+   "funding_type": "revolving_loan",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "annual fiscal-year application timeline",
+   "amount": null,
+   "url": "https://www.michigan.gov/egle/regulatory-assistance/funding/fd/state-revolving-fund",
+   "category": "water SRF",
+   "evidence_note": "Opened official page states applicants should expect SRF is a LOAN program first and foremost (CWSRF for local governments, DWSRF for public water suppliers) — not a grant. Specific permitted types not listed; FY28 timeline dates lack a safe explicit calendar year on the page.",
+   "verification": "human_verified",
+   "category_group": "water_srf",
+   "funding_label": "Loan (revolving / SRF) — not a grant",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "mi-mshda-cdbg-mi-neighborhood",
+   "state": "MI",
+   "program": "MSHDA CDBG through MI Neighborhood",
+   "agency": "Michigan State Housing Development Authority",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "city",
+    "town",
+    "township",
+    "village",
+    "county"
+   ],
+   "deadline": null,
+   "cadence": "letter-of-intent / funding rounds",
+   "amount": null,
+   "url": "https://www.michigan.gov/mshda/neighborhoods/community-development-block-grant",
+   "category": "housing/CDBG",
+   "evidence_note": "Opened official page: non-entitlement cities, towns, townships, villages and counties eligible. Round 5 letter of intent closed 2026-10-31; 2027-01-31 is only a final application day for participants with a funding reservation, so no general deadline is recorded.",
+   "verification": "human_verified",
+   "category_group": "housing_cdbg",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "mi-neighborhood-program",
+   "state": "MI",
+   "program": "MI Neighborhood Program",
+   "agency": "Michigan State Housing Development Authority",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "city",
+    "village",
+    "township",
+    "county",
+    "nonprofit"
+   ],
+   "deadline": "2027-01-15",
+   "cadence": "application rounds",
+   "amount": null,
+   "url": "https://www.michigan.gov/mshda/neighborhoods/mi-neighborhood",
+   "category": "housing/CDBG",
+   "evidence_note": "Opened official page: uses state Housing and Community Development Fund and federal CDBG funds for home repair and new affordable housing. MI Neighborhood 4.0 Part 2 closes 2027-01-15, limited to regions A, C, E, H, I and M.",
+   "verification": "human_verified",
+   "category_group": "housing_cdbg",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "2027-01-15",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "mi-robin-broadband-grant",
+   "state": "MI",
+   "program": "ROBIN Broadband Grant Program (Realizing Opportunity with Broadband Infrastructure Networks)",
+   "agency": "Michigan Department of Labor and Economic Opportunity / Michigan High-Speed Internet Office",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "competitive batches / awards",
+   "amount": 238000000,
+   "url": "https://www.michigan.gov/leo/bureaus-agencies/mihi/funding-opportunities/robin-grant",
+   "category": "broadband",
+   "evidence_note": "Opened official page: amount is project funds from the U.S. Treasury Coronavirus Capital Projects Fund; applicants are ISPs and public-private partnerships, so no permitted type is recorded.",
+   "verification": "human_verified",
+   "category_group": "broadband",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "mi-rural-development-fund-grants",
+   "state": "MI",
+   "program": "Michigan Rural Development Fund Grants",
+   "agency": "Michigan Department of Labor and Economic Opportunity, with Michigan Department of Agriculture and Rural Development",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "UNAVAILABLE",
+   "amount": null,
+   "url": "https://www.michigan.gov/leo/news/2026/09/09/leo-mdard-announce-rdf-grant-recipients-promoting-land-sustainability-and-rural-infrastructure",
+   "category": "rural/community",
+   "evidence_note": "Opened official 2026-09-09 award announcement: more than $1.6 million to 19 projects promoting land sustainability and rural infrastructure (approximate total, so amount null); board transferred from MDARD to LEO by Executive Order 2025-9. Eligibility list not stated on the announcement.",
+   "verification": "human_verified",
+   "category_group": "rural_community",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "mi-rural-health-transformation",
+   "state": "MI",
+   "program": "Michigan Rural Health Transformation Program",
+   "agency": "Michigan Department of Health and Human Services",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "FY2026–FY2030 five-year grant program",
+   "amount": 173128201,
+   "url": "https://www.michigan.gov/mdhhs/assistance-programs/medicaid/rural-health-transformation-program",
+   "category": "health",
+   "evidence_note": "Opened official page: amount is the Budget Period 1 award for Michigan's five-year Rural Health Transformation Program. No permitted applicant types recorded for the broad program.",
+   "verification": "human_verified",
+   "category_group": "health",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "schema": "icare.state_funding.v1",
+ "platform": "i-CARE GODFirst Edition",
+ "state": "MA",
+ "state_name": "Massachusetts",
+ "state_fips": "25",
+ "as_of": "2026-12-26",
+ "honesty": "Listed/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing deadline = UNAVAILABLE with published cadence, never invented. Revolving-loan programs (e.g. SRF) are loans, not grants.",
+ "count": 7,
+ "verification_counts": {
+  "human_verified": 6,
+  "listed": 1
+ },
+ "funding_type_counts": {
+  "discretionary_grant": 6,
+  "mixed": 1
+ },
+ "geography": {
+  "counties": 14,
+  "places": 248,
+  "subdivisions": 357,
+  "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+  "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+ },
+ "programs": [
+  {
+   "id": "ma-bead",
+   "state": "MA",
+   "program": "Broadband Equity, Access, and Deployment (BEAD) Grant Program",
+   "agency": "Massachusetts Broadband Institute at MassTech",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "nonprofit"
+   ],
+   "deadline": null,
+   "cadence": "competitive solicitation (closed)",
+   "amount": null,
+   "url": "https://broadband.masstech.org/broadband-equity-access-and-deployment-bead-grant-program",
+   "category": "broadband",
+   "evidence_note": "Opened official page: solicitation closed, deployment phase closed 2025-03-10; eligible entities include local governmental entities/municipalities and nonprofit organizations; deadline null.",
+   "verification": "human_verified",
+   "category_group": "broadband",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "ma-cdbg",
+   "state": "MA",
+   "program": "Community Development Block Grant (CDBG)",
+   "agency": "Executive Office of Housing and Livable Communities",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "annual competitive",
+   "amount": "Maximums: single municipality up to $950,000; two municipalities up to $1,150,000; three up to $1,350,000",
+   "url": "https://www.mass.gov/info-details/community-development-block-grant-cdbg",
+   "category": "housing_cdbg",
+   "evidence_note": "Opened official page: Community Development Fund for municipalities that are not HUD entitlement or Mini-Entitlement communities; FFY2026 deadline 2026-04-21 passed, deadline null; page says municipalities only.",
+   "verification": "human_verified",
+   "category_group": "housing_cdbg",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "ma-green-communities",
+   "state": "MA",
+   "program": "Green Communities Competitive Grants",
+   "agency": "Department of Energy Resources, Green Communities Division",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "city",
+    "town"
+   ],
+   "deadline": null,
+   "cadence": "bi-annual funding for designated Green Communities",
+   "amount": null,
+   "url": "https://www.mass.gov/green-communities-grant-opportunities",
+   "category": "energy",
+   "evidence_note": "Listed from official search results (page open rate-limited 2026-12-26): designated Green Community cities/towns; search snippet showed a 2027-04-09 deadline and caps, not page-verified, so deadline/amount null.",
+   "verification": "listed",
+   "category_group": "energy",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "ma-massworks",
+   "state": "MA",
+   "program": "MassWorks Infrastructure Program",
+   "agency": "Executive Office of Economic Development",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "annual via Community One Stop for Growth",
+   "amount": null,
+   "url": "https://www.mass.gov/info-details/massworks-infrastructure-program",
+   "category": "municipal_infrastructure",
+   "evidence_note": "Opened official page: competitive capital grants to municipalities and other eligible public entities; 2026 full application deadline 2026-06-03 passed, deadline null.",
+   "verification": "human_verified",
+   "category_group": "rural_community",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "ma-mvp-action-grant",
+   "state": "MA",
+   "program": "Municipal Vulnerability Preparedness (MVP) Action Grant",
+   "agency": "Executive Office of Energy and Environmental Affairs",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "periodic grant rounds",
+   "amount": "Typical maximum up to $3,000,000 individual; $5,000,000 regional",
+   "url": "https://www.mass.gov/info-details/environment-climate-one-stop-eco-one-stop-grants-catalogue",
+   "category": "flood_mitigation",
+   "evidence_note": "Opened ECO One Stop catalogue: municipalities and tribal governments can apply (no allowed enum type stated); deadline not established in opened portion.",
+   "verification": "human_verified",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "ma-preservation-projects-fund",
+   "state": "MA",
+   "program": "Massachusetts Preservation Projects Fund",
+   "agency": "Massachusetts Historical Commission",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "nonprofit"
+   ],
+   "deadline": "2027-03-12",
+   "cadence": "annual rounds (Round 33)",
+   "amount": "State-funded 50% reimbursable matching grant; Round 33 funding anticipated around $1,000,000 per grants overview",
+   "url": "https://www.sec.state.ma.us/divisions/mhc/grants/mppf.htm",
+   "category": "historic_preservation",
+   "evidence_note": "Opened official page: applicants must be municipality or nonprofit organization; Round 33 application deadline 2027-03-12 current as of 2026-12-26.",
+   "verification": "human_verified",
+   "category_group": "historic_preservation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "2027-03-12",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "ma-srf",
+   "state": "MA",
+   "program": "Clean Water and Drinking Water State Revolving Funds",
+   "agency": "Massachusetts Clean Water Trust and MassDEP",
+   "funding_type": "mixed",
+   "eligible_applicants": [
+    "city",
+    "town"
+   ],
+   "deadline": null,
+   "cadence": "annual Intended Use Plan / loan cycles",
+   "amount": "Over $1 billion in low-interest loans announced 2026-04-02 (Clean Water SRF $728 million; Drinking Water SRF $434 million); estimated $135 million loan forgiveness",
+   "url": "https://www.mass.gov/news/healey-driscoll-administration-awards-over-1-billion-to-water-infrastructure-projects",
+   "category": "water_srf",
+   "evidence_note": "Opened official release: loans plus loan forgiveness (loan vs grant/forgiveness distinguished); projects implemented by cities and towns, regional districts and MWRA; 2026 loan application date passed.",
+   "verification": "human_verified",
+   "category_group": "water_srf",
+   "funding_label": "Mixed grant + loan",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  }
+ ]
+}

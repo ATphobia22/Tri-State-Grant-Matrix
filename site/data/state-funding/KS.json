@@ -1,0 +1,196 @@
+{
+ "schema": "icare.state_funding.v1",
+ "platform": "i-CARE GODFirst Edition",
+ "state": "KS",
+ "state_name": "Kansas",
+ "state_fips": "20",
+ "as_of": "2026-12-26",
+ "honesty": "Listed/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing deadline = UNAVAILABLE with published cadence, never invented. Revolving-loan programs (e.g. SRF) are loans, not grants.",
+ "count": 7,
+ "verification_counts": {
+  "human_verified": 7
+ },
+ "funding_type_counts": {
+  "discretionary_grant": 5,
+  "formula_grant": 1,
+  "mixed": 1
+ },
+ "geography": {
+  "counties": 105,
+  "places": 740,
+  "subdivisions": 1525,
+  "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+  "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+ },
+ "programs": [
+  {
+   "id": "ks-broadband-acceleration-grant",
+   "state": "KS",
+   "program": "Broadband Acceleration Grant Program",
+   "agency": "Kansas Office of Broadband Development",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "nonprofit"
+   ],
+   "deadline": null,
+   "cadence": "10-year program",
+   "amount": "Maximum grant request $1 million; 10-year $85 million investment",
+   "url": "https://www.ksdot.gov/programs/local-opportunity-programs/broadband-acceleration-grant-program",
+   "category": "broadband",
+   "evidence_note": "Opened official Kansas page: program managed by Kansas Office of Broadband Development, maximum request $1 million, 50% match, eligible applicants include political subdivisions, tribes, corporations, cooperatives, electric utilities, partnerships and non-profit organizations, and applicant must be an established broadband provider operating at least three years in Kansas. Only nonprofit maps to allowed list. No deadline stated.",
+   "verification": "human_verified",
+   "category_group": "broadband",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "ks-build-kansas-matching-grant-fund",
+   "state": "KS",
+   "program": "Build Kansas Matching Grant Fund",
+   "agency": "Kansas Infrastructure Hub",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "Rolling applications; fund authorized through State Fiscal Year 2027 ending June 30, 2027",
+   "amount": "Up to $115 million in state matching dollars; maximum request $5 million per application",
+   "url": "https://www.kshub.gov/home/showpublisheddocument/72/638670915801900000",
+   "category": "rural/small-town infrastructure",
+   "evidence_note": "Opened official Build Kansas Fund guidance updated May 6, 2026: state matching dollars for IIJA federal grants, applicants must be local governments pursuing a viable IIJA opportunity with non-federal match and Kansas project ZIP; requests capped at $5 million. 'Local governments' was not translated to allowed types. Applications rolling and must be before the federal deadline, so no single ISO deadline.",
+   "verification": "human_verified",
+   "category_group": "rural_community",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "ks-community-development-block-grant",
+   "state": "KS",
+   "program": "Community Development Block Grant (CDBG) Program",
+   "agency": "Kansas Department of Commerce",
+   "funding_type": "formula_grant",
+   "eligible_applicants": [
+    "city",
+    "county"
+   ],
+   "deadline": null,
+   "cadence": "Category cycles shown closed on opened page",
+   "amount": "Max benefit by category from $100,000 to $4,000,000",
+   "url": "https://www.kansascommerce.gov/cdbg/",
+   "category": "housing/CDBG",
+   "evidence_note": "Opened official Kansas Commerce page: CDBG grants awarded to local units of government in cities or counties in Kansas, excluding listed federal entitlement areas. Category max benefits shown include $100,000 Youth Job Training and Urgent Need up to $2,500,000-$4,000,000 Blueprint to Build; categories shown closed, so deadline is null.",
+   "verification": "human_verified",
+   "category_group": "housing_cdbg",
+   "funding_label": "Grant (formula)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [
+    {
+     "layer": "beacon:KS",
+     "id": "us-ks-housing-community-cdbg",
+     "title": "Kansas Department of Commerce — Community Development Block Grant (CDBG) Program",
+     "url": "https://www.kansascommerce.gov/cdbg/"
+    }
+   ],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "ks-crop-livestock-research-grant",
+   "state": "KS",
+   "program": "Crop and Livestock Research Grant Program",
+   "agency": "Kansas Department of Agriculture",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "FY27 competitive reimbursement-based grant cycle",
+   "amount": "Up to $100,000 per project",
+   "url": "https://www.agriculture.ks.gov/public-resources/grants-cost-share-programs/crop-livestock-research-grant-program",
+   "category": "agriculture resilience",
+   "evidence_note": "Opened official Kansas Department of Agriculture page: state grant funded by State Water Plan Fund for water conservation, drought-tolerant crops, nutrient runoff and drought resilience; applicants may request up to $100,000 per project. FY27 application period scheduled to close October 23, 2026, past as of 2026-12-26, so deadline is null. Allowed applicant types not named.",
+   "verification": "human_verified",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "ks-hazard-mitigation-assistance-bric",
+   "state": "KS",
+   "program": "Hazard Mitigation Assistance / BRIC FY24/25 Special Opening",
+   "agency": "Kansas Division of Emergency Management (KDEM)",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "BRIC FY24/25 special opening Notice of Intent; NOI survey closes once state funding fully allocated",
+   "amount": null,
+   "url": "https://www.kansastag.gov/535/Hazard-Mitigation-Assistance",
+   "category": "EMA/hazard",
+   "evidence_note": "Opened official KDEM page: Hazard Mitigation funding denied for most recent disasters and Pre-Disaster Mitigation funding not currently available; current available funding listed is BRIC FY24/25 Special Opening Notice of Intent, reviewed in order received until allocated. No allowed applicant types, exact deadline, or amount stated on opened page.",
+   "verification": "human_verified",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "ks-pathways-to-integration-grant",
+   "state": "KS",
+   "program": "Rural Health Transformation Program Pathways to Integration Grant (P2I)",
+   "agency": "Kansas Department of Health and Environment",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": "2027-02-03",
+   "cadence": "Rural Health Transformation Program grant round announced December 18, 2026",
+   "amount": "Total $300,000; two to three awards up to $150,000 each",
+   "url": "https://www.coronavirus.kdheks.gov/m/newsflash/Home/Detail/2319",
+   "category": "health access",
+   "evidence_note": "Opened official KDHE press release posted December 18, 2026: applications due February 3, 2027 by noon; applicants must work with at least one local health department and one eligible provider; competitive review. Allowed applicant types not named, so UNAVAILABLE.",
+   "verification": "human_verified",
+   "category_group": "health",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "2027-02-03",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "ks-state-revolving-fund-loans-grants",
+   "state": "KS",
+   "program": "Kansas State Revolving Fund Loans and Planning Grants",
+   "agency": "Kansas Department of Health and Environment, Bureau of Water",
+   "funding_type": "mixed",
+   "eligible_applicants": [
+    "town"
+   ],
+   "deadline": null,
+   "cadence": "UNAVAILABLE",
+   "amount": "Planning grants: 50% up to $12,500 regional, up to $5,000 small system, up to $3,000 corrosion control",
+   "url": "https://www.kdhe.ks.gov/514/Loans-Grants",
+   "category": "water SRF",
+   "evidence_note": "Opened official KDHE page: Bureau of Water manages funding for municipalities; grant funding for planning and for small towns, and Kansas SRF subsidized interest rate loans (standard 20-year loans at 60% of market rate), so mixed loan/grant. Only 'small towns' maps to the allowed applicant list on the opened page; 'municipalities' was not translated. No deadline stated.",
+   "verification": "human_verified",
+   "category_group": "water_srf",
+   "funding_label": "Mixed grant + loan",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  }
+ ]
+}

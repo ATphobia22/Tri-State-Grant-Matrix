@@ -1,0 +1,201 @@
+{
+ "schema": "icare.state_funding.v1",
+ "platform": "i-CARE GODFirst Edition",
+ "state": "MO",
+ "state_name": "Missouri",
+ "state_fips": "29",
+ "as_of": "2026-12-26",
+ "honesty": "Listed/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing deadline = UNAVAILABLE with published cadence, never invented. Revolving-loan programs (e.g. SRF) are loans, not grants.",
+ "count": 7,
+ "verification_counts": {
+  "human_verified": 7
+ },
+ "funding_type_counts": {
+  "discretionary_grant": 5,
+  "mixed": 1,
+  "formula_grant": 1
+ },
+ "geography": {
+  "counties": 115,
+  "places": 1082,
+  "subdivisions": 1394,
+  "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+  "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+ },
+ "programs": [
+  {
+   "id": "mo-bead-broadband",
+   "state": "MO",
+   "program": "Broadband Equity, Access, and Deployment (BEAD) Program",
+   "agency": "Missouri Department of Economic Development, Office of Broadband Development",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "BEAD deployment awards with supplemental deployment challenge process through January 15, 2027",
+   "amount": "Final Proposal plan to invest more than $700 million",
+   "url": "https://ded.mo.gov/programs/community/broadband-equity-access-and-deployment-bead-program",
+   "category": "broadband",
+   "evidence_note": "Opened official DED page: Final Proposal plan to invest more than $700 million for more than 200,000 unserved and underserved homes and businesses; page also references Missouri's $1.7 billion BEAD allocation. January 15, 2027 is the supplemental challenge process end, not stated as a grant application deadline, so deadline is null. Allowed applicant types not named on opened page.",
+   "verification": "human_verified",
+   "category_group": "broadband",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "mo-clean-drinking-water-srf",
+   "state": "MO",
+   "program": "Clean Water and Drinking Water State Revolving Funds",
+   "agency": "Missouri Department of Natural Resources",
+   "funding_type": "mixed",
+   "eligible_applicants": [
+    "county",
+    "city",
+    "town",
+    "nonprofit"
+   ],
+   "deadline": null,
+   "cadence": "Grants available each year on a limited basis; SRF loans ongoing subject to ability to secure debt",
+   "amount": null,
+   "url": "https://dnr.mo.gov/sites/dnr/files/vfc/2026/01/main/Water-State-Revolving-Funds-Fact-Sheet-FINAL_WEB.pdf",
+   "category": "water SRF",
+   "evidence_note": "Opened official DNR fact sheet (PUB 4006 01/26): SRF loan programs provide below-market rates and loan funds may be paired with a grant, so mixed, not grant-only. Clean Water eligible applicants include counties, incorporated cities and towns; Drinking Water also includes not-for-profit corporations. No deadline or loan cap stated; loan funds limited by ability to secure debt.",
+   "verification": "human_verified",
+   "category_group": "water_srf",
+   "funding_label": "Mixed grant + loan",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "mo-community-development-block-grant",
+   "state": "MO",
+   "program": "Missouri Community Development Block Grant (CDBG)",
+   "agency": "Missouri Department of Economic Development",
+   "funding_type": "formula_grant",
+   "eligible_applicants": [
+    "city",
+    "county",
+    "nonprofit"
+   ],
+   "deadline": null,
+   "cadence": "Application periods vary by funding category; some cycles established, others year-round until funding exhausted",
+   "amount": null,
+   "url": "https://ded.mo.gov/cdbg/program-documents",
+   "category": "housing/CDBG",
+   "evidence_note": "Opened official DED page: HUD distributes CDBG by statutory formula; Missouri DED administers grants to eligible non-entitlement units. Applicants must be a non-entitlement city or county; a certified nonprofit 501(c)(3) can be a subapplicant with a city or county sponsor. No current deadline or amount cap stated on opened page.",
+   "verification": "human_verified",
+   "category_group": "housing_cdbg",
+   "funding_label": "Grant (formula)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [
+    {
+     "layer": "beacon:MO",
+     "id": "us-mo-housing-community-cdbg",
+     "title": "Missouri Department of Economic Development — Community Development Block Grant (CDBG) Program",
+     "url": "https://ded.mo.gov/cdbg/program-documents"
+    }
+   ],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "mo-rural-health-transformation-torch-care",
+   "state": "MO",
+   "program": "Rural Health Transformation Program: Missouri's ToRCH Care",
+   "agency": "Missouri Department of Social Services, MO HealthNet Division",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": "2027-01-13",
+   "cadence": "Five-year federal initiative; Digital Innovation and Remote Patient Monitoring applications December 16, 2026-January 13, 2027",
+   "amount": "More than $216 million in first-year funding from CMS",
+   "url": "https://dss.mo.gov/mhd/rural-health",
+   "category": "health access",
+   "evidence_note": "Opened official DSS page: Missouri received more than $216 million first-year CMS funding; eligible providers may apply for Digital Innovation and Remote Patient Monitoring December 16, 2026-January 13, 2027. Page does not name allowed applicant types, so eligible_applicants is UNAVAILABLE.",
+   "verification": "human_verified",
+   "category_group": "health",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "2027-01-13",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "mo-soil-water-conservation-cost-share",
+   "state": "MO",
+   "program": "Soil and Water Conservation Cost-Share Program",
+   "agency": "Missouri Department of Natural Resources, Soil and Water Conservation Program",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "Annual contracts through local soil and water conservation districts",
+   "amount": "Up to $50 million annually; generally up to 75% of state average cost",
+   "url": "https://dnr.mo.gov/document-search/cost-share-program-pub0624/pub0624",
+   "category": "agriculture resilience",
+   "evidence_note": "Opened official DNR page: cost-share provides up to $50 million annually to Missouri farmers, generally up to 75% of state average cost; with few exceptions applicant must be legal owner of private farmland in the district. Farmers/landowners are not in the allowed applicant list, so UNAVAILABLE. No deadline stated.",
+   "verification": "human_verified",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "mo-transportation-alternatives-program",
+   "state": "MO",
+   "program": "Transportation Alternatives Program (TAP)",
+   "agency": "Missouri Department of Transportation",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "UNAVAILABLE",
+   "amount": null,
+   "url": "https://www.modot.org/node/76442",
+   "category": "rural/small-town infrastructure",
+   "evidence_note": "Opened official MoDOT 2025 TAP award announcement: 40 projects totaling over $14 million in federal TAP funds outside the three urban Transportation Management Areas; local public agencies reimbursed at maximum 80% with minimum 20% match. Page does not name permitted applicant types in the allowed list, a current deadline, or a per-applicant cap, so those fields are UNAVAILABLE/null.",
+   "verification": "human_verified",
+   "category_group": "rural_community",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "mo-unified-hazard-mitigation-assistance",
+   "state": "MO",
+   "program": "Unified Hazard Mitigation Assistance Grants (BRIC, FMA, HMGP)",
+   "agency": "Missouri State Emergency Management Agency (SEMA)",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "city",
+    "county"
+   ],
+   "deadline": null,
+   "cadence": "BRIC and FMA non-disaster annually funded; HMGP post-disaster",
+   "amount": null,
+   "url": "https://sema.dps.mo.gov/programs/mitigation_management.php/documents/eligible-activities.pdf",
+   "category": "EMA/hazard",
+   "evidence_note": "Opened official SEMA page: applications must be submitted by an eligible city, county, special district, public school, university, or community college; FY26 FMA Notices of Interest were due to SEMA by 11/30/26, which is past as of 2026-12-26, so deadline is null. No amount stated on page.",
+   "verification": "human_verified",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  }
+ ]
+}

@@ -1,0 +1,214 @@
+{
+ "schema": "icare.state_funding.v1",
+ "platform": "i-CARE GODFirst Edition",
+ "state": "HI",
+ "state_name": "Hawaii",
+ "state_fips": "15",
+ "as_of": "2026-12-26",
+ "honesty": "Listed/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing deadline = UNAVAILABLE with published cadence, never invented. Revolving-loan programs (e.g. SRF) are loans, not grants.",
+ "count": 8,
+ "verification_counts": {
+  "human_verified": 8
+ },
+ "funding_type_counts": {
+  "discretionary_grant": 4,
+  "formula_grant": 1,
+  "revolving_loan": 1,
+  "mixed": 2
+ },
+ "geography": {
+  "counties": 5,
+  "places": 163,
+  "subdivisions": 44,
+  "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+  "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+ },
+ "programs": [
+  {
+   "agency": "Hawaii State Legislature (applications through Hawaii State Capitol website)",
+   "amount": null,
+   "cadence": "annual legislative cycle",
+   "category": "community / public purpose",
+   "deadline": null,
+   "eligible_applicants": [
+    "nonprofit"
+   ],
+   "evidence_note": "Opened official Hawaii State Capitol GIA FAQ PDF 2026-12-26. All organizations and individuals meeting Hawaii Revised Statutes 42F-103 may apply; a nonprofit organization must be IRS-designated 501(c)(3), so nonprofit mapping is partial. No maximum amount. Deadline stated January 23, 2026 4:30 p.m. HST (past as of 2026-12-26), so deadline null; approved grants appropriated for FY2027 beginning July 1, 2026.",
+   "funding_type": "discretionary_grant",
+   "id": "hi-chapter-42f-grant-in-aid",
+   "program": "Chapter 42F Grant-in-Aid (GIA)",
+   "state": "HI",
+   "url": "https://data.capitol.hawaii.gov/sessions/session2026/Docs/GIA/GIA_FAQs.pdf",
+   "verification": "human_verified",
+   "category_group": "rural_community",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "agency": "Hawaii Department of Labor and Industrial Relations, Office of Community Services (OCS)",
+   "amount": null,
+   "cadence": "annual state plan/grants",
+   "category": "health / community services / poverty / housing assistance",
+   "deadline": null,
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "evidence_note": "Opened official OCS page 2026-12-26. Federal funding to local Community Action Agencies, one in each Hawaii county, allocated by base-plus-formula method; state retains 10% (5% discretionary, including $20,000 per CAA per year for training/technical assistance, not a total program amount). No general applicant class in allowed categories stated, so eligible_applicants UNAVAILABLE and amount null.",
+   "funding_type": "formula_grant",
+   "id": "hi-community-services-block-grant",
+   "program": "Community Services Block Grant (CSBG)",
+   "state": "HI",
+   "url": "https://labor.hawaii.gov/ocs/service-programs-index/csbg/",
+   "verification": "human_verified",
+   "category_group": "housing_cdbg",
+   "funding_label": "Grant (formula)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "agency": "Hawaii Department of Health, Environmental Management Division, Safe Drinking Water Branch",
+   "amount": "FFY2025 base capitalization grant $10,906,000 and IIJA general supplemental $24,898,000 (SFY2026 Intended Use Plan; appropriations, not a single award)",
+   "cadence": "annual intended-use-plan cycle",
+   "category": "water / public health",
+   "deadline": null,
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "evidence_note": "Opened official Hawaii Department of Health SFY2026/FFY2025 Intended Use Plan (dated October 27, 2025) 2026-12-26. Loan program financing drinking-water infrastructure for public water systems, which do not fit allowed applicant categories, so eligible_applicants UNAVAILABLE. Plan also cites emerging contaminants $7,640,000 and SA-HMW $68,282,000 appropriations.",
+   "funding_type": "revolving_loan",
+   "id": "hi-drinking-water-treatment-revolving-loan-fund",
+   "program": "Drinking Water Treatment Revolving Loan Fund (DWSRF)",
+   "state": "HI",
+   "url": "https://health.hawaii.gov/sdwb/files/2025/10/20251028_SFY2026_IUP_FINAL_POSTED.pdf",
+   "verification": "human_verified",
+   "category_group": "health",
+   "funding_label": "Loan (revolving / SRF) — not a grant",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "agency": "Hawaii Emergency Management Agency (HI-EMA); FEMA program",
+   "amount": null,
+   "cadence": "disaster-triggered",
+   "category": "hazard / coastal resilience",
+   "deadline": null,
+   "eligible_applicants": [
+    "county-equivalent",
+    "nonprofit"
+   ],
+   "evidence_note": "Opened official HI-EMA page 2026-12-26. Funding opportunity for counties, states and certain private nonprofits, usually 25% local match; eligible ideas include coastal/inland/floodplain protection, dry floodproofing, energy/water/communications redundancy, wind retrofitting and earthquake hardening. DR-4724 is the Maui wildfire disaster designation. Disaster-derived allocation with competitive project selection, hence mixed. Amount/deadline not stated.",
+   "funding_type": "mixed",
+   "id": "hi-hazard-mitigation-grant-program-404",
+   "program": "Hazard Mitigation Grant Program (HMGP) - 404 Grant",
+   "state": "HI",
+   "url": "https://dod.hawaii.gov/hiema/hazard-mitigation-grant-program-hmgp-404-grant/",
+   "verification": "human_verified",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Mixed grant + loan",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "agency": "Office of Hawaiian Affairs (OHA)",
+   "amount": "$500,000 total FY27 funding; maximum grant award $250,000",
+   "cadence": "FY27 pilot; solicitation-based",
+   "category": "Native Hawaiian housing / health",
+   "deadline": null,
+   "eligible_applicants": [
+    "nonprofit"
+   ],
+   "evidence_note": "Opened official OHA housing page 2026-12-26. Pilot grant supports nonprofit partners administering health-and-safety home improvements for income-qualified Native Hawaiian homeowners ineligible for traditional financing. Solicitation opened to qualified Hawaii-based nonprofits July 6, 2026; related OHA grants page says solicitation will be reopened later, no current deadline stated, so deadline null.",
+   "funding_type": "discretionary_grant",
+   "id": "hi-malama-honua-home-improvement-grant-nonprofits",
+   "program": "FY27 Malama Honua Home Improvement/Renovation Program Grant for Nonprofits",
+   "state": "HI",
+   "url": "https://www.oha.org/economic-self-sufficiency/housing/",
+   "verification": "human_verified",
+   "category_group": "housing_cdbg",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "agency": "Hawaii Department of Agriculture and Biosecurity (DAB), Agricultural Development Division / Market Development Branch",
+   "amount": "$5,000 for individuals; $10,000 for organizations",
+   "cadence": "round-based as funded; page says check back for updates",
+   "category": "agriculture / food security",
+   "deadline": null,
+   "eligible_applicants": [
+    "tribal",
+    "nonprofit"
+   ],
+   "evidence_note": "Opened official DAB page 2026-12-26. Competitively distributes subawards for small-scale gardening, herding/livestock and apiary operations. Eligible entities include individual, Indian tribe/tribal organization, nonprofit engaged in food security, federally funded educational facility, or local/tribal government that may not levy local taxes (broader than mapped categories). Application period January 19-February 19, 2026 (closed/past), so deadline null.",
+   "funding_type": "discretionary_grant",
+   "id": "hi-micro-grants-for-food-security-program",
+   "program": "Micro-Grants for Food Security Program (MGFSP)",
+   "state": "HI",
+   "url": "https://dab.hawaii.gov/add/mgfsp/",
+   "verification": "human_verified",
+   "category_group": "agriculture",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "agency": "Office of Hawaiian Affairs (OHA)",
+   "amount": null,
+   "cadence": "solicitation-based",
+   "category": "Native Hawaiian / community",
+   "deadline": null,
+   "eligible_applicants": [
+    "nonprofit"
+   ],
+   "evidence_note": "Opened official OHA page 2026-12-26. Invests in nonprofit organizations and Native Hawaiian beneficiaries; Grants Portal is for nonprofit applicants/grantees (individual beneficiaries are outside allowed categories). Amount and general deadline not stated.",
+   "funding_type": "discretionary_grant",
+   "id": "hi-office-of-hawaiian-affairs-grants-program",
+   "program": "Office of Hawaiian Affairs Grants Program",
+   "state": "HI",
+   "url": "https://www.oha.org/economic-self-sufficiency/grants/",
+   "verification": "human_verified",
+   "category_group": "rural_community",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "agency": "Hawaii Housing Finance and Development Corporation (HHFDC), Department of Business, Economic Development and Tourism",
+   "amount": null,
+   "cadence": "application-based; cadence not stated in opened rules",
+   "category": "housing",
+   "deadline": null,
+   "eligible_applicants": [
+    "nonprofit"
+   ],
+   "evidence_note": "Opened official Hawaii Administrative Rules Chapter 15-311 PDF 2026-12-26. Fund assists lower-income families/individuals, including homeless and special-needs groups, in obtaining rental housing; rules provide loans/grants to nonprofit and governmental entities and loans to for-profit entities (hence mixed, nonprofit mapping partial). Amount/deadline not stated in opened portion.",
+   "funding_type": "mixed",
+   "id": "hi-rental-housing-revolving-fund-program",
+   "program": "Rental Housing Revolving Fund Program",
+   "state": "HI",
+   "url": "https://dbedt.hawaii.gov/hhfdc/files/2023/06/HAR-15-311-Approved-2022.pdf",
+   "verification": "human_verified",
+   "category_group": "housing_cdbg",
+   "funding_label": "Mixed grant + loan",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  }
+ ]
+}

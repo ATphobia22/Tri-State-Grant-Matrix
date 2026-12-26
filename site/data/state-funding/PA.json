@@ -1,0 +1,192 @@
+{
+ "schema": "icare.state_funding.v1",
+ "platform": "i-CARE GODFirst Edition",
+ "state": "PA",
+ "state_name": "Pennsylvania",
+ "state_fips": "42",
+ "as_of": "2026-12-26",
+ "honesty": "Listed/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing deadline = UNAVAILABLE with published cadence, never invented. Revolving-loan programs (e.g. SRF) are loans, not grants.",
+ "count": 7,
+ "verification_counts": {
+  "human_verified": 4,
+  "listed": 3
+ },
+ "funding_type_counts": {
+  "discretionary_grant": 5,
+  "mixed": 2
+ },
+ "geography": {
+  "counties": 67,
+  "places": 2002,
+  "subdivisions": 2573,
+  "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+  "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+ },
+ "programs": [
+  {
+   "id": "pa-bead",
+   "state": "PA",
+   "program": "Broadband Equity, Access, and Deployment (BEAD) Program",
+   "agency": "Pennsylvania Broadband Development Authority / DCED",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "nonprofit"
+   ],
+   "deadline": null,
+   "cadence": "competitive subgrant rounds",
+   "amount": "No minimum/maximum grant amount; 25% match",
+   "url": "https://dced.pa.gov/programs/broadband-equity-access-and-deployment-bead-program",
+   "category": "broadband",
+   "evidence_note": "Opened DCED page: eligible applicants include not-for-profit organizations and municipalities/units of local government; no current deadline stated.",
+   "verification": "human_verified",
+   "category_group": "broadband",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "pa-cdbg",
+   "state": "PA",
+   "program": "Community Development Block Grant (CDBG)",
+   "agency": "Department of Community and Economic Development (DCED)",
+   "funding_type": "mixed",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "annual entitlement plus competitive components",
+   "amount": "Competitive minimum $100,000, no ceiling; entitlement funding set by Act 179 formula",
+   "url": "https://dced.pa.gov/programs/community-development-block-grant-cdbg",
+   "category": "housing_cdbg",
+   "evidence_note": "Opened DCED page: entitlement component annual to designated municipalities and competitive component for other municipalities; page says municipalities only, so eligible UNAVAILABLE under strict enum.",
+   "verification": "human_verified",
+   "category_group": "housing_cdbg",
+   "funding_label": "Mixed grant + loan",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "pa-flood-mitigation-program",
+   "state": "PA",
+   "program": "Flood Mitigation Program",
+   "agency": "Commonwealth Financing Authority / Department of Community and Economic Development (DCED)",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "annual",
+   "amount": "Maximum $500,000; 15% match (per official grant listing snippet)",
+   "url": "https://www.pa.gov/grants/search/grant-details/dced/25",
+   "category": "flood_mitigation",
+   "evidence_note": "Listed only: official grant-details page opened 2026-12-26 rendered template placeholders, so details rest on search snippet; snippet deadline 2026-05-31 passed, deadline null; eligible types not established.",
+   "verification": "listed",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "pa-keystone-historic-preservation-construction",
+   "state": "PA",
+   "program": "Keystone Historic Preservation Construction Grants",
+   "agency": "Pennsylvania Historical and Museum Commission (PHMC)",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "nonprofit"
+   ],
+   "deadline": "2027-03-01",
+   "cadence": "annual competitive",
+   "amount": "$5,000-$100,000; 50/50 cash match; reimbursable",
+   "url": "https://www.pa.gov/services/phmc/apply-for-keystone-historic-preservation-construction-grants",
+   "category": "historic_preservation",
+   "evidence_note": "Opened official service page: nonprofit organizations and local governments eligible; application deadline 2027-03-01 current as of 2026-12-26.",
+   "verification": "human_verified",
+   "category_group": "historic_preservation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "2027-03-01",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "pa-multimodal-transportation-fund",
+   "state": "PA",
+   "program": "Multimodal Transportation Fund",
+   "agency": "Commonwealth Financing Authority / DCED",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "annual",
+   "amount": "$100,000-$3,000,000 (per official grant listing snippet)",
+   "url": "https://www.pa.gov/grants/search/grant-details/dced/51",
+   "category": "municipal_infrastructure",
+   "evidence_note": "Listed only from official grant listing snippet; snippet deadline 2026-07-31 passed, deadline null; eligible types not established in snippet.",
+   "verification": "listed",
+   "category_group": "rural_community",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "pa-pennvest-srf",
+   "state": "PA",
+   "program": "PENNVEST / Clean Water and Drinking Water State Revolving Funds",
+   "agency": "Pennsylvania Infrastructure Investment Authority (PENNVEST) and Department of Environmental Protection (DEP)",
+   "funding_type": "mixed",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "PENNVEST reviews and approves project funding quarterly",
+   "amount": null,
+   "url": "https://www.pa.gov/agencies/dep/programs-and-services/water/clean-water/infrastructure-finance/state-revolving-fund-intended-use-plan",
+   "category": "water_srf",
+   "evidence_note": "Opened official IUP page: PENNVEST/DEP manage CWSRF and DWSRF; projects considered for design/engineering or construction loan or grant (loan vs grant); applicant enum types not stated.",
+   "verification": "human_verified",
+   "category_group": "water_srf",
+   "funding_label": "Mixed grant + loan",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "pa-phare",
+   "state": "PA",
+   "program": "Pennsylvania Housing Affordability and Rehabilitation Enhancement Fund (PHARE)",
+   "agency": "Pennsylvania Housing Finance Agency (PHFA)",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "county",
+    "city",
+    "township",
+    "borough",
+    "nonprofit"
+   ],
+   "deadline": null,
+   "cadence": "annual RFP",
+   "amount": "2026 RFP total funding available exceeded $95 million",
+   "url": "https://www.phfa.org/forms/press_releases/2026/2026-9-14-PHARE-RFP.pdf",
+   "category": "housing_cdbg",
+   "evidence_note": "Listed from official PHFA RFP release and bulletin evidence: 2026 RFP deadline 2026-11-19 passed, deadline null; eligible applicants per official bulletin include counties, cities, boroughs, townships and nonprofit entities.",
+   "verification": "listed",
+   "category_group": "housing_cdbg",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  }
+ ]
+}

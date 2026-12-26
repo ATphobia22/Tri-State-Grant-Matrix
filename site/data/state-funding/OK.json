@@ -1,0 +1,195 @@
+{
+ "schema": "icare.state_funding.v1",
+ "platform": "i-CARE GODFirst Edition",
+ "state": "OK",
+ "state_name": "Oklahoma",
+ "state_fips": "40",
+ "as_of": "2026-12-26",
+ "honesty": "Listed/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing deadline = UNAVAILABLE with published cadence, never invented. Revolving-loan programs (e.g. SRF) are loans, not grants.",
+ "count": 7,
+ "verification_counts": {
+  "human_verified": 7
+ },
+ "funding_type_counts": {
+  "discretionary_grant": 5,
+  "formula_grant": 1,
+  "revolving_loan": 1
+ },
+ "geography": {
+  "counties": 77,
+  "places": 846,
+  "subdivisions": 305,
+  "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+  "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+ },
+ "programs": [
+  {
+   "id": "ok-bead-broadband",
+   "state": "OK",
+   "program": "Broadband Equity, Access, and Deployment (BEAD) Program",
+   "agency": "Oklahoma Broadband Office",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "BEAD last-mile deployment grants approved April 22, 2026",
+   "amount": "$428 million in grants; $574 million total BEAD deployment investment",
+   "url": "https://oklahoma.gov/broadband/office/newsroom/ntia-approves-bead-grant-program-for-oklahoma.html",
+   "category": "broadband",
+   "evidence_note": "Opened official Oklahoma Broadband Office page dated April 22, 2026: NTIA final approval unlocks $428 million in grants to internet service providers providing $146 million matching funds, total investment $574 million, grants to 24 companies. No current application deadline or allowed applicant types stated.",
+   "verification": "human_verified",
+   "category_group": "broadband",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "ok-community-development-block-grant-programs",
+   "state": "OK",
+   "program": "Community Development Block Grant Programs",
+   "agency": "Oklahoma Department of Commerce",
+   "funding_type": "formula_grant",
+   "eligible_applicants": [
+    "city",
+    "town",
+    "county"
+   ],
+   "deadline": null,
+   "cadence": "Funds allocated to specific program areas annually",
+   "amount": null,
+   "url": "https://www.okcommerce.gov/community-development/local-governments-edos/community-development-block-grant-programs/",
+   "category": "housing/CDBG",
+   "evidence_note": "Opened official Oklahoma Commerce page: eligibility generally limited to units of general local government such as cities, towns, and counties; Commerce administers HUD CDBG grants and funds are allocated to program areas annually. No current application deadline or amount cap stated on opened page.",
+   "verification": "human_verified",
+   "category_group": "housing_cdbg",
+   "funding_label": "Grant (formula)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "ok-drinking-water-srf-loans",
+   "state": "OK",
+   "program": "Drinking Water State Revolving Fund Loans",
+   "agency": "Oklahoma Water Resources Board and Oklahoma Department of Environmental Quality",
+   "funding_type": "revolving_loan",
+   "eligible_applicants": [
+    "county",
+    "town"
+   ],
+   "deadline": null,
+   "cadence": "Projects ranked on ODEQ Project Priority List",
+   "amount": null,
+   "url": "https://oklahoma.gov/owrb/financing/drinking-water-state-revolving-fund-loans.html",
+   "category": "water SRF",
+   "evidence_note": "Opened official OWRB page: DWSRF is a low-interest loan program co-administered by OWRB and ODEQ, below-market rate approximately 70% of AAA, 0.50% administration fee, up to 30-year term. Eligible list includes counties, towns and municipalities; only county and town map directly. This is a loan, not a grant. No deadline or cap stated.",
+   "verification": "human_verified",
+   "category_group": "water_srf",
+   "funding_label": "Loan (revolving / SRF) — not a grant",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "ok-hazard-mitigation-grant-program-dr4776",
+   "state": "OK",
+   "program": "Hazard Mitigation Grant Program (HMGP) DR-4776-OK",
+   "agency": "Oklahoma Department of Emergency Management",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "city",
+    "town",
+    "county",
+    "nonprofit"
+   ],
+   "deadline": null,
+   "cadence": "Disaster-specific subapplication intake cycles",
+   "amount": null,
+   "url": "https://oklahoma.gov/content/dam/ok/en/oem/documents/nofo/resource-docs/HMGP%20NOFO%20DR4776.pdf",
+   "category": "EMA/hazard",
+   "evidence_note": "Opened official OEM NOFO: HMGP funded by FEMA, administered by Oklahoma, 75% federal and 25% state/local match; eligible applicants include cities, towns, counties and private non-profit organizations. NOI deadline June 30, 2025 and subapplication deadline September 19, 2025 are past, so deadline is null. Amount not used from allocation estimates.",
+   "verification": "human_verified",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "ok-invasive-woody-species-removal-cost-share",
+   "state": "OK",
+   "program": "FY27 Invasive Woody Species Removal Cost Share",
+   "agency": "Oklahoma Conservation Commission",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "FY27 applications September 1-November 1, 2026; one-year practice completion from conservation plan approval",
+   "amount": "Up to $50,000 reimbursement; 90% return based on state cost-share practice rates",
+   "url": "https://conservation.ok.gov/wp-content/uploads/2026/09/FY27-IWSCS-District-Guide.pdf",
+   "category": "agriculture resilience",
+   "evidence_note": "Opened official Oklahoma Conservation Commission district guide: landowners owning/managing minimum 20 contiguous agriculture/wildlife acres in listed conservation districts; applications September 1-November 1, 2026, past as of 2026-12-26, so deadline is null. Landowners are not in allowed applicant list.",
+   "verification": "human_verified",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "ok-rural-economic-action-plan-grants",
+   "state": "OK",
+   "program": "Rural Economic Action Plan (REAP) Grants",
+   "agency": "Oklahoma Water Resources Board",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "county",
+    "town"
+   ],
+   "deadline": null,
+   "cadence": "Annual applications July 1 through 5 p.m. first working day of September",
+   "amount": "Maximum $350,000 per project per applicant during FY2027",
+   "url": "https://oklahoma.gov/owrb/financing/rural-economic-action-plan-grants.html",
+   "category": "rural/small-town infrastructure",
+   "evidence_note": "Opened official OWRB page: point-based grant for rural water and wastewater infrastructure; eligible communities population 7,000 or less, priority under 1,750; eligible list includes counties, towns, and municipalities. FY2027 application period closed September 1, 2026, so deadline is null.",
+   "verification": "human_verified",
+   "category_group": "rural_community",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "ok-rural-health-transformation-okshine",
+   "state": "OK",
+   "program": "Rural Health Transformation Program OKSHINE HIE/EHR Assistance",
+   "agency": "Oklahoma Health Care Authority, Office of the State Coordinator for Health Information Exchange",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": "2026-12-31",
+   "cadence": "Five-year CMS grant; Year 1 HIE/EHR deadline December 31, 2026, Year 2 January 15-May 31, 2027",
+   "amount": "Approximately $223.5 million first budget period; OSC HIE approximately $16 million",
+   "url": "https://oklahoma.gov/ohca/okshine/rhtp.html",
+   "category": "health access",
+   "evidence_note": "Opened official Oklahoma page: five-year CMS grant, Oklahoma awarded approximately $223.5 million first budget period and OSC HIE approximately $16 million; eligible rural healthcare providers may apply for HIE and EHR assistance with Year 1 deadline December 31, 2026. Providers are not in allowed applicant list.",
+   "verification": "human_verified",
+   "category_group": "health",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "2026-12-31",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  }
+ ]
+}

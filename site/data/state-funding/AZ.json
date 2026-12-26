@@ -1,0 +1,183 @@
+{
+ "schema": "icare.state_funding.v1",
+ "platform": "i-CARE GODFirst Edition",
+ "state": "AZ",
+ "state_name": "Arizona",
+ "state_fips": "04",
+ "as_of": "2026-12-26",
+ "honesty": "Listed/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing deadline = UNAVAILABLE with published cadence, never invented. Revolving-loan programs (e.g. SRF) are loans, not grants.",
+ "count": 6,
+ "verification_counts": {
+  "human_verified": 5,
+  "listed": 1
+ },
+ "funding_type_counts": {
+  "formula_grant": 3,
+  "mixed": 1,
+  "discretionary_grant": 2
+ },
+ "geography": {
+  "counties": 15,
+  "places": 467,
+  "subdivisions": 80,
+  "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+  "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+ },
+ "programs": [
+  {
+   "id": "az-bead-program",
+   "state": "AZ",
+   "program": "Broadband Equity, Access, and Deployment (BEAD) Program",
+   "agency": "Arizona Commerce Authority",
+   "funding_type": "formula_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "Final proposal approved; construction anticipated early 2026 per release",
+   "amount": "$967 million total investment including $447 million federal funding and $520 million private match",
+   "url": "https://www.azcommerce.com/news-events/news/2025/12/broadband-bead-approval-release/",
+   "category": "broadband",
+   "evidence_note": "Opened official ACA release dated Dec. 3, 2025 on 2026-12-26. Applicant eligibility not stated, so UNAVAILABLE; no open application deadline.",
+   "verification": "human_verified",
+   "category_group": "broadband",
+   "funding_label": "Grant (formula)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "az-community-development-block-grant-state-special-projects",
+   "state": "AZ",
+   "program": "Community Development Block Grant State Special Projects",
+   "agency": "Arizona Department of Housing",
+   "funding_type": "formula_grant",
+   "eligible_applicants": [
+    "Incorporated cities/towns except those in Maricopa/Pima counties and excluding Casa Grande, Douglas, Eloy, Flagstaff, Florence, Mammoth, Maricopa, Prescott, Sierra Vista, Yuma and Tribal lands",
+    "Counties except Maricopa, Pima, and unincorporated Pinal"
+   ],
+   "deadline": null,
+   "cadence": "Competitive round; FFY2023-FFY2024 NOFA deadline Aug. 20, 2024 (past)",
+   "amount": "Approximately $2,683,675 SSP funding; maximum grant $750,000",
+   "url": "https://housing.az.gov/sites/default/files/documents/files/FFY2023-FFY2024_CDBG-SSP-NOFA.pdf",
+   "category": "housing/CDBG",
+   "evidence_note": "Opened official ADOH FFY2023-FFY2024 NOFA PDF (issued May 20, 2024) 2026-12-26. Gap: stale-cycle source; amounts/deadline are that cycle's.",
+   "verification": "human_verified",
+   "category_group": "housing_cdbg",
+   "funding_label": "Grant (formula)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "az-drinking-water-state-revolving-fund",
+   "state": "AZ",
+   "program": "Drinking Water State Revolving Fund",
+   "agency": "Water Infrastructure Finance Authority of Arizona",
+   "funding_type": "mixed",
+   "eligible_applicants": [
+    "Cities",
+    "Towns",
+    "Special districts",
+    "Tribal entities",
+    "ACC-regulated private community water systems",
+    "Qualifying nonprofit non-community systems regulated by ACC"
+   ],
+   "deadline": null,
+   "cadence": "Project Priority List process",
+   "amount": null,
+   "url": "https://wifa.az.gov/drinking-water-state-revolving-fund",
+   "category": "drought/water SRF",
+   "evidence_note": "Opened official WIFA page 2026-12-26: loans, technical assistance, and forgivable principal; repayment up to 30 years subject to useful life. County-owned systems typically ineligible. Loan vs grant distinguished.",
+   "verification": "human_verified",
+   "category_group": "water_srf",
+   "funding_label": "Mixed grant + loan",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "az-healthy-forest-initiative-grants",
+   "state": "AZ",
+   "program": "Healthy Forest Initiative Grants",
+   "agency": "Arizona Department of Forestry and Fire Management",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "Fire departments/districts",
+    "Government organizations including state/county/local",
+    "Public educational institutions",
+    "501(c) nonprofit organizations",
+    "Indian Tribes"
+   ],
+   "deadline": null,
+   "cadence": "Periodic; 2025 application period closed",
+   "amount": "Project proposals $60,000-$500,000",
+   "url": "https://dffm.az.gov/grants/hazard-fuels/hfi",
+   "category": "wildfire/watershed",
+   "evidence_note": "Opened official DFFM page 2026-12-26. For-profits do not qualify; private landowners only through eligible applicants.",
+   "verification": "human_verified",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "az-mitigation-grant-programs",
+   "state": "AZ",
+   "program": "Mitigation Grant Programs (HMGP/BRIC)",
+   "agency": "Arizona Department of Emergency and Military Affairs",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "Local governments",
+    "Special district governments",
+    "State agencies",
+    "Federally recognized tribal governments"
+   ],
+   "deadline": null,
+   "cadence": "HMGP after presidential disaster declaration; BRIC annual federal cycle as announced",
+   "amount": null,
+   "url": "https://dema.az.gov/emergency-management-landing-page/infrastructure-and-grant-administration/mitigation/mitigation_grant_programs",
+   "category": "EMA/hazard mitigation",
+   "evidence_note": "Listed from official DEMA search-result evidence 2026-12-26; page open failed HTTP 429, not retried. One entry for this URL covering HMGP/BRIC.",
+   "verification": "listed",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "az-specialty-crop-block-grant-program",
+   "state": "AZ",
+   "program": "Specialty Crop Block Grant Program",
+   "agency": "Arizona Department of Agriculture",
+   "funding_type": "formula_grant",
+   "eligible_applicants": [
+    "State and local organizations",
+    "Producer associations",
+    "Higher education institutions",
+    "Community-based nonprofits",
+    "Independent specialty crop stakeholders"
+   ],
+   "deadline": null,
+   "cadence": "Annual; 2026 cycle closed Mar. 6, 2026, next opens spring 2027",
+   "amount": "Approximately $1,250,000 formula funds per cycle projected",
+   "url": "https://agriculture.az.gov/about-us/divisions/agriculture-food-systems-support/specialty-crop-block-grant-program-scbgp",
+   "category": "agriculture",
+   "evidence_note": "Opened official AZDA page 2026-12-26. Federal formula funds subawarded through state cycle.",
+   "verification": "human_verified",
+   "category_group": "agriculture",
+   "funding_label": "Grant (formula)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  }
+ ]
+}

@@ -1,0 +1,203 @@
+{
+ "schema": "icare.state_funding.v1",
+ "platform": "i-CARE GODFirst Edition",
+ "state": "TN",
+ "state_name": "Tennessee",
+ "state_fips": "47",
+ "as_of": "2026-12-26",
+ "honesty": "Listed/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing deadline = UNAVAILABLE with published cadence, never invented. Revolving-loan programs (e.g. SRF) are loans, not grants.",
+ "count": 7,
+ "verification_counts": {
+  "listed": 5,
+  "human_verified": 2
+ },
+ "funding_type_counts": {
+  "discretionary_grant": 5,
+  "formula_grant": 1,
+  "revolving_loan": 1
+ },
+ "geography": {
+  "counties": 95,
+  "places": 504,
+  "subdivisions": 844,
+  "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+  "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+ },
+ "programs": [
+  {
+   "id": "tn-agricultural-enterprise-fund",
+   "state": "TN",
+   "program": "Agricultural Enterprise Fund (AEF)",
+   "agency": "Tennessee Department of Agriculture",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "agricultural/food/forestry business",
+    "farmer",
+    "local government",
+    "nonprofit",
+    "other Tennessee entity"
+   ],
+   "deadline": "2027-01-10",
+   "cadence": "quarterly committee review / application rounds",
+   "amount": "maximum payout $499,999",
+   "url": "https://www.tn.gov/agriculture/businesses/aef.html",
+   "category": "agriculture",
+   "evidence_note": "Official TN Agriculture page found via search (open rate-limited, not opened): value-added/processing grants; next deadline 2027-01-10 11:59 p.m. Central per snippet; AEF funds may not exceed 25% of project budget.",
+   "verification": "listed",
+   "category_group": "agriculture",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "2027-01-10",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "tn-cdbg",
+   "state": "TN",
+   "program": "Community Development Block Grant (CDBG)",
+   "agency": "Tennessee Department of Economic and Community Development (TNECD)",
+   "funding_type": "formula_grant",
+   "eligible_applicants": [
+    "local municipal government (non-entitlement)",
+    "county government (non-entitlement)"
+   ],
+   "deadline": null,
+   "cadence": "annual",
+   "amount": null,
+   "url": "http://ecd.grants.tn.gov/files/1514989/185777/2025_Application_Notices.pdf",
+   "category": "housing_cdbg",
+   "evidence_note": "Official TNECD 2025 application notices found via search (not opened): sewer/water/community infrastructure/revitalization/public health-safety; 2025 maximums $1,000,000 construction, $420,000 equipment (past cycle, not current amount). Formula to state, competitive subawards.",
+   "verification": "listed",
+   "category_group": "housing_cdbg",
+   "funding_label": "Grant (formula)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "tn-hmgp",
+   "state": "TN",
+   "program": "Hazard Mitigation Grant Program (HMGP)",
+   "agency": "Tennessee Emergency Management Agency (TEMA)",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "UNAVAILABLE (only when open funding opportunity / post-disaster)",
+   "amount": null,
+   "url": "https://www.tn.gov/tema/ready-communities/grants/mitigation-grants/hazard-mitigation-grant-program.html",
+   "category": "hazard_mitigation",
+   "evidence_note": "Official TEMA page found via search (open rate-limited, not opened): TEMA administers HMGP, Statement of Interest first; elevations, drainage, infrastructure protection, warning sirens, earthquake retrofits; clean eligibility list not in snippet.",
+   "verification": "listed",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "tn-housing-trust-fund",
+   "state": "TN",
+   "program": "Tennessee Housing Trust Fund (THTF) Competitive Grants Program",
+   "agency": "Tennessee Housing Development Agency (THDA)",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "nonprofit organization",
+    "local public housing authority"
+   ],
+   "deadline": null,
+   "cadence": "annual historically; no 2027 round, next round expected January 2028",
+   "amount": "awards $100,000-$600,000; approximately $3-$4 million allocated yearly",
+   "url": "https://thda.org/govt-non-profit/competitive-grants-program/",
+   "category": "housing",
+   "evidence_note": "Official THDA page found via search (not opened): grants to develop/rehabilitate affordable rental housing.",
+   "verification": "listed",
+   "category_group": "housing_cdbg",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "tn-infrastructure-planning-grant",
+   "state": "TN",
+   "program": "Infrastructure Planning Grant (IPG)",
+   "agency": "Tennessee Department of Economic and Community Development (TNECD)",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "utility system serving distressed county/rural community",
+    "community",
+    "utility district"
+   ],
+   "deadline": null,
+   "cadence": "annual/FY cycle",
+   "amount": "grant award maximum $400,000; each category maximum $200,000",
+   "url": "https://www.tn.gov/ecd/rural-development/infrastructure-planning-grant.html",
+   "category": "rural_development_water",
+   "evidence_note": "Official TNECD page found via search (not opened): water/sewer mapping/modeling, asset management, regionalization studies for distressed communities/financially distressed utilities; FY26-27 deadline was 2026-10-30 (past).",
+   "verification": "listed",
+   "category_group": "rural_community",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "tn-site-development-grant",
+   "state": "TN",
+   "program": "Site Development Grant",
+   "agency": "Tennessee Department of Economic and Community Development (TNECD)",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "city",
+    "county",
+    "industrial development board",
+    "governmental entity"
+   ],
+   "deadline": "2027-05-20",
+   "cadence": "application rounds",
+   "amount": "maximum $5,000,000; due diligence maximum $100,000",
+   "url": "https://www.tn.gov/ecd/rural-development/tnecd-site-development/select-tennessee-site-development-grant.html",
+   "category": "rural_development",
+   "evidence_note": "Opened official TNECD page page 2026-12-26: Rural Economic Opportunity Fund, publicly owned sites of at least 20 acres; 2027 Round 2 applications due 2027-05-20 per snippet.",
+   "verification": "human_verified",
+   "category_group": "rural_community",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "2027-05-20",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "tn-srf",
+   "state": "TN",
+   "program": "State Revolving Fund Loan Program",
+   "agency": "Tennessee Department of Environment and Conservation (TDEC), Division of Water Resources",
+   "funding_type": "revolving_loan",
+   "eligible_applicants": [
+    "city",
+    "county",
+    "utility district",
+    "water authority"
+   ],
+   "deadline": null,
+   "cadence": "UNAVAILABLE",
+   "amount": null,
+   "url": "https://www.tn.gov/environment/srf.html",
+   "category": "water_wastewater_srf",
+   "evidence_note": "Opened official TDEC page page 2026-12-26: administers both CWSRF and DWSRF low-interest loans for drinking-water and wastewater infrastructure. Revolving LOAN.",
+   "verification": "human_verified",
+   "category_group": "water_srf",
+   "funding_label": "Loan (revolving / SRF) — not a grant",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  }
+ ]
+}

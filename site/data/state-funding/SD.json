@@ -1,0 +1,195 @@
+{
+ "schema": "icare.state_funding.v1",
+ "platform": "i-CARE GODFirst Edition",
+ "state": "SD",
+ "state_name": "South Dakota",
+ "state_fips": "46",
+ "as_of": "2026-12-26",
+ "honesty": "Listed/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing deadline = UNAVAILABLE with published cadence, never invented. Revolving-loan programs (e.g. SRF) are loans, not grants.",
+ "count": 7,
+ "verification_counts": {
+  "human_verified": 7
+ },
+ "funding_type_counts": {
+  "discretionary_grant": 5,
+  "formula_grant": 1,
+  "revolving_loan": 1
+ },
+ "geography": {
+  "counties": 66,
+  "places": 485,
+  "subdivisions": 1328,
+  "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+  "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+ },
+ "programs": [
+  {
+   "id": "sd-bead-broadband",
+   "state": "SD",
+   "program": "Broadband Equity, Access, and Deployment (BEAD) Program",
+   "agency": "South Dakota Governor's Office of Economic Development",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "BEAD final proposal implementation after NTIA approval",
+   "amount": "Over $72 million to be awarded to subrecipients",
+   "url": "https://news.sd.gov/news?id=news_kb_article_view&sys_id=7cca1b2847b17a90da219464336d439a",
+   "category": "broadband",
+   "evidence_note": "Opened official South Dakota news page dated December 10, 2025: GOED secured over $72 million to be awarded to subrecipients to expand high-speed internet after NTIA approval of South Dakota BEAD final proposal. No application deadline or allowed applicant types stated.",
+   "verification": "human_verified",
+   "category_group": "broadband",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "sd-community-development-block-grants",
+   "state": "SD",
+   "program": "Community Development Block Grants",
+   "agency": "South Dakota Governor's Office of Economic Development",
+   "funding_type": "formula_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "Annual CDBG allocation split into Community Projects, Special Projects, and Urgent Needs accounts",
+   "amount": null,
+   "url": "https://sdgoed.com/program/community-development-block-grants/",
+   "category": "housing/CDBG",
+   "evidence_note": "Opened official GOED page: annual CDBG allocation separated into three accounts for projects including water/wastewater, community centers, workforce training, medical centers and senior centers; deadline is October 1 with no year stated, so deadline is null. Allowed applicant types and amount not stated on opened page.",
+   "verification": "human_verified",
+   "category_group": "housing_cdbg",
+   "funding_label": "Grant (formula)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [
+    {
+     "layer": "beacon:SD",
+     "id": "us-sd-housing-community-cdbg",
+     "title": "South Dakota Governor's Office of Economic Development — Community Development Block Grants",
+     "url": "https://sdgoed.com/program/community-development-block-grants/"
+    }
+   ],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "sd-coordinated-natural-resources-conservation-grants",
+   "state": "SD",
+   "program": "Coordinated Natural Resources Conservation Grants",
+   "agency": "South Dakota Department of Agriculture and Natural Resources, Resource Conservation and Forestry Division",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "Competitive grants awarded twice per calendar year, Spring and Fall; applications by March 1 or October 1",
+   "amount": null,
+   "url": "https://danr.sd.gov/Conservation/Conservation/GrantsandLoans/default.aspx",
+   "category": "agriculture resilience",
+   "evidence_note": "Opened official DANR page: grants for natural resource conservation benefit, any organized conservation district may apply to State Conservation Commission; competitive, limited funding, awarded Spring and Fall with March 1 and October 1 receipt dates. Conservation districts are not in allowed applicant list and no year-specific current deadline or amount is stated.",
+   "verification": "human_verified",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "sd-drinking-water-state-revolving-funding",
+   "state": "SD",
+   "program": "Drinking Water State Revolving Funding",
+   "agency": "South Dakota Department of Agriculture and Natural Resources",
+   "funding_type": "revolving_loan",
+   "eligible_applicants": [
+    "nonprofit"
+   ],
+   "deadline": null,
+   "cadence": "Quarterly applications due on or before January 1, April 1, July 1, and October 1",
+   "amount": null,
+   "url": "https://danr.sd.gov/Funding/EnviromentalFunding/DWRevolvingFunding.aspx",
+   "category": "water SRF",
+   "evidence_note": "Opened official DANR page: Drinking Water SRF established to provide low interest loans; applicant must be a governmental entity with revenue/bond authority or a non-profit corporation with revenue/loan authority. Only nonprofit maps directly. Quarterly month/day deadlines stated without a current ISO date, so deadline is null. This is a loan program on the opened page.",
+   "verification": "human_verified",
+   "category_group": "water_srf",
+   "funding_label": "Loan (revolving / SRF) — not a grant",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "sd-hazard-mitigation-assistance-grants",
+   "state": "SD",
+   "program": "Hazard Mitigation Assistance Grants",
+   "agency": "South Dakota Office of Emergency Management",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "nonprofit"
+   ],
+   "deadline": null,
+   "cadence": "HMGP and HMGP-Post Fire depend on Presidential declarations; FMA annual, deadline typically beginning of December",
+   "amount": null,
+   "url": "https://www.sd.gov/bit?id=kb_article_view&sysparm_article=KB0043384",
+   "category": "EMA/hazard",
+   "evidence_note": "Opened official South Dakota page: FEMA HMA grants to states that provide sub-grants to local governments; eligible applicants can include state and local governments, certain private non-profit organizations, and tribal governments. Only nonprofit maps to allowed list. No exact current deadline or amount stated.",
+   "verification": "human_verified",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "sd-local-infrastructure-improvement-program",
+   "state": "SD",
+   "program": "Local Infrastructure Improvement Program",
+   "agency": "South Dakota Governor's Office of Economic Development",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "county"
+   ],
+   "deadline": null,
+   "cadence": "UNAVAILABLE",
+   "amount": null,
+   "url": "https://sdgoed.com/program/local-infrastructure-improvement/",
+   "category": "rural/small-town infrastructure",
+   "evidence_note": "Opened official GOED page: program provides grants to local development corporations, tribal governments, municipalities, counties, or other political subdivisions for public infrastructure associated with an economic development project. Only county maps directly; municipalities was not translated. No deadline, cadence, or amount cap stated on opened program page.",
+   "verification": "human_verified",
+   "category_group": "rural_community",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "sd-rural-health-transformation-program",
+   "state": "SD",
+   "program": "Rural Health Transformation Program",
+   "agency": "South Dakota Department of Health",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "Five-year program FY2026 through FY2030",
+   "amount": "Approximately $189.4 million in federal funding secured",
+   "url": "https://doh.sd.gov/healthcare-professionals/rural-health/rural-health-transformation/",
+   "category": "health access",
+   "evidence_note": "Opened official South Dakota Department of Health page: five-year Rural Health Transformation Program FY2026-FY2030, approximately $189.4 million federal funding secured, with 2026 grant awards described. No current application deadline or allowed applicant types stated on opened page.",
+   "verification": "human_verified",
+   "category_group": "health",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  }
+ ]
+}

@@ -1,0 +1,210 @@
+{
+ "schema": "icare.state_funding.v1",
+ "platform": "i-CARE GODFirst Edition",
+ "state": "DC",
+ "state_name": "District of Columbia",
+ "state_fips": "11",
+ "as_of": "2026-12-26",
+ "honesty": "Listed/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing deadline = UNAVAILABLE with published cadence, never invented. Revolving-loan programs (e.g. SRF) are loans, not grants.",
+ "count": 8,
+ "verification_counts": {
+  "human_verified": 8
+ },
+ "funding_type_counts": {
+  "mixed": 2,
+  "discretionary_grant": 6
+ },
+ "geography": {
+  "counties": 1,
+  "places": 1,
+  "subdivisions": 1,
+  "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+  "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+ },
+ "programs": [
+  {
+   "agency": "DC Department of Housing and Community Development (DHCD)",
+   "amount": null,
+   "cadence": "annual consolidated RFP",
+   "category": "housing",
+   "deadline": "2027-03-15",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "evidence_note": "Opened official DHCD program page and DHCD solicitations index 2026-12-26; index lists release 12-18-2026 and closing 3-15-2027, so deadline 2027-03-15 is current. Deploys HOME, CDBG, National Housing Trust Fund, Local Rent Supplement Program operating subsidy, 9% LIHTC and DC State LIHTC (hence mixed). Eligible applicants and amount not stated on opened program page.",
+   "funding_type": "mixed",
+   "id": "dc-2027-consolidated-rfp-affordable-housing",
+   "program": "2027 Consolidated Request for Proposals for Affordable Housing Financing and Development Sites",
+   "state": "DC",
+   "url": "https://dhcd.dc.gov/node/1858266/",
+   "verification": "human_verified",
+   "category_group": "housing_cdbg",
+   "funding_label": "Mixed grant + loan",
+   "deadline_label": "2027-03-15",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "agency": "DC Office of the Chief Technology Officer (OCTO)",
+   "amount": "$60.06 million total non-deployment subgrants",
+   "cadence": "competitive subgrant round",
+   "category": "broadband / digital equity",
+   "deadline": null,
+   "eligible_applicants": [
+    "nonprofit"
+   ],
+   "evidence_note": "Opened official OCTO NOFA PDF (updated March 14, 2025; RFA opened March 28, 2025) 2026-12-26. Competitive grants for digital inclusion, affordable high-speed internet access, devices and digital literacy. Eligible applicants include nonprofit organizations, educational institutions, community-based organizations and other entities capable of advancing digital equity. No application deadline stated in opened NOFA, so deadline null.",
+   "funding_type": "discretionary_grant",
+   "id": "dc-bead-non-deployment-digital-equity-projects",
+   "program": "BEAD Program Non-Deployment Digital Equity Projects",
+   "state": "DC",
+   "url": "https://www.techtogetherdc.com/_files/ugd/9d0000_902f2cb3f55341f5ab9d03036fc2d4fa.pdf",
+   "verification": "human_verified",
+   "category_group": "broadband",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "agency": "DC Department of Energy and Environment (DOEE)",
+   "amount": "grant up to 80% of project cost with at least 20% non-federal local match; minimum project budget including match $250,000",
+   "cadence": "two-fiscal-year award process through Project Priority Lists",
+   "category": "water / environment / stormwater",
+   "deadline": null,
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "evidence_note": "Opened official DOEE page 2026-12-26. Receives funding from EPA Clean Water State Revolving Fund but is delivered as a grant. Project categories on opened page: stormwater green infrastructure, stormwater grey infrastructure and sewage infrastructure. Eligible applicant class not clearly stated in allowed categories, so eligible_applicants UNAVAILABLE. Deadline not stated.",
+   "funding_type": "discretionary_grant",
+   "id": "dc-clean-water-construction-grant-program",
+   "program": "Clean Water Construction Grant Program",
+   "state": "DC",
+   "url": "https://doee.dc.gov/service/clean-water-construction-grant-program-resources-funding-applicants",
+   "verification": "human_verified",
+   "category_group": "other",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "agency": "DC Office of the Deputy Mayor for Planning and Economic Development (DMPED)",
+   "amount": "$2,000,000 total funding; awards up to $90,000 (standard up to $70,000 plus optional $20,000 innovation top-up)",
+   "cadence": "fiscal-year competitive RFA",
+   "category": "community / economic development",
+   "deadline": null,
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "evidence_note": "Opened official DMPED RFA PDF 2026-12-26. Eligible applicants are mainly retail/retail-service/child or elder care businesses and arts/humanities nonprofits, subject to corridor, revenue, site-control, jobs and Local Business Enterprise requirements; because the main class is businesses, eligible_applicants UNAVAILABLE with nonprofit arts/humanities eligibility noted here. Submission deadline January 23, 2026 (past), so deadline null.",
+   "funding_type": "discretionary_grant",
+   "id": "dc-fy26-great-streets-retail-grant-program",
+   "program": "FY26 Great Streets Retail Grant Program",
+   "state": "DC",
+   "url": "https://dmped.dc.gov/sites/default/files/dc/sites/dmped/page_content/attachments/Great%20Streets%20RFA%20Amended%201.13.pdf",
+   "verification": "human_verified",
+   "category_group": "rural_community",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "agency": "Executive Office of the Mayor, Mayor's Office of Community Affairs / Serve DC",
+   "amount": "$3,000,000 total funding; maximum award $100,000",
+   "cadence": "annual fiscal-year grant",
+   "category": "community",
+   "deadline": null,
+   "eligible_applicants": [
+    "nonprofit"
+   ],
+   "evidence_note": "Opened official Mayor's Office of Community Affairs presentation PDF 2026-12-26. Eligible: community-based organization with federal 501(c)(3) status and principal place of business in DC, plus good-standing requirements. Priorities: education/childcare, public safety, health care/human services, economic resilience/inclusive opportunity. Application deadline June 15, 2026 (past), so deadline null.",
+   "funding_type": "discretionary_grant",
+   "id": "dc-fy27-community-development-grant",
+   "program": "FY27 Community Development Grant",
+   "state": "DC",
+   "url": "https://communityaffairs.dc.gov/sites/moca/files/dc/sites/moca/publication/attachments/FY27%20Community%20Development%20Grant%20Presentation.pdf",
+   "verification": "human_verified",
+   "category_group": "rural_community",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "agency": "DC Department of Health Care Finance (DHCF)",
+   "amount": "at least two grants of up to $400,000 each",
+   "cadence": "NOFA/RFA-based; anticipated performance period award to September 30, 2027",
+   "category": "health",
+   "deadline": null,
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "evidence_note": "Opened official DHCF NOFA 2026-12-26. Funds health and social services for uninsured DC residents; applicants must be FQHCs or FQHC Look-Alikes serving at least 20% uninsured patients, which does not fit allowed categories, so eligible_applicants UNAVAILABLE. Applications due December 7, 2026 (past as of 2026-12-26), so deadline null; competitive process.",
+   "funding_type": "discretionary_grant",
+   "id": "dc-fy27-fqhc-services-uninsured-residents-grant",
+   "program": "FY27 FQHC Services for Uninsured DC Residents Grant",
+   "state": "DC",
+   "url": "https://communityaffairs.dc.gov/sites/moca/files/dc/sites/moca/publication/attachments/FY27%20FQHC%20Grant%20NOFA.docx",
+   "verification": "human_verified",
+   "category_group": "health",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "agency": "DC Department of Housing and Community Development (DHCD)",
+   "amount": null,
+   "cadence": "rolling",
+   "category": "housing",
+   "deadline": null,
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "evidence_note": "Opened official DHCD page 2026-12-26. Affordable-housing production/preservation financing; DHCD describes itself as a subsidy lender and affordable-housing developers/project sponsors submit financing applications on a rolling basis via QuickBase. Developer/sponsor eligibility does not fit allowed categories, so eligible_applicants UNAVAILABLE. Amount/deadline not stated.",
+   "funding_type": "mixed",
+   "id": "dc-housing-production-trust-fund-open-rfp",
+   "program": "Housing Production Trust Fund Open Request for Proposals (HPTF OpenRFP)",
+   "state": "DC",
+   "url": "https://dhcd.dc.gov/publication/housing-production-trust-fund-hptf-open-request-proposals-rfp-openrfp",
+   "verification": "human_verified",
+   "category_group": "housing_cdbg",
+   "funding_label": "Mixed grant + loan",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "agency": "DC Department of Health (DC Health), Community Health Administration, Family Health Bureau",
+   "amount": "$1,000,000 anticipated available; up to four awards, annual floor $100,000 and ceiling $300,000",
+   "cadence": "NOFA/RFA-based",
+   "category": "health",
+   "deadline": null,
+   "eligible_applicants": [
+    "nonprofit"
+   ],
+   "evidence_note": "Opened official DC Health NOFA PDF 2026-12-26. Eligible: not-for-profit organizations, primary care clinics, FQHCs and birthing facilities (nonprofit mapping partial). Legislative authorization FY27 Budget Support Act of 2026. Application deadline July 22, 2026 (past), so deadline null.",
+   "funding_type": "discretionary_grant",
+   "id": "dc-preterm-birth-reduction-initiative",
+   "program": "Preterm Birth Reduction Initiative",
+   "state": "DC",
+   "url": "https://communityaffairs.dc.gov/sites/moca/files/dc/sites/moca/publication/attachments/FO%23CHA-PTB-6.12.26_NOFA_FINAL.pdf",
+   "verification": "human_verified",
+   "category_group": "health",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  }
+ ]
+}

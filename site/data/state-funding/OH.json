@@ -1,0 +1,190 @@
+{
+ "schema": "icare.state_funding.v1",
+ "platform": "i-CARE GODFirst Edition",
+ "state": "OH",
+ "state_name": "Ohio",
+ "state_fips": "39",
+ "as_of": "2026-12-26",
+ "honesty": "Listed/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing deadline = UNAVAILABLE with published cadence, never invented. Revolving-loan programs (e.g. SRF) are loans, not grants.",
+ "count": 7,
+ "verification_counts": {
+  "human_verified": 7
+ },
+ "funding_type_counts": {
+  "formula_grant": 1,
+  "discretionary_grant": 4,
+  "mixed": 1,
+  "revolving_loan": 1
+ },
+ "geography": {
+  "counties": 88,
+  "places": 1265,
+  "subdivisions": 1607,
+  "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+  "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+ },
+ "programs": [
+  {
+   "id": "oh-cdbg-allocation-program",
+   "state": "OH",
+   "program": "Ohio CDBG Allocation Program",
+   "agency": "Ohio Department of Development",
+   "funding_type": "formula_grant",
+   "eligible_applicants": [
+    "city",
+    "county"
+   ],
+   "deadline": null,
+   "cadence": "biennial; eligible communities divided between even/odd years",
+   "amount": 10910000,
+   "url": "https://development.ohio.gov/home/news-and-events/all-news/2026-0102-Ohio-Communities-Receive-Nearly-11-Million-for-Community-Development-Improvement-Projects",
+   "category": "housing/CDBG",
+   "evidence_note": "Opened official page: allocation grants to HUD non-entitlement cities and counties; amount is the total to 51 communities for 2025.",
+   "verification": "human_verified",
+   "category_group": "housing_cdbg",
+   "funding_label": "Grant (formula)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "oh-ema-hazard-mitigation-grant-program",
+   "state": "OH",
+   "program": "Ohio EMA Hazard Mitigation Grant Program",
+   "agency": "Ohio Emergency Management Agency",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "nonprofit"
+   ],
+   "deadline": null,
+   "cadence": "disaster-dependent",
+   "amount": 902570.53,
+   "url": "https://ema.ohio.gov/mitigation-recovery/mitigation/mitigation-grants/01-hazard-mitigation-grant-program-application-information",
+   "category": "EMA/hazard",
+   "evidence_note": "Opened official page: local communities, eligible private nonprofits and state agencies may apply; amount is projected HMGP funding for DR-4777. Pre-applications were due 2025-01-21, so deadline is null.",
+   "verification": "human_verified",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "oh-h2ohio-agricultural-incentives",
+   "state": "OH",
+   "program": "H2Ohio Agricultural Incentives",
+   "agency": "Ohio Department of Agriculture",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "enrollment periods",
+   "amount": null,
+   "url": "https://dam.assets.ohio.gov/image/upload/v1742922881/h2.ohio.gov/ODA/Program_Practices_Overview_-_WLEB_3.25.25.pdf",
+   "category": "agriculture",
+   "evidence_note": "Opened official program practices overview: per-acre incentives for farmers/producers (e.g., nutrient management $10–$15/acre, overwintering cover $40/acre); enrollment through Aug. 15 with no safe current year in the overview, so deadline and amount are null.",
+   "verification": "human_verified",
+   "category_group": "agriculture",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "oh-housing-development-assistance",
+   "state": "OH",
+   "program": "Ohio Housing Development Assistance Programs",
+   "agency": "Ohio Housing Finance Agency",
+   "funding_type": "mixed",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "competitive funding rounds",
+   "amount": null,
+   "url": "https://ohiohome.org/ppd/hdap.aspx",
+   "category": "housing/CDBG",
+   "evidence_note": "Opened official page: grants and loans from HOME, Ohio Housing Trust Fund and National Housing Trust Fund through Housing Credit Gap Financing, Bond Gap Financing and Housing Development Gap Financing. Developers/owners implied; no permitted types listed.",
+   "verification": "human_verified",
+   "category_group": "housing_cdbg",
+   "funding_label": "Mixed grant + loan",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "oh-residential-broadband-expansion-grant",
+   "state": "OH",
+   "program": "Ohio Residential Broadband Expansion Grant Program",
+   "agency": "Ohio Department of Development / Ohio Broadband Expansion Program Authority",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "competitive rounds",
+   "amount": null,
+   "url": "https://dam.assets.ohio.gov/image/upload/broadband.ohio.gov/2023-10-6-Broadband-ORBEG-Round-2-Application-Guide-Final.pdf",
+   "category": "broadband",
+   "evidence_note": "Opened official Round 2 application guide (2023): grants to broadband providers for residential expansion; the opened guide is an older round and is not presented as a current open round, so deadline and amount are null.",
+   "verification": "human_verified",
+   "category_group": "broadband",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "oh-rural-health-transformation-healthier-ohio",
+   "state": "OH",
+   "program": "Ohio Rural Health Transformation — Healthier Ohio Chronic Disease Prevention and Management",
+   "agency": "Ohio Department of Health",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "competitive solicitation, 2026–2029 program period",
+   "amount": null,
+   "url": "https://gmisportal.odh.ohio.gov/s/fundingopportunity/119cs00000CLXJpAAP/ro27-rural-health-transformation-program-healthier-ohio-communitylevel-chronic-disease-prevention-and-management-20262029?language=en_US",
+   "category": "health",
+   "evidence_note": "Opened official solicitation for community-level chronic disease prevention and management under Ohio's Rural Health Transformation Program; no permitted applicant types, deadline or amount captured on the opened page.",
+   "verification": "human_verified",
+   "category_group": "health",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "oh-water-pollution-control-loan-fund",
+   "state": "OH",
+   "program": "Ohio EPA Water Pollution Control Loan Fund",
+   "agency": "Ohio Environmental Protection Agency, Division of Environmental and Financial Assistance",
+   "funding_type": "revolving_loan",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "annual program year (Jan. 1–Dec. 31)",
+   "amount": null,
+   "url": "http://dam.assets.ohio.gov/image/upload/epa.ohio.gov/Portals/29/documents/ofa/2026-WPCLF-PMP-FINAL-combined.pdf",
+   "category": "water SRF",
+   "evidence_note": "Opened official 2026 Program Management Plan: low-interest revolving LOANS, with principal forgiveness available for qualifying communities — the base instrument is a loan, not a grant. No clean general permitted-applicant list in the opened excerpts.",
+   "verification": "human_verified",
+   "category_group": "water_srf",
+   "funding_label": "Loan (revolving / SRF) — not a grant",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  }
+ ]
+}

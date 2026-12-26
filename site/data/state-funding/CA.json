@@ -1,0 +1,199 @@
+{
+ "schema": "icare.state_funding.v1",
+ "platform": "i-CARE GODFirst Edition",
+ "state": "CA",
+ "state_name": "California",
+ "state_fips": "06",
+ "as_of": "2026-12-26",
+ "honesty": "Listed/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing deadline = UNAVAILABLE with published cadence, never invented. Revolving-loan programs (e.g. SRF) are loans, not grants.",
+ "count": 7,
+ "verification_counts": {
+  "human_verified": 7
+ },
+ "funding_type_counts": {
+  "formula_grant": 2,
+  "mixed": 1,
+  "discretionary_grant": 4
+ },
+ "geography": {
+  "counties": 58,
+  "places": 1618,
+  "subdivisions": 404,
+  "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+  "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+ },
+ "programs": [
+  {
+   "id": "ca-bead-program",
+   "state": "CA",
+   "program": "Broadband Equity, Access, and Deployment Program (BEAD)",
+   "agency": "California Public Utilities Commission",
+   "funding_type": "formula_grant",
+   "eligible_applicants": [
+    "Tribes",
+    "Municipalities",
+    "Counties",
+    "Electric utilities",
+    "Nonprofit private entities",
+    "For-profit private entities"
+   ],
+   "deadline": null,
+   "cadence": "State subgrantee selection rounds (registration/application as announced)",
+   "amount": "$1.86 billion state BEAD allocation (approximate)",
+   "url": "https://www.cpuc.ca.gov/beadprogram",
+   "category": "broadband",
+   "evidence_note": "Opened official CPUC page 2026-12-26 stating California allocated approximately $1.86 billion and listing entity types eligible to register/apply. No current application deadline stated on page.",
+   "verification": "human_verified",
+   "category_group": "broadband",
+   "funding_label": "Grant (formula)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "ca-community-development-block-grant",
+   "state": "CA",
+   "program": "Community Development Block Grant Program (CDBG)",
+   "agency": "California Department of Housing and Community Development",
+   "funding_type": "formula_grant",
+   "eligible_applicants": [
+    "Non-entitlement jurisdictions: cities under 50,000 population",
+    "Counties under 200,000 population in unincorporated areas not in HUD entitlement",
+    "Non-federally recognized Native American communities and Colonias as partners with eligible jurisdictions"
+   ],
+   "deadline": null,
+   "cadence": "Annual allocation; Planning and Technical Assistance through annual NOFA",
+   "amount": null,
+   "url": "https://www.hcd.ca.gov/funding/cdbg",
+   "category": "housing/CDBG",
+   "evidence_note": "Opened official HCD page 2026-12-26. State receives federal CDBG allocation and makes grants varying by annual allocation and activity limits; no single current amount/deadline on page.",
+   "verification": "human_verified",
+   "category_group": "housing_cdbg",
+   "funding_label": "Grant (formula)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "ca-drinking-water-state-revolving-fund",
+   "state": "CA",
+   "program": "Drinking Water State Revolving Fund (DWSRF)",
+   "agency": "California State Water Resources Control Board",
+   "funding_type": "mixed",
+   "eligible_applicants": [
+    "Publicly owned community water systems (counties, cities, districts)",
+    "Privately owned community water systems",
+    "Nonprofit or publicly owned non-community water systems"
+   ],
+   "deadline": null,
+   "cadence": "Annual Intended Use Plan cycle",
+   "amount": null,
+   "url": "https://www.waterboards.ca.gov/drinking_water/services/funding/SRF.html",
+   "category": "drought/water SRF",
+   "evidence_note": "Opened official Water Boards page 2026-12-26: low-interest loans plus grants/principal forgiveness may be available for small disadvantaged/severely disadvantaged and certain small communities; interest at half of recent GO bond rate, common construction term 30 years. Loan vs grant distinguished: primarily revolving loans with subsidy for qualifying communities.",
+   "verification": "human_verified",
+   "category_group": "water_srf",
+   "funding_label": "Mixed grant + loan",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "ca-hazard-mitigation-grant-program",
+   "state": "CA",
+   "program": "Hazard Mitigation Grant Program (HMGP)",
+   "agency": "California Governor's Office of Emergency Services (Cal OES)",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "Opens after a presidential disaster declaration; possibly multiple opportunities per year",
+   "amount": null,
+   "url": "https://www.caloes.ca.gov/office-of-the-director/operations/recovery-directorate/hazard-mitigation/hm-grant-opportunities/hma-hmgp/",
+   "category": "EMA/hazard mitigation",
+   "evidence_note": "Opened official Cal OES page 2026-12-26: 75% federal share, 25% jurisdiction match, reimbursement-based. Page did not state eligible applicant types, so UNAVAILABLE; no current amount or deadline stated (2024 prioritization under $5M not used as current amount).",
+   "verification": "human_verified",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "ca-healthy-soils-program",
+   "state": "CA",
+   "program": "Healthy Soils Program",
+   "agency": "California Department of Food and Agriculture, Office of Agricultural Resilience and Sustainability",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "Individual farmers/ranchers age 18+ as sole proprietors, single-member LLCs, or lessees",
+    "Agricultural businesses and shared-property entities including nonprofit public-benefit corporations",
+    "California Native American Tribes federally recognized or on the California Tribal Consultation List"
+   ],
+   "deadline": null,
+   "cadence": "Block-grant model: Block Grant Recipients run their own solicitations; contacts to be posted starting January 2027",
+   "amount": "Up to $150,000 per on-farm project per cycle; cap $75,000 per practice",
+   "url": "https://www.cdfa.ca.gov/oars/healthysoils/docs/how_to_participate_in_hsp.pdf",
+   "category": "agriculture",
+   "evidence_note": "Opened official CDFA January 2026 guidance PDF 2026-12-26. Program now operates through Block Grant Recipients who solicit producers; no single statewide deadline stated.",
+   "verification": "human_verified",
+   "category_group": "agriculture",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "ca-tribal-wildfire-resilience-grants",
+   "state": "CA",
+   "program": "Tribal Wildfire Resilience Grants",
+   "agency": "CAL FIRE",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "California Native American tribes"
+   ],
+   "deadline": "2027-01-20",
+   "cadence": "2026 solicitation; concept stage closed, invited full applications due noon 2027-01-20",
+   "amount": "$10 million Prop 4 funding in 2026 solicitation",
+   "url": "https://www.fire.ca.gov/what-we-do/grants/tribal-wildfire-resilience",
+   "category": "tribal community development / wildfire",
+   "evidence_note": "Opened official CAL FIRE page 2026-12-26. Deadline applies to invited proposals only; concept solicitation already closed.",
+   "verification": "human_verified",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "2027-01-20",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "ca-wildfire-prevention-grants",
+   "state": "CA",
+   "program": "Wildfire Prevention Grants",
+   "agency": "CAL FIRE",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "Periodic solicitations; Prop 4 solicitation closed as of page check",
+   "amount": "Up to $70 million in Prop 4 solicitation; recommended project amount $950,000 or less",
+   "url": "https://www.fire.ca.gov/what-we-do/grants/wildfire-prevention-grants",
+   "category": "wildfire/watershed",
+   "evidence_note": "Opened official CAL FIRE page 2026-12-26. Page did not state eligible applicant types, so UNAVAILABLE; amounts are solicitation pool and recommended project size, not a current open deadline.",
+   "verification": "human_verified",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  }
+ ]
+}

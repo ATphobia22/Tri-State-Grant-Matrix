@@ -1,0 +1,175 @@
+{
+ "schema": "icare.state_funding.v1",
+ "platform": "i-CARE GODFirst Edition",
+ "state": "NM",
+ "state_name": "New Mexico",
+ "state_fips": "35",
+ "as_of": "2026-12-26",
+ "honesty": "Listed/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing deadline = UNAVAILABLE with published cadence, never invented. Revolving-loan programs (e.g. SRF) are loans, not grants.",
+ "count": 6,
+ "verification_counts": {
+  "human_verified": 6
+ },
+ "funding_type_counts": {
+  "formula_grant": 3,
+  "revolving_loan": 1,
+  "discretionary_grant": 2
+ },
+ "geography": {
+  "counties": 33,
+  "places": 528,
+  "subdivisions": 130,
+  "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+  "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+ },
+ "programs": [
+  {
+   "id": "nm-bead-program",
+   "state": "NM",
+   "program": "Broadband Equity, Access, and Deployment (BEAD) Program",
+   "agency": "New Mexico Office of Broadband Access and Expansion",
+   "funding_type": "formula_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "Not currently accepting BEAD applications; Final Proposal approved Jan. 27, 2026",
+   "amount": "New Mexico allocated $675 million; approximately $382 million awarded across 31 projects; remaining $293 million pending NTIA guidance",
+   "url": "https://connect.nm.gov/bead.html",
+   "category": "broadband",
+   "evidence_note": "Opened official Connect NM BEAD page 2026-12-26. Applicant eligibility not stated (recipient list not used as eligibility), so UNAVAILABLE.",
+   "verification": "human_verified",
+   "category_group": "broadband",
+   "funding_label": "Grant (formula)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "nm-community-development-block-grant",
+   "state": "NM",
+   "program": "Community Development Block Grant",
+   "agency": "New Mexico Department of Finance and Administration",
+   "funding_type": "formula_grant",
+   "eligible_applicants": [
+    "All counties",
+    "Incorporated municipalities",
+    "New Mexico Mortgage Finance Authority"
+   ],
+   "deadline": null,
+   "cadence": "Annual application cycle; 2025 threshold requirements due Apr. 18, 2025 (past)",
+   "amount": "Maximum request $500,000 without certified cost estimates (2025 instructions)",
+   "url": "https://nmdfa.state.nm.us/wp-content/uploads/2026/05/CDBG-2025-Application-Instructions.pdf",
+   "category": "housing/CDBG",
+   "evidence_note": "Opened official DFA 2025 application instructions PDF 2026-12-26. Entitlement cities Albuquerque, Farmington, Las Cruces, Rio Rancho, Santa Fe and Indian Pueblos/Tribes receive HUD funding directly and are ineligible for state program. 10% of annual CDBG allocated to designated Colonias projects.",
+   "verification": "human_verified",
+   "category_group": "housing_cdbg",
+   "funding_label": "Grant (formula)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "nm-drinking-water-state-revolving-loan-fund",
+   "state": "NM",
+   "program": "Drinking Water State Revolving Loan Fund (DWSRLF)",
+   "agency": "New Mexico Environment Department with New Mexico Finance Authority",
+   "funding_type": "revolving_loan",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "Pre-applications scored and ranked; quarterly Priority List; NMFA invites fundable applicants to final loan application",
+   "amount": null,
+   "url": "https://www.env.nm.gov/drinking_water/infrastructure-projects-and-funding/",
+   "category": "drought/water SRF",
+   "evidence_note": "Opened official NMED page 2026-12-26: DWSRLF loans coordinated NMED/NMFA, IIJA funds 2022-2027 flow through program, NMFA determines potential subsidy amount. Page does not enumerate applicant types, so UNAVAILABLE; classified revolving_loan because opened page frames assistance as loans with subsidy determined case-by-case.",
+   "verification": "human_verified",
+   "category_group": "water_srf",
+   "funding_label": "Loan (revolving / SRF) — not a grant",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "nm-hazard-mitigation-grant-program",
+   "state": "NM",
+   "program": "Hazard Mitigation Grant Program (HMGP)",
+   "agency": "New Mexico Department of Homeland Security and Emergency Management",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "Local governments",
+    "Municipal governments",
+    "Tribal nations",
+    "State agencies",
+    "Quasi-governmental agencies",
+    "Non-profit organizations"
+   ],
+   "deadline": null,
+   "cadence": "Only following a Presidential Disaster Declaration in which the state requests HMGP funding",
+   "amount": null,
+   "url": "https://www.dhsem.nm.gov/recovery/hazard-mitigation-grant-program-hmgp/",
+   "category": "EMA/hazard mitigation",
+   "evidence_note": "Opened official DHSEM page 2026-12-26. FEMA up to 75% federal share; individuals/businesses may not apply directly but may be sponsored. Amount is a percentage of disaster assistance, no fixed pool stated.",
+   "verification": "human_verified",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "nm-specialty-crop-block-grant-program",
+   "state": "NM",
+   "program": "Specialty Crop Block Grant Program",
+   "agency": "New Mexico Department of Agriculture (Elevate NM Ag)",
+   "funding_type": "formula_grant",
+   "eligible_applicants": [
+    "Individuals",
+    "Non-federal entities"
+   ],
+   "deadline": "2027-02-14",
+   "cadence": "Annual; proposals to NMDA due Feb. 14, 2027 by 5:00 p.m. MT",
+   "amount": null,
+   "url": "https://www.elevatenmag.com/specialty-crop-block-grant-program/",
+   "category": "agriculture",
+   "evidence_note": "Opened official NMDA-linked Elevate NM Ag page 2026-12-26 (updated 2026-12-01). Page warns USDA 2027 updates may affect requirements and updated deadlines will be posted; amount not stated.",
+   "verification": "human_verified",
+   "category_group": "agriculture",
+   "funding_label": "Grant (formula)",
+   "deadline_label": "2027-02-14",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "nm-volunteer-fire-assistance-grant",
+   "state": "NM",
+   "program": "Volunteer Fire Assistance Grant",
+   "agency": "New Mexico Energy, Minerals and Natural Resources Department, Forestry Division",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "Municipalities serving rural communities under 10,000 people",
+    "Counties serving rural communities under 10,000 people",
+    "Tribes serving rural communities under 10,000 people"
+   ],
+   "deadline": null,
+   "cadence": "Requests for proposals/grants as announced; FY26 fact sheet referenced",
+   "amount": "Maximum $25,000 per qualifying fire department per year",
+   "url": "https://www.emnrd.nm.gov/sfd/volunteer-fire-assistance-vfa-grant/",
+   "category": "wildfire / rural fire capacity",
+   "evidence_note": "Opened official EMNRD page 2026-12-26 (crawl 2026-12-25). USDA Forest Service funded; 10% cost-share match using state/local funds only. No current deadline stated.",
+   "verification": "human_verified",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  }
+ ]
+}

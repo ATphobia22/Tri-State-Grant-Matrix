@@ -1,0 +1,215 @@
+{
+ "schema": "icare.state_funding.v1",
+ "platform": "i-CARE GODFirst Edition",
+ "state": "DE",
+ "state_name": "Delaware",
+ "state_fips": "10",
+ "as_of": "2026-12-26",
+ "honesty": "Listed/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing deadline = UNAVAILABLE with published cadence, never invented. Revolving-loan programs (e.g. SRF) are loans, not grants.",
+ "count": 8,
+ "verification_counts": {
+  "human_verified": 4,
+  "listed": 4
+ },
+ "funding_type_counts": {
+  "discretionary_grant": 3,
+  "mixed": 3,
+  "credit": 1,
+  "formula_grant": 1
+ },
+ "geography": {
+  "counties": 3,
+  "places": 79,
+  "subdivisions": 27,
+  "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+  "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+ },
+ "programs": [
+  {
+   "id": "de-bead",
+   "state": "DE",
+   "program": "Broadband Equity, Access, and Deployment (BEAD) Program",
+   "agency": "Delaware Broadband Office, Department of Technology and Information",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "revised Final Proposal approved March 2026; supplemental challenge round 2026-2027",
+   "amount": "Delaware share $107 million",
+   "url": "https://broadband.delaware.gov/bead/",
+   "category": "broadband",
+   "evidence_note": "Opened official page: $107 million share, selected subgrantees Verizon Delaware LLC and Comcast; challenge process through 1/27/27 is not a grant deadline; nondeployment funds on hold pending NTIA guidance.",
+   "verification": "human_verified",
+   "category_group": "broadband",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "de-cdbg",
+   "state": "DE",
+   "program": "Community Development Block Grant",
+   "agency": "Delaware State Housing Authority / Housing Delaware",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "county",
+    "town"
+   ],
+   "deadline": null,
+   "cadence": "annual applications in Kent and Sussex Counties only",
+   "amount": null,
+   "url": "https://www.destatehousing.com/community-benefit/",
+   "category": "housing_cdbg",
+   "evidence_note": "Opened Housing Delaware page: Kent/Sussex only; towns, municipalities and local/county governments eligible; FY26 package linked, exact current deadline not stated on page.",
+   "verification": "human_verified",
+   "category_group": "housing_cdbg",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "de-community-water-quality-improvement",
+   "state": "DE",
+   "program": "Community Water Quality Improvement Grants",
+   "agency": "Department of Natural Resources and Environmental Control (DNREC)",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "nonprofit"
+   ],
+   "deadline": null,
+   "cadence": "competitive; annually determined CWSRF set-aside",
+   "amount": "Awards $25,000-$75,000 per project (per official news snippets)",
+   "url": "https://dnrec.delaware.gov/environmental-finance/community-water-quality-improvement/",
+   "category": "water_srf",
+   "evidence_note": "Listed from official search results (page open rate-limited): non-profit organizations, conservation districts, community organizations and HOAs; 2026 deadlines passed; grant set-aside, not SRF loan.",
+   "verification": "listed",
+   "category_group": "water_quality_grant",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "de-drinking-water-srf",
+   "state": "DE",
+   "program": "Drinking Water State Revolving Fund",
+   "agency": "Department of Health and Social Services, Division of Public Health, with DNREC",
+   "funding_type": "mixed",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "annual Intended Use Plan / Project Priority List",
+   "amount": null,
+   "url": "https://documents.dnrec.delaware.gov/Environmental-Finance/SRF/DWSRF-FFY2026-IUP-DRAFT.pdf",
+   "category": "water_srf",
+   "evidence_note": "Listed from official FFY2026 IUP draft snippet: low-interest loans to community water systems with principal forgiveness/subsidization for qualifying projects; water-system eligibility not mapped to enum.",
+   "verification": "listed",
+   "category_group": "water_srf",
+   "funding_label": "Mixed grant + loan",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "de-historic-preservation-tax-credit",
+   "state": "DE",
+   "program": "Historic Preservation Tax Credit Program",
+   "agency": "Division of Historical and Cultural Affairs, State Historic Preservation Office",
+   "funding_type": "credit",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "ongoing online portal applications",
+   "amount": null,
+   "url": "https://history.delaware.gov/preservation/taxcredit",
+   "category": "historic_preservation",
+   "evidence_note": "Opened official page: tax credits for rehabilitation of National Register-listed/contributing properties meeting Secretary Standards; percentage/cap figures from FAQ/comparison snippets not on opened page, so amount null and eligibility UNAVAILABLE.",
+   "verification": "human_verified",
+   "category_group": "historic_preservation",
+   "funding_label": "Tax credit / credit",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "de-housing-development-fund",
+   "state": "DE",
+   "program": "Housing Development Fund",
+   "agency": "Delaware State Housing Authority / Housing Delaware",
+   "funding_type": "mixed",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "ongoing financing",
+   "amount": null,
+   "url": "https://business.delaware.gov/how-it-works/",
+   "category": "housing_cdbg",
+   "evidence_note": "Listed from Division of Small Business overview snippet: state housing trust fund financing developers of affordable housing with loans and grants; overview-page URL, developer eligibility does not map to enum.",
+   "verification": "listed",
+   "category_group": "housing_cdbg",
+   "funding_label": "Mixed grant + loan",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "de-municipal-street-aid",
+   "state": "DE",
+   "program": "Municipal Street Aid Fund",
+   "agency": "Department of Transportation (distributions computed) / State Treasurer",
+   "funding_type": "formula_grant",
+   "eligible_applicants": [
+    "city",
+    "town"
+   ],
+   "deadline": null,
+   "cadence": "annual formula distribution",
+   "amount": null,
+   "url": "https://legis.delaware.gov:443/json/BillDetail/GenerateHtmlDocument?legislationId=26482&legislationTypeId=1&docTypeId=2&legislationName=HB367",
+   "category": "municipal_infrastructure",
+   "evidence_note": "Listed from official legislation document: municipality means incorporated city or town with street responsibilities; formula evidence 40% population / 60% mileage; bill-document URL, current appropriation not confirmed.",
+   "verification": "listed",
+   "category_group": "rural_community",
+   "funding_label": "Grant (formula)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "de-water-pollution-control-revolving-fund",
+   "state": "DE",
+   "program": "Delaware Water Pollution Control Revolving Fund (Clean Water SRF)",
+   "agency": "DNREC Environmental Finance Office",
+   "funding_type": "mixed",
+   "eligible_applicants": [
+    "nonprofit"
+   ],
+   "deadline": null,
+   "cadence": "annual Project Priority List; Notices of Intent each January and summer update",
+   "amount": null,
+   "url": "https://dnrec.delaware.gov/environmental-finance/revolving-fund/",
+   "category": "water_srf",
+   "evidence_note": "Opened DNREC page: low-interest loans and grants to municipalities, private organizations, nonprofit organizations and private individuals; fiscal year July 1-June 30.",
+   "verification": "human_verified",
+   "category_group": "water_srf",
+   "funding_label": "Mixed grant + loan",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  }
+ ]
+}

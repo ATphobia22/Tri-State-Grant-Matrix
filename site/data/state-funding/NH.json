@@ -1,0 +1,198 @@
+{
+ "schema": "icare.state_funding.v1",
+ "platform": "i-CARE GODFirst Edition",
+ "state": "NH",
+ "state_name": "New Hampshire",
+ "state_fips": "33",
+ "as_of": "2026-12-26",
+ "honesty": "Listed/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing deadline = UNAVAILABLE with published cadence, never invented. Revolving-loan programs (e.g. SRF) are loans, not grants.",
+ "count": 7,
+ "verification_counts": {
+  "human_verified": 6,
+  "listed": 1
+ },
+ "funding_type_counts": {
+  "revolving_loan": 2,
+  "discretionary_grant": 4,
+  "mixed": 1
+ },
+ "geography": {
+  "counties": 10,
+  "places": 100,
+  "subdivisions": 260,
+  "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+  "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+ },
+ "programs": [
+  {
+   "id": "nh-affordable-housing-fund",
+   "state": "NH",
+   "program": "Affordable Housing Fund",
+   "agency": "New Hampshire Housing Finance Authority (NH Housing)",
+   "funding_type": "revolving_loan",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "application/RFP dependent; combined with HOME and other funds",
+   "amount": null,
+   "url": "https://www.nhhousing.org/development-management/other-programs/",
+   "category": "housing_cdbg",
+   "evidence_note": "Opened NH Housing page: AHF created 1988, true revolving loan fund replenished by repayments, bond fees/earnings and appropriations; eligible applicant types not stated on opened page.",
+   "verification": "human_verified",
+   "category_group": "housing_cdbg",
+   "funding_label": "Loan (revolving / SRF) — not a grant",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "nh-bead",
+   "state": "NH",
+   "program": "Broadband Equity, Access, and Deployment (BEAD) Supplemental Deployment",
+   "agency": "Department of Business and Economic Affairs, Office of Broadband Initiatives",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "supplemental deployment: challenge process, then second Benefit of the Bargain round",
+   "amount": null,
+   "url": "https://www.nheconomy.com/office-of-broadband-initiatives/bead/titled-bead-supplemental-deployment",
+   "category": "broadband",
+   "evidence_note": "Opened official page: challenge window Dec 14, 2026-Jan 28, 2027 is not a grant deadline; eligible challengers (providers, local governments, nonprofits) not used as grant eligibility; grant round guidance forthcoming.",
+   "verification": "human_verified",
+   "category_group": "broadband",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "nh-cdbg",
+   "state": "NH",
+   "program": "Community Development Block Grant",
+   "agency": "Community Development Finance Authority (CDFA)",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "county",
+    "city",
+    "town"
+   ],
+   "deadline": "2027-01-25",
+   "cadence": "2027 rounds: Housing/Public Facilities due Jan 25 and Jul 26, 2027; Economic Development rolling Jan 1-Jun 30, 2027",
+   "amount": null,
+   "url": "https://nhcdfa.org/cdfa-announces-2027-deadlines/",
+   "category": "housing_cdbg",
+   "evidence_note": "Opened CDFA 2027 deadlines page dated 2026-12-14: resources awarded directly to NH cities, towns and counties, often sub-granted to nonprofits; nearest current deadline 2027-01-25.",
+   "verification": "human_verified",
+   "category_group": "housing_cdbg",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "2027-01-25",
+   "existing_refs": [
+    {
+     "layer": "ledger-source",
+     "id": "state.NH.cdfa.funding-and-deadlines",
+     "title": "New Hampshire Community Development Finance Authority 2027 Funding and Deadlines",
+     "url": "https://nhcdfa.org/cdfa-announces-2027-deadlines/"
+    }
+   ],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "nh-clean-water-srf",
+   "state": "NH",
+   "program": "Clean Water State Revolving Fund",
+   "agency": "Department of Environmental Services",
+   "funding_type": "revolving_loan",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "annual Intended Use Plan cycles",
+   "amount": null,
+   "url": "https://www.des.nh.gov/business-and-community/loans-and-grants/clean-water-state-revolving-fund",
+   "category": "water_srf",
+   "evidence_note": "Opened DES page: CWSRF loan recipients, disbursement and federal provisions; staging-domain deadline/amount figures not used; eligible enum types not stated on opened page.",
+   "verification": "human_verified",
+   "category_group": "water_srf",
+   "funding_label": "Loan (revolving / SRF) — not a grant",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "nh-disaster-relief-assistance",
+   "state": "NH",
+   "program": "Disaster Relief Assistance for Municipalities",
+   "agency": "Department of Safety, Division of Homeland Security and Emergency Management",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "disaster-dependent",
+   "amount": "State aid not to exceed 50% of non-federal share of eligible FEMA public assistance / hazard mitigation projects (per rule evidence)",
+   "url": "https://gc.nh.gov/rules/adoptions/adoptions/Effective Adopted Rules as Filed - Awaiting Certification/14642 (NN 2026-91) Disaster Relief Assistance for Municipalities Saf-H 300 eff 6-30-26.pdf",
+   "category": "flood_mitigation",
+   "evidence_note": "Listed from adopted rule Saf-H 300 (eff. 2026-06-30) search evidence: applicant means NH municipality, no enum type; rule PDF URL, no program page confirmed.",
+   "verification": "listed",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "nh-drinking-water-srf",
+   "state": "NH",
+   "program": "Drinking Water State Revolving Fund",
+   "agency": "Department of Environmental Services",
+   "funding_type": "mixed",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "loan application / Governor and Council approval process",
+   "amount": null,
+   "url": "https://www.des.nh.gov/business-and-community/loans-and-grants/drinking-water-state-revolving-fund",
+   "category": "water_srf",
+   "evidence_note": "Opened DES page: DWSRF loans, 1% construction interest, disadvantaged systems may receive principal forgiveness subsidies, hence mixed; water-system eligibility not mapped to enum.",
+   "verification": "human_verified",
+   "category_group": "water_srf",
+   "funding_label": "Mixed grant + loan",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "nh-lchip-grants",
+   "state": "NH",
+   "program": "Land and Community Heritage Investment Program (LCHIP) Grants",
+   "agency": "Land and Community Heritage Investment Program (independent state authority)",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "nonprofit"
+   ],
+   "deadline": null,
+   "cadence": "one grant round per calendar year (per schedule evidence)",
+   "amount": null,
+   "url": "https://lchip.org/general-overview/",
+   "category": "historic_preservation",
+   "evidence_note": "Opened LCHIP overview: matching grants for preservation planning, historic rehabilitation and land conservation; eligible municipality/political subdivision or publicly supported nonprofit corporation; amount/deadline not on opened page.",
+   "verification": "human_verified",
+   "category_group": "historic_preservation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  }
+ ]
+}

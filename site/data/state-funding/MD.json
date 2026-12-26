@@ -1,0 +1,190 @@
+{
+ "schema": "icare.state_funding.v1",
+ "platform": "i-CARE GODFirst Edition",
+ "state": "MD",
+ "state_name": "Maryland",
+ "state_fips": "24",
+ "as_of": "2026-12-26",
+ "honesty": "Listed/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing deadline = UNAVAILABLE with published cadence, never invented. Revolving-loan programs (e.g. SRF) are loans, not grants.",
+ "count": 7,
+ "verification_counts": {
+  "listed": 2,
+  "human_verified": 5
+ },
+ "funding_type_counts": {
+  "discretionary_grant": 6,
+  "mixed": 1
+ },
+ "geography": {
+  "counties": 24,
+  "places": 536,
+  "subdivisions": 290,
+  "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+  "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+ },
+ "programs": [
+  {
+   "id": "md-bead",
+   "state": "MD",
+   "program": "Broadband Equity, Access, and Deployment (BEAD) Program",
+   "agency": "Department of Housing and Community Development, Office of Statewide Broadband",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "implementation phase; no active infrastructure grant round in snippet",
+   "amount": null,
+   "url": "https://dhcd.maryland.gov:443/infrastructure/internet-access/broadband-equity-access-and-deployment",
+   "category": "broadband",
+   "evidence_note": "Listed from official search results: BEAD federal funding for planning, deployment and adoption; supplemental challenge process Dec 2026-Jan 2027 is not a grant deadline and challenge eligibility not used.",
+   "verification": "listed",
+   "category_group": "broadband",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "md-cdbg",
+   "state": "MD",
+   "program": "Community Development Block Grant Program",
+   "agency": "Department of Housing and Community Development (DHCD)",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "county",
+    "city",
+    "town"
+   ],
+   "deadline": null,
+   "cadence": "Community Development competitive applications once a year; Special Projects throughout year after written approval",
+   "amount": null,
+   "url": "https://dhcd.maryland.gov/neighborhood-revitalization/community-development-funding/community-development-block-grant-program",
+   "category": "housing_cdbg",
+   "evidence_note": "Opened DHCD page: units of general local government in non-entitlement jurisdictions; page asks whether your county, city or town is eligible; no current deadline/amount stated.",
+   "verification": "human_verified",
+   "category_group": "housing_cdbg",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "md-community-legacy",
+   "state": "MD",
+   "program": "Community Legacy Program",
+   "agency": "Department of Housing and Community Development, State Revitalization Programs",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "annual rounds in designated Sustainable Communities",
+   "amount": "FY2028 Community Legacy capital amount $8 million (per guidelines)",
+   "url": "https://DHCD.maryland.gov/Communities/Documents/SRP/Program-Guidelines.pdf",
+   "category": "municipal_infrastructure",
+   "evidence_note": "Listed from official guidelines PDF snippet: local governments, groups of local governments and community development organizations eligible (no enum type); guidelines deadline 2026-08-06 passed.",
+   "verification": "listed",
+   "category_group": "rural_community",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "md-comprehensive-flood-management",
+   "state": "MD",
+   "program": "Comprehensive Flood Management Grant Program",
+   "agency": "Maryland Department of the Environment (MDE)",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "county"
+   ],
+   "deadline": null,
+   "cadence": "annual solicitation typically December 1-January 31",
+   "amount": "Up to 75% of project cost without federal funds; with federal funds, up to 50% of nonfederal share",
+   "url": "https://mde.maryland.gov/programs/Water/StormwaterManagementProgram/Pages/floodmgmt.aspx",
+   "category": "flood_mitigation",
+   "evidence_note": "Opened production MDE page via MWIFA link: only county and municipal governments eligible; exact current-cycle deadline not stated, so deadline null despite typical Dec 1-Jan 31 window.",
+   "verification": "human_verified",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "md-historic-preservation-capital",
+   "state": "MD",
+   "program": "Historic Preservation Capital Grant Program",
+   "agency": "Maryland Historical Trust",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "nonprofit"
+   ],
+   "deadline": null,
+   "cadence": "annual: application opens February, deadline March, awards June",
+   "amount": "$1 million in funding; applicants may request up to $150,000; 1:1 cash match required for applicants other than nonprofits",
+   "url": "https://mht.prod.maryland.gov/funding/historic-preservation-capital-grant-program",
+   "category": "historic_preservation",
+   "evidence_note": "Opened official page: nonprofit organizations, local governments, businesses and individuals eligible; only month-level timeline stated, so deadline null.",
+   "verification": "human_verified",
+   "category_group": "historic_preservation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "md-macs",
+   "state": "MD",
+   "program": "Maryland Agricultural Water Quality Cost-Share Program (MACS)",
+   "agency": "Maryland Department of Agriculture",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "ongoing via soil conservation districts",
+   "amount": "Grants covering up to 87.5% of eligible best management practice costs",
+   "url": "https://mda.maryland.gov/resource_conservation/Pages/macs.aspx",
+   "category": "agriculture",
+   "evidence_note": "Opened official page: grants to farmers (not in allowed enum) for erosion, nutrient and water-quality practices; no deadline stated.",
+   "verification": "human_verified",
+   "category_group": "agriculture",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "md-mwifa-revolving-loan-funds",
+   "state": "MD",
+   "program": "Water Quality and Drinking Water Revolving Loan Funds (MWIFA)",
+   "agency": "Maryland Water Infrastructure Financing Administration within MDE",
+   "funding_type": "mixed",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "annual Intended Use Plan / Project Priority List cycles",
+   "amount": null,
+   "url": "https://mde.maryland.gov/programs/water/wqfa/pages/index.aspx",
+   "category": "water_srf",
+   "evidence_note": "Opened MWIFA page: low-interest loans, loan forgiveness and grant funding for water quality, drinking water and stormwater capital projects; loan programs described for local governments, no enum type stated.",
+   "verification": "human_verified",
+   "category_group": "water_srf",
+   "funding_label": "Mixed grant + loan",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  }
+ ]
+}

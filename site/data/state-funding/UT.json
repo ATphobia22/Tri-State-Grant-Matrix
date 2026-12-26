@@ -1,0 +1,183 @@
+{
+ "schema": "icare.state_funding.v1",
+ "platform": "i-CARE GODFirst Edition",
+ "state": "UT",
+ "state_name": "Utah",
+ "state_fips": "49",
+ "as_of": "2026-12-26",
+ "honesty": "Listed/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing deadline = UNAVAILABLE with published cadence, never invented. Revolving-loan programs (e.g. SRF) are loans, not grants.",
+ "count": 6,
+ "verification_counts": {
+  "human_verified": 6
+ },
+ "funding_type_counts": {
+  "formula_grant": 2,
+  "mixed": 1,
+  "discretionary_grant": 3
+ },
+ "geography": {
+  "counties": 29,
+  "places": 334,
+  "subdivisions": 93,
+  "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+  "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+ },
+ "programs": [
+  {
+   "id": "ut-broadband-infrastructure-grant-bead",
+   "state": "UT",
+   "program": "Broadband Infrastructure Grant (BIG) / BEAD Benefit of the Bargain",
+   "agency": "Utah Broadband Center",
+   "funding_type": "formula_grant",
+   "eligible_applicants": [
+    "Telecommunications providers",
+    "Cooperatives",
+    "Nonprofit organizations",
+    "Utility companies",
+    "Public-private partnerships",
+    "Local government entities",
+    "Tribal governments"
+   ],
+   "deadline": null,
+   "cadence": "Benefit of the Bargain round applications due July 10, 2025 (past); registration/pre-application required",
+   "amount": "Utah awarded $317,399,742 in BEAD funding",
+   "url": "https://connecting.utah.gov/wp-content/uploads/Benefit-of-the-Bargain-BIG-BEAD-Application-Guide.pdf",
+   "category": "broadband",
+   "evidence_note": "Opened official Utah Broadband Center application guide published June 27, 2025 on 2026-12-26. Minimum 25% match except as outlined in guide. Round past, so deadline null.",
+   "verification": "human_verified",
+   "category_group": "broadband",
+   "funding_label": "Grant (formula)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "ut-community-development-block-grant",
+   "state": "UT",
+   "program": "Community Development Block Grant Program",
+   "agency": "Utah Division of Housing and Community Development",
+   "funding_type": "formula_grant",
+   "eligible_applicants": [
+    "Cities fewer than 50,000 population",
+    "Counties fewer than 200,000 population (excluding listed entitlement cities and Davis/Salt Lake/Utah urban counties)"
+   ],
+   "deadline": "2027-01-31",
+   "cadence": "2026 application cycle closes Jan. 31, 2027 at 5 p.m.",
+   "amount": null,
+   "url": "https://housing.utah.gov/community-development/cdbg",
+   "category": "housing/CDBG",
+   "evidence_note": "Opened official Utah Housing page 2026-12-26 stating 2026 cycle close date; amount not stated on page.",
+   "verification": "human_verified",
+   "category_group": "housing_cdbg",
+   "funding_label": "Grant (formula)",
+   "deadline_label": "2027-01-31",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "ut-drinking-water-state-revolving-fund",
+   "state": "UT",
+   "program": "Drinking Water State Revolving Fund",
+   "agency": "Utah Department of Environmental Quality, Division of Drinking Water / Drinking Water Board",
+   "funding_type": "mixed",
+   "eligible_applicants": [
+    "Public drinking water systems",
+    "Public water systems"
+   ],
+   "deadline": null,
+   "cadence": "Applications tied to Drinking Water Board meetings (at least six per year) with meeting-specific deadlines",
+   "amount": null,
+   "url": "https://deq.utah.gov/ddw/dwsrf-funding",
+   "category": "drought/water SRF",
+   "evidence_note": "Opened official DEQ page 2026-12-26 (updated 2026-04-13): financial assistance/loans for planning, design, construction; disadvantaged communities may be considered for lower interest rate and/or grant/principal forgiveness subsidy. Loan vs grant distinguished.",
+   "verification": "human_verified",
+   "category_group": "water_srf",
+   "funding_label": "Mixed grant + loan",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "ut-hazard-mitigation-grant-program",
+   "state": "UT",
+   "program": "Hazard Mitigation Grant Program",
+   "agency": "Utah Division of Emergency Management / Hazard Mitigation",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "State governments",
+    "Local governments",
+    "Indian tribes or other tribal organizations",
+    "Certain private nonprofit organizations"
+   ],
+   "deadline": null,
+   "cadence": "Only after a presidential disaster declaration",
+   "amount": null,
+   "url": "https://hazards.utah.gov/services/",
+   "category": "EMA/hazard mitigation",
+   "evidence_note": "Opened official Utah hazards page 2026-12-26. Homeowners/businesses cannot apply directly; a community may apply for them.",
+   "verification": "human_verified",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "ut-utah-food-security-grant",
+   "state": "UT",
+   "program": "Utah Food Security Grant",
+   "agency": "Utah Department of Agriculture and Food",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "Individual producers",
+    "Meat/poultry/aquaculture processors",
+    "For-profit organizations",
+    "Non-profit organizations",
+    "Governments",
+    "Schools",
+    "Producer co-ops"
+   ],
+   "deadline": null,
+   "cadence": "Grant cycles as announced; page states depending on continuation of funding, extended yearly through 2031",
+   "amount": null,
+   "url": "https://ag.utah.gov/marketing-and-economic-development/utah-food-security-grant",
+   "category": "agriculture / rural health food access",
+   "evidence_note": "Opened official UDAF page 2026-12-26. Funding through Rural Health Transformation Program with Utah DHHS/CMS; applicants must have Utah headquarters and meet rural-distribution and Utah-grown inputs requirements. Main page states no current deadline or grant-pool amount (footer cites $50M CMS financial assistance award supporting the page/program, not used as pool amount).",
+   "verification": "human_verified",
+   "category_group": "agriculture",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "ut-wildland-urban-interface-ppm-funding",
+   "state": "UT",
+   "program": "Wildland-Urban Interface Prevention, Preparedness, and Mitigation (WUIPPM) Funding",
+   "agency": "Utah Division of Forestry, Fire, and State Lands",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "Eligible entities that have entered a cooperative agreement under Utah Code 65A-8-203",
+    "Forestry, Fire, and State Lands programs"
+   ],
+   "deadline": null,
+   "cadence": "Application deadline Nov. 13, 2026 (past); award notification on/before Feb. 2, 2027; projects complete by June 30, 2028",
+   "amount": null,
+   "url": "https://ffsl.utah.gov/funding/wuippm-funding",
+   "category": "wildfire/watershed",
+   "evidence_note": "Opened official FFSL page 2026-12-26. Amount not stated on page; deadline past, so null.",
+   "verification": "human_verified",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  }
+ ]
+}

@@ -1,0 +1,192 @@
+{
+ "schema": "icare.state_funding.v1",
+ "platform": "i-CARE GODFirst Edition",
+ "state": "NY",
+ "state_name": "New York",
+ "state_fips": "36",
+ "as_of": "2026-12-26",
+ "honesty": "Listed/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing deadline = UNAVAILABLE with published cadence, never invented. Revolving-loan programs (e.g. SRF) are loans, not grants.",
+ "count": 7,
+ "verification_counts": {
+  "human_verified": 7
+ },
+ "funding_type_counts": {
+  "discretionary_grant": 4,
+  "mixed": 2,
+  "revolving_loan": 1
+ },
+ "geography": {
+  "counties": 62,
+  "places": 1293,
+  "subdivisions": 1023,
+  "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+  "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+ },
+ "programs": [
+  {
+   "id": "ny-cdbg",
+   "state": "NY",
+   "program": "Community Development Block Grant (CDBG) Program",
+   "agency": "Housing Trust Fund Corporation, Office of Community Renewal (Homes and Community Renewal)",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "county",
+    "city",
+    "town"
+   ],
+   "deadline": "2026-12-31",
+   "cadence": "open round, competitive/scored",
+   "amount": "Approximately $20 million federal funds; maximums include Public Facilities $1,000,000 and Community Planning $50,000",
+   "url": "http://hcr.ny.gov/nofa",
+   "category": "housing_cdbg",
+   "evidence_note": "Opened official NOFA page 2026-12-26: eligible non-entitlement villages, towns, cities, or counties; open-round deadline 2026-12-31 is current as of 2026-12-26.",
+   "verification": "human_verified",
+   "category_group": "housing_cdbg",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "2026-12-31",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "ny-clean-water-srf",
+   "state": "NY",
+   "program": "Clean Water State Revolving Fund (CWSRF)",
+   "agency": "Environmental Facilities Corporation (EFC) with Department of Environmental Conservation",
+   "funding_type": "mixed",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": "2027-05-28",
+   "cadence": "annual Intended Use Plan cycle (FFY2027: 2026-10-01 to 2027-09-30)",
+   "amount": "Approximately $1.7 billion anticipated in interest-free/subsidized financings, grants and principal forgiveness across CWSRF/DWSRF context (pool, not per-project maximum)",
+   "url": "https://efc.ny.gov/final-2027-clean-water-state-revolving-fund-intended-use-plan-pdf",
+   "category": "water_srf",
+   "evidence_note": "Opened FFY2027 IUP: interest-free/low-interest financing plus grants/principal forgiveness (loan vs grant distinguished); financing applications due 2027-05-28; applicant enum types not cleanly stated.",
+   "verification": "human_verified",
+   "category_group": "water_srf",
+   "funding_label": "Mixed grant + loan",
+   "deadline_label": "2027-05-28",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "ny-connectall-digital-equity",
+   "state": "NY",
+   "program": "ConnectALL Digital Equity Grant Program",
+   "agency": "Empire State Development / ConnectALL",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "competitive RFA rounds",
+   "amount": "Up to ten $1 million grants; total up to $10 million",
+   "url": "https://broadband.ny.gov/de-grant-rfa-2026",
+   "category": "broadband",
+   "evidence_note": "Opened RFA page: application due 2026-12-04 had passed as of 2026-12-26, so deadline null; eligible-applicant section not confirmed, hence UNAVAILABLE.",
+   "verification": "human_verified",
+   "category_group": "broadband",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "ny-environmental-protection-fund",
+   "state": "NY",
+   "program": "Environmental Protection Fund Grants",
+   "agency": "Office of Parks, Recreation and Historic Preservation (OPRHP)",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "nonprofit"
+   ],
+   "deadline": null,
+   "cadence": "annual rounds",
+   "amount": "2026 round up to $28,750,000; maximum award $675,000",
+   "url": "https://parks.ny.gov/grants/environmental-protection-fund",
+   "category": "historic_preservation",
+   "evidence_note": "Opened OPRHP page: matching grants for parks, historic preservation and heritage areas to municipalities or not-for-profits with ownership interest; 2026 deadline 2026-07-31 passed, so deadline null.",
+   "verification": "human_verified",
+   "category_group": "historic_preservation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "ny-farmland-protection-implementation",
+   "state": "NY",
+   "program": "Farmland Protection Implementation Grants",
+   "agency": "Department of Agriculture and Markets",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "county",
+    "nonprofit"
+   ],
+   "deadline": null,
+   "cadence": "routinely offered statewide in spring of even-numbered years",
+   "amount": null,
+   "url": "https://agriculture.ny.gov/node/10726",
+   "category": "agriculture",
+   "evidence_note": "Opened official page: eligible counties, municipalities, soil and water conservation districts, and not-for-profit conservation organizations/land trusts; amount/deadline not established.",
+   "verification": "human_verified",
+   "category_group": "agriculture",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "ny-hazard-mitigation-revolving-loan-fund",
+   "state": "NY",
+   "program": "Hazard Mitigation Revolving Loan Fund (STORM)",
+   "agency": "Division of Homeland Security and Emergency Services (DHSES)",
+   "funding_type": "revolving_loan",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "rolling applications reviewed quarterly",
+   "amount": "Loans at 1% interest or less",
+   "url": "https://www.dhses.ny.gov/node/2166",
+   "category": "flood_mitigation",
+   "evidence_note": "Opened DHSES page: only local governments eligible (no allowed enum type stated), current local hazard mitigation plan and dedicated repayment source required; FY2026 FMA subapplications due 2026-12-21 had passed.",
+   "verification": "human_verified",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Loan (revolving / SRF) — not a grant",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "ny-low-income-housing-trust-fund",
+   "state": "NY",
+   "program": "Low-Income Housing Trust Fund Program",
+   "agency": "Housing Trust Fund Corporation / Homes and Community Renewal",
+   "funding_type": "mixed",
+   "eligible_applicants": [
+    "county",
+    "nonprofit"
+   ],
+   "deadline": null,
+   "cadence": "annual appropriations",
+   "amount": "Funding limited to $125,000 per unit",
+   "url": "https://hcr.ny.gov/htf",
+   "category": "housing_cdbg",
+   "evidence_note": "Opened HCR page: eligible applicants include not-for-profit corporations, municipalities and counties; payments, grants or loans mentioned, hence mixed.",
+   "verification": "human_verified",
+   "category_group": "housing_cdbg",
+   "funding_label": "Mixed grant + loan",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  }
+ ]
+}

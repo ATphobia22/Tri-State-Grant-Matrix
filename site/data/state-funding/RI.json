@@ -1,0 +1,191 @@
+{
+ "schema": "icare.state_funding.v1",
+ "platform": "i-CARE GODFirst Edition",
+ "state": "RI",
+ "state_name": "Rhode Island",
+ "state_fips": "44",
+ "as_of": "2026-12-26",
+ "honesty": "Listed/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing deadline = UNAVAILABLE with published cadence, never invented. Revolving-loan programs (e.g. SRF) are loans, not grants.",
+ "count": 7,
+ "verification_counts": {
+  "human_verified": 5,
+  "listed": 2
+ },
+ "funding_type_counts": {
+  "discretionary_grant": 3,
+  "revolving_loan": 2,
+  "credit": 1,
+  "mixed": 1
+ },
+ "geography": {
+  "counties": 5,
+  "places": 36,
+  "subdivisions": 40,
+  "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+  "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+ },
+ "programs": [
+  {
+   "id": "ri-bead",
+   "state": "RI",
+   "program": "Broadband Equity, Access, and Deployment (BEAD) Program",
+   "agency": "Rhode Island Commerce / Executive Office of Commerce",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "nonprofit"
+   ],
+   "deadline": null,
+   "cadence": "competitive RFP rounds",
+   "amount": "$108.7 million BEAD allocation to Rhode Island",
+   "url": "https://eoc.ri.gov/press-releases/rhode-island-commerce-kicks-bead-program-ocean-state",
+   "category": "broadband",
+   "evidence_note": "Opened official release 2025-04-02: eligible private companies, local governments, nonprofits, utilities, cooperatives and PPPs; first RFP proposals due May 9, 2025 passed, deadline null; amount is state allocation.",
+   "verification": "human_verified",
+   "category_group": "broadband",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "ri-cdbg",
+   "state": "RI",
+   "program": "Community Development Block Grants",
+   "agency": "Executive Office of Housing",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "annual competitive application process",
+   "amount": "Rhode Island receives approximately $4-$5 million CDBG annually from HUD",
+   "url": "http://housing.ri.gov/programs/community-development-block-grants",
+   "category": "housing_cdbg",
+   "evidence_note": "Opened official page: state distributes only to units of general local government for 33 non-entitlement municipalities; PY25 competitive round closed November 10, 2026, deadline null.",
+   "verification": "human_verified",
+   "category_group": "housing_cdbg",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "ri-clean-water-srf",
+   "state": "RI",
+   "program": "Clean Water State Revolving Fund",
+   "agency": "Rhode Island Infrastructure Bank with Department of Environmental Management",
+   "funding_type": "revolving_loan",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "Project Priority List ranking; applications with RIIB/DEM",
+   "amount": null,
+   "url": "https://www.riib.org/solutions/programs/clean-water-state-revolving-fund/",
+   "category": "water_srf",
+   "evidence_note": "Opened RIIB page: local governmental units, quasi-public agencies and private entities access long-term financing; loans up to 20 years, interest subsidized 33% below market rate.",
+   "verification": "human_verified",
+   "category_group": "water_srf",
+   "funding_label": "Loan (revolving / SRF) — not a grant",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "ri-drinking-water-srf",
+   "state": "RI",
+   "program": "Drinking Water State Revolving Fund",
+   "agency": "Rhode Island Infrastructure Bank with Department of Health",
+   "funding_type": "revolving_loan",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "Project Priority List ranking; annual Intended Use Plan",
+   "amount": null,
+   "url": "https://www.riib.org/solutions/programs/drinking-water-state-revolving-fund/",
+   "category": "water_srf",
+   "evidence_note": "Opened RIIB page: low-interest loans to community public water systems, non-profit non-community systems, private suppliers and local governmental units; up to 20 years, 25% below market rate; water-system eligibility not mapped to nonprofit enum.",
+   "verification": "human_verified",
+   "category_group": "water_srf",
+   "funding_label": "Loan (revolving / SRF) — not a grant",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "ri-historic-preservation-tax-credit",
+   "state": "RI",
+   "program": "Historic Preservation Tax Credit",
+   "agency": "Historical Preservation and Heritage Commission (certification); Division of Taxation (credit)",
+   "funding_type": "credit",
+   "eligible_applicants": [
+    "nonprofit"
+   ],
+   "deadline": null,
+   "cadence": "ongoing, subject to trust fund availability",
+   "amount": "Credit 20% of qualified rehabilitation expenditures, or 25% if trade/business rentable-area conditions met; maximum project credit $5,000,000",
+   "url": "https://webserver.rilegislature.gov/statutes/TITLE44/44-33.6/44-33.6-3.htm",
+   "category": "historic_preservation",
+   "evidence_note": "Listed from statute search evidence: eligible includes corporations whether for profit or nonprofit; eligibility is property/taxpayer based and broader than enum.",
+   "verification": "listed",
+   "category_group": "historic_preservation",
+   "funding_label": "Tax credit / credit",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "ri-housing-production-fund",
+   "state": "RI",
+   "program": "Housing Production Fund",
+   "agency": "RIHousing",
+   "funding_type": "mixed",
+   "eligible_applicants": [
+    "nonprofit"
+   ],
+   "deadline": null,
+   "cadence": "through RIHousing RFP / consolidated funding rounds",
+   "amount": null,
+   "url": "https://rihousing.com/wp-content/uploads/2026/01/2026-Section-12J-Housing-Production-Fund-Guideline.pdf",
+   "category": "housing_cdbg",
+   "evidence_note": "Listed from 2026 guidelines PDF snippet: for-profit and non-profit developers, owners and housing authorities; long-term grant or 0% loan secured by deed restriction; amount wording in snippet was internally limited, so amount null.",
+   "verification": "listed",
+   "category_group": "housing_cdbg",
+   "funding_label": "Mixed grant + loan",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "ri-municipal-resilience-program",
+   "state": "RI",
+   "program": "Municipal Resilience Program / Action Grants",
+   "agency": "Rhode Island Infrastructure Bank",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "city",
+    "town"
+   ],
+   "deadline": null,
+   "cadence": "participating municipalities eligible for Action Grants annually; program applications rolling, reviewed quarterly",
+   "amount": "25% local match required for Action Grants",
+   "url": "https://www.riib.org/solutions/programs/municipal-resilience-program/",
+   "category": "flood_mitigation",
+   "evidence_note": "Opened RIIB page: direct support to cities and towns; Action Grants for dam, road elevation, floodproofing, culvert, green stormwater and coastal projects after workshop designation.",
+   "verification": "human_verified",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  }
+ ]
+}

@@ -1,0 +1,216 @@
+{
+ "schema": "icare.state_funding.v1",
+ "platform": "i-CARE GODFirst Edition",
+ "state": "PR",
+ "state_name": "Puerto Rico",
+ "state_fips": "72",
+ "as_of": "2026-12-26",
+ "honesty": "Listed/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing deadline = UNAVAILABLE with published cadence, never invented. Revolving-loan programs (e.g. SRF) are loans, not grants.",
+ "count": 8,
+ "verification_counts": {
+  "human_verified": 5,
+  "listed": 3
+ },
+ "funding_type_counts": {
+  "discretionary_grant": 3,
+  "formula_grant": 2,
+  "revolving_loan": 1,
+  "mixed": 1,
+  "credit": 1
+ },
+ "geography": {
+  "counties": 78,
+  "places": 292,
+  "subdivisions": 939,
+  "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+  "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+ },
+ "programs": [
+  {
+   "agency": "Central Office for Recovery, Reconstruction and Resiliency (COR3), Government of Puerto Rico; FEMA program",
+   "amount": null,
+   "cadence": "annual federal pre-disaster mitigation cycle",
+   "category": "hazard mitigation / resilience",
+   "deadline": null,
+   "eligible_applicants": [
+    "municipio",
+    "tribal"
+   ],
+   "evidence_note": "Opened official COR3 recovery.pr.gov page 2026-12-26. COR3 administers/oversees BRIC for Government of Puerto Rico including application process. Applicants limited to states, territories and federally recognized Tribal Nations; municipalities may participate as subapplicants; individuals, businesses and nonprofits are not eligible to apply (central government/municipalities may apply on their behalf). FY2024-2025 approximately $1 billion nationwide (not a Puerto Rico allocation, so amount null); generally 75% federal/25% non-federal, up to 90% federal for small impoverished communities. COR3 deadlines April 30, 2026 (NOI) and May 31, 2026 (complete applications), FEMA July 23, 2026, all past, so deadline null.",
+   "funding_type": "discretionary_grant",
+   "id": "pr-bric-cor3",
+   "program": "Building Resilient Infrastructure and Communities (BRIC) through COR3",
+   "state": "PR",
+   "url": "https://recovery.pr.gov/en/building-resilient-infrastructure-and-communities-program",
+   "verification": "human_verified",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "agency": "Puerto Rico Department of Housing (CDBG-DR funds)",
+   "amount": "$1,298,000,000 CDBG-DR allocation",
+   "cadence": "CDBG-DR recovery program; distribution among 78 municipal governments",
+   "category": "community / recovery / municipal revitalization",
+   "deadline": null,
+   "eligible_applicants": [
+    "municipio"
+   ],
+   "evidence_note": "Official recuperacion.pr.gov page identified via web search 2026-12-26; page open was rate-limited (HTTP 429) and not retried, so verification listed, not human_verified. Search result stated allocation, support for 78 municipal governments and other eligible organizations for recovery activities revitalizing downtowns, urban centers and community corridors, administered by Puerto Rico Department of Housing. Deadline not stated in search result.",
+   "funding_type": "formula_grant",
+   "id": "pr-city-revitalization-program",
+   "program": "City Revitalization Program (City-Rev)",
+   "state": "PR",
+   "url": "https://recuperacion.pr.gov/en/city-revitalization/",
+   "verification": "listed",
+   "category_group": "rural_community",
+   "funding_label": "Grant (formula)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "agency": "Puerto Rico Department of Housing (HUD CDBG-DR funds)",
+   "amount": "$305,000,000 allocation",
+   "cadence": "CDBG-DR recovery program; eligible R3 participants contacted by case manager",
+   "category": "water / energy resilience / housing",
+   "deadline": null,
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "evidence_note": "Opened official recuperacion.pr.gov page 2026-12-26. Provides single-family homeowners photovoltaic systems with battery backup and water-storage systems at no cost, complementing CDBG-DR R3; only R3 participants who received repair/reconstruction/relocation award notice are eligible and are contacted by case manager. Program guidelines V6.0 approved 12/11/2026. Homeowner applicants do not fit allowed categories. Deadline not stated.",
+   "funding_type": "discretionary_grant",
+   "id": "pr-community-energy-water-resilience-installations",
+   "program": "Community Energy and Water Resilience Installations Program (CEWRI)",
+   "state": "PR",
+   "url": "https://recuperacion.pr.gov/en/community-energy-and-water-resilience-installations-program/",
+   "verification": "human_verified",
+   "category_group": "housing_cdbg",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "agency": "Puerto Rico Housing Finance Authority (subrecipient under CDBG-MIT)",
+   "amount": "$100,000,000 allocation; grant up to $45,000 per eligible household, or $55,000 for household with Critical Recovery Workforce member",
+   "cadence": "CDBG-MIT program; guidelines approved December 11, 2026 per official search result",
+   "category": "housing",
+   "deadline": null,
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "evidence_note": "Official recuperacion.pr.gov page identified via web search 2026-12-26; page open was rate-limited (HTTP 429) and not retried, so verification listed, not human_verified. Search result stated assistance to eligible homebuyers, low-to-moderate-income households, urgent-need households and Critical Recovery Workforce members, administered by Puerto Rico Housing Finance Authority under CDBG-MIT. Household/homebuyer applicants do not fit allowed categories. Deadline not stated in search result.",
+   "funding_type": "discretionary_grant",
+   "id": "pr-downpayment-for-your-home-homebuyer-assistance",
+   "program": "Downpayment for Your Home / Homebuyer Assistance Mitigation Program",
+   "state": "PR",
+   "url": "https://recuperacion.pr.gov/en/downpayment-for-your-home/",
+   "verification": "listed",
+   "category_group": "housing_cdbg",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "agency": "Puerto Rico Department of Health",
+   "amount": "FFY2025 total $35,804,000 (BIL General Supplemental $24,898,000 plus Regular Base $10,906,000)",
+   "cadence": "annual Intended Use Plan cycle; IUP effective October 1, 2026-September 30, 2027",
+   "category": "water / public health",
+   "deadline": null,
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "evidence_note": "Opened official Puerto Rico Department of Health Intended Use Plan (FFY2025 BIL Supplemental and Base Funds, September 2026) 2026-12-26. Below-market financing for eligible public water system infrastructure; repayments revolve; qualifying hardship communities may receive zero-percent interest and principal forgiveness/grants. Public water system applicants do not fit allowed categories, so eligible_applicants UNAVAILABLE. Deadline not stated in opened portion.",
+   "funding_type": "revolving_loan",
+   "id": "pr-drinking-water-state-revolving-fund",
+   "program": "Puerto Rico Drinking Water State Revolving Fund (DWSRF)",
+   "state": "PR",
+   "url": "https://www.salud.pr.gov/CMS/DOWNLOAD/10821",
+   "verification": "human_verified",
+   "category_group": "health",
+   "funding_label": "Loan (revolving / SRF) — not a grant",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "agency": "Central Office for Recovery, Reconstruction and Resiliency (COR3), Government of Puerto Rico; funded by FEMA",
+   "amount": null,
+   "cadence": "disaster-triggered; reimbursement-based",
+   "category": "recovery / infrastructure",
+   "deadline": null,
+   "eligible_applicants": [
+    "municipio",
+    "nonprofit"
+   ],
+   "evidence_note": "Opened official COR3 recovery.pr.gov page 2026-12-26. FEMA Public Assistance provides grants to state agencies, municipalities and private nonprofit organizations; COR3 is recipient/administrator and applicants/subrecipients are government agencies, municipalities and certain private nonprofits providing essential services. All 78 Puerto Rico municipalities designated eligible under DR-4336 and DR-4339. Reimburses eligible disaster response/recovery, debris removal, emergency protective measures and repair/replacement of disaster-damaged infrastructure/facilities. Amount/deadline not stated.",
+   "funding_type": "mixed",
+   "id": "pr-fema-public-assistance-cor3",
+   "program": "FEMA Public Assistance Program through COR3",
+   "state": "PR",
+   "url": "https://recovery.pr.gov/en/recovery-programs/public-assistance",
+   "verification": "human_verified",
+   "category_group": "other",
+   "funding_label": "Mixed grant + loan",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "agency": "Puerto Rico Department of Health (funded by HRSA Grants to States for Loan Repayment)",
+   "amount": "up to $75,000 student-loan repayment for primary-care physicians; up to $50,000 for other eligible health professionals including oral/behavioral health",
+   "cadence": "program opening January 11, 2027; pilot from December 2, 2026",
+   "category": "health workforce",
+   "deadline": null,
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "evidence_note": "Opened official Spanish-language Puerto Rico Department of Health page 2026-12-26. Requires minimum two years service in Health Professional Shortage Areas in Puerto Rico; official program opening January 11, 2027 (opening date, not a deadline, so deadline null); pilot participation by 12 of 21 Centros 330 organizations beginning December 2, 2026. Individual health professional applicants do not fit allowed categories.",
+   "funding_type": "credit",
+   "id": "pr-loan-repayment-program",
+   "program": "Puerto Rico Loan Repayment Program (PR-LRP) / Programa de Repago de Prestamos Estudiantiles para profesionales de la Salud",
+   "state": "PR",
+   "url": "https://www.salud.pr.gov/CMS/98",
+   "verification": "human_verified",
+   "category_group": "health",
+   "funding_label": "Tax credit / credit",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "agency": "Puerto Rico Department of Housing (HUD CDBG-DR funds)",
+   "amount": "$2,922,780,619 allocation",
+   "cadence": "CDBG-DR recovery program; closed to new applications per official search result",
+   "category": "housing / recovery",
+   "deadline": null,
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "evidence_note": "Official recuperacion.pr.gov page identified via web search 2026-12-26; page open was rate-limited (HTTP 429) and not retried, so verification listed, not human_verified. Search result stated allocation, assistance to eligible homeowners to repair/rebuild substantially damaged homes or receive relocation assistance from hazard zones, closed to new applications, Puerto Rico Department of Housing administers with HUD CDBG-DR funds, serving residential units in 78 municipalities damaged by Hurricanes Irma/Maria. Homeowner applicants do not fit allowed categories.",
+   "funding_type": "formula_grant",
+   "id": "pr-r3-home-repair-reconstruction-relocation",
+   "program": "R3 Program - Home Repair, Reconstruction, or Relocation",
+   "state": "PR",
+   "url": "https://recuperacion.pr.gov/en/r3/",
+   "verification": "listed",
+   "category_group": "housing_cdbg",
+   "funding_label": "Grant (formula)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  }
+ ]
+}

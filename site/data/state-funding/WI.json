@@ -1,0 +1,197 @@
+{
+ "schema": "icare.state_funding.v1",
+ "platform": "i-CARE GODFirst Edition",
+ "state": "WI",
+ "state_name": "Wisconsin",
+ "state_fips": "55",
+ "as_of": "2026-12-26",
+ "honesty": "Listed/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing deadline = UNAVAILABLE with published cadence, never invented. Revolving-loan programs (e.g. SRF) are loans, not grants.",
+ "count": 7,
+ "verification_counts": {
+  "human_verified": 7
+ },
+ "funding_type_counts": {
+  "discretionary_grant": 6,
+  "revolving_loan": 1
+ },
+ "geography": {
+  "counties": 72,
+  "places": 808,
+  "subdivisions": 1925,
+  "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+  "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+ },
+ "programs": [
+  {
+   "id": "wi-cdbg-public-facilities",
+   "state": "WI",
+   "program": "Wisconsin CDBG Public Facilities",
+   "agency": "Wisconsin Department of Administration, Division of Energy, Housing and Community Resources",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "annual competitive process",
+   "amount": 1000000,
+   "url": "https://energyandhousing.wi.gov/Documents/CDBG/PF/CDBG-PF%20Application%20Instructions.pdf",
+   "category": "housing/CDBG",
+   "evidence_note": "Opened official application instructions: amount is the maximum grant, with approximately $13 million available in the 2026 cycle and 2:1 match; 2026 applications were due 2026-05-14, so deadline is null. Applicants are units of general local government without specific types listed.",
+   "verification": "human_verified",
+   "category_group": "housing_cdbg",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "wi-coordinating-care-partnership-grants",
+   "state": "WI",
+   "program": "Coordinating Care Across Wisconsin Partnership Grants",
+   "agency": "Wisconsin Department of Health Services",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "five-year, two-phase Rural Health Transformation opportunity",
+   "amount": 10000000,
+   "url": "https://www.dhs.wisconsin.gov/contracts/coordinating-care-across-wisconsin-innovating-healthcare-through-partnership-grants.htm",
+   "category": "health",
+   "evidence_note": "Opened official page: amount is the planning-period total, with an estimated $205 million full period pending CMS approval; health service providers or community partners outside Milwaukee County. Phase 1 letters were due 2026-08-21 and Phase 2 (Feb./Mar. 2027) is only for planning awardees, so deadline is null.",
+   "verification": "human_verified",
+   "category_group": "health",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "wi-environmental-loans-srf",
+   "state": "WI",
+   "program": "Wisconsin Environmental Loans — Clean Water Fund Program and Safe Drinking Water Loan Program",
+   "agency": "Wisconsin Department of Natural Resources",
+   "funding_type": "revolving_loan",
+   "eligible_applicants": [
+    "city",
+    "town",
+    "village",
+    "county"
+   ],
+   "deadline": "2027-01-15",
+   "cadence": "annual state fiscal-year cycle",
+   "amount": null,
+   "url": "https://dnr.wisconsin.gov/aid/EIF",
+   "category": "water SRF",
+   "evidence_note": "Opened official page: subsidized low-interest LOANS (principal forgiveness may be available to disadvantaged municipalities) — not grants. Deadline is the SFY2028 intent-to-apply/PERF deadline; page also lists SDWLP application deadline 2027-06-30 and CWFP application deadline 2027-09-30 for principal-forgiveness competition.",
+   "verification": "human_verified",
+   "category_group": "water_srf",
+   "funding_label": "Loan (revolving / SRF) — not a grant",
+   "deadline_label": "2027-01-15",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "wi-pre-disaster-flood-resilience-grant",
+   "state": "WI",
+   "program": "Wisconsin Pre-Disaster Flood Resilience Grant",
+   "agency": "Wisconsin Emergency Management",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "city",
+    "village",
+    "town",
+    "county",
+    "nonprofit"
+   ],
+   "deadline": null,
+   "cadence": "application periods",
+   "amount": 300000,
+   "url": "https://wem.wi.gov/pre-disaster-flood-resilience-grant-fact-sheet",
+   "category": "EMA/hazard",
+   "evidence_note": "Opened official fact sheet: created by 2023 Wisconsin Act 265; 75% state / 25% non-state cost share; amount is the assessment-grant maximum (implementation maximum $250,000); nonprofit organizations may apply on behalf of eligible applicants.",
+   "verification": "human_verified",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "wi-producer-led-watershed-protection-grants",
+   "state": "WI",
+   "program": "DATCP Producer-Led Watershed Protection Grants",
+   "agency": "Wisconsin Department of Agriculture, Trade and Consumer Protection",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "annual funding cycles",
+   "amount": 40000,
+   "url": "https://datcp.wi.gov/Pages/News_Media/PLWPGrantApplicationsDueSept15.aspx",
+   "category": "agriculture",
+   "evidence_note": "Opened official page: amount is the maximum per eligible group, with a $1 million 2027 budget; groups of at least five farmers collaborating with specified partners. 2027 grant applications were due 2026-09-15, so deadline is null.",
+   "verification": "human_verified",
+   "category_group": "agriculture",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "wi-state-broadband-expansion-grant",
+   "state": "WI",
+   "program": "Wisconsin State Broadband Expansion Grant Program",
+   "agency": "Public Service Commission of Wisconsin / Wisconsin Broadband Office",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "city",
+    "village",
+    "town",
+    "county"
+   ],
+   "deadline": null,
+   "cadence": "annual / grant rounds",
+   "amount": 57994872,
+   "url": "https://psc.wi.gov/Pages/ServiceType/Broadband/GrantsStateExpansion.aspx",
+   "category": "broadband",
+   "evidence_note": "Opened official page: state program established 2014 under Wis. Stat. § 196.504; eligible applicants include an organization, telecommunications utility, or political subdivision (city, village, town or county) in legal partnership with a qualified organization/utility. FY2026 round opened 2026-05-19 and closed 2026-07-27, so deadline is null; amount is total funds awarded to 46 projects in state fiscal year 2026.",
+   "verification": "human_verified",
+   "category_group": "broadband",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "wi-wheda-foundation-housing-grant",
+   "state": "WI",
+   "program": "WHEDA Foundation Housing Grant Program",
+   "agency": "Wisconsin Housing and Economic Development Authority Foundation",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "nonprofit"
+   ],
+   "deadline": null,
+   "cadence": "annual grant cycle",
+   "amount": 50000,
+   "url": "https://www.wheda.com/about-wheda/wheda-foundation/housing-grant-program",
+   "category": "housing/CDBG",
+   "evidence_note": "Opened official page: amount is the maximum per project, with $2 million total in 2026; nonprofits, cooperatives, housing/community development authorities, local units of government and tribal housing entities eligible (local types not specified). 2026 applications were due 2026-07-31 and the page says applications are no longer being accepted.",
+   "verification": "human_verified",
+   "category_group": "housing_cdbg",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  }
+ ]
+}

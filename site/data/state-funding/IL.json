@@ -1,0 +1,191 @@
+{
+ "schema": "icare.state_funding.v1",
+ "platform": "i-CARE GODFirst Edition",
+ "state": "IL",
+ "state_name": "Illinois",
+ "state_fips": "17",
+ "as_of": "2026-12-26",
+ "honesty": "Listed/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing deadline = UNAVAILABLE with published cadence, never invented. Revolving-loan programs (e.g. SRF) are loans, not grants.",
+ "count": 7,
+ "verification_counts": {
+  "human_verified": 7
+ },
+ "funding_type_counts": {
+  "discretionary_grant": 5,
+  "revolving_loan": 1,
+  "mixed": 1
+ },
+ "geography": {
+  "counties": 102,
+  "places": 1461,
+  "subdivisions": 1696,
+  "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+  "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+ },
+ "programs": [
+  {
+   "id": "il-cdbg-public-infrastructure",
+   "state": "IL",
+   "program": "Illinois CDBG Public Infrastructure Program",
+   "agency": "Illinois Department of Commerce and Economic Opportunity",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "city",
+    "village",
+    "township",
+    "county"
+   ],
+   "deadline": null,
+   "cadence": "annual competitive process after HUD allocation",
+   "amount": 1500000,
+   "url": "https://omb.illinois.gov/public/gata/csfa/Program.aspx?csfa=1632",
+   "category": "housing/CDBG",
+   "evidence_note": "Opened official GATA catalog entry: non-entitlement cities, villages, townships and counties eligible; amount is the maximum request. Catalog deadline 2026-08-27 is past as of 2026-12-26, so deadline is null.",
+   "verification": "human_verified",
+   "category_group": "housing_cdbg",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "il-connect-illinois-broadband",
+   "state": "IL",
+   "program": "Connect Illinois Broadband Grant Program",
+   "agency": "Illinois Department of Commerce and Economic Opportunity / Illinois Office of Broadband",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "nonprofit"
+   ],
+   "deadline": null,
+   "cadence": "multiple competitive matching-grant rounds",
+   "amount": 400000000,
+   "url": "https://omb.illinois.gov/PUBLIC/GATA/CSFA/Program.aspx?csfa=2366",
+   "category": "broadband",
+   "evidence_note": "Opened official GATA catalog entry: amount is appropriated funds; grants cover up to 50% of eligible project costs. Providers, rural cooperatives, local governments, nonprofits and partnerships are listed; local types are not specified.",
+   "verification": "human_verified",
+   "category_group": "broadband",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "il-epa-state-revolving-fund-loans",
+   "state": "IL",
+   "program": "Illinois EPA State Revolving Fund — Wastewater/Stormwater and Drinking Water Loans",
+   "agency": "Illinois Environmental Protection Agency",
+   "funding_type": "revolving_loan",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "annual state fiscal-year cycle (July 1–June 30), scored/ranked Intended Funding List",
+   "amount": null,
+   "url": "https://epa.illinois.gov/topics/grants-loans/state-revolving-fund.html",
+   "category": "water SRF",
+   "evidence_note": "Opened official page: Water Pollution Control Loan Program and Public Water Supply Loan Program are low-interest LOANS, not grants; FY2027 base rate shown. Page refers to eligible public/private applicants, communities and water districts without listing permitted types.",
+   "verification": "human_verified",
+   "category_group": "water_srf",
+   "funding_label": "Loan (revolving / SRF) — not a grant",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "il-iema-hazard-mitigation-grant-program",
+   "state": "IL",
+   "program": "IEMA-OHS Hazard Mitigation Grant Program",
+   "agency": "Illinois Emergency Management Agency and Office of Homeland Security",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "nonprofit"
+   ],
+   "deadline": null,
+   "cadence": "disaster-dependent, following major disaster declaration",
+   "amount": null,
+   "url": "https://iemaohs.illinois.gov/recovery/mitigation/mitigationprograms.html",
+   "category": "EMA/hazard",
+   "evidence_note": "Opened official page: state/local governments and eligible private nonprofit organizations may apply; specific local government types are not listed, so only nonprofit is recorded.",
+   "verification": "human_verified",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "il-ihda-state-funded-programs",
+   "state": "IL",
+   "program": "Illinois Housing Development Authority State Funded Programs",
+   "agency": "Illinois Housing Development Authority",
+   "funding_type": "mixed",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "annual appropriations",
+   "amount": 180000000,
+   "url": "https://omb.illinois.gov/PUBLIC/GATA/CSFA/Program.aspx?csfa=3187",
+   "category": "housing/CDBG",
+   "evidence_note": "Opened official Illinois GATA catalog entry: Illinois Affordable Housing Trust Fund appropriation for grants, mortgages, loans and related purposes (amount is the appropriation). Catalog lists government organizations only, so no permitted applicant type is recorded.",
+   "verification": "human_verified",
+   "category_group": "housing_cdbg",
+   "funding_label": "Mixed grant + loan",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "il-rural-health-transformation-ems",
+   "state": "IL",
+   "program": "Rural Health Transformation — Emergency Medical Services",
+   "agency": "Illinois Department of Public Health",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "nonprofit"
+   ],
+   "deadline": null,
+   "cadence": "UNAVAILABLE",
+   "amount": 13500000,
+   "url": "https://omb.illinois.gov/public/gata/csfa/Program.aspx?csfa=4104",
+   "category": "health",
+   "evidence_note": "Opened official GATA catalog entry (Overcoming Geographical Barriers to Care — Emergency Medical Services): government and nonprofit organizations eligible, beneficiaries are Illinois EMS Resource Hospitals; amount is FY2027 funding shown. Catalog deadline 2026-10-31 is past, so deadline is null.",
+   "verification": "human_verified",
+   "category_group": "health",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "il-specialty-crop-block-grant",
+   "state": "IL",
+   "program": "Illinois Specialty Crop Block Grant Program",
+   "agency": "Illinois Department of Agriculture",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "nonprofit"
+   ],
+   "deadline": null,
+   "cadence": "UNAVAILABLE",
+   "amount": null,
+   "url": "https://agr.illinois.gov/assistance/illinoisfarmprograms/specialty-crop-grants/iscbg-faq.html",
+   "category": "agriculture",
+   "evidence_note": "Opened official FAQ: nonprofit organizations, local government entities, tribal governments, institutions and certain for-profit farmers may apply; local types are not specified, so only nonprofit is recorded. No deadline or amount stated on the opened FAQ.",
+   "verification": "human_verified",
+   "category_group": "agriculture",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  }
+ ]
+}

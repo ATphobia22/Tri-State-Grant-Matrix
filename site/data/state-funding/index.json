@@ -1,0 +1,1201 @@
+{
+ "schema": "icare.state_funding.v1",
+ "platform": "i-CARE GODFirst Edition",
+ "as_of": "2026-12-26",
+ "honesty": "Listed/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing deadline = UNAVAILABLE with published cadence, never invented. Revolving-loan programs (e.g. SRF) are loans, not grants.",
+ "totals": {
+  "jurisdictions": 52,
+  "programs": 367,
+  "human_verified": 294,
+  "listed": 73,
+  "funding_type_counts": {
+   "revolving_loan": 50,
+   "formula_grant": 68,
+   "discretionary_grant": 204,
+   "mixed": 40,
+   "credit": 5
+  },
+  "dated_deadlines": 28,
+  "deadline_unavailable": 339,
+  "collisions_with_existing": 13,
+  "already_in_matrix": 5,
+  "geography": {
+   "states": 52,
+   "counties": 3222,
+   "places": 32333,
+   "subdivisions": 36421
+  },
+  "net_new_matrix_records": 362
+ },
+ "states": [
+  {
+   "state": "AK",
+   "state_name": "Alaska",
+   "state_fips": "02",
+   "shard": "AK.json",
+   "count": 8,
+   "verification_counts": {
+    "human_verified": 8
+   },
+   "funding_type_counts": {
+    "revolving_loan": 1,
+    "formula_grant": 2,
+    "discretionary_grant": 4,
+    "mixed": 1
+   },
+   "geography": {
+    "counties": 30,
+    "places": 355,
+    "subdivisions": 37,
+    "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+    "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+   }
+  },
+  {
+   "state": "AL",
+   "state_name": "Alabama",
+   "state_fips": "01",
+   "shard": "AL.json",
+   "count": 8,
+   "verification_counts": {
+    "listed": 6,
+    "human_verified": 2
+   },
+   "funding_type_counts": {
+    "discretionary_grant": 5,
+    "formula_grant": 2,
+    "revolving_loan": 1
+   },
+   "geography": {
+    "counties": 67,
+    "places": 594,
+    "subdivisions": 390,
+    "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+    "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+   }
+  },
+  {
+   "state": "AR",
+   "state_name": "Arkansas",
+   "state_fips": "05",
+   "shard": "AR.json",
+   "count": 8,
+   "verification_counts": {
+    "listed": 6,
+    "human_verified": 2
+   },
+   "funding_type_counts": {
+    "formula_grant": 3,
+    "discretionary_grant": 4,
+    "revolving_loan": 1
+   },
+   "geography": {
+    "counties": 75,
+    "places": 625,
+    "subdivisions": 1095,
+    "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+    "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+   }
+  },
+  {
+   "state": "AZ",
+   "state_name": "Arizona",
+   "state_fips": "04",
+   "shard": "AZ.json",
+   "count": 6,
+   "verification_counts": {
+    "human_verified": 5,
+    "listed": 1
+   },
+   "funding_type_counts": {
+    "formula_grant": 3,
+    "mixed": 1,
+    "discretionary_grant": 2
+   },
+   "geography": {
+    "counties": 15,
+    "places": 467,
+    "subdivisions": 80,
+    "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+    "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+   }
+  },
+  {
+   "state": "CA",
+   "state_name": "California",
+   "state_fips": "06",
+   "shard": "CA.json",
+   "count": 7,
+   "verification_counts": {
+    "human_verified": 7
+   },
+   "funding_type_counts": {
+    "formula_grant": 2,
+    "mixed": 1,
+    "discretionary_grant": 4
+   },
+   "geography": {
+    "counties": 58,
+    "places": 1618,
+    "subdivisions": 404,
+    "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+    "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+   }
+  },
+  {
+   "state": "CO",
+   "state_name": "Colorado",
+   "state_fips": "08",
+   "shard": "CO.json",
+   "count": 6,
+   "verification_counts": {
+    "listed": 5,
+    "human_verified": 1
+   },
+   "funding_type_counts": {
+    "formula_grant": 2,
+    "discretionary_grant": 3,
+    "mixed": 1
+   },
+   "geography": {
+    "counties": 64,
+    "places": 482,
+    "subdivisions": 209,
+    "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+    "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+   }
+  },
+  {
+   "state": "CT",
+   "state_name": "Connecticut",
+   "state_fips": "09",
+   "shard": "CT.json",
+   "count": 8,
+   "verification_counts": {
+    "human_verified": 6,
+    "listed": 2
+   },
+   "funding_type_counts": {
+    "discretionary_grant": 5,
+    "mixed": 2,
+    "revolving_loan": 1
+   },
+   "geography": {
+    "counties": 9,
+    "places": 215,
+    "subdivisions": 174,
+    "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+    "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+   }
+  },
+  {
+   "state": "DC",
+   "state_name": "District of Columbia",
+   "state_fips": "11",
+   "shard": "DC.json",
+   "count": 8,
+   "verification_counts": {
+    "human_verified": 8
+   },
+   "funding_type_counts": {
+    "mixed": 2,
+    "discretionary_grant": 6
+   },
+   "geography": {
+    "counties": 1,
+    "places": 1,
+    "subdivisions": 1,
+    "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+    "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+   }
+  },
+  {
+   "state": "DE",
+   "state_name": "Delaware",
+   "state_fips": "10",
+   "shard": "DE.json",
+   "count": 8,
+   "verification_counts": {
+    "human_verified": 4,
+    "listed": 4
+   },
+   "funding_type_counts": {
+    "discretionary_grant": 3,
+    "mixed": 3,
+    "credit": 1,
+    "formula_grant": 1
+   },
+   "geography": {
+    "counties": 3,
+    "places": 79,
+    "subdivisions": 27,
+    "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+    "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+   }
+  },
+  {
+   "state": "FL",
+   "state_name": "Florida",
+   "state_fips": "12",
+   "shard": "FL.json",
+   "count": 7,
+   "verification_counts": {
+    "human_verified": 7
+   },
+   "funding_type_counts": {
+    "formula_grant": 3,
+    "revolving_loan": 2,
+    "discretionary_grant": 2
+   },
+   "geography": {
+    "counties": 67,
+    "places": 956,
+    "subdivisions": 316,
+    "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+    "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+   }
+  },
+  {
+   "state": "GA",
+   "state_name": "Georgia",
+   "state_fips": "13",
+   "shard": "GA.json",
+   "count": 7,
+   "verification_counts": {
+    "human_verified": 7
+   },
+   "funding_type_counts": {
+    "formula_grant": 2,
+    "discretionary_grant": 2,
+    "revolving_loan": 2,
+    "mixed": 1
+   },
+   "geography": {
+    "counties": 159,
+    "places": 675,
+    "subdivisions": 586,
+    "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+    "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+   }
+  },
+  {
+   "state": "HI",
+   "state_name": "Hawaii",
+   "state_fips": "15",
+   "shard": "HI.json",
+   "count": 8,
+   "verification_counts": {
+    "human_verified": 8
+   },
+   "funding_type_counts": {
+    "discretionary_grant": 4,
+    "formula_grant": 1,
+    "revolving_loan": 1,
+    "mixed": 2
+   },
+   "geography": {
+    "counties": 5,
+    "places": 163,
+    "subdivisions": 44,
+    "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+    "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+   }
+  },
+  {
+   "state": "IA",
+   "state_name": "Iowa",
+   "state_fips": "19",
+   "shard": "IA.json",
+   "count": 8,
+   "verification_counts": {
+    "human_verified": 8
+   },
+   "funding_type_counts": {
+    "discretionary_grant": 7,
+    "revolving_loan": 1
+   },
+   "geography": {
+    "counties": 99,
+    "places": 1026,
+    "subdivisions": 1663,
+    "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+    "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+   }
+  },
+  {
+   "state": "ID",
+   "state_name": "Idaho",
+   "state_fips": "16",
+   "shard": "ID.json",
+   "count": 6,
+   "verification_counts": {
+    "human_verified": 6
+   },
+   "funding_type_counts": {
+    "formula_grant": 3,
+    "mixed": 1,
+    "discretionary_grant": 2
+   },
+   "geography": {
+    "counties": 44,
+    "places": 236,
+    "subdivisions": 170,
+    "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+    "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+   }
+  },
+  {
+   "state": "IL",
+   "state_name": "Illinois",
+   "state_fips": "17",
+   "shard": "IL.json",
+   "count": 7,
+   "verification_counts": {
+    "human_verified": 7
+   },
+   "funding_type_counts": {
+    "discretionary_grant": 5,
+    "revolving_loan": 1,
+    "mixed": 1
+   },
+   "geography": {
+    "counties": 102,
+    "places": 1461,
+    "subdivisions": 1696,
+    "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+    "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+   }
+  },
+  {
+   "state": "IN",
+   "state_name": "Indiana",
+   "state_fips": "18",
+   "shard": "IN.json",
+   "count": 8,
+   "verification_counts": {
+    "human_verified": 8
+   },
+   "funding_type_counts": {
+    "revolving_loan": 3,
+    "discretionary_grant": 5
+   },
+   "geography": {
+    "counties": 92,
+    "places": 976,
+    "subdivisions": 1012,
+    "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+    "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+   }
+  },
+  {
+   "state": "KS",
+   "state_name": "Kansas",
+   "state_fips": "20",
+   "shard": "KS.json",
+   "count": 7,
+   "verification_counts": {
+    "human_verified": 7
+   },
+   "funding_type_counts": {
+    "discretionary_grant": 5,
+    "formula_grant": 1,
+    "mixed": 1
+   },
+   "geography": {
+    "counties": 105,
+    "places": 740,
+    "subdivisions": 1525,
+    "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+    "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+   }
+  },
+  {
+   "state": "KY",
+   "state_name": "Kentucky",
+   "state_fips": "21",
+   "shard": "KY.json",
+   "count": 7,
+   "verification_counts": {
+    "human_verified": 7
+   },
+   "funding_type_counts": {
+    "mixed": 1,
+    "discretionary_grant": 5,
+    "revolving_loan": 1
+   },
+   "geography": {
+    "counties": 120,
+    "places": 555,
+    "subdivisions": 493,
+    "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+    "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+   }
+  },
+  {
+   "state": "LA",
+   "state_name": "Louisiana",
+   "state_fips": "22",
+   "shard": "LA.json",
+   "count": 8,
+   "verification_counts": {
+    "listed": 6,
+    "human_verified": 2
+   },
+   "funding_type_counts": {
+    "formula_grant": 4,
+    "discretionary_grant": 2,
+    "revolving_loan": 2
+   },
+   "geography": {
+    "counties": 64,
+    "places": 489,
+    "subdivisions": 576,
+    "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+    "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+   }
+  },
+  {
+   "state": "MA",
+   "state_name": "Massachusetts",
+   "state_fips": "25",
+   "shard": "MA.json",
+   "count": 7,
+   "verification_counts": {
+    "human_verified": 6,
+    "listed": 1
+   },
+   "funding_type_counts": {
+    "discretionary_grant": 6,
+    "mixed": 1
+   },
+   "geography": {
+    "counties": 14,
+    "places": 248,
+    "subdivisions": 357,
+    "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+    "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+   }
+  },
+  {
+   "state": "MD",
+   "state_name": "Maryland",
+   "state_fips": "24",
+   "shard": "MD.json",
+   "count": 7,
+   "verification_counts": {
+    "listed": 2,
+    "human_verified": 5
+   },
+   "funding_type_counts": {
+    "discretionary_grant": 6,
+    "mixed": 1
+   },
+   "geography": {
+    "counties": 24,
+    "places": 536,
+    "subdivisions": 290,
+    "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+    "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+   }
+  },
+  {
+   "state": "ME",
+   "state_name": "Maine",
+   "state_fips": "23",
+   "shard": "ME.json",
+   "count": 7,
+   "verification_counts": {
+    "human_verified": 3,
+    "listed": 4
+   },
+   "funding_type_counts": {
+    "discretionary_grant": 4,
+    "mixed": 2,
+    "revolving_loan": 1
+   },
+   "geography": {
+    "counties": 16,
+    "places": 155,
+    "subdivisions": 529,
+    "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+    "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+   }
+  },
+  {
+   "state": "MI",
+   "state_name": "Michigan",
+   "state_fips": "26",
+   "shard": "MI.json",
+   "count": 7,
+   "verification_counts": {
+    "human_verified": 7
+   },
+   "funding_type_counts": {
+    "discretionary_grant": 6,
+    "revolving_loan": 1
+   },
+   "geography": {
+    "counties": 83,
+    "places": 745,
+    "subdivisions": 1580,
+    "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+    "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+   }
+  },
+  {
+   "state": "MN",
+   "state_name": "Minnesota",
+   "state_fips": "27",
+   "shard": "MN.json",
+   "count": 7,
+   "verification_counts": {
+    "human_verified": 7
+   },
+   "funding_type_counts": {
+    "discretionary_grant": 5,
+    "revolving_loan": 1,
+    "formula_grant": 1
+   },
+   "geography": {
+    "counties": 87,
+    "places": 915,
+    "subdivisions": 2759,
+    "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+    "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+   }
+  },
+  {
+   "state": "MO",
+   "state_name": "Missouri",
+   "state_fips": "29",
+   "shard": "MO.json",
+   "count": 7,
+   "verification_counts": {
+    "human_verified": 7
+   },
+   "funding_type_counts": {
+    "discretionary_grant": 5,
+    "mixed": 1,
+    "formula_grant": 1
+   },
+   "geography": {
+    "counties": 115,
+    "places": 1082,
+    "subdivisions": 1394,
+    "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+    "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+   }
+  },
+  {
+   "state": "MS",
+   "state_name": "Mississippi",
+   "state_fips": "28",
+   "shard": "MS.json",
+   "count": 8,
+   "verification_counts": {
+    "listed": 6,
+    "human_verified": 2
+   },
+   "funding_type_counts": {
+    "formula_grant": 3,
+    "revolving_loan": 2,
+    "discretionary_grant": 3
+   },
+   "geography": {
+    "counties": 82,
+    "places": 427,
+    "subdivisions": 410,
+    "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+    "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+   }
+  },
+  {
+   "state": "MT",
+   "state_name": "Montana",
+   "state_fips": "30",
+   "shard": "MT.json",
+   "count": 6,
+   "verification_counts": {
+    "human_verified": 6
+   },
+   "funding_type_counts": {
+    "formula_grant": 3,
+    "discretionary_grant": 2,
+    "revolving_loan": 1
+   },
+   "geography": {
+    "counties": 56,
+    "places": 497,
+    "subdivisions": 194,
+    "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+    "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+   }
+  },
+  {
+   "state": "NC",
+   "state_name": "North Carolina",
+   "state_fips": "37",
+   "shard": "NC.json",
+   "count": 7,
+   "verification_counts": {
+    "listed": 3,
+    "human_verified": 4
+   },
+   "funding_type_counts": {
+    "discretionary_grant": 4,
+    "formula_grant": 1,
+    "revolving_loan": 2
+   },
+   "geography": {
+    "counties": 100,
+    "places": 776,
+    "subdivisions": 1041,
+    "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+    "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+   }
+  },
+  {
+   "state": "ND",
+   "state_name": "North Dakota",
+   "state_fips": "38",
+   "shard": "ND.json",
+   "count": 7,
+   "verification_counts": {
+    "human_verified": 7
+   },
+   "funding_type_counts": {
+    "discretionary_grant": 4,
+    "revolving_loan": 2,
+    "mixed": 1
+   },
+   "geography": {
+    "counties": 53,
+    "places": 406,
+    "subdivisions": 1761,
+    "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+    "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+   }
+  },
+  {
+   "state": "NE",
+   "state_name": "Nebraska",
+   "state_fips": "31",
+   "shard": "NE.json",
+   "count": 7,
+   "verification_counts": {
+    "human_verified": 7
+   },
+   "funding_type_counts": {
+    "discretionary_grant": 4,
+    "mixed": 1,
+    "formula_grant": 2
+   },
+   "geography": {
+    "counties": 93,
+    "places": 593,
+    "subdivisions": 1182,
+    "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+    "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+   }
+  },
+  {
+   "state": "NH",
+   "state_name": "New Hampshire",
+   "state_fips": "33",
+   "shard": "NH.json",
+   "count": 7,
+   "verification_counts": {
+    "human_verified": 6,
+    "listed": 1
+   },
+   "funding_type_counts": {
+    "revolving_loan": 2,
+    "discretionary_grant": 4,
+    "mixed": 1
+   },
+   "geography": {
+    "counties": 10,
+    "places": 100,
+    "subdivisions": 260,
+    "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+    "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+   }
+  },
+  {
+   "state": "NJ",
+   "state_name": "New Jersey",
+   "state_fips": "34",
+   "shard": "NJ.json",
+   "count": 7,
+   "verification_counts": {
+    "listed": 6,
+    "human_verified": 1
+   },
+   "funding_type_counts": {
+    "discretionary_grant": 6,
+    "mixed": 1
+   },
+   "geography": {
+    "counties": 21,
+    "places": 700,
+    "subdivisions": 569,
+    "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+    "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+   }
+  },
+  {
+   "state": "NM",
+   "state_name": "New Mexico",
+   "state_fips": "35",
+   "shard": "NM.json",
+   "count": 6,
+   "verification_counts": {
+    "human_verified": 6
+   },
+   "funding_type_counts": {
+    "formula_grant": 3,
+    "revolving_loan": 1,
+    "discretionary_grant": 2
+   },
+   "geography": {
+    "counties": 33,
+    "places": 528,
+    "subdivisions": 130,
+    "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+    "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+   }
+  },
+  {
+   "state": "NV",
+   "state_name": "Nevada",
+   "state_fips": "32",
+   "shard": "NV.json",
+   "count": 7,
+   "verification_counts": {
+    "human_verified": 6,
+    "listed": 1
+   },
+   "funding_type_counts": {
+    "formula_grant": 3,
+    "discretionary_grant": 2,
+    "mixed": 1,
+    "revolving_loan": 1
+   },
+   "geography": {
+    "counties": 17,
+    "places": 132,
+    "subdivisions": 71,
+    "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+    "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+   }
+  },
+  {
+   "state": "NY",
+   "state_name": "New York",
+   "state_fips": "36",
+   "shard": "NY.json",
+   "count": 7,
+   "verification_counts": {
+    "human_verified": 7
+   },
+   "funding_type_counts": {
+    "discretionary_grant": 4,
+    "mixed": 2,
+    "revolving_loan": 1
+   },
+   "geography": {
+    "counties": 62,
+    "places": 1293,
+    "subdivisions": 1023,
+    "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+    "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+   }
+  },
+  {
+   "state": "OH",
+   "state_name": "Ohio",
+   "state_fips": "39",
+   "shard": "OH.json",
+   "count": 7,
+   "verification_counts": {
+    "human_verified": 7
+   },
+   "funding_type_counts": {
+    "formula_grant": 1,
+    "discretionary_grant": 4,
+    "mixed": 1,
+    "revolving_loan": 1
+   },
+   "geography": {
+    "counties": 88,
+    "places": 1265,
+    "subdivisions": 1607,
+    "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+    "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+   }
+  },
+  {
+   "state": "OK",
+   "state_name": "Oklahoma",
+   "state_fips": "40",
+   "shard": "OK.json",
+   "count": 7,
+   "verification_counts": {
+    "human_verified": 7
+   },
+   "funding_type_counts": {
+    "discretionary_grant": 5,
+    "formula_grant": 1,
+    "revolving_loan": 1
+   },
+   "geography": {
+    "counties": 77,
+    "places": 846,
+    "subdivisions": 305,
+    "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+    "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+   }
+  },
+  {
+   "state": "OR",
+   "state_name": "Oregon",
+   "state_fips": "41",
+   "shard": "OR.json",
+   "count": 6,
+   "verification_counts": {
+    "human_verified": 6
+   },
+   "funding_type_counts": {
+    "formula_grant": 3,
+    "discretionary_grant": 2,
+    "revolving_loan": 1
+   },
+   "geography": {
+    "counties": 36,
+    "places": 426,
+    "subdivisions": 212,
+    "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+    "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+   }
+  },
+  {
+   "state": "PA",
+   "state_name": "Pennsylvania",
+   "state_fips": "42",
+   "shard": "PA.json",
+   "count": 7,
+   "verification_counts": {
+    "human_verified": 4,
+    "listed": 3
+   },
+   "funding_type_counts": {
+    "discretionary_grant": 5,
+    "mixed": 2
+   },
+   "geography": {
+    "counties": 67,
+    "places": 2002,
+    "subdivisions": 2573,
+    "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+    "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+   }
+  },
+  {
+   "state": "PR",
+   "state_name": "Puerto Rico",
+   "state_fips": "72",
+   "shard": "PR.json",
+   "count": 8,
+   "verification_counts": {
+    "human_verified": 5,
+    "listed": 3
+   },
+   "funding_type_counts": {
+    "discretionary_grant": 3,
+    "formula_grant": 2,
+    "revolving_loan": 1,
+    "mixed": 1,
+    "credit": 1
+   },
+   "geography": {
+    "counties": 78,
+    "places": 292,
+    "subdivisions": 939,
+    "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+    "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+   }
+  },
+  {
+   "state": "RI",
+   "state_name": "Rhode Island",
+   "state_fips": "44",
+   "shard": "RI.json",
+   "count": 7,
+   "verification_counts": {
+    "human_verified": 5,
+    "listed": 2
+   },
+   "funding_type_counts": {
+    "discretionary_grant": 3,
+    "revolving_loan": 2,
+    "credit": 1,
+    "mixed": 1
+   },
+   "geography": {
+    "counties": 5,
+    "places": 36,
+    "subdivisions": 40,
+    "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+    "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+   }
+  },
+  {
+   "state": "SC",
+   "state_name": "South Carolina",
+   "state_fips": "45",
+   "shard": "SC.json",
+   "count": 7,
+   "verification_counts": {
+    "human_verified": 7
+   },
+   "funding_type_counts": {
+    "discretionary_grant": 4,
+    "formula_grant": 2,
+    "revolving_loan": 1
+   },
+   "geography": {
+    "counties": 46,
+    "places": 475,
+    "subdivisions": 299,
+    "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+    "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+   }
+  },
+  {
+   "state": "SD",
+   "state_name": "South Dakota",
+   "state_fips": "46",
+   "shard": "SD.json",
+   "count": 7,
+   "verification_counts": {
+    "human_verified": 7
+   },
+   "funding_type_counts": {
+    "discretionary_grant": 5,
+    "formula_grant": 1,
+    "revolving_loan": 1
+   },
+   "geography": {
+    "counties": 66,
+    "places": 485,
+    "subdivisions": 1328,
+    "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+    "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+   }
+  },
+  {
+   "state": "TN",
+   "state_name": "Tennessee",
+   "state_fips": "47",
+   "shard": "TN.json",
+   "count": 7,
+   "verification_counts": {
+    "listed": 5,
+    "human_verified": 2
+   },
+   "funding_type_counts": {
+    "discretionary_grant": 5,
+    "formula_grant": 1,
+    "revolving_loan": 1
+   },
+   "geography": {
+    "counties": 95,
+    "places": 504,
+    "subdivisions": 844,
+    "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+    "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+   }
+  },
+  {
+   "state": "TX",
+   "state_name": "Texas",
+   "state_fips": "48",
+   "shard": "TX.json",
+   "count": 7,
+   "verification_counts": {
+    "human_verified": 7
+   },
+   "funding_type_counts": {
+    "formula_grant": 3,
+    "discretionary_grant": 2,
+    "revolving_loan": 2
+   },
+   "geography": {
+    "counties": 254,
+    "places": 1863,
+    "subdivisions": 862,
+    "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+    "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+   }
+  },
+  {
+   "state": "UT",
+   "state_name": "Utah",
+   "state_fips": "49",
+   "shard": "UT.json",
+   "count": 6,
+   "verification_counts": {
+    "human_verified": 6
+   },
+   "funding_type_counts": {
+    "formula_grant": 2,
+    "mixed": 1,
+    "discretionary_grant": 3
+   },
+   "geography": {
+    "counties": 29,
+    "places": 334,
+    "subdivisions": 93,
+    "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+    "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+   }
+  },
+  {
+   "state": "VA",
+   "state_name": "Virginia",
+   "state_fips": "51",
+   "shard": "VA.json",
+   "count": 7,
+   "verification_counts": {
+    "human_verified": 7
+   },
+   "funding_type_counts": {
+    "discretionary_grant": 3,
+    "revolving_loan": 2,
+    "mixed": 1,
+    "credit": 1
+   },
+   "geography": {
+    "counties": 133,
+    "places": 688,
+    "subdivisions": 552,
+    "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+    "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+   }
+  },
+  {
+   "state": "VT",
+   "state_name": "Vermont",
+   "state_fips": "50",
+   "shard": "VT.json",
+   "count": 7,
+   "verification_counts": {
+    "human_verified": 7
+   },
+   "funding_type_counts": {
+    "discretionary_grant": 4,
+    "revolving_loan": 1,
+    "mixed": 1,
+    "credit": 1
+   },
+   "geography": {
+    "counties": 14,
+    "places": 180,
+    "subdivisions": 256,
+    "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+    "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+   }
+  },
+  {
+   "state": "WA",
+   "state_name": "Washington",
+   "state_fips": "53",
+   "shard": "WA.json",
+   "count": 6,
+   "verification_counts": {
+    "human_verified": 6
+   },
+   "funding_type_counts": {
+    "formula_grant": 3,
+    "mixed": 1,
+    "discretionary_grant": 2
+   },
+   "geography": {
+    "counties": 39,
+    "places": 639,
+    "subdivisions": 242,
+    "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+    "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+   }
+  },
+  {
+   "state": "WI",
+   "state_name": "Wisconsin",
+   "state_fips": "55",
+   "shard": "WI.json",
+   "count": 7,
+   "verification_counts": {
+    "human_verified": 7
+   },
+   "funding_type_counts": {
+    "discretionary_grant": 6,
+    "revolving_loan": 1
+   },
+   "geography": {
+    "counties": 72,
+    "places": 808,
+    "subdivisions": 1925,
+    "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+    "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+   }
+  },
+  {
+   "state": "WV",
+   "state_name": "West Virginia",
+   "state_fips": "54",
+   "shard": "WV.json",
+   "count": 7,
+   "verification_counts": {
+    "listed": 5,
+    "human_verified": 2
+   },
+   "funding_type_counts": {
+    "mixed": 1,
+    "discretionary_grant": 4,
+    "revolving_loan": 2
+   },
+   "geography": {
+    "counties": 55,
+    "places": 439,
+    "subdivisions": 225,
+    "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+    "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+   }
+  },
+  {
+   "state": "WY",
+   "state_name": "Wyoming",
+   "state_fips": "56",
+   "shard": "WY.json",
+   "count": 6,
+   "verification_counts": {
+    "human_verified": 5,
+    "listed": 1
+   },
+   "funding_type_counts": {
+    "formula_grant": 3,
+    "revolving_loan": 1,
+    "discretionary_grant": 2
+   },
+   "geography": {
+    "counties": 23,
+    "places": 205,
+    "subdivisions": 71,
+    "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+    "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+   }
+  }
+ ],
+ "source": "data/registry/state-funding-source.json",
+ "builder": "scripts/national/build_state_funding.py"
+}

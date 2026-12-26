@@ -1,0 +1,191 @@
+{
+ "schema": "icare.state_funding.v1",
+ "platform": "i-CARE GODFirst Edition",
+ "state": "VA",
+ "state_name": "Virginia",
+ "state_fips": "51",
+ "as_of": "2026-12-26",
+ "honesty": "Listed/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing deadline = UNAVAILABLE with published cadence, never invented. Revolving-loan programs (e.g. SRF) are loans, not grants.",
+ "count": 7,
+ "verification_counts": {
+  "human_verified": 7
+ },
+ "funding_type_counts": {
+  "discretionary_grant": 3,
+  "revolving_loan": 2,
+  "mixed": 1,
+  "credit": 1
+ },
+ "geography": {
+  "counties": 133,
+  "places": 688,
+  "subdivisions": 552,
+  "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+  "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+ },
+ "programs": [
+  {
+   "id": "va-cdbg-project-grants",
+   "state": "VA",
+   "program": "Community Development Block Grant Project Grants",
+   "agency": "Department of Housing and Community Development (DHCD)",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "competitive applications spring every year; second round fall if funding remains",
+   "amount": null,
+   "url": "https://www.dhcd.virginia.gov/cdbg-community-improvement-grants",
+   "category": "housing_cdbg",
+   "evidence_note": "Opened DHCD page: non-entitlement units of local government are only eligible recipients; nonprofits may be contractors/subrecipients, not direct applicants, so eligible UNAVAILABLE.",
+   "verification": "human_verified",
+   "category_group": "housing_cdbg",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "va-clean-water-revolving-loan-fund",
+   "state": "VA",
+   "program": "Virginia Clean Water Revolving Loan Fund (VCWRLF)",
+   "agency": "Department of Environmental Quality for State Water Control Board; Virginia Resources Authority financial manager",
+   "funding_type": "revolving_loan",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "annual solicitation (FY2027 solicitation closed)",
+   "amount": null,
+   "url": "https://www.deq.virginia.gov/water/clean-water-financing-and-assistance/virginia-clean-water-revolving-loan-fund-vcwrlf",
+   "category": "water_srf",
+   "evidence_note": "Opened DEQ page: low-interest loans to local governments for wastewater, stormwater BMPs, brownfield remediation, land conservation, living shorelines and agricultural BMPs; FY2027 solicitation closed, deadline null.",
+   "verification": "human_verified",
+   "category_group": "water_srf",
+   "funding_label": "Loan (revolving / SRF) — not a grant",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "va-community-flood-preparedness-fund",
+   "state": "VA",
+   "program": "Community Flood Preparedness Fund",
+   "agency": "Department of Conservation and Recreation",
+   "funding_type": "mixed",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": "2027-03-01",
+   "cadence": "grant rounds (Round 7 open)",
+   "amount": null,
+   "url": "https://www.dcr.virginia.gov/flood-resilience/dsfpm-cfpf",
+   "category": "flood_mitigation",
+   "evidence_note": "Opened DCR page: Round 7 open until March 1, 2027; fund supports regions and localities (no enum type stated); grants and loans in program title, hence mixed; amount not stated on opened page.",
+   "verification": "human_verified",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Mixed grant + loan",
+   "deadline_label": "2027-03-01",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "va-historic-rehabilitation-tax-credit",
+   "state": "VA",
+   "program": "Historic Rehabilitation Tax Credit Program",
+   "agency": "Department of Historic Resources",
+   "funding_type": "credit",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "ongoing three-part application process",
+   "amount": "State credit reimbursing 25% of eligible rehabilitation expenses",
+   "url": "https://www.dhr.virginia.gov/programs/tax-credits/",
+   "category": "historic_preservation",
+   "evidence_note": "Opened DHR page: state tax credits to property owners rehabilitating historic buildings per Secretary of the Interior Standards; property-owner eligibility does not map to enum.",
+   "verification": "human_verified",
+   "category_group": "historic_preservation",
+   "funding_label": "Tax credit / credit",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "va-housing-trust-fund-loan-pool",
+   "state": "VA",
+   "program": "Virginia Housing Trust Fund Competitive Loan Pool",
+   "agency": "Department of Housing and Community Development (DHCD)",
+   "funding_type": "revolving_loan",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "competitive application process",
+   "amount": "Maximum Virginia Housing Trust Fund loan $750,000",
+   "url": "https://www.dhcd.virginia.gov/vhtf-loan-pool",
+   "category": "housing_cdbg",
+   "evidence_note": "Opened DHCD page: low-interest loans; eligible local governments, housing/redevelopment authorities, regional/statewide housing organizations and hold companies (no enum type stated).",
+   "verification": "human_verified",
+   "category_group": "housing_cdbg",
+   "funding_label": "Loan (revolving / SRF) — not a grant",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "va-stormwater-local-assistance-fund",
+   "state": "VA",
+   "program": "Stormwater Local Assistance Fund (SLAF)",
+   "agency": "Department of Environmental Quality",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "solicited in years state appropriation is available",
+   "amount": null,
+   "url": "https://www.deq.virginia.gov/water/clean-water-financing-and-assistance/stormwater-local-assistance-fund-slaf",
+   "category": "flood_mitigation",
+   "evidence_note": "Opened DEQ page: matching grants to local governments for stormwater BMP planning/design/implementation; FY2027 solicitation closed Oct 1, 2026, deadline null.",
+   "verification": "human_verified",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "va-vati",
+   "state": "VA",
+   "program": "Virginia Telecommunication Initiative (VATI)",
+   "agency": "Department of Housing and Community Development / Virginia Office of Broadband",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "county",
+    "city",
+    "town"
+   ],
+   "deadline": "2027-10-07",
+   "cadence": "rolling review within program year; deployment period opened 2026-10-07",
+   "amount": "VATI funding shall not exceed 80% of total deployment project cost (per guidelines evidence)",
+   "url": "https://www.dhcd.virginia.gov/vati",
+   "category": "broadband",
+   "evidence_note": "Opened DHCD page: deployment and Additional Eligible Use application period closes October 7, 2027; official slide-deck evidence lists units of local government (towns, cities, counties) with ISP co-applicant.",
+   "verification": "human_verified",
+   "category_group": "broadband",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "2027-10-07",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  }
+ ]
+}

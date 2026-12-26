@@ -1,0 +1,191 @@
+{
+ "schema": "icare.state_funding.v1",
+ "platform": "i-CARE GODFirst Edition",
+ "state": "ME",
+ "state_name": "Maine",
+ "state_fips": "23",
+ "as_of": "2026-12-26",
+ "honesty": "Listed/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing deadline = UNAVAILABLE with published cadence, never invented. Revolving-loan programs (e.g. SRF) are loans, not grants.",
+ "count": 7,
+ "verification_counts": {
+  "human_verified": 3,
+  "listed": 4
+ },
+ "funding_type_counts": {
+  "discretionary_grant": 4,
+  "mixed": 2,
+  "revolving_loan": 1
+ },
+ "geography": {
+  "counties": 16,
+  "places": 155,
+  "subdivisions": 529,
+  "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+  "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+ },
+ "programs": [
+  {
+   "id": "me-bead",
+   "state": "ME",
+   "program": "Broadband Equity, Access, and Deployment (BEAD) Program",
+   "agency": "Maine Connectivity Authority",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "second Benefit of the Bargain application process opening later in 2027",
+   "amount": "$272 million BEAD grant/allocation to Maine",
+   "url": "https://www.maineconnectivity.org/bead",
+   "category": "broadband",
+   "evidence_note": "Opened MCA page: $272 million grant prioritizes unserved/underserved locations; abbreviated challenge process Dec 14, 2026-Jan 27, 2027 is not a grant deadline and challenger eligibility not used.",
+   "verification": "human_verified",
+   "category_group": "broadband",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "me-cdbg-public-infrastructure",
+   "state": "ME",
+   "program": "CDBG Public Infrastructure Grant Program",
+   "agency": "Department of Economic and Community Development, Office of Community Development",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "two-year cycles; applications only in even years",
+   "amount": null,
+   "url": "https://www.maine.gov/decd/sites/decd/files/inline-files/2026%20PI%20App.pdf",
+   "category": "municipal_infrastructure",
+   "evidence_note": "Listed from official 2026 application PDF snippet: units of local government with prior LOI approval; 2026 applications due 2026-03-13 passed; amount not used without program statement.",
+   "verification": "listed",
+   "category_group": "rural_community",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "me-clean-water-srf",
+   "state": "ME",
+   "program": "Clean Water State Revolving Fund",
+   "agency": "Department of Environmental Protection with Maine Municipal Bond Bank",
+   "funding_type": "mixed",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "annual information request / Intended Use Plan",
+   "amount": "FFY2026 estimated total $77,111,600 including $12,885,510 principal forgiveness; no minimum/maximum borrow amount if capacity and funding sufficient",
+   "url": "https://www.maine.gov/dep/water/grants/SRF/cwsrf/index.html",
+   "category": "water_srf",
+   "evidence_note": "Opened DEP page: low-interest loans to municipalities and quasi-municipal corporations, terms up to 30 years, with principal forgiveness in FFY2026 table, hence mixed; 2026 submission deadline April 17, 2026 passed.",
+   "verification": "human_verified",
+   "category_group": "water_srf",
+   "funding_label": "Mixed grant + loan",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "me-community-resilience-partnership",
+   "state": "ME",
+   "program": "Community Resilience Partnership / Community Action Grants",
+   "agency": "Maine Office of Community Affairs",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "city",
+    "town"
+   ],
+   "deadline": null,
+   "cadence": "periodic grant rounds",
+   "amount": "$4.7 million awarded in announced round to 72 cities, towns and Tribal governments; over $29 million awarded to date",
+   "url": "https://www.maine.gov/moca/news/governor-mills-announces-47-million-grants-strengthen-infrastructure-and-improve-energy",
+   "category": "flood_mitigation",
+   "evidence_note": "Opened official news release: Partnership housed at Maine Office of Community Affairs; grants to cities, towns and Tribal governments for resilience/energy projects; news-release URL, no current deadline stated.",
+   "verification": "human_verified",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "me-drinking-water-srf",
+   "state": "ME",
+   "program": "Drinking Water State Revolving Fund",
+   "agency": "Department of Health and Human Services, Drinking Water Program, with Maine Municipal Bond Bank",
+   "funding_type": "mixed",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "annual funding / Intended Use Plan",
+   "amount": null,
+   "url": "https://www.maine.gov/dhhs/mecdc/environmental-health/dwp/pws/financialResources.shtml",
+   "category": "water_srf",
+   "evidence_note": "Listed from official search results (page open rate-limited): low-interest loans to public water systems; disadvantaged systems may receive principal forgiveness; no exact deadline captured.",
+   "verification": "listed",
+   "category_group": "water_srf",
+   "funding_label": "Mixed grant + loan",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "me-historic-preservation-grants",
+   "state": "ME",
+   "program": "Historic Preservation Grants",
+   "agency": "Maine Historic Preservation Commission",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "county",
+    "nonprofit"
+   ],
+   "deadline": null,
+   "cadence": "periodic rounds; program closed in snippet",
+   "amount": "Matching grants $10,000-$30,000",
+   "url": "https://www.maine.gov/mhpc/programs/grants",
+   "category": "historic_preservation",
+   "evidence_note": "Listed from official search results (page open rate-limited): eligible state agencies, county governments, municipal governments, educational institutions and private non-profit institutions; separate Historic Community Buildings bond program on same page not mixed in.",
+   "verification": "listed",
+   "category_group": "historic_preservation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "me-rural-affordable-rental-housing",
+   "state": "ME",
+   "program": "Rural Affordable Rental Housing Program",
+   "agency": "Maine State Housing Authority (MaineHousing)",
+   "funding_type": "revolving_loan",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "RFP guide cycles",
+   "amount": null,
+   "url": "https://www.mainehousing.org/docs/default-source/development/rural--affordable-housing-program/2026-rural-affordable-rental-housing-program-rfp-guide.pdf?sfvrsn=36a99a15_4",
+   "category": "housing_cdbg",
+   "evidence_note": "Listed from 2026 guide PDF snippet: developers creating 5-18 unit affordable rentals at/below 80% AMI; zero-interest deferred loans; developer eligibility does not map to enum.",
+   "verification": "listed",
+   "category_group": "housing_cdbg",
+   "funding_label": "Loan (revolving / SRF) — not a grant",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  }
+ ]
+}

@@ -1,0 +1,195 @@
+{
+ "schema": "icare.state_funding.v1",
+ "platform": "i-CARE GODFirst Edition",
+ "state": "NE",
+ "state_name": "Nebraska",
+ "state_fips": "31",
+ "as_of": "2026-12-26",
+ "honesty": "Listed/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing deadline = UNAVAILABLE with published cadence, never invented. Revolving-loan programs (e.g. SRF) are loans, not grants.",
+ "count": 7,
+ "verification_counts": {
+  "human_verified": 7
+ },
+ "funding_type_counts": {
+  "discretionary_grant": 4,
+  "mixed": 1,
+  "formula_grant": 2
+ },
+ "geography": {
+  "counties": 93,
+  "places": 593,
+  "subdivisions": 1182,
+  "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+  "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+ },
+ "programs": [
+  {
+   "id": "ne-broadband-bridge-program",
+   "state": "NE",
+   "program": "Nebraska Broadband Bridge Program",
+   "agency": "Nebraska Public Service Commission",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "Commission establishes application deadlines; legislative intent to appropriate annually",
+   "amount": "Legislative intent to appropriate $20 million annually beginning FY2021-22",
+   "url": "https://nebraskalegislature.gov/laws/display_html.php?begin_section=86-1301&end_section=86-1310",
+   "category": "broadband",
+   "evidence_note": "Opened official Nebraska statute: Broadband Bridge Program created to fund broadband in unserved and underserved areas, administered by Public Service Commission; a provider, cooperative, political subdivision, or Indian tribe may apply, with 50% match outside high-cost areas and 25% inside. Political subdivision was not translated to allowed types. Commission sets deadlines, none stated on opened page.",
+   "verification": "human_verified",
+   "category_group": "broadband",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "ne-civic-community-center-financing-fund",
+   "state": "NE",
+   "program": "Civic and Community Center Financing Fund (CCCFF)",
+   "agency": "Nebraska Department of Economic Development",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "city"
+   ],
+   "deadline": "2027-02-15",
+   "cadence": "Annual competitive cycle; 2027 application opens January 15, 2027 and closes February 15, 2027",
+   "amount": "Grant cannot exceed 50% of project total costs; minimum 1:1 local cost-share",
+   "url": "https://opportunity.nebraska.gov/programs/community/cccff/",
+   "category": "rural/small-town infrastructure",
+   "evidence_note": "Opened official Nebraska DED page: CCCFF grants awarded annually on competitive basis; Nebraska municipalities including rural cities and villages, and tribal governments may apply, Omaha and Lincoln ineligible. 2027 full application closes February 15, 2027. Only city maps directly from 'rural cities' wording.",
+   "verification": "human_verified",
+   "category_group": "rural_community",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "2027-02-15",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "ne-clean-drinking-water-srf",
+   "state": "NE",
+   "program": "Clean Water and Drinking Water State Revolving Fund Programs",
+   "agency": "Nebraska Department of Water, Energy, and Environment",
+   "funding_type": "mixed",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "FY2027 Intended Use Plan projects over next two state fiscal years",
+   "amount": "Over $175 million in new funding assistance in FY2027 Intended Use Plan",
+   "url": "https://dwee.nebraska.gov/news-events/press-releases/nebraska-srf-program-surpass-2-billion-statewide-water-infrastructure-commitments",
+   "category": "water SRF",
+   "evidence_note": "Opened official DWEE news release dated July 2, 2026: both SRF programs provide Nebraska communities below-market loans, grants, and loan forgiveness, so mixed. Page says communities without naming allowed applicant types, so UNAVAILABLE. No application deadline stated.",
+   "verification": "human_verified",
+   "category_group": "water_srf",
+   "funding_label": "Mixed grant + loan",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "ne-community-development-block-grant",
+   "state": "NE",
+   "program": "Community Development Block Grant (CDBG)",
+   "agency": "Nebraska Department of Economic Development",
+   "funding_type": "formula_grant",
+   "eligible_applicants": [
+    "county"
+   ],
+   "deadline": null,
+   "cadence": "Annual federal CDBG funds from HUD",
+   "amount": null,
+   "url": "https://opportunity.nebraska.gov/programs/community/cdbg/",
+   "category": "housing/CDBG",
+   "evidence_note": "Opened official Nebraska DED page: DED administers CDBG for most of the state and receives federal HUD funds annually; every Nebraska county or incorporated municipality not designated a CDBG Entitlement Community is eligible. Only county maps directly to allowed list; municipality was not translated to city. No current deadline or amount stated.",
+   "verification": "human_verified",
+   "category_group": "housing_cdbg",
+   "funding_label": "Grant (formula)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [
+    {
+     "layer": "beacon:NE",
+     "id": "us-ne-housing-community-cdbg",
+     "title": "Nebraska Department of Economic Development — Community Development Block Grant (CDBG)",
+     "url": "https://opportunity.nebraska.gov/programs/community/cdbg/"
+    }
+   ],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "ne-hazard-mitigation-assistance-grants",
+   "state": "NE",
+   "program": "Hazard Mitigation Assistance Grants",
+   "agency": "Nebraska Emergency Management Agency",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "nonprofit"
+   ],
+   "deadline": null,
+   "cadence": "Pre- and post-disaster HMA; BRIC annual, HMGP after presidential declaration",
+   "amount": null,
+   "url": "https://nema.nebraska.gov/hazard-mitigation-assistance-grants.php",
+   "category": "EMA/hazard",
+   "evidence_note": "Opened official NEMA page: FEMA HMA provides pre- and post-disaster mitigation funding for state, local, tribal and territorial governments; private non-profits are eligible for HMGP. BRIC 2024/2025 application period end date shown as July 23, 2026, past as of 2026-12-26, so deadline is null. No amount stated.",
+   "verification": "human_verified",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "ne-one-red-ag-data-bank-grants",
+   "state": "NE",
+   "program": "ONE RED Ag Data Bank and Grants Program",
+   "agency": "Nebraska Department of Water, Energy, and Environment",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "Enrollment opening November 2026 per October 16, 2026 announcement",
+   "amount": "Roughly $195 million in grant funds",
+   "url": "https://governor.nebraska.gov/gov-pillen-highlights-program-help-farmers-improve-and-protect-water",
+   "category": "agriculture resilience",
+   "evidence_note": "Opened official Nebraska Governor page dated October 16, 2026: roughly $195 million to provide grants to farmers for water management, nutrient efficiency and soil health after Ag Data Bank enrollment; administered by DWEE with Natural Resources Districts. Farmers are not in allowed applicant list. No application deadline stated.",
+   "verification": "human_verified",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "ne-rural-health-transformation",
+   "state": "NE",
+   "program": "Rural Health Transformation Program",
+   "agency": "Nebraska Department of Health and Human Services",
+   "funding_type": "formula_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "Fiscal year 2026 through fiscal year 2030",
+   "amount": "$218,529,075.01 Year 1 plus $219,247,775.42 Year 2",
+   "url": "https://dhhs.ne.gov/Pages/Rural-Health-Transformation.aspx",
+   "category": "health access",
+   "evidence_note": "Opened official Nebraska DHHS page: RHTP is $50 billion nationally FY2026-FY2030, $25 billion distributed equally among approved states and remainder allocated by CMS factors; Nebraska award footer totals $437,776,850.43. No subrecipient deadline or allowed applicant types stated on opened page.",
+   "verification": "human_verified",
+   "category_group": "health",
+   "funding_label": "Grant (formula)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  }
+ ]
+}

@@ -1,0 +1,192 @@
+{
+ "schema": "icare.state_funding.v1",
+ "platform": "i-CARE GODFirst Edition",
+ "state": "VT",
+ "state_name": "Vermont",
+ "state_fips": "50",
+ "as_of": "2026-12-26",
+ "honesty": "Listed/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing deadline = UNAVAILABLE with published cadence, never invented. Revolving-loan programs (e.g. SRF) are loans, not grants.",
+ "count": 7,
+ "verification_counts": {
+  "human_verified": 7
+ },
+ "funding_type_counts": {
+  "discretionary_grant": 4,
+  "revolving_loan": 1,
+  "mixed": 1,
+  "credit": 1
+ },
+ "geography": {
+  "counties": 14,
+  "places": 180,
+  "subdivisions": 256,
+  "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+  "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+ },
+ "programs": [
+  {
+   "id": "vt-bead",
+   "state": "VT",
+   "program": "Broadband Equity, Access, and Deployment (BEAD) Program",
+   "agency": "Vermont Community Broadband Board / Department of Public Service",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "Final Proposal approved 2026-02-10; implementation phase",
+   "amount": "Allocated almost $229 million; NTIA approval allows access to $93 million to deploy broadband statewide",
+   "url": "https://publicservice.vermont.gov/announcements/ntia-approves-vermonts-bead-final-proposal-unlocking-millions-federal-funding",
+   "category": "broadband",
+   "evidence_note": "Opened official announcement: competitive process already selected subgrantee providers; supplemental challenge dates in related material are not grant deadlines.",
+   "verification": "human_verified",
+   "category_group": "broadband",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "vt-clean-water-srf",
+   "state": "VT",
+   "program": "Clean Water State Revolving Fund",
+   "agency": "Department of Environmental Conservation, Water Investment Division",
+   "funding_type": "revolving_loan",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "Intended Use Plan cycles",
+   "amount": "Planning/final design loans 5-15 years at 0%; municipal construction loans 20-30 years with 2% annual administrative fee",
+   "url": "https://dec.vermont.gov/water-investment/water-financing/clean-water-state-revolving-fund",
+   "category": "water_srf",
+   "evidence_note": "Opened DEC page: low-interest loans to municipalities and private entities for wastewater/stormwater projects; municipalities only, no enum type.",
+   "verification": "human_verified",
+   "category_group": "water_srf",
+   "funding_label": "Loan (revolving / SRF) — not a grant",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "vt-community-resilience-disaster-mitigation",
+   "state": "VT",
+   "program": "Community Resilience and Disaster Mitigation Grant Program",
+   "agency": "Department of Public Safety in coordination with Department of Environmental Conservation",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "city",
+    "town"
+   ],
+   "deadline": null,
+   "cadence": "program design / annual report to legislature; solicitation cadence not stated in statute",
+   "amount": null,
+   "url": "https://legislature.vermont.gov/statutes/section/20/001/00048",
+   "category": "flood_mitigation",
+   "evidence_note": "Opened statute 20 V.S.A. section 48: grants to covered municipalities defined as city, town, fire district, incorporated village and other NFIP-participating governmental units; current solicitation/funding not stated in statute.",
+   "verification": "human_verified",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "vt-drinking-water-srf",
+   "state": "VT",
+   "program": "Drinking Water State Revolving Fund",
+   "agency": "Department of Environmental Conservation, Water Investment Division",
+   "funding_type": "mixed",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "annual Intended Use Plan; priority-list ranking",
+   "amount": null,
+   "url": "https://dec.vermont.gov/water-investment/water-financing/dwsrf",
+   "category": "water_srf",
+   "evidence_note": "Opened DEC page: low-cost loans to regulated community and eligible non-profit non-community water systems; loan principal forgiveness may vary by annual IUP, hence mixed; water-system eligibility not mapped to nonprofit enum.",
+   "verification": "human_verified",
+   "category_group": "water_srf",
+   "funding_label": "Mixed grant + loan",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "vt-federal-rehabilitation-tax-credits",
+   "state": "VT",
+   "program": "Federal Rehabilitation Investment Tax Credits (via State Historic Preservation Office)",
+   "agency": "Agency of Commerce and Community Development, Division for Historic Preservation (applications to SHPO); National Park Service administers federal program",
+   "funding_type": "credit",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "ongoing digital application to SHPO",
+   "amount": "20% federal income tax credit for rehabilitation of income-producing historic buildings",
+   "url": "https://accd.vermont.gov/historic-preservation/funding/tax-credits",
+   "category": "historic_preservation",
+   "evidence_note": "Opened ACCD page: page covers federal RITC, not state downtown credits; eligible historic commercial/income-producing buildings listed in National Register; property-based eligibility, no enum type.",
+   "verification": "human_verified",
+   "category_group": "historic_preservation",
+   "funding_label": "Tax credit / credit",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "vt-municipal-planning-grant",
+   "state": "VT",
+   "program": "Municipal Planning Grant",
+   "agency": "Department of Housing and Community Development",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "city",
+    "town"
+   ],
+   "deadline": null,
+   "cadence": "awarded annually",
+   "amount": "$1.2 million available for grants in FY27",
+   "url": "https://accd.vermont.gov/community-development/funding-incentives/municipal-planning-grant",
+   "category": "municipal_infrastructure",
+   "evidence_note": "Opened ACCD page: planning/revitalization for local municipalities, provided to 243 cities and towns since 1998; FY27 application due December 2, 2026 passed, deadline null.",
+   "verification": "human_verified",
+   "category_group": "rural_community",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "vt-vcdp-cdbg",
+   "state": "VT",
+   "program": "Vermont Community Development Program (CDBG)",
+   "agency": "Agency of Commerce and Community Development / Department of Housing and Community Development",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "city",
+    "town"
+   ],
+   "deadline": null,
+   "cadence": "competitive; FY26 pre-applications open per page",
+   "amount": "Accessibility Modification $5,000-$300,000; Implementation $50,000-$1,000,000; Planning $3,000-$75,000; Scattered Site $50,000-$1,000,000",
+   "url": "https://accd.vermont.gov/community-development/funding-incentives/vcdp",
+   "category": "housing_cdbg",
+   "evidence_note": "Opened ACCD page: any Vermont town or city except Burlington, incorporated village or consortium eligible; exact deadline on guidance page not captured, deadline null.",
+   "verification": "human_verified",
+   "category_group": "housing_cdbg",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  }
+ ]
+}

@@ -1,0 +1,198 @@
+{
+ "schema": "icare.state_funding.v1",
+ "platform": "i-CARE GODFirst Edition",
+ "state": "ND",
+ "state_name": "North Dakota",
+ "state_fips": "38",
+ "as_of": "2026-12-26",
+ "honesty": "Listed/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing deadline = UNAVAILABLE with published cadence, never invented. Revolving-loan programs (e.g. SRF) are loans, not grants.",
+ "count": 7,
+ "verification_counts": {
+  "human_verified": 7
+ },
+ "funding_type_counts": {
+  "discretionary_grant": 4,
+  "revolving_loan": 2,
+  "mixed": 1
+ },
+ "geography": {
+  "counties": 53,
+  "places": 406,
+  "subdivisions": 1761,
+  "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+  "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+ },
+ "programs": [
+  {
+   "id": "nd-bead-broadband",
+   "state": "ND",
+   "program": "Broadband Equity, Access, and Deployment (BEAD) Program",
+   "agency": "North Dakota Information Technology, State Broadband Program Office",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "Single-phase Benefit of the Bargain subgrantee selection",
+   "amount": "$130.2 million BEAD allocated to North Dakota",
+   "url": "https://grants.nd.gov/viewStorefrontOpportunity.do?OIDString=1729179413934%7COpportunity",
+   "category": "broadband",
+   "evidence_note": "Opened official North Dakota WebGrants page: NTIA allocated $130.2 million BEAD to North Dakota; State Broadband Program Office within NDIT oversees administering funds; single application round for unserved and underserved locations and eligible community anchor institutions. No deadline or allowed applicant types stated on opened page.",
+   "verification": "human_verified",
+   "category_group": "broadband",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "nd-clean-water-state-revolving-fund",
+   "state": "ND",
+   "program": "Clean Water State Revolving Fund Program",
+   "agency": "North Dakota Department of Environmental Quality and North Dakota Public Finance Authority",
+   "funding_type": "revolving_loan",
+   "eligible_applicants": [
+    "city",
+    "county",
+    "township"
+   ],
+   "deadline": null,
+   "cadence": "Loan applications accepted anytime; Project Priority List created every year",
+   "amount": null,
+   "url": "https://deq.nd.gov/mf/CWSRF",
+   "category": "water SRF",
+   "evidence_note": "Opened official NDDEQ page: CWSRF is a low interest loan program jointly managed by NDDEQ and Public Finance Authority, current effective rate 2.0% for most projects, terms up to 30 years. Eligible political subdivision examples include cities, counties, and townships. This is a loan, not a grant. No cap stated.",
+   "verification": "human_verified",
+   "category_group": "water_srf",
+   "funding_label": "Loan (revolving / SRF) — not a grant",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "nd-community-development-block-grant",
+   "state": "ND",
+   "program": "Community Development Block Grant (CDBG)",
+   "agency": "North Dakota Department of Commerce",
+   "funding_type": "mixed",
+   "eligible_applicants": [
+    "city",
+    "county"
+   ],
+   "deadline": null,
+   "cadence": "Annual CDBG program distribution statements",
+   "amount": null,
+   "url": "https://www.commerce.nd.gov/community-services/low-income-programs/community-development-block-grant-cdbg",
+   "category": "housing/CDBG",
+   "evidence_note": "Opened official North Dakota Commerce page: CDBG provides financial assistance to eligible units of local governments in the form of grants and loans for public facilities, housing rehabilitation and economic development, so mixed; economic development example says cities and counties receive funds to loan/grant to businesses. No deadline or amount stated.",
+   "verification": "human_verified",
+   "category_group": "housing_cdbg",
+   "funding_label": "Mixed grant + loan",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [
+    {
+     "layer": "beacon:ND",
+     "id": "us-nd-housing-community-cdbg",
+     "title": "North Dakota Department of Commerce, Division of Community Services — Community Development Block Grant (CDBG)",
+     "url": "https://www.commerce.nd.gov/community-services/low-income-programs/community-development-block-grant-cdbg"
+    }
+   ],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "nd-governors-legacy-soil-health-habitat",
+   "state": "ND",
+   "program": "Governor's Legacy Soil Health and Habitat Program",
+   "agency": "North Dakota Association of Soil Conservation Districts with North Dakota Game and Fish Department",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "Two-year pilot; annual payments on five-year agreements; enrollment began February 2, 2026",
+   "amount": "$6.5 million two-year pilot ($4.3 million Outdoor Heritage Fund plus $2.2 million partner match)",
+   "url": "https://www.nd.gov/news/armstrong-rolls-out-statewide-program-improve-north-dakotas-soil-health-and-wildlife-habitat",
+   "category": "agriculture resilience",
+   "evidence_note": "Opened official North Dakota page dated January 29, 2026: voluntary working-lands pilot for marginally productive cropland, perennial grass cover, soil health and water retention; Association of Soil Conservation Districts administers with local delivery; enrollment begins February 2. Farmers/landowners/producers are not in allowed applicant list and no current deadline is stated.",
+   "verification": "human_verified",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "nd-infrastructure-revolving-loan-fund",
+   "state": "ND",
+   "program": "Infrastructure Revolving Loan Fund",
+   "agency": "Bank of North Dakota",
+   "funding_type": "revolving_loan",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "Applications received on an ongoing basis through Funding Infrastructure in North Dakota (FIND)",
+   "amount": null,
+   "url": "https://grants.nd.gov/viewStorefrontOpportunity.do?OIDString=1729003934007%7COpportunity",
+   "category": "rural/small-town infrastructure",
+   "evidence_note": "Opened official North Dakota WebGrants FIND page: Infrastructure Revolving Loan Fund administered by Bank of North Dakota provides loans to political subdivisions for eligible essential infrastructure projects under NDCC 6-09-49; applications ongoing. Political subdivisions was not translated to allowed types. No amount stated on opened page.",
+   "verification": "human_verified",
+   "category_group": "rural_community",
+   "funding_label": "Loan (revolving / SRF) — not a grant",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "nd-rural-health-transformation-program",
+   "state": "ND",
+   "program": "Rural Health Transformation Program",
+   "agency": "North Dakota Health and Human Services",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "Rural Health Transformation funding opportunity waves in Year 1",
+   "amount": "Approximately $50.5 million July 2026 wave; $198,936,969.55 CMS award",
+   "url": "https://www.hhs.nd.gov/news/north-dakota-launches-new-round-rural-health-transformation-funding-opportunities",
+   "category": "health access",
+   "evidence_note": "Opened official North Dakota HHS page dated July 29, 2026: new wave approximately $50.5 million, part of nearly $200 million Year 1 funding, for schools, hospitals, healthcare providers, pharmacies and community organizations; listed due dates were in July-August 2026, past as of 2026-12-26, so deadline is null. Allowed applicant types not named.",
+   "verification": "human_verified",
+   "category_group": "health",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "nd-unified-hazard-mitigation-grant-assistance",
+   "state": "ND",
+   "program": "Unified Hazard Mitigation Grant Assistance (HMGP, BRIC, FMA)",
+   "agency": "North Dakota Department of Emergency Services",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "nonprofit"
+   ],
+   "deadline": null,
+   "cadence": "HMGP only after Presidential Disaster Declaration in North Dakota; BRIC annual nationally competitive process",
+   "amount": null,
+   "url": "https://www.des.nd.gov/recovery-mitigation/unified-hazard-mitigation-grant-assistance",
+   "category": "EMA/hazard",
+   "evidence_note": "Opened official North Dakota DES page: HMGP grants only after a Presidential Disaster Declaration, application periods announced then; all eligible jurisdictions and private not-for-profit entities may submit qualifying projects. Only nonprofit maps to allowed list. No current deadline or amount stated.",
+   "verification": "human_verified",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  }
+ ]
+}

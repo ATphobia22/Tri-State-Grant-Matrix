@@ -1,0 +1,181 @@
+{
+ "schema": "icare.state_funding.v1",
+ "platform": "i-CARE GODFirst Edition",
+ "state": "OR",
+ "state_name": "Oregon",
+ "state_fips": "41",
+ "as_of": "2026-12-26",
+ "honesty": "Listed/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing deadline = UNAVAILABLE with published cadence, never invented. Revolving-loan programs (e.g. SRF) are loans, not grants.",
+ "count": 6,
+ "verification_counts": {
+  "human_verified": 6
+ },
+ "funding_type_counts": {
+  "formula_grant": 3,
+  "discretionary_grant": 2,
+  "revolving_loan": 1
+ },
+ "geography": {
+  "counties": 36,
+  "places": 426,
+  "subdivisions": 212,
+  "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+  "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+ },
+ "programs": [
+  {
+   "id": "or-bead-program",
+   "state": "OR",
+   "program": "Broadband Equity, Access, and Deployment (BEAD) Program",
+   "agency": "Business Oregon / Oregon Broadband Office",
+   "funding_type": "formula_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "Final proposal approved; most projects begin late 2026",
+   "amount": "Oregon will invest $689 million; 19 awardees, 313 projects",
+   "url": "https://stage.oregon.gov/biz/programs/BEAD",
+   "category": "broadband",
+   "evidence_note": "Opened official Oregon BEAD page 2026-12-26 (stage host). Applicant eligibility not stated on page, so UNAVAILABLE; focus rural/tribal/underserved per page. No open application deadline.",
+   "verification": "human_verified",
+   "category_group": "broadband",
+   "funding_label": "Grant (formula)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "or-community-development-block-grants",
+   "state": "OR",
+   "program": "Community Development Block Grants (CDBG)",
+   "agency": "Business Oregon",
+   "funding_type": "formula_grant",
+   "eligible_applicants": [
+    "Non-metropolitan cities in rural Oregon",
+    "Non-metropolitan counties in rural Oregon"
+   ],
+   "deadline": null,
+   "cadence": "Two annual windows: Feb. 1-Apr. 30 and Jul. 1-Sep. 30",
+   "amount": "Maximums: microenterprise $100,000; public-works water/wastewater $2.5 million; community/public facilities $1.5 million; regional housing rehabilitation $400,000-$500,000; emergency $500,000",
+   "url": "https://stage.oregon.gov/biz/programs/CDBG/Pages/default.aspx",
+   "category": "housing/CDBG",
+   "evidence_note": "Opened official Oregon CDBG page 2026-12-26 (stage.oregon.gov host, page crawl 2026-10-07). Oregon tribes and entitlement cities/counties receiving HUD funds directly are ineligible for state CDBG. No current ISO deadline.",
+   "verification": "human_verified",
+   "category_group": "housing_cdbg",
+   "funding_label": "Grant (formula)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "or-community-wildfire-risk-reduction-grant",
+   "state": "OR",
+   "program": "Community Wildfire Risk Reduction Grant: Defensible Space for the Built Environment",
+   "agency": "Oregon State Fire Marshal",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "Structural fire protection agencies",
+    "Counties",
+    "Cities"
+   ],
+   "deadline": null,
+   "cadence": "Periodic/one-time as documented; application closed July 19, 2024, projects ended Aug. 31, 2026",
+   "amount": "Total funds $3 million; awards $50,000-$75,000",
+   "url": "https://digitalcollections.library.oregon.gov/assets/displaypdf/298890",
+   "category": "wildfire/watershed",
+   "evidence_note": "Opened official May 2024 grant manual via Oregon Digital Collections 2026-12-26. Gap: stale cycle; no evidence of a current open round on opened source.",
+   "verification": "human_verified",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "or-flood-mitigation-assistance-swift-current",
+   "state": "OR",
+   "program": "Flood Mitigation Assistance Swift Current Grant, FY2026",
+   "agency": "Oregon Department of Emergency Management",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "Cities",
+    "Communities",
+    "Counties",
+    "Local governments",
+    "Townships",
+    "Special district governments",
+    "Tribal Nations"
+   ],
+   "deadline": null,
+   "cadence": "FY2026 cycle; subapplications due Dec. 18, 2026 (past)",
+   "amount": "Oregon qualified for up to $10 million; 90-100% federal share for severe repetitive/repetitive-loss acquisitions or elevations",
+   "url": "https://www.oregon.gov/oem/emresources/Grants/Documents/Swift-Current-Grant/FY26/FY26_Swift-Current-OEM-NOFO.pdf",
+   "category": "EMA/hazard mitigation",
+   "evidence_note": "Opened official OEM FY26 NOFO PDF 2026-12-26. Homeowners must apply through eligible agencies. Deadline past, so null.",
+   "verification": "human_verified",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "or-safe-drinking-water-revolving-loan-fund",
+   "state": "OR",
+   "program": "Safe Drinking Water Revolving Loan Fund (SDWRLF)",
+   "agency": "Business Oregon and Oregon Health Authority",
+   "funding_type": "revolving_loan",
+   "eligible_applicants": [
+    "Community public water systems",
+    "Nonprofit non-community public water systems"
+   ],
+   "deadline": null,
+   "cadence": "Annual submission deadline Feb. 15 at 5 p.m. (year not stated in opened text)",
+   "amount": "Pre-application requests up to $10 million maximum",
+   "url": "https://oregon.gov/biz/Publications/SDWRLF/SDWRLF_Pre-Application.pdf",
+   "category": "drought/water SRF",
+   "evidence_note": "Opened official SDWRLF pre-application (revised July 2026) 2026-12-26. Low-cost loan financing; opened text did not confirm principal forgiveness, so classified revolving_loan not mixed.",
+   "verification": "human_verified",
+   "category_group": "water_srf",
+   "funding_label": "Loan (revolving / SRF) — not a grant",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "or-specialty-crop-block-grant-program",
+   "state": "OR",
+   "program": "Specialty Crop Block Grant Program (SCBGP)",
+   "agency": "Oregon Department of Agriculture",
+   "funding_type": "formula_grant",
+   "eligible_applicants": [
+    "Nonprofit organizations",
+    "Local government entities",
+    "For-profit organizations",
+    "Industry trade associations",
+    "Producer groups",
+    "Commodity commissions",
+    "Public/private colleges and universities"
+   ],
+   "deadline": null,
+   "cadence": "Annual competitive applications",
+   "amount": null,
+   "url": "https://www.oregon.gov/oda/agriculture-services/specialty-crop/Pages/default.aspx",
+   "category": "agriculture",
+   "evidence_note": "Opened official ODA page 2026-12-26; page text contained no current deadline or amount, so nulls rather than using search-snippet dates.",
+   "verification": "human_verified",
+   "category_group": "agriculture",
+   "funding_label": "Grant (formula)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  }
+ ]
+}

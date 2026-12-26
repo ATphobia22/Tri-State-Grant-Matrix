@@ -1,0 +1,200 @@
+{
+ "schema": "icare.state_funding.v1",
+ "platform": "i-CARE GODFirst Edition",
+ "state": "SC",
+ "state_name": "South Carolina",
+ "state_fips": "45",
+ "as_of": "2026-12-26",
+ "honesty": "Listed/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing deadline = UNAVAILABLE with published cadence, never invented. Revolving-loan programs (e.g. SRF) are loans, not grants.",
+ "count": 7,
+ "verification_counts": {
+  "human_verified": 7
+ },
+ "funding_type_counts": {
+  "discretionary_grant": 4,
+  "formula_grant": 2,
+  "revolving_loan": 1
+ },
+ "geography": {
+  "counties": 46,
+  "places": 475,
+  "subdivisions": 299,
+  "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+  "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+ },
+ "programs": [
+  {
+   "id": "sc-acre-agribusiness",
+   "state": "SC",
+   "program": "ACRE Agribusiness Planning Curriculum / Beginning Agribusiness Entrepreneur Funding",
+   "agency": "South Carolina Department of Agriculture, Agribusiness Center for Research and Entrepreneurship (ACRE)",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "beginning agribusiness entrepreneur"
+   ],
+   "deadline": null,
+   "cadence": "annual curriculum cohort",
+   "amount": "each participant at least $1,000; top seven pitches up to $5,000",
+   "url": "https://agriculture.sc.gov/beginning-agribusiness-entrepreneurs-awarded-funding/",
+   "category": "agriculture",
+   "evidence_note": "Opened official SCDA release dated 2026-12-10: 18 entrepreneurs selected for planning curriculum from 79 applicants; seven awarded $3,000-$5,000 each.",
+   "verification": "human_verified",
+   "category_group": "agriculture",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "sc-bead",
+   "state": "SC",
+   "program": "Broadband Equity, Access, and Deployment (BEAD) Program",
+   "agency": "South Carolina Broadband Office (SCBBO), SC Office of Regulatory Staff (ORS)",
+   "funding_type": "formula_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "UNAVAILABLE",
+   "amount": null,
+   "url": "https://ors.sc.gov/news/bead-scope-reduced-50-agreements-signed",
+   "category": "broadband",
+   "evidence_note": "Opened official ORS page: eight remaining ISPs will utilize $35,801,620 of BEAD funds after ARPA-funded scope reduction, 19,022 locations remain; eligibility list not stated.",
+   "verification": "human_verified",
+   "category_group": "broadband",
+   "funding_label": "Grant (formula)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "sc-cdbg",
+   "state": "SC",
+   "program": "Community Development Block Grant (CDBG)",
+   "agency": "South Carolina Department of Commerce",
+   "funding_type": "formula_grant",
+   "eligible_applicants": [
+    "town",
+    "city",
+    "county",
+    "eligible unit of general local government"
+   ],
+   "deadline": null,
+   "cadence": "two competitive funding rounds/year plus rolling Business Development/Ready to Go",
+   "amount": null,
+   "url": "https://www.sccommerce.com/incentives-grants/grants/community-development-block-grant/how-apply",
+   "category": "housing_cdbg",
+   "evidence_note": "Opened official SC Commerce page: most funding competitively awarded; 2026 deadlines were 2026-04-20 and 2026-09-21 (past). Formula to state, competitive subawards.",
+   "verification": "human_verified",
+   "category_group": "housing_cdbg",
+   "funding_label": "Grant (formula)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "sc-helene-cdbg-dr-mitigation",
+   "state": "SC",
+   "program": "Hurricane Helene CDBG-DR Mitigation Program",
+   "agency": "South Carolina Office of Resilience (SCOR)",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "state agency",
+    "city",
+    "town",
+    "county",
+    "council of government in HUD MID counties (Aiken, Anderson, Greenville, Greenwood, Laurens, Spartanburg)"
+   ],
+   "deadline": null,
+   "cadence": "UNAVAILABLE (disaster recovery)",
+   "amount": "$19.6 million set aside for mitigation projects",
+   "url": "https://scor.sc.gov/node/616",
+   "category": "hazard_mitigation_coastal_resilience",
+   "evidence_note": "Opened official SCOR page: HUD CDBG-DR for infrastructure, voluntary buyouts, match for FEMA flood grants, plans/studies.",
+   "verification": "human_verified",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "sc-hmgp",
+   "state": "SC",
+   "program": "Hazard Mitigation Grant Program (HMGP)",
+   "agency": "South Carolina Emergency Management Division (SCEMD)",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "state government",
+    "local government",
+    "Indian tribe or other tribal organization",
+    "certain private nonprofit"
+   ],
+   "deadline": null,
+   "cadence": "UNAVAILABLE (post-disaster)",
+   "amount": null,
+   "url": "https://www.scemd.org/recover/mitigation/",
+   "category": "hazard_mitigation",
+   "evidence_note": "Opened official SCEMD page: Stafford Act Section 404, 75% federal/25% non-federal, all counties eligible to apply.",
+   "verification": "human_verified",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "sc-ria-basic-economic-infrastructure",
+   "state": "SC",
+   "program": "RIA Basic & Economic Infrastructure Grants",
+   "agency": "South Carolina Rural Infrastructure Authority (RIA)",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "UNAVAILABLE"
+   ],
+   "deadline": null,
+   "cadence": "UNAVAILABLE (FY27 state grant application process)",
+   "amount": null,
+   "url": "https://ria.sc.gov/wp-content/uploads/2026/07/Grant_App_Instructions_FY27.pdf",
+   "category": "rural_development_water",
+   "evidence_note": "Opened official RIA FY27 instructions PDF: Basic Infrastructure (regional solutions, consent orders/emergencies, water quality/health, aging infrastructure) and Economic Infrastructure (jobs, industrial sites); eligibility/deadline not stated in viewed portion.",
+   "verification": "human_verified",
+   "category_group": "rural_community",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "sc-srf",
+   "state": "SC",
+   "program": "State Revolving Fund (SRF) Program",
+   "agency": "SC Department of Environmental Services (SCDES) and SC Rural Infrastructure Authority (RIA)",
+   "funding_type": "revolving_loan",
+   "eligible_applicants": [
+    "municipality",
+    "county",
+    "special purpose district"
+   ],
+   "deadline": null,
+   "cadence": "UNAVAILABLE",
+   "amount": null,
+   "url": "https://des.sc.gov/programs/bureau-water/state-revolving-fund-srf-program",
+   "category": "water_wastewater_srf",
+   "evidence_note": "Opened official SCDES page: combined Clean Water + Drinking Water low-interest loans for wastewater/drinking-water plants, collection/distribution, stormwater quality. Revolving LOAN.",
+   "verification": "human_verified",
+   "category_group": "water_srf",
+   "funding_label": "Loan (revolving / SRF) — not a grant",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  }
+ ]
+}

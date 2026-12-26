@@ -1,0 +1,202 @@
+{
+ "schema": "icare.state_funding.v1",
+ "platform": "i-CARE GODFirst Edition",
+ "state": "NC",
+ "state_name": "North Carolina",
+ "state_fips": "37",
+ "as_of": "2026-12-26",
+ "honesty": "Listed/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing deadline = UNAVAILABLE with published cadence, never invented. Revolving-loan programs (e.g. SRF) are loans, not grants.",
+ "count": 7,
+ "verification_counts": {
+  "listed": 3,
+  "human_verified": 4
+ },
+ "funding_type_counts": {
+  "discretionary_grant": 4,
+  "formula_grant": 1,
+  "revolving_loan": 2
+ },
+ "geography": {
+  "counties": 100,
+  "places": 776,
+  "subdivisions": 1041,
+  "source": "U.S. Census Bureau 2024 Gazetteer national registry",
+  "note": "Township/city completeness counts; places' county assignment UNAVAILABLE in Gazetteer."
+ },
+ "programs": [
+  {
+   "id": "nc-adfp-trust-fund",
+   "state": "NC",
+   "program": "Agricultural Development and Farmland Preservation (ADFP) Trust Fund",
+   "agency": "NC Department of Agriculture & Consumer Services, Farmland Preservation Division",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "nonprofit conservation organization",
+    "county government"
+   ],
+   "deadline": null,
+   "cadence": "UNAVAILABLE",
+   "amount": null,
+   "url": "https://www.ncagr.gov/divisions/farmland-preservation/applicants",
+   "category": "agriculture",
+   "evidence_note": "Official NC Agriculture page found via search (not opened, rate-limited): competitive grants to preserve agricultural/horticultural/forestlands; farmers/landowners must partner with a nonprofit conservation organization or county government.",
+   "verification": "listed",
+   "category_group": "agriculture",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "nc-cdbg-i",
+   "state": "NC",
+   "program": "Community Development Block Grant - Infrastructure (CDBG-I)",
+   "agency": "NC Department of Environmental Quality (DEQ), Division of Water Infrastructure",
+   "funding_type": "formula_grant",
+   "eligible_applicants": [
+    "non-entitlement municipality",
+    "non-entitlement county"
+   ],
+   "deadline": null,
+   "cadence": "UNAVAILABLE",
+   "amount": "up to $3 million per applicant every three years",
+   "url": "https://www.deq.nc.gov/about/divisions/water-infrastructure/application-training-bump-training-wwee-training",
+   "category": "housing_cdbg",
+   "evidence_note": "Official NC DEQ material found via search (not opened, rate-limited): grants for drinking-water/wastewater in low/moderate-income areas; Fall 2026 applications were due 2026-09-30 (past). Formula to state, competitive subawards.",
+   "verification": "listed",
+   "category_group": "housing_cdbg",
+   "funding_label": "Grant (formula)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "nc-cwsrf",
+   "state": "NC",
+   "program": "Clean Water State Revolving Fund (CWSRF)",
+   "agency": "NC Department of Environmental Quality (DEQ), Division of Water Infrastructure",
+   "funding_type": "revolving_loan",
+   "eligible_applicants": [
+    "county",
+    "city",
+    "town",
+    "sanitary district",
+    "local government unit"
+   ],
+   "deadline": null,
+   "cadence": "two funding cycles/year, typically March and September",
+   "amount": "loan maximum $35 million",
+   "url": "https://www.deq.nc.gov/about/divisions/water-infrastructure/i-need-funding/clean-water-state-revolving-fund",
+   "category": "water_wastewater_srf",
+   "evidence_note": "Opened official NC DEQ page: low-interest loans, limited principal-forgiveness and some 0% loans for wastewater/collection/reclaimed water/stormwater. Revolving LOAN.",
+   "verification": "human_verified",
+   "category_group": "water_srf",
+   "funding_label": "Loan (revolving / SRF) — not a grant",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "nc-dwsrf",
+   "state": "NC",
+   "program": "Drinking Water State Revolving Fund (DWSRF)",
+   "agency": "NC Department of Environmental Quality (DEQ), Division of Water Infrastructure",
+   "funding_type": "revolving_loan",
+   "eligible_applicants": [
+    "county",
+    "city",
+    "town",
+    "sanitary district",
+    "local government unit",
+    "nonprofit water corporation",
+    "investor-owned drinking-water corporation"
+   ],
+   "deadline": null,
+   "cadence": "two funding cycles/year, typically March and September",
+   "amount": null,
+   "url": "https://www.deq.nc.gov/about/divisions/water-infrastructure/i-need-funding/drinking-water-state-revolving-fund",
+   "category": "water_wastewater_srf",
+   "evidence_note": "Official NC DEQ page found via search 2026-12-26 (page open rate-limited, not opened): snippet stated eligible local government units, nonprofit and investor-owned water corporations. Revolving LOAN.",
+   "verification": "listed",
+   "category_group": "water_srf",
+   "funding_label": "Loan (revolving / SRF) — not a grant",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "nc-great-grant",
+   "state": "NC",
+   "program": "Growing Rural Economies with Access to Technology (GREAT) Grant",
+   "agency": "NC Department of Information Technology, Division of Broadband and Digital Opportunity",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "private-sector broadband provider"
+   ],
+   "deadline": null,
+   "cadence": "UNAVAILABLE",
+   "amount": "single grant shall not exceed $4 million; no combination involving a single county may exceed $8 million in a fiscal year",
+   "url": "https://www.ncbroadband.gov/funding-programs/great-grant-federally-funded",
+   "category": "broadband_rural_development",
+   "evidence_note": "Opened official NC Broadband page: competitive last-mile deployment to unserved areas, match required; partnerships with counties/nonprofits encouraged but providers are funded applicants.",
+   "verification": "human_verified",
+   "category_group": "broadband",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "nc-hmgp",
+   "state": "NC",
+   "program": "Hazard Mitigation Grant Program (HMGP)",
+   "agency": "North Carolina Emergency Management (NCEM), NC Department of Public Safety",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "state government",
+    "local government"
+   ],
+   "deadline": null,
+   "cadence": "UNAVAILABLE (post-disaster)",
+   "amount": null,
+   "url": "https://www.ncdps.gov/HMGP",
+   "category": "hazard_mitigation",
+   "evidence_note": "Opened official NC DPS page: FEMA-funded mitigation planning/projects following disaster, incl. acquisition/elevation and local-government infrastructure.",
+   "verification": "human_verified",
+   "category_group": "hazard_mitigation",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  },
+  {
+   "id": "nc-rural-building-reuse",
+   "state": "NC",
+   "program": "Rural Building Reuse Program",
+   "agency": "NC Department of Commerce, Rural Economic Development Division",
+   "funding_type": "discretionary_grant",
+   "eligible_applicants": [
+    "unit of local government in Tier 1/Tier 2 county or rural census tract in Tier 3 county"
+   ],
+   "deadline": null,
+   "cadence": "Rural Infrastructure Authority meets six times/year",
+   "amount": null,
+   "url": "https://www.commerce.nc.gov/grants-incentives/building-or-site-funds/building-reuse/building-reuse-state-rural-grants",
+   "category": "rural_development",
+   "evidence_note": "Opened official NC Commerce page page 2026-12-26: grants to local governments for building improvements leading to new full-time private-sector jobs; categories incl. Rural Health Care; cash match equal to grant request.",
+   "verification": "human_verified",
+   "category_group": "rural_community",
+   "funding_label": "Grant (discretionary)",
+   "deadline_label": "UNAVAILABLE",
+   "existing_refs": [],
+   "already_in_matrix": false,
+   "eligibility_verified": false
+  }
+ ]
+}
