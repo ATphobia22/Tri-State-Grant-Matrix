@@ -389,7 +389,7 @@ test("grant and county archive links navigate same-tab with visible source addre
         "show archive URL for copying when embedded browser blocks a source");
     }
   }
-  assert.match(serviceWorker, /cloudflare-v11/);
+  assert.match(serviceWorker, /icare-godfirst-usa-v12/);
 });
 
 test("backend integration preserves public offline fallback without browser Grants.gov POST", () => {
