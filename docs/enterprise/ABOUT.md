@@ -25,7 +25,7 @@ are welcome; there is no belief test to use it.
 52 states/DC/Puerto Rico, 3,222 counties, 32,333 places, 36,421
 townships/subdivisions, 808 registered source entries (728 state
 pathways, 34 federal, 46 supplemental), 620 human-verified beacons
-(591 state + 29 federal), 201 nonprofit/.edu resources, and 944
+(591 state + 29 federal), 201 nonprofit/.edu resources, and 1,306
 United States Grant Matrix records.
 
 Sources: `site/data/national/manifest.json`,

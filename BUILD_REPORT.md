@@ -42,7 +42,8 @@ corrected baseline, recorded in `site/data/state-packages/index.json`
 | Counties & county-equivalents | 3,222 | Census 2024 Gazetteer registry (`data/national/`) |
 | Places | 32,333 | Census 2024 Gazetteer registry |
 | Townships & subdivisions | 36,421 | Census 2024 Gazetteer registry |
-| US Grant Matrix records | **944** | `data/us-grant-matrix/index.json` totals: 728 state pathways (26 unavailable) + 34 federal pathways + 81 federal opportunities + 101 curated |
+| US Grant Matrix records | **1,306** | `data/us-grant-matrix/index.json` totals: 728 state pathways (26 unavailable) + 34 federal pathways + 81 federal opportunities + 101 curated + 362 state funding programs (367 researched 2026-12-26, 5 already in matrix) |
+| State funding programs | **367** (294 human-verified, 73 listed) | `data/state-funding/index.json`; 52 jurisdictions, 6–8 each; builder `scripts/national/build_state_funding.py`; detail `docs/enterprise/STATE-FUNDING-DEPTH-2026-12-26.md` |
 | Curated catalog (verified-depth subset) | 101 programs, 9 counties | `data/catalog.json` (as_of 2026-12-19); federal + IN/IL/KY scope tags are data truth, not a service boundary |
 | Jurisdiction picker (worked example) | 120 units | Worker `/readyz`: `jurisdictions: 120`, as_of 2026-12-24 |
 | Nonprofit/.edu entries | 201 | Platform index (2026-12-25 verification) |
@@ -184,3 +185,20 @@ Gazetteer registry. Before: only 1,072/3,222 rows carried the full field set
 (239 minimal GEOID/FIPS/name rows). County seat remains UNAVAILABLE (not a
 Gazetteer field). Builder: `scripts/national/expand_county_packages.py`;
 tests: `tests/test_county_packages.py`.
+
+## State funding depth (2026-12-26)
+
+367 state funding programs (52 jurisdictions, 294 human_verified /
+73 listed) integrated as `site/data/state-funding/` shards + index +
+SHA-256 manifest, mirror `data/registry/state-funding.json`, source
+`data/registry/state-funding-source.json`, schema
+`schemas/state-funding.schema.json`, tests
+`tests/test_state_funding.py`. Grant Matrix gained the
+`state_program` layer (+362 net new after 13 canonical-URL
+collisions, 5 already in matrix; 944 → 1,306). Source ledger gained
+`funding_programs` + audit events 064/065. Dashboard/catalog/matrix
+UI surface the programs with grant-vs-loan labels and
+deadline-or-UNAVAILABLE+cadence. Gaps: 73 listed await re-open
+(429s), health thin in west/northeast, stale-cycle pages flagged in
+evidence notes. Full record:
+`docs/enterprise/STATE-FUNDING-DEPTH-2026-12-26.md`.

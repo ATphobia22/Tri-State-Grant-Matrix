@@ -25,6 +25,7 @@ function statusPill(r) {
     pathway: ["pathway", "Pathway — check cadence " + (r.refresh_cadence_days || "—") + "d"],
     unavailable: ["unavail", "UNAVAILABLE — no official source registered yet"],
     verify: ["pathway", "Verify current notice"],
+    program: ["pathway", "State program — deadline UNAVAILABLE" + (r.cadence ? " · " + r.cadence : "")],
   };
   const [cls, label] = map[r.status] || map.verify;
   return `<span class="pill ${cls}">${esc(label)}</span>`;
@@ -40,11 +41,11 @@ function card(r) {
   return `<article class="grant-card">
     <div class="meta"><span class="pill">${esc(scope)}</span>
     <span class="pill">${esc(r.category_label || r.category || "")}</span>
-    <span class="pill">${esc(r.layer.replace(/_/g, " "))}</span>${statusPill(r)}</div>
+    <span class="pill">${esc(r.layer.replace(/_/g, " "))}</span>${r.funding_label ? `<span class="pill">${esc(r.funding_label)}</span>` : ""}${statusPill(r)}</div>
     <h3>${esc(r.title || "Untitled source")}</h3>
     <p class="small">${esc(r.agency || "")}</p>
     <div class="details"><strong>Eligibility examples:</strong> ${esc(r.eligibility_examples || "Verify in NOFO")}<br>
-    <strong>Verification:</strong> ${esc(r.verification_level)} (${esc(r.evidence_label)}) · <strong>Last checked:</strong> ${esc(r.last_checked || "—")}${r.next_check ? ` · <strong>Next check:</strong> ${esc(r.next_check)}` : ""}
+    <strong>Verification:</strong> ${esc(r.verification_level)} (${esc(r.evidence_label)}) · <strong>Last checked:</strong> ${esc(r.last_checked || "—")}${r.next_check ? ` · <strong>Next check:</strong> ${esc(r.next_check)}` : ""}${r.layer === "state_program" ? `<br><strong>Deadline:</strong> ${esc(r.close_date || "UNAVAILABLE")} · <strong>Cadence:</strong> ${esc(r.cadence || "UNAVAILABLE")} · <strong>Eligible applicants:</strong> ${esc((r.eligible_applicants || []).join(", ") || "UNAVAILABLE")}${r.amount ? ` · <strong>Amount:</strong> ${esc(r.amount)}` : ""}` : ""}
     ${r.notes ? `<br>${esc(String(r.notes).slice(0, 420))}` : ""}
     ${r.source_url ? `<br><span class="small">${esc(r.source_url)}</span>` : ""}</div>
     <div class="toolrow">${link}${docs}</div></article>`;
@@ -89,7 +90,7 @@ async function render() {
   }
   list = list.filter((r) =>
     (!cat || r.category === cat || r.category_label === cat) &&
-    (!q || `${r.title} ${r.agency} ${r.category_label} ${r.state} ${r.notes || ""}`.toLowerCase().includes(q)));
+    (!q || `${r.title} ${r.agency} ${r.category_label} ${r.state} ${r.funding_label || ""} ${r.layer} ${r.notes || ""}`.toLowerCase().includes(q)));
   if (sort === "deadline") {
     list.sort((a, b) => (a.close_date || "9999") < (b.close_date || "9999") ? -1 : 1);
   } else if (sort === "title") {
@@ -137,17 +138,19 @@ async function init() {
     $("#st-fed").textContent = index.totals.federal_opportunities.toLocaleString();
     $("#st-path").textContent = index.totals.state_pathways.toLocaleString();
     $("#st-cur").textContent = index.totals.curated_programs.toLocaleString();
+    $("#st-stateprog").textContent = (index.totals.state_programs || 0).toLocaleString();
     const scopeSel = $("#usgm-scope");
     for (const s of index.states) {
       scopeSel.appendChild(new Option(`${s.state_name} (${s.state})`, s.state));
     }
     const cats = new Map(index.categories.map((c) => [c.id, c.label]));
+    for (const [id, label] of [["water_srf","Water / wastewater SRF"],["water_quality_grant","Water quality grant"],["housing_cdbg","Housing / CDBG"],["hazard_mitigation","Hazard mitigation / resilience"],["historic_preservation","Historic preservation"],["rural_community","Rural / community development"]]) cats.set(id, label);
     for (const r of federal.records) if (r.category) cats.set(r.category, r.category_label || r.category);
     for (const [id, label] of [...cats.entries()].sort((a, b) => a[1].localeCompare(b[1]))) {
       $("#usgm-cat").appendChild(new Option(label, id));
     }
     $("#usgm-states").innerHTML = index.states.map((s) =>
-      `<button type="button" data-state="${esc(s.state)}">${esc(s.state_name)} (${esc(s.state)})<br><span class="small">${s.registered_pathways} pathways${s.curated_programs ? " · " + s.curated_programs + " curated" : ""}</span></button>`).join("");
+      `<button type="button" data-state="${esc(s.state)}">${esc(s.state_name)} (${esc(s.state)})<br><span class="small">${s.registered_pathways} pathways${s.state_programs ? " · " + s.state_programs + " state programs" : ""}${s.curated_programs ? " · " + s.curated_programs + " curated" : ""}</span></button>`).join("");
     for (const b of document.querySelectorAll("#usgm-states button")) {
       b.addEventListener("click", async () => {
         scopeSel.value = b.dataset.state; shown = 24;

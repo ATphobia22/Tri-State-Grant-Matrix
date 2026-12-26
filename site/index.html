@@ -470,7 +470,7 @@ fetch("data/care/love-grace-mercy-tags.json").then(r=>{if(!r.ok)throw 0;return r
 function totals(){let s=0,h=0,c=0;for(const p of DATA.packages){s+=p.source_count||0;h+=(p.verification_counts||{}).human_verified||0;c+=p.county_count||0}return{sources:s,hv:h,counties:c}}
 function renderStats(){const t=totals();
  $("#livebadge").innerHTML="Live Integrations<br><b>✓ "+t.sources.toLocaleString()+" registered sources</b><br><b>✓ "+t.hv.toLocaleString()+" human-verified beacons</b><br><b>✓ Grants.gov discovery</b>";
- $("#stats").innerHTML=[["52","States + DC + PR"],["3,222","Counties / equivalents"],["32,333","Places"],["36,421","Townships / subdivisions"],[t.sources.toLocaleString(),"Registered sources"],[t.hv.toLocaleString(),"Human-verified beacons"],["944","Grant Matrix records"],["52 / 52","Complete state packages"]].map(x=>'<div class="card"><div class="stat">'+x[0]+'</div>'+x[1]+'</div>').join("");
+ $("#stats").innerHTML=[["52","States + DC + PR"],["3,222","Counties / equivalents"],["32,333","Places"],["36,421","Townships / subdivisions"],[t.sources.toLocaleString(),"Registered sources"],[t.hv.toLocaleString(),"Human-verified beacons"],["1,306","Grant Matrix records (incl. 362 state programs)"],["52 / 52","Complete state packages"]].map(x=>'<div class="card"><div class="stat">'+x[0]+'</div>'+x[1]+'</div>').join("");
  const checked=Object.values(DATA.discovery).map(d=>d.checked).filter(Boolean).sort().pop();
  $("#lastsync").textContent="Last sync: "+(checked?new Date(checked).toLocaleString():"UNAVAILABLE");
  const cov=DATA.coverage;
@@ -598,7 +598,13 @@ function renderDeadlines(){
 function renderSources(p){
  $("#sourceinfo").innerHTML=p?("<p><strong>"+esc(p.name)+" package:</strong> "+p.county_count+" counties · "+p.source_count+" sources · "+((p.verification_counts||{}).human_verified||0)+" human-verified.</p>"+
  '<p><a href="data/state-packages/'+p.code+'/state.json">state.json</a> · <a href="data/state-packages/'+p.code+'/counties.json">counties.json</a> · <a href="data/state-packages/'+p.code+'/sources.json">sources.json</a> · <a href="data/state-packages/index.json">all packages index</a></p>')
- :"<p>52 complete four-file state packages, national geography registry, source registry, connector manifests and steward agents — every record provenance-labeled with timestamps.</p><p><a href='data/state-packages/index.json'>State packages index</a> · <a href='./lighthouses.html'>Lighthouses</a></p>";
+ :"<p>367 state funding programs researched 2026-12-26 across all 52 jurisdictions (294 human-verified, 73 listed; grant vs revolving-loan labeled; deadline UNAVAILABLE + cadence where unpublished) — select a state for its list. <a href='data/state-funding/index.json'>State funding index</a></p><p>52 complete four-file state packages, national geography registry, source registry, connector manifests and steward agents — every record provenance-labeled with timestamps.</p><p><a href='data/state-packages/index.json'>State packages index</a> · <a href='./lighthouses.html'>Lighthouses</a></p>";
+ if(p){const code=p.code;const host=document.createElement("div");host.id="statefunding";host.innerHTML="<p class='small mut'>Loading "+esc(p.name)+" state funding programs…</p>";$("#sourceinfo").appendChild(host);
+  jget("data/state-funding/"+code+".json").then(d=>{if(DATA.current!==code)return;
+   host.innerHTML="<h3>"+esc(p.name)+" state funding programs ("+d.count+")</h3><p class='small mut'>"+esc(d.verification_counts.human_verified||0)+" human-verified · "+esc(d.verification_counts.listed||0)+" listed — identity/category evidence only, never eligibility. SRF/revolving = loan, not grant.</p>"+
+   d.programs.map(r=>"<p><strong>"+esc(r.program)+"</strong> <span class='pill'>"+esc(r.funding_label)+"</span> <span class='pill'>"+esc(r.verification)+"</span><br><span class='small mut'>"+esc(r.agency)+"<br>Deadline: "+esc(r.deadline||"UNAVAILABLE")+" · Cadence: "+esc(r.cadence||"UNAVAILABLE")+"<br>Eligible applicants: "+esc((r.eligible_applicants||[]).join(", ")||"UNAVAILABLE")+"</span><br><a href='"+esc(r.url)+"' target='_blank' rel='noopener'>Official source</a></p>").join("")+
+   "<p><a href='data/state-funding/"+code+".json'>"+code+" state funding JSON</a> · <a href='./us-grant-matrix.html#"+code+"'>Grant Matrix: "+code+"</a></p>"})
+  .catch(()=>{host.innerHTML="<p class='small mut'>State funding programs UNAVAILABLE right now — missing data is never invented.</p>"})}
  const pipe=store.get("tristate-grant-pipeline-v1",[]);
  $("#pipelineinfo").textContent=(Array.isArray(pipe)?pipe.length:0)+" user-tracked applications in this browser. Drafts and pipeline never leave this device.";
 }

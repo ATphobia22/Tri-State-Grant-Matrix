@@ -6,7 +6,7 @@ tri-state-grants-api (v2.3.0 live; v2.4.0 national APIs staged in this change).
 
 Truth baseline: 52/52 state packages complete (corrected source baseline was
 11 complete / 9 partial-stub / 32 missing; ledger rows never equaled packages),
-1,922 sources, 1,634 human-verified (identity/category only), 944 matrix records.
+2,112 sources, 1,661 human-verified (identity/category only), 1,306 matrix records.
 Every state, community, and family is home; faith is charter, never a service gate.
 Listed/connected is never verified facilities, coverage, or eligibility; missing
 is UNAVAILABLE, never invented.
@@ -24,3 +24,11 @@ All 52 county packages expanded to `icare.state_package.counties.v2`
 (3,222 counties/county-equivalents, full Census 2024 Gazetteer fields;
 county seat UNAVAILABLE). Current platform counts: 2,112 sources,
 1,661 human-verified. Builder `scripts/national/expand_county_packages.py`.
+
+## State funding depth (2026-12-26)
+367 state funding programs, all 52 jurisdictions (294 human_verified /
+73 listed), `site/data/state-funding/` + mirror
+`data/registry/state-funding.json`; Grant Matrix `state_program`
+layer +362 net (944 → 1,306; 13 URL collisions cross-referenced, 5
+already in matrix). Ledger `funding_programs` + audit 064/065.
+Detail: `docs/enterprise/STATE-FUNDING-DEPTH-2026-12-26.md`.

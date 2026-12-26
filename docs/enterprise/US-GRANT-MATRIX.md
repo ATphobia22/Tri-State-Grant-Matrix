@@ -19,8 +19,9 @@ Builder: `scripts/national/build_us_grant_matrix.py`
 | `federal_pathway` | Federal lighthouse registry | 34 |
 | `state_pathway` | State lighthouse registry, 14 categories × 52 states/DC/PR, refresh cadence + computed next-check | 728 (26 UNAVAILABLE) |
 | `curated_program` | 101-program catalog retained as verified-depth subset, scope-tagged FED/IN/IL/KY and integrated into the same filter | 101 |
+| `state_program` | State funding programs researched 2026-12-26 (`site/data/state-funding/<XX>.json`, 367 across 52 jurisdictions, 294 human_verified / 73 listed; 5 already in matrix, not duplicated) | 362 |
 
-Total matrix records at first build: **944**.
+Total matrix records at first build: **944**. After state funding depth (2026-12-26): **1,306**.
 
 ## Honesty rules
 
@@ -33,9 +34,11 @@ Total matrix records at first build: **944**.
 - Eligibility shown is examples only. `eligibility_verified` is
   always `false` in generated records and Worker routes.
 - Missing sources stay UNAVAILABLE with their search notes.
-- State program depth beyond IN/IL/KY is pathways until state packs
-  human-verify programs (state branch → merge to main, per Anthony's
-  branching rule; this module is shared platform work on main).
+- State funding depth landed 2026-12-26 for all 52 jurisdictions
+  (367 programs; see `docs/enterprise/STATE-FUNDING-DEPTH-2026-12-26.md`).
+  Funding type is labeled grant vs revolving loan (SRF is a loan);
+  missing deadline is UNAVAILABLE + cadence. 73 listed records await
+  a successful official-page re-open.
 
 ## UI
 
@@ -54,6 +57,9 @@ python3 scripts/national/build_us_grant_matrix.py --root .
 
 Inputs: `site/data/catalog.json`, `site/data/discovery.json`,
 `site/data/national/states.json`,
-`site/data/national/sources/{index,federal,<fips>}.json`, optional
+`site/data/national/sources/{index,federal,<fips>}.json`,
+`site/data/state-funding/<XX>.json` (built by
+`scripts/national/build_state_funding.py` from
+`data/registry/state-funding-source.json`), optional
 `site/data/connectors/*.json`. The 6-hour USA source refresh can
 regenerate after connector snapshots land.
