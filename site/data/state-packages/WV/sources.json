@@ -2,13 +2,13 @@
  "schema": "icare.state_package.sources.v1",
  "state_code": "WV",
  "state_fips": "54",
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 36,
+ "count": 38,
  "verification_counts": {
   "human_verified": 30,
   "unavailable": 1,
-  "listed": 4,
+  "listed": 6,
   "connected": 1
  },
  "sources": [
@@ -528,7 +528,7 @@
    "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
    "verified_live_date": null,
    "verification_level": "listed",
-   "notes": "Official domain evidenced in browser.search results/directories for this organization; direct fetch returned HTTP no response (bot/Cloudflare block), so not upgraded. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "notes": "Official domain evidenced in browser.search results/directories for this organization; direct fetch returned HTTP no response (bot/Cloudflare block), so not upgraded. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate. | 2026-12-26 listed re-open sample: Re-open 2026-12-26 fetch failed (no resolvable fetch result). Keep listed. Identity/category evidence only — never proof of facilities, coverage, or eligibility.",
    "purpose": "Community beacon (youth) — Boys & Girls Club of Parkersburg",
    "address": null,
    "as_of": "2026-12-25",
@@ -768,6 +768,38 @@
     "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
     "evidence": "Official page loaded (HTTP 200); page title: 'Addiction Recovery | Recovery Point, WV | We Can Help' confirms identity/category."
    }
+  },
+  {
+   "id": "beacon2-wv-west-virginia-head-start-association",
+   "state": "WV",
+   "state_fips": "54",
+   "category": "childcare",
+   "name": "West Virginia Head Start Association",
+   "url": "https://www.wvheadstart.org",
+   "domain": "www.wvheadstart.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; STN directory",
+   "verification_level": "listed",
+   "notes": "STN directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (childcare) — West Virginia Head Start Association",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-wv-wyoming-county-council-on-aging",
+   "state": "WV",
+   "state_fips": "54",
+   "category": "senior_center",
+   "name": "Wyoming County Council on Aging",
+   "url": "http://www.wccoa.com/",
+   "domain": "www.wccoa.com",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; senior center listing website",
+   "verification_level": "listed",
+   "notes": "senior center listing website | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (senior center) — Wyoming County Council on Aging",
+   "address": null,
+   "as_of": "2026-12-26"
   }
  ]
 }

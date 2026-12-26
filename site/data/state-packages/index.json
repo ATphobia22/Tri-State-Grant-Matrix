@@ -11,12 +11,12 @@
    "fips": "02",
    "status": "complete",
    "county_count": 30,
-   "source_count": 46,
+   "source_count": 51,
    "verification_counts": {
     "connected": 1,
     "unavailable": 1,
-    "human_verified": 39,
-    "listed": 5
+    "human_verified": 40,
+    "listed": 9
    },
    "package_path": "data/state-packages/AK/",
    "dashboard": "/dashboard#AK"
@@ -27,10 +27,10 @@
    "fips": "01",
    "status": "complete",
    "county_count": 67,
-   "source_count": 35,
+   "source_count": 43,
    "verification_counts": {
-    "human_verified": 29,
-    "listed": 5,
+    "human_verified": 31,
+    "listed": 11,
     "connected": 1
    },
    "package_path": "data/state-packages/AL/",
@@ -42,11 +42,11 @@
    "fips": "05",
    "status": "complete",
    "county_count": 75,
-   "source_count": 44,
+   "source_count": 49,
    "verification_counts": {
-    "human_verified": 42,
+    "human_verified": 43,
     "connected": 1,
-    "listed": 1
+    "listed": 5
    },
    "package_path": "data/state-packages/AR/",
    "dashboard": "/dashboard#AR"
@@ -57,10 +57,11 @@
    "fips": "04",
    "status": "complete",
    "county_count": 15,
-   "source_count": 43,
+   "source_count": 51,
    "verification_counts": {
     "connected": 3,
-    "human_verified": 40
+    "human_verified": 40,
+    "listed": 8
    },
    "package_path": "data/state-packages/AZ/",
    "dashboard": "/dashboard#AZ"
@@ -71,11 +72,11 @@
    "fips": "06",
    "status": "complete",
    "county_count": 58,
-   "source_count": 58,
+   "source_count": 63,
    "verification_counts": {
     "connected": 3,
-    "human_verified": 48,
-    "listed": 7
+    "human_verified": 50,
+    "listed": 10
    },
    "package_path": "data/state-packages/CA/",
    "dashboard": "/dashboard#CA"
@@ -86,11 +87,12 @@
    "fips": "08",
    "status": "complete",
    "county_count": 64,
-   "source_count": 39,
+   "source_count": 43,
    "verification_counts": {
     "unavailable": 1,
     "human_verified": 37,
-    "connected": 1
+    "connected": 1,
+    "listed": 4
    },
    "package_path": "data/state-packages/CO/",
    "dashboard": "/dashboard#CO"
@@ -101,10 +103,11 @@
    "fips": "09",
    "status": "complete",
    "county_count": 9,
-   "source_count": 37,
+   "source_count": 40,
    "verification_counts": {
     "human_verified": 36,
-    "connected": 1
+    "connected": 1,
+    "listed": 3
    },
    "package_path": "data/state-packages/CT/",
    "dashboard": "/dashboard#CT"
@@ -115,10 +118,11 @@
    "fips": "11",
    "status": "complete",
    "county_count": 1,
-   "source_count": 36,
+   "source_count": 38,
    "verification_counts": {
     "human_verified": 35,
-    "connected": 1
+    "connected": 1,
+    "listed": 2
    },
    "package_path": "data/state-packages/DC/",
    "dashboard": "/dashboard#DC"
@@ -129,10 +133,11 @@
    "fips": "10",
    "status": "complete",
    "county_count": 3,
-   "source_count": 34,
+   "source_count": 37,
    "verification_counts": {
-    "human_verified": 30,
-    "connected": 4
+    "human_verified": 31,
+    "connected": 4,
+    "listed": 2
    },
    "package_path": "data/state-packages/DE/",
    "dashboard": "/dashboard#DE"
@@ -143,11 +148,11 @@
    "fips": "12",
    "status": "complete",
    "county_count": 67,
-   "source_count": 34,
+   "source_count": 39,
    "verification_counts": {
     "connected": 3,
-    "human_verified": 27,
-    "listed": 4
+    "human_verified": 28,
+    "listed": 8
    },
    "package_path": "data/state-packages/FL/",
    "dashboard": "/dashboard#FL"
@@ -158,11 +163,11 @@
    "fips": "13",
    "status": "complete",
    "county_count": 159,
-   "source_count": 34,
+   "source_count": 39,
    "verification_counts": {
     "connected": 1,
     "human_verified": 30,
-    "listed": 3
+    "listed": 8
    },
    "package_path": "data/state-packages/GA/",
    "dashboard": "/dashboard#GA"
@@ -173,12 +178,12 @@
    "fips": "15",
    "status": "complete",
    "county_count": 5,
-   "source_count": 43,
+   "source_count": 46,
    "verification_counts": {
     "unavailable": 1,
-    "human_verified": 32,
+    "human_verified": 34,
     "connected": 4,
-    "listed": 6
+    "listed": 7
    },
    "package_path": "data/state-packages/HI/",
    "dashboard": "/dashboard#HI"
@@ -189,10 +194,10 @@
    "fips": "19",
    "status": "complete",
    "county_count": 99,
-   "source_count": 30,
+   "source_count": 34,
    "verification_counts": {
     "human_verified": 23,
-    "listed": 2,
+    "listed": 6,
     "connected": 5
    },
    "package_path": "data/state-packages/IA/",
@@ -204,11 +209,12 @@
    "fips": "16",
    "status": "complete",
    "county_count": 44,
-   "source_count": 39,
+   "source_count": 42,
    "verification_counts": {
     "connected": 3,
     "unavailable": 1,
-    "human_verified": 35
+    "human_verified": 37,
+    "listed": 1
    },
    "package_path": "data/state-packages/ID/",
    "dashboard": "/dashboard#ID"
@@ -219,12 +225,12 @@
    "fips": "17",
    "status": "complete",
    "county_count": 102,
-   "source_count": 32,
+   "source_count": 36,
    "verification_counts": {
     "unavailable": 1,
-    "human_verified": 20,
+    "human_verified": 22,
     "connected": 8,
-    "listed": 3
+    "listed": 5
    },
    "package_path": "data/state-packages/IL/",
    "dashboard": "/dashboard#IL"
@@ -235,11 +241,11 @@
    "fips": "18",
    "status": "complete",
    "county_count": 92,
-   "source_count": 33,
+   "source_count": 36,
    "verification_counts": {
     "human_verified": 25,
     "connected": 6,
-    "listed": 2
+    "listed": 5
    },
    "package_path": "data/state-packages/IN/",
    "dashboard": "/dashboard#IN"
@@ -250,12 +256,12 @@
    "fips": "20",
    "status": "complete",
    "county_count": 105,
-   "source_count": 34,
+   "source_count": 38,
    "verification_counts": {
     "unavailable": 1,
     "human_verified": 25,
     "connected": 6,
-    "listed": 2
+    "listed": 6
    },
    "package_path": "data/state-packages/KS/",
    "dashboard": "/dashboard#KS"
@@ -266,11 +272,11 @@
    "fips": "21",
    "status": "complete",
    "county_count": 120,
-   "source_count": 35,
+   "source_count": 40,
    "verification_counts": {
     "human_verified": 29,
     "connected": 1,
-    "listed": 5
+    "listed": 10
    },
    "package_path": "data/state-packages/KY/",
    "dashboard": "/dashboard#KY"
@@ -281,10 +287,11 @@
    "fips": "22",
    "status": "complete",
    "county_count": 64,
-   "source_count": 42,
+   "source_count": 45,
    "verification_counts": {
     "connected": 4,
-    "human_verified": 38
+    "human_verified": 38,
+    "listed": 3
    },
    "package_path": "data/state-packages/LA/",
    "dashboard": "/dashboard#LA"
@@ -295,10 +302,10 @@
    "fips": "25",
    "status": "complete",
    "county_count": 14,
-   "source_count": 36,
+   "source_count": 40,
    "verification_counts": {
     "human_verified": 33,
-    "listed": 2,
+    "listed": 6,
     "connected": 1
    },
    "package_path": "data/state-packages/MA/",
@@ -310,10 +317,11 @@
    "fips": "24",
    "status": "complete",
    "county_count": 24,
-   "source_count": 34,
+   "source_count": 37,
    "verification_counts": {
     "human_verified": 31,
-    "connected": 3
+    "connected": 3,
+    "listed": 3
    },
    "package_path": "data/state-packages/MD/",
    "dashboard": "/dashboard#MD"
@@ -324,9 +332,10 @@
    "fips": "23",
    "status": "complete",
    "county_count": 16,
-   "source_count": 35,
+   "source_count": 37,
    "verification_counts": {
-    "human_verified": 35
+    "human_verified": 36,
+    "listed": 1
    },
    "package_path": "data/state-packages/ME/",
    "dashboard": "/dashboard#ME"
@@ -337,12 +346,12 @@
    "fips": "26",
    "status": "complete",
    "county_count": 83,
-   "source_count": 31,
+   "source_count": 35,
    "verification_counts": {
     "unavailable": 1,
     "human_verified": 22,
     "connected": 7,
-    "listed": 1
+    "listed": 5
    },
    "package_path": "data/state-packages/MI/",
    "dashboard": "/dashboard#MI"
@@ -353,11 +362,11 @@
    "fips": "27",
    "status": "complete",
    "county_count": 87,
-   "source_count": 31,
+   "source_count": 36,
    "verification_counts": {
     "unavailable": 1,
-    "human_verified": 23,
-    "listed": 3,
+    "human_verified": 24,
+    "listed": 7,
     "connected": 4
    },
    "package_path": "data/state-packages/MN/",
@@ -369,11 +378,11 @@
    "fips": "29",
    "status": "complete",
    "county_count": 115,
-   "source_count": 34,
+   "source_count": 37,
    "verification_counts": {
     "human_verified": 26,
     "connected": 7,
-    "listed": 1
+    "listed": 4
    },
    "package_path": "data/state-packages/MO/",
    "dashboard": "/dashboard#MO"
@@ -384,11 +393,11 @@
    "fips": "28",
    "status": "complete",
    "county_count": 82,
-   "source_count": 34,
+   "source_count": 37,
    "verification_counts": {
     "connected": 5,
     "human_verified": 26,
-    "listed": 3
+    "listed": 6
    },
    "package_path": "data/state-packages/MS/",
    "dashboard": "/dashboard#MS"
@@ -399,10 +408,11 @@
    "fips": "30",
    "status": "complete",
    "county_count": 56,
-   "source_count": 36,
+   "source_count": 38,
    "verification_counts": {
     "unavailable": 1,
-    "human_verified": 35
+    "human_verified": 35,
+    "listed": 2
    },
    "package_path": "data/state-packages/MT/",
    "dashboard": "/dashboard#MT"
@@ -413,11 +423,11 @@
    "fips": "37",
    "status": "complete",
    "county_count": 100,
-   "source_count": 36,
+   "source_count": 40,
    "verification_counts": {
-    "human_verified": 29,
+    "human_verified": 31,
     "connected": 1,
-    "listed": 6
+    "listed": 8
    },
    "package_path": "data/state-packages/NC/",
    "dashboard": "/dashboard#NC"
@@ -428,12 +438,12 @@
    "fips": "38",
    "status": "complete",
    "county_count": 53,
-   "source_count": 35,
+   "source_count": 37,
    "verification_counts": {
     "unavailable": 1,
     "human_verified": 26,
     "connected": 5,
-    "listed": 3
+    "listed": 5
    },
    "package_path": "data/state-packages/ND/",
    "dashboard": "/dashboard#ND"
@@ -444,12 +454,12 @@
    "fips": "31",
    "status": "complete",
    "county_count": 93,
-   "source_count": 35,
+   "source_count": 38,
    "verification_counts": {
     "unavailable": 1,
-    "human_verified": 27,
+    "human_verified": 28,
     "connected": 5,
-    "listed": 2
+    "listed": 4
    },
    "package_path": "data/state-packages/NE/",
    "dashboard": "/dashboard#NE"
@@ -460,11 +470,12 @@
    "fips": "33",
    "status": "complete",
    "county_count": 10,
-   "source_count": 37,
+   "source_count": 39,
    "verification_counts": {
     "human_verified": 35,
     "unavailable": 1,
-    "connected": 1
+    "connected": 1,
+    "listed": 2
    },
    "package_path": "data/state-packages/NH/",
    "dashboard": "/dashboard#NH"
@@ -475,11 +486,11 @@
    "fips": "34",
    "status": "complete",
    "county_count": 21,
-   "source_count": 34,
+   "source_count": 39,
    "verification_counts": {
     "human_verified": 31,
     "connected": 2,
-    "listed": 1
+    "listed": 6
    },
    "package_path": "data/state-packages/NJ/",
    "dashboard": "/dashboard#NJ"
@@ -490,11 +501,11 @@
    "fips": "35",
    "status": "complete",
    "county_count": 33,
-   "source_count": 33,
+   "source_count": 36,
    "verification_counts": {
     "connected": 3,
     "human_verified": 29,
-    "listed": 1
+    "listed": 4
    },
    "package_path": "data/state-packages/NM/",
    "dashboard": "/dashboard#NM"
@@ -505,11 +516,11 @@
    "fips": "32",
    "status": "complete",
    "county_count": 17,
-   "source_count": 41,
+   "source_count": 44,
    "verification_counts": {
     "connected": 3,
     "human_verified": 37,
-    "listed": 1
+    "listed": 4
    },
    "package_path": "data/state-packages/NV/",
    "dashboard": "/dashboard#NV"
@@ -520,10 +531,11 @@
    "fips": "36",
    "status": "complete",
    "county_count": 62,
-   "source_count": 35,
+   "source_count": 40,
    "verification_counts": {
     "human_verified": 34,
-    "connected": 1
+    "connected": 1,
+    "listed": 5
    },
    "package_path": "data/state-packages/NY/",
    "dashboard": "/dashboard#NY"
@@ -534,12 +546,12 @@
    "fips": "39",
    "status": "complete",
    "county_count": 88,
-   "source_count": 32,
+   "source_count": 35,
    "verification_counts": {
     "unavailable": 1,
-    "human_verified": 24,
+    "human_verified": 25,
     "connected": 3,
-    "listed": 4
+    "listed": 6
    },
    "package_path": "data/state-packages/OH/",
    "dashboard": "/dashboard#OH"
@@ -550,11 +562,11 @@
    "fips": "40",
    "status": "complete",
    "county_count": 77,
-   "source_count": 45,
+   "source_count": 49,
    "verification_counts": {
     "connected": 7,
     "human_verified": 37,
-    "listed": 1
+    "listed": 5
    },
    "package_path": "data/state-packages/OK/",
    "dashboard": "/dashboard#OK"
@@ -565,12 +577,12 @@
    "fips": "41",
    "status": "complete",
    "county_count": 36,
-   "source_count": 48,
+   "source_count": 51,
    "verification_counts": {
     "connected": 5,
     "unavailable": 1,
-    "human_verified": 37,
-    "listed": 5
+    "human_verified": 38,
+    "listed": 7
    },
    "package_path": "data/state-packages/OR/",
    "dashboard": "/dashboard#OR"
@@ -581,9 +593,10 @@
    "fips": "42",
    "status": "complete",
    "county_count": 67,
-   "source_count": 36,
+   "source_count": 39,
    "verification_counts": {
-    "human_verified": 36
+    "human_verified": 36,
+    "listed": 3
    },
    "package_path": "data/state-packages/PA/",
    "dashboard": "/dashboard#PA"
@@ -594,11 +607,11 @@
    "fips": "72",
    "status": "complete",
    "county_count": 78,
-   "source_count": 35,
+   "source_count": 39,
    "verification_counts": {
-    "human_verified": 33,
+    "human_verified": 34,
     "connected": 1,
-    "listed": 1
+    "listed": 4
    },
    "package_path": "data/state-packages/PR/",
    "dashboard": "/dashboard#PR"
@@ -609,10 +622,11 @@
    "fips": "44",
    "status": "complete",
    "county_count": 5,
-   "source_count": 34,
+   "source_count": 37,
    "verification_counts": {
     "human_verified": 30,
-    "connected": 4
+    "connected": 4,
+    "listed": 3
    },
    "package_path": "data/state-packages/RI/",
    "dashboard": "/dashboard#RI"
@@ -623,11 +637,11 @@
    "fips": "45",
    "status": "complete",
    "county_count": 46,
-   "source_count": 34,
+   "source_count": 38,
    "verification_counts": {
     "connected": 3,
-    "human_verified": 26,
-    "listed": 5
+    "human_verified": 27,
+    "listed": 8
    },
    "package_path": "data/state-packages/SC/",
    "dashboard": "/dashboard#SC"
@@ -638,12 +652,12 @@
    "fips": "46",
    "status": "complete",
    "county_count": 66,
-   "source_count": 36,
+   "source_count": 38,
    "verification_counts": {
     "unavailable": 1,
     "connected": 8,
     "human_verified": 23,
-    "listed": 4
+    "listed": 6
    },
    "package_path": "data/state-packages/SD/",
    "dashboard": "/dashboard#SD"
@@ -654,11 +668,11 @@
    "fips": "47",
    "status": "complete",
    "county_count": 95,
-   "source_count": 34,
+   "source_count": 38,
    "verification_counts": {
     "connected": 3,
-    "human_verified": 27,
-    "listed": 4
+    "human_verified": 29,
+    "listed": 6
    },
    "package_path": "data/state-packages/TN/",
    "dashboard": "/dashboard#TN"
@@ -669,12 +683,12 @@
    "fips": "48",
    "status": "complete",
    "county_count": 254,
-   "source_count": 46,
+   "source_count": 50,
    "verification_counts": {
     "unavailable": 1,
-    "human_verified": 40,
+    "human_verified": 41,
     "connected": 3,
-    "listed": 2
+    "listed": 5
    },
    "package_path": "data/state-packages/TX/",
    "dashboard": "/dashboard#TX"
@@ -685,10 +699,11 @@
    "fips": "49",
    "status": "complete",
    "county_count": 29,
-   "source_count": 36,
+   "source_count": 39,
    "verification_counts": {
     "human_verified": 31,
-    "connected": 5
+    "connected": 5,
+    "listed": 3
    },
    "package_path": "data/state-packages/UT/",
    "dashboard": "/dashboard#UT"
@@ -699,10 +714,10 @@
    "fips": "51",
    "status": "complete",
    "county_count": 133,
-   "source_count": 35,
+   "source_count": 39,
    "verification_counts": {
     "human_verified": 31,
-    "listed": 3,
+    "listed": 7,
     "connected": 1
    },
    "package_path": "data/state-packages/VA/",
@@ -714,10 +729,11 @@
    "fips": "50",
    "status": "complete",
    "county_count": 14,
-   "source_count": 35,
+   "source_count": 37,
    "verification_counts": {
     "connected": 4,
-    "human_verified": 31
+    "human_verified": 31,
+    "listed": 2
    },
    "package_path": "data/state-packages/VT/",
    "dashboard": "/dashboard#VT"
@@ -728,12 +744,12 @@
    "fips": "53",
    "status": "complete",
    "county_count": 39,
-   "source_count": 50,
+   "source_count": 54,
    "verification_counts": {
     "connected": 1,
     "unavailable": 1,
     "human_verified": 47,
-    "listed": 1
+    "listed": 5
    },
    "package_path": "data/state-packages/WA/",
    "dashboard": "/dashboard#WA"
@@ -744,12 +760,12 @@
    "fips": "55",
    "status": "complete",
    "county_count": 72,
-   "source_count": 30,
+   "source_count": 33,
    "verification_counts": {
     "unavailable": 1,
     "human_verified": 22,
     "connected": 6,
-    "listed": 1
+    "listed": 4
    },
    "package_path": "data/state-packages/WI/",
    "dashboard": "/dashboard#WI"
@@ -760,11 +776,11 @@
    "fips": "54",
    "status": "complete",
    "county_count": 55,
-   "source_count": 36,
+   "source_count": 38,
    "verification_counts": {
     "human_verified": 30,
     "unavailable": 1,
-    "listed": 4,
+    "listed": 6,
     "connected": 1
    },
    "package_path": "data/state-packages/WV/",
@@ -776,11 +792,12 @@
    "fips": "56",
    "status": "complete",
    "county_count": 23,
-   "source_count": 35,
+   "source_count": 38,
    "verification_counts": {
     "unavailable": 3,
-    "human_verified": 30,
-    "connected": 2
+    "human_verified": 31,
+    "connected": 2,
+    "listed": 2
    },
    "package_path": "data/state-packages/WY/",
    "dashboard": "/dashboard#WY"
@@ -803,5 +820,36 @@
    "sources": 1922,
    "human_verified": 1634
   }
+ },
+ "totals": {
+  "sources": 2112,
+  "connected": 162,
+  "human_verified": 1661,
+  "listed": 267,
+  "unavailable": 22
+ },
+ "beacon_round2_2026_12_26": {
+  "added": 190,
+  "human_verified": 14,
+  "listed": 176,
+  "categories": "recovery, childcare, faith_community (all traditions), disability, senior_center, housing_community, mutual_aid, community_center, nonprofit, aging_disability",
+  "honesty": "Identity/category evidence only; all traditions welcome, faith never a service gate. Deduped against 1,922 baseline (21 duplicates dropped)."
+ },
+ "listed_reopen_sample_2026_12_26": {
+  "sample": 21,
+  "upgraded_human_verified": 13,
+  "kept_listed_with_dated_reasons": 8,
+  "remaining_not_reopened": 83,
+  "note": "AR SBDC registered URL HTTP 404 — needs current URL before upgrade. Fetch-failed stays listed, not unavailable."
+ },
+ "finish_all_2026_12_26": {
+  "totals": {
+   "sources": 2112,
+   "connected": 162,
+   "human_verified": 1661,
+   "listed": 267,
+   "unavailable": 22
+  },
+  "doc": "docs/enterprise/FINISH-ALL-2026-12-26.md"
  }
 }

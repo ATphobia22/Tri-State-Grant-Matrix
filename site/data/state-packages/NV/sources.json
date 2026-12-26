@@ -2,13 +2,13 @@
  "schema": "icare.state_package.sources.v1",
  "state_code": "NV",
  "state_fips": "32",
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 41,
+ "count": 44,
  "verification_counts": {
   "connected": 3,
   "human_verified": 37,
-  "listed": 1
+  "listed": 4
  },
  "sources": [
   {
@@ -659,6 +659,54 @@
     "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
     "evidence": "Opened official site: Boys & Girls Clubs of Southern Nevada, after-school/mentoring for children and teens"
    }
+  },
+  {
+   "id": "beacon2-nv-nami-nevada",
+   "state": "NV",
+   "state_fips": "32",
+   "category": "recovery",
+   "name": "NAMI Nevada",
+   "url": "http://www.naminevada.org",
+   "domain": "www.naminevada.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; NAMI state list; other source said site would not load Nov2026",
+   "verification_level": "listed",
+   "notes": "NAMI state list; other source said site would not load Nov2026 | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (recovery) — NAMI Nevada",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-nv-the-arc-nevada",
+   "state": "NV",
+   "state_fips": "32",
+   "category": "disability",
+   "name": "The Arc Nevada",
+   "url": "https://arcnv.org/",
+   "domain": "arcnv.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; official site, state chapter statement",
+   "verification_level": "listed",
+   "notes": "official site, state chapter statement | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (disability) — The Arc Nevada",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-nv-nevada-head-start-association",
+   "state": "NV",
+   "state_fips": "32",
+   "category": "childcare",
+   "name": "Nevada Head Start Association",
+   "url": "https://www.nvhsa.org",
+   "domain": "www.nvhsa.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; STN directory",
+   "verification_level": "listed",
+   "notes": "STN directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (childcare) — Nevada Head Start Association",
+   "address": null,
+   "as_of": "2026-12-26"
   }
  ]
 }

@@ -2,12 +2,13 @@
  "schema": "icare.state_package.sources.v1",
  "state_code": "NY",
  "state_fips": "36",
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 35,
+ "count": 40,
  "verification_counts": {
   "human_verified": 34,
-  "connected": 1
+  "connected": 1,
+  "listed": 5
  },
  "sources": [
   {
@@ -772,6 +773,86 @@
     "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
     "evidence": "Fetched official homepage 2026-12-25; page title 'YWCA NYC Home - YWCA of the City of New York' confirms identity and category."
    }
+  },
+  {
+   "id": "beacon2-ny-nami-new-york-state",
+   "state": "NY",
+   "state_fips": "36",
+   "category": "recovery",
+   "name": "NAMI New York State",
+   "url": "https://naminys.org/",
+   "domain": "naminys.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; NAMI affiliate directory NY website field",
+   "verification_level": "listed",
+   "notes": "NAMI affiliate directory NY website field | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (recovery) — NAMI New York State",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-ny-the-arc-new-york",
+   "state": "NY",
+   "state_fips": "36",
+   "category": "disability",
+   "name": "The Arc New York",
+   "url": "https://www.thearcny.org/",
+   "domain": "www.thearcny.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; website field",
+   "verification_level": "listed",
+   "notes": "website field | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (disability) — The Arc New York",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-ny-new-york-state-head-start-association",
+   "state": "NY",
+   "state_fips": "36",
+   "category": "childcare",
+   "name": "New York State Head Start Association",
+   "url": "https://www.nyheadstart.org",
+   "domain": "www.nyheadstart.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; STN directory",
+   "verification_level": "listed",
+   "notes": "STN directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (childcare) — New York State Head Start Association",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-ny-uja-federation-of-new-york",
+   "state": "NY",
+   "state_fips": "36",
+   "category": "faith_community",
+   "name": "UJA-Federation of New York",
+   "url": "https://www.ujafedny.org",
+   "domain": "www.ujafedny.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; JFNA directory",
+   "verification_level": "listed",
+   "notes": "JFNA directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — UJA-Federation of New York",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-ny-cair-new-york",
+   "state": "NY",
+   "state_fips": "36",
+   "category": "faith_community",
+   "name": "CAIR New York",
+   "url": "https://cair-ny.org",
+   "domain": "cair-ny.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; CAIR chapters directory",
+   "verification_level": "listed",
+   "notes": "CAIR chapters directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — CAIR New York",
+   "address": null,
+   "as_of": "2026-12-26"
   }
  ]
 }

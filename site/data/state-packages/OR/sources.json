@@ -2,14 +2,14 @@
  "schema": "icare.state_package.sources.v1",
  "state_code": "OR",
  "state_fips": "41",
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 48,
+ "count": 51,
  "verification_counts": {
   "connected": 5,
   "unavailable": 1,
-  "human_verified": 37,
-  "listed": 5
+  "human_verified": 38,
+  "listed": 7
  },
  "sources": [
   {
@@ -441,12 +441,12 @@
    "domain": "ecwo.org",
    "official": false,
    "discovered_via": "browser.search (diocese/USCCB directory route) + official site fetch 2026-12-25",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Official domain identified via browser.search/directory route; direct fetch 2026-12-25 returned HTTP 403 (bot check) — directory/search evidence only, not read in full. | Public/official beacon only; no services, hours, or eligibility asserted — verify at official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "verified_live_date": "2026-12-26",
+   "verification_level": "human_verified",
+   "notes": "Official domain identified via browser.search/directory route; direct fetch 2026-12-25 returned HTTP 403 (bot check) — directory/search evidence only, not read in full. | Public/official beacon only; no services, hours, or eligibility asserted — verify at official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate. | 2026-12-26 listed re-open sample: Opened 2026-12-26: The Episcopal Church in Western Oregon (diocese, bishop, congregations). Identity/category evidence only — never proof of facilities, coverage, or eligibility.",
    "purpose": "Community beacon (church) — Episcopal Church in Western Oregon",
    "address": null,
-   "as_of": "2026-12-25",
+   "as_of": "2026-12-26",
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
@@ -798,6 +798,54 @@
     "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
     "evidence": "Opened official site 2026-12-25 (HTTP 200); page title: \"Home - Sunshine Division\" — identity/category match."
    }
+  },
+  {
+   "id": "beacon2-or-nami-oregon",
+   "state": "OR",
+   "state_fips": "41",
+   "category": "recovery",
+   "name": "NAMI Oregon",
+   "url": "https://namior.org/",
+   "domain": "namior.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; NAMI affiliate directory",
+   "verification_level": "listed",
+   "notes": "NAMI affiliate directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (recovery) — NAMI Oregon",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-or-the-arc-oregon",
+   "state": "OR",
+   "state_fips": "41",
+   "category": "disability",
+   "name": "The Arc Oregon",
+   "url": "https://thearcoregon.org/what-we-do/",
+   "domain": "thearcoregon.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; official page, state chapter",
+   "verification_level": "listed",
+   "notes": "official page, state chapter | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (disability) — The Arc Oregon",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-or-oregon-head-start-association",
+   "state": "OR",
+   "state_fips": "41",
+   "category": "childcare",
+   "name": "Oregon Head Start Association",
+   "url": "https://www.ohsa.net",
+   "domain": "www.ohsa.net",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; STN directory",
+   "verification_level": "listed",
+   "notes": "STN directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (childcare) — Oregon Head Start Association",
+   "address": null,
+   "as_of": "2026-12-26"
   }
  ]
 }

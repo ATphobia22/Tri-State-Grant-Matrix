@@ -2,13 +2,13 @@
  "schema": "icare.state_package.sources.v1",
  "state_code": "NJ",
  "state_fips": "34",
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 34,
+ "count": 39,
  "verification_counts": {
   "human_verified": 31,
   "connected": 2,
-  "listed": 1
+  "listed": 6
  },
  "sources": [
   {
@@ -750,6 +750,86 @@
     "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
     "evidence": "Fetched official homepage 2026-12-25; page title 'The Boys & Girls Club of Newark' confirms identity and category."
    }
+  },
+  {
+   "id": "beacon2-nj-nami-new-jersey",
+   "state": "NJ",
+   "state_fips": "34",
+   "category": "recovery",
+   "name": "NAMI New Jersey",
+   "url": "https://naminj.org/",
+   "domain": "naminj.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; NAMI affiliate directory",
+   "verification_level": "listed",
+   "notes": "NAMI affiliate directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (recovery) — NAMI New Jersey",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-nj-the-arc-of-new-jersey",
+   "state": "NJ",
+   "state_fips": "34",
+   "category": "disability",
+   "name": "The Arc of New Jersey",
+   "url": "https://www.arcnj.org",
+   "domain": "www.arcnj.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; CMS directory website",
+   "verification_level": "listed",
+   "notes": "CMS directory website | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (disability) — The Arc of New Jersey",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-nj-new-jersey-head-start-association",
+   "state": "NJ",
+   "state_fips": "34",
+   "category": "childcare",
+   "name": "New Jersey Head Start Association",
+   "url": "https://www.newjerseyheadstartassociation.org",
+   "domain": "www.newjerseyheadstartassociation.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; STN directory",
+   "verification_level": "listed",
+   "notes": "STN directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (childcare) — New Jersey Head Start Association",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-nj-jewish-federation-of-greater-metrowest-nj",
+   "state": "NJ",
+   "state_fips": "34",
+   "category": "faith_community",
+   "name": "Jewish Federation of Greater MetroWest NJ",
+   "url": "https://www.jfedgmw.org",
+   "domain": "www.jfedgmw.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; JFNA directory",
+   "verification_level": "listed",
+   "notes": "JFNA directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Jewish Federation of Greater MetroWest NJ",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-nj-cair-new-jersey",
+   "state": "NJ",
+   "state_fips": "34",
+   "category": "faith_community",
+   "name": "CAIR New Jersey",
+   "url": "https://nj.cair.com",
+   "domain": "nj.cair.com",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; CAIR chapters directory",
+   "verification_level": "listed",
+   "notes": "CAIR chapters directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — CAIR New Jersey",
+   "address": null,
+   "as_of": "2026-12-26"
   }
  ]
 }

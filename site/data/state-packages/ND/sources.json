@@ -2,14 +2,14 @@
  "schema": "icare.state_package.sources.v1",
  "state_code": "ND",
  "state_fips": "38",
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 35,
+ "count": 37,
  "verification_counts": {
   "unavailable": 1,
   "human_verified": 26,
   "connected": 5,
-  "listed": 3
+  "listed": 5
  },
  "sources": [
   {
@@ -774,6 +774,38 @@
     "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
     "evidence": "fargolibrary.org printed in Valley Senior Services newsletter; City of Fargo library pages confirm system Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('The City of Fargo - Library')."
    }
+  },
+  {
+   "id": "beacon2-nd-nami-north-dakota",
+   "state": "ND",
+   "state_fips": "38",
+   "category": "recovery",
+   "name": "NAMI North Dakota",
+   "url": "http://www.namind.org",
+   "domain": "www.namind.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; NAMI state list; other source site would not load Nov2026",
+   "verification_level": "listed",
+   "notes": "NAMI state list; other source site would not load Nov2026 | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (recovery) — NAMI North Dakota",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-nd-north-dakota-centers-for-independent-living",
+   "state": "ND",
+   "state_fips": "38",
+   "category": "disability",
+   "name": "North Dakota Centers for Independent Living",
+   "url": "https://www.hhs.nd.gov/individuals-disabilities/centers-independent-living",
+   "domain": "www.hhs.nd.gov",
+   "official": true,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; official ND HHS CIL list",
+   "verification_level": "listed",
+   "notes": "official ND HHS CIL list | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (disability) — North Dakota Centers for Independent Living",
+   "address": null,
+   "as_of": "2026-12-26"
   }
  ]
 }

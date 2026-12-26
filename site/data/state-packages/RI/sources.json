@@ -2,12 +2,13 @@
  "schema": "icare.state_package.sources.v1",
  "state_code": "RI",
  "state_fips": "44",
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 34,
+ "count": 37,
  "verification_counts": {
   "human_verified": 30,
-  "connected": 4
+  "connected": 4,
+  "listed": 3
  },
  "sources": [
   {
@@ -749,6 +750,54 @@
     "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
     "evidence": "IRS 990 directory evidence lists bgcprov.org as club website; site returned HTTP 403 on fetch, so not read directly. Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Boys &amp; Girls Club of Providence')."
    }
+  },
+  {
+   "id": "beacon2-ri-nami-rhode-island",
+   "state": "RI",
+   "state_fips": "44",
+   "category": "recovery",
+   "name": "NAMI Rhode Island",
+   "url": "http://www.namirhodeisland.org",
+   "domain": "www.namirhodeisland.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; NAMI state list",
+   "verification_level": "listed",
+   "notes": "NAMI state list | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (recovery) — NAMI Rhode Island",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-ri-rhode-island-head-start-association",
+   "state": "RI",
+   "state_fips": "44",
+   "category": "childcare",
+   "name": "Rhode Island Head Start Association",
+   "url": "https://www.earlylearningri.org",
+   "domain": "www.earlylearningri.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; STN directory lists earlylearningri.org",
+   "verification_level": "listed",
+   "notes": "STN directory lists earlylearningri.org | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (childcare) — Rhode Island Head Start Association",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-ri-pilgrim-senior-center",
+   "state": "RI",
+   "state_fips": "44",
+   "category": "senior_center",
+   "name": "Pilgrim Senior Center",
+   "url": "https://www.warwickri.gov/senior-services-pilgrim-senior-center",
+   "domain": "www.warwickri.gov",
+   "official": true,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; official city page listing",
+   "verification_level": "listed",
+   "notes": "official city page listing | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (senior center) — Pilgrim Senior Center",
+   "address": null,
+   "as_of": "2026-12-26"
   }
  ]
 }

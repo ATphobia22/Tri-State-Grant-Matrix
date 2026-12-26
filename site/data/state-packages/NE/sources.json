@@ -2,14 +2,14 @@
  "schema": "icare.state_package.sources.v1",
  "state_code": "NE",
  "state_fips": "31",
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 35,
+ "count": 38,
  "verification_counts": {
   "unavailable": 1,
-  "human_verified": 27,
+  "human_verified": 28,
   "connected": 5,
-  "listed": 2
+  "listed": 4
  },
  "sources": [
   {
@@ -727,12 +727,12 @@
    "domain": "nebraskalegion.net",
    "official": false,
    "discovered_via": "browser.search veterans organization query",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Official page snippet: department headquarters address in Lincoln | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "verified_live_date": "2026-12-26",
+   "verification_level": "human_verified",
+   "notes": "Official page snippet: department headquarters address in Lincoln | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate. | 2026-12-26 listed re-open sample: Opened 2026-12-26: American Legion Department of Nebraska (department HQ Lincoln). Identity/category only; page opened was Legion Baseball. Identity/category evidence only — never proof of facilities, coverage, or eligibility.",
    "purpose": "Community beacon (veterans) — American Legion Department of Nebraska",
    "address": "150 NW 40th St Unit A, Lincoln, NE 68528",
-   "as_of": "2026-12-25",
+   "as_of": "2026-12-26",
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
@@ -762,6 +762,54 @@
     "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
     "evidence": "Official about page snippet: 13 Omaha-area locations, youth development/healthy living/social responsibility Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('YMCA of Greater Omaha | YMCA of Greater Omaha')."
    }
+  },
+  {
+   "id": "beacon2-ne-nami-nebraska",
+   "state": "NE",
+   "state_fips": "31",
+   "category": "recovery",
+   "name": "NAMI Nebraska",
+   "url": "https://naminebraska.org/",
+   "domain": "naminebraska.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; NAMI affiliate directory",
+   "verification_level": "listed",
+   "notes": "NAMI affiliate directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (recovery) — NAMI Nebraska",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-ne-the-arc-of-nebraska",
+   "state": "NE",
+   "state_fips": "31",
+   "category": "disability",
+   "name": "The Arc of Nebraska",
+   "url": "https://www.arc-nebraska.org/",
+   "domain": "www.arc-nebraska.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; official site",
+   "verification_level": "listed",
+   "notes": "official site | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (disability) — The Arc of Nebraska",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-ne-nebraska-head-start-association",
+   "state": "NE",
+   "state_fips": "31",
+   "category": "childcare",
+   "name": "Nebraska Head Start Association",
+   "url": "https://www.neheadstart.org",
+   "domain": "www.neheadstart.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; STN directory",
+   "verification_level": "listed",
+   "notes": "STN directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (childcare) — Nebraska Head Start Association",
+   "address": null,
+   "as_of": "2026-12-26"
   }
  ]
 }

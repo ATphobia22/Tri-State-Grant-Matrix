@@ -2,13 +2,13 @@
  "schema": "icare.state_package.sources.v1",
  "state_code": "OK",
  "state_fips": "40",
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 45,
+ "count": 49,
  "verification_counts": {
   "connected": 7,
   "human_verified": 37,
-  "listed": 1
+  "listed": 5
  },
  "sources": [
   {
@@ -958,6 +958,70 @@
     "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
     "evidence": "Official about page: mosque/worshipping community supporting local Muslim community, interfaith dialogue, volunteerism, helping needy; educational programs."
    }
+  },
+  {
+   "id": "beacon2-ok-nami-oklahoma",
+   "state": "OK",
+   "state_fips": "40",
+   "category": "recovery",
+   "name": "NAMI Oklahoma",
+   "url": "http://www.namioklahoma.org",
+   "domain": "www.namioklahoma.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; NAMI state list",
+   "verification_level": "listed",
+   "notes": "NAMI state list | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (recovery) — NAMI Oklahoma",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-ok-the-arc-of-oklahoma",
+   "state": "OK",
+   "state_fips": "40",
+   "category": "disability",
+   "name": "The Arc of Oklahoma",
+   "url": "https://www.thearcok.org/",
+   "domain": "www.thearcok.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; official site in search",
+   "verification_level": "listed",
+   "notes": "official site in search | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (disability) — The Arc of Oklahoma",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-ok-oklahoma-head-start-association",
+   "state": "OK",
+   "state_fips": "40",
+   "category": "childcare",
+   "name": "Oklahoma Head Start Association",
+   "url": "https://www.okacaa.org/head-start",
+   "domain": "www.okacaa.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; STN directory",
+   "verification_level": "listed",
+   "notes": "STN directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (childcare) — Oklahoma Head Start Association",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-ok-jewish-federation-of-greater-oklahoma-city",
+   "state": "OK",
+   "state_fips": "40",
+   "category": "faith_community",
+   "name": "Jewish Federation of Greater Oklahoma City",
+   "url": "https://www.jfedokc.org",
+   "domain": "www.jfedokc.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; JFNA directory",
+   "verification_level": "listed",
+   "notes": "JFNA directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Jewish Federation of Greater Oklahoma City",
+   "address": null,
+   "as_of": "2026-12-26"
   }
  ]
 }

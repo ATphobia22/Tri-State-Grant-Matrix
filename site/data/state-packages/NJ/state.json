@@ -4,17 +4,17 @@
  "state_fips": "34",
  "name": "New Jersey",
  "vintage": "BAS27/Gazetteer-2024",
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "county_count": 21,
  "source_url": "https://tigerweb.geo.census.gov/tigerwebmain/Files/bas27/tigerweb_bas27_county_nj.html",
  "data_status": "complete",
  "scope": "Four-file state package: README.md, state.json, counties.json, sources.json",
  "package_status": "complete",
- "source_count": 34,
+ "source_count": 39,
  "verification_counts": {
   "human_verified": 31,
   "connected": 2,
-  "listed": 1
+  "listed": 6
  },
  "files": [
   "README.md",

@@ -2,13 +2,13 @@
  "schema": "icare.state_package.sources.v1",
  "state_code": "TN",
  "state_fips": "47",
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 34,
+ "count": 38,
  "verification_counts": {
   "connected": 3,
-  "human_verified": 27,
-  "listed": 4
+  "human_verified": 29,
+  "listed": 6
  },
  "sources": [
   {
@@ -578,12 +578,12 @@
    "domain": "twkumc.org",
    "official": false,
    "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Official domain evidenced in browser.search results/directories for this organization; direct fetch returned HTTP 403 (bot/Cloudflare block), so not upgraded. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "verified_live_date": "2026-12-26",
+   "verification_level": "human_verified",
+   "notes": "Official domain evidenced in browser.search results/directories for this organization; direct fetch returned HTTP 403 (bot/Cloudflare block), so not upgraded. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate. | 2026-12-26 listed re-open sample: Opened 2026-12-26: Tennessee-Western Kentucky Conference | TWK UMC. Identity/category evidence only — never proof of facilities, coverage, or eligibility.",
    "purpose": "Community beacon (faith community) — Tennessee-Western Kentucky Conference UMC",
    "address": null,
-   "as_of": "2026-12-25",
+   "as_of": "2026-12-26",
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
@@ -751,6 +751,77 @@
     "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
     "evidence": "Official page loaded (HTTP 200); page title: 'Home - Catholic Charities, Diocese of Nashville' confirms identity/category."
    }
+  },
+  {
+   "id": "beacon2-tn-nami-tennessee",
+   "state": "TN",
+   "state_fips": "47",
+   "category": "recovery",
+   "name": "NAMI Tennessee",
+   "url": "https://namitn.org/",
+   "domain": "namitn.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; official site in search results",
+   "verification_level": "listed",
+   "notes": "official site in search results | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (recovery) — NAMI Tennessee",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-tn-the-arc-tennessee",
+   "state": "TN",
+   "state_fips": "47",
+   "category": "disability",
+   "name": "The Arc Tennessee",
+   "url": "https://www.thearctn.org/",
+   "domain": "www.thearctn.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; official site / tn.gov listing",
+   "verification_level": "human_verified",
+   "notes": "Official homepage opened 2026-12-26: The Arc Tennessee mission for people with IDD | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (disability) — The Arc Tennessee",
+   "address": null,
+   "as_of": "2026-12-26",
+   "verified_live_date": "2026-12-26",
+   "verification": {
+    "verified_at": "2026-12-26",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official homepage opened 2026-12-26: The Arc Tennessee mission for people with IDD"
+   }
+  },
+  {
+   "id": "beacon2-tn-tennessee-head-start-association",
+   "state": "TN",
+   "state_fips": "47",
+   "category": "childcare",
+   "name": "Tennessee Head Start Association",
+   "url": "https://www.tnheadstart.org",
+   "domain": "www.tnheadstart.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; STN directory",
+   "verification_level": "listed",
+   "notes": "STN directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (childcare) — Tennessee Head Start Association",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-tn-jewish-federation-of-nashville-and-middle-tennessee",
+   "state": "TN",
+   "state_fips": "47",
+   "category": "faith_community",
+   "name": "Jewish Federation of Nashville and Middle Tennessee",
+   "url": "https://www.jewishnashville.org",
+   "domain": "www.jewishnashville.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; JFNA directory (name truncated in directory)",
+   "verification_level": "listed",
+   "notes": "JFNA directory (name truncated in directory) | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Jewish Federation of Nashville and Middle Tennessee",
+   "address": null,
+   "as_of": "2026-12-26"
   }
  ]
 }
