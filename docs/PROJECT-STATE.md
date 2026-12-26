@@ -1,0 +1,20 @@
+# Project State — i-CARE GODFirst Edition (restart document)
+
+Updated 2026-12-26. Canonical repo ATphobia22/i-CARE-GODFirst-USA, site
+https://tri-state-grant-matrix.pages.dev/ (dashboard is homepage), Worker
+tri-state-grants-api (v2.3.0 live; v2.4.0 national APIs staged in this change).
+
+Truth baseline: 52/52 state packages complete (corrected source baseline was
+11 complete / 9 partial-stub / 32 missing; ledger rows never equaled packages),
+1,922 sources, 1,634 human-verified (identity/category only), 944 matrix records.
+Every state, community, and family is home; faith is charter, never a service gate.
+Listed/connected is never verified facilities, coverage, or eligibility; missing
+is UNAVAILABLE, never invented.
+
+Restart: read docs/FULL-APP-README.md (setup/migrations/seed/tests/Docker/
+verify-live), BUILD_REPORT.md (evidence), docs/enterprise/NATIONAL-APIS.md.
+Durable research ledger: data/registry/source-ledger.json (canonical source IDs,
+state coverage, duplicate-prevention, candidates, append-only audit events);
+served copy site/data/registry/source-ledger.json; API GET /api/usa/research/ledger.
+Auto-refresh: .github/workflows/usa-source-refresh.yml (6-hourly; never [skip ci]).
+Workflow files land via GitHub web editor, not the Muse GitHub App.

@@ -34,6 +34,15 @@
 // OpenFEMA connectors into D1 source_evidence. Cron also refreshes
 // those connectors behind a 6-hour stampede guard. All v2.2 routes
 // and semantics are preserved unchanged.
+//
+// v2.4 adds national APIs (src/national.mjs), read-only aggregation
+// over published Pages snapshots, no D1 required, /api/... with /v1/...
+// aliases: GET /api/lighthouse/assessments (historical Lighthouse Test
+// scorecards + unscored candidates), /api/usa/research/ledger
+// (canonical source ledger + 52-state package matrix),
+// /api/usa/states, /api/usa/counties?state_fips=18,
+// /api/usa/funding/search, /api/usa/sources, and
+// /api/usa/state/{state}/package. All v2.3 routes preserved.
 
 import {
   handleSync,
@@ -42,8 +51,9 @@ import {
   handleUsaSources,
   maybeRefreshConnectors,
 } from "./connectors.mjs";
+import { routeNational } from "./national.mjs";
 
-export const SOURCE_VERSION = "2.3.0";
+export const SOURCE_VERSION = "2.4.0";
 
 // Frontend + published snapshots live on Cloudflare Pages (free tier).
 // The GitHub repo is private, so GitHub Pages no longer serves the site;
@@ -445,6 +455,12 @@ export function createHandler({ catalog, archive, jurisdictions = null, fetcher 
             : await handleUsaSources(args);
       return response(request, env, usa.body, usa.status);
     }
+    // v2.4 national APIs: published-snapshot aggregation, no D1
+    // required. Matched after the v2.3 per-state USA routes above so
+    // /v1/usa/{state}/sources keeps its v2.3 meaning; /api/usa/sources
+    // (no state segment) is the new national sources route.
+    const national = await routeNational(path.pathname, path.searchParams, { env, fetcher });
+    if (national) return response(request, env, national.body, national.status);
     if (!env.GRANTS_DB) return problem(request, env, 503, "D1 database binding not configured");
     const db = env.GRANTS_DB;
     try {

@@ -1,4 +1,4 @@
-// Cloudflare Workers + D1 entry point — Tri-State Grant Matrix API v2.2.
+// Cloudflare Workers + D1 entry point — i-CARE GODFirst Edition API v2.4.0.
 // The static GitHub Pages catalog is the authoritative curated seed;
 // this Worker serves a seeded D1 copy plus published audit/discovery
 // snapshots. No private drafts, no eligibility determinations.

@@ -1,4 +1,4 @@
-// Grant Matrix connector architecture — Worker v2.3.0 (new module).
+// Grant Matrix connector architecture — Worker v2.4.0 (module added in v2.3.0).
 //
 // Two kinds of work live here, kept deliberately separate:
 //
@@ -33,7 +33,7 @@
 // Route handlers return plain { status, body } objects; handler.mjs
 // wraps them with its existing CORS/response helpers.
 
-export const CONNECTORS_VERSION = "2.3.0";
+export const CONNECTORS_VERSION = "2.4.0";
 
 // 50 states + DC + PR = 52. Values are 2-digit state FIPS codes; the
 // published registry shards are named by them:

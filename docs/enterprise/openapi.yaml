@@ -1,12 +1,27 @@
 openapi: 3.1.0
 info:
   title: i-CARE GODFirst Edition API
-  version: 2.3.0
+  version: 2.4.0
   description: |
-    Read-only API for the i-CARE GODFirst Edition platform (Tri-State Grant Matrix) (Worker v2.3.0):
+    Read-only API for the i-CARE GODFirst Edition platform (Tri-State Grant Matrix) (Worker v2.4.0):
     101 programs, 120 jurisdictions, 9 counties across IN/KY/IL,
     catalog as_of 2026-12-19. Zero-dollar, open, equal capability
     for every state/county/township/city.
+
+    v2.4.0 adds national APIs over published Pages snapshots (no D1
+    required; /api/... with identical /v1/... aliases):
+    GET /api/lighthouse/assessments (historical November 2026
+    Lighthouse Test scorecards — exactly five dimensions on a 0-100
+    scale, separate Lighthouse score and Net verdict, preserved as
+    supplied — plus unscored discovered candidates),
+    GET /api/usa/research/ledger (canonical source ledger: canonical
+    source IDs, research queue, append-only audit events, candidates,
+    dated funding leads, joined with the live 52-state package matrix),
+    GET /api/usa/states, GET /api/usa/counties?state_fips=18,
+    GET /api/usa/funding/search, GET /api/usa/sources, and
+    GET /api/usa/state/{state}/package. See NATIONAL-APIS.md.
+    Lighthouse scores are editorial public-offer assessments, never
+    government ratings; historical/incomplete status is explicit.
 
     v2.3.0 adds USA aggregation for all 50 states + DC + PR
     (GET /v1/usa/{state}/overview|opportunities|sources; the
@@ -322,6 +337,204 @@ paths:
             application/json:
               schema:
                 $ref: '#/components/schemas/Error'
+  /api/lighthouse/assessments:
+    get:
+      operationId: listLighthouseAssessments
+      summary: Historical Lighthouse Test scorecards + unscored candidates (alias /v1/lighthouse/assessments)
+      parameters:
+        - name: state
+          in: query
+          required: false
+          description: Two-letter state code or 2-digit FIPS; adds separate state_coverage_context (not a Lighthouse score).
+          schema: { type: string }
+        - name: verdict
+          in: query
+          required: false
+          schema: { type: string, enum: [positive, negative] }
+        - name: scored
+          in: query
+          required: false
+          schema: { type: string, enum: ['true', 'false'] }
+        - name: q
+          in: query
+          required: false
+          schema: { type: string, maxLength: 140 }
+        - $ref: '#/components/parameters/Limit'
+        - $ref: '#/components/parameters/Offset'
+      responses:
+        '200':
+          description: Assessments with five dimensions, separate lighthouse_score and net_verdict; unscored candidates carry null scores (never fabricated)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/LighthouseAssessments'
+        '400': { $ref: '#/components/responses/BadRequest' }
+        '404': { $ref: '#/components/responses/NotFound' }
+        '503': { $ref: '#/components/responses/Unavailable' }
+  /api/usa/research/ledger:
+    get:
+      operationId: getResearchLedger
+      summary: Canonical source ledger + live 52-state package matrix (alias /v1/usa/research/ledger)
+      parameters:
+        - name: section
+          in: query
+          required: false
+          schema: { type: string, enum: [sources, candidates, funding_leads, audit_events, research_queue, state_coverage] }
+        - name: state
+          in: query
+          required: false
+          schema: { type: string }
+        - $ref: '#/components/parameters/Limit'
+        - $ref: '#/components/parameters/Offset'
+      responses:
+        '200':
+          description: Ledger summary, counts, state_package_matrix, and paginated sections (fail-open UNAVAILABLE with derived matrix if the ledger snapshot is unpublished)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ResearchLedger'
+        '400': { $ref: '#/components/responses/BadRequest' }
+        '404': { $ref: '#/components/responses/NotFound' }
+  /api/usa/states:
+    get:
+      operationId: listUsaStates
+      summary: All 52 state/DC/PR packages joined with coverage scores (alias /v1/usa/states)
+      parameters:
+        - name: q
+          in: query
+          required: false
+          schema: { type: string, maxLength: 140 }
+        - $ref: '#/components/parameters/Limit'
+        - $ref: '#/components/parameters/Offset'
+      responses:
+        '200':
+          description: State packages with source/verification counts and coverage score/band (UNAVAILABLE when unscored)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/UsaStates'
+        '503': { $ref: '#/components/responses/Unavailable' }
+  /api/usa/counties:
+    get:
+      operationId: listUsaCounties
+      summary: County equivalents for one state from its package (alias /v1/usa/counties)
+      parameters:
+        - name: state_fips
+          in: query
+          required: false
+          description: 2-digit state FIPS, e.g. 18 for Indiana (or use state=IN). One of the two is required.
+          schema: { type: string, pattern: '^[0-9]{2}$' }
+        - name: state
+          in: query
+          required: false
+          schema: { type: string }
+        - name: q
+          in: query
+          required: false
+          schema: { type: string, maxLength: 140 }
+        - $ref: '#/components/parameters/Limit'
+        - $ref: '#/components/parameters/Offset'
+      responses:
+        '200':
+          description: Census Gazetteer county equivalents; geography/routing only, never eligibility
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/UsaCounties'
+        '400': { $ref: '#/components/responses/BadRequest' }
+        '503': { $ref: '#/components/responses/Unavailable' }
+  /api/usa/funding/search:
+    get:
+      operationId: searchUsaFunding
+      summary: Search United States Grant Matrix records (alias /v1/usa/funding/search)
+      parameters:
+        - name: q
+          in: query
+          required: false
+          schema: { type: string, maxLength: 140 }
+        - name: state
+          in: query
+          required: false
+          description: State code/FIPS adds that state shard to the federal shard; US/FED or omitted is federal only.
+          schema: { type: string }
+        - name: category
+          in: query
+          required: false
+          schema: { type: string, maxLength: 100 }
+        - name: layer
+          in: query
+          required: false
+          schema: { type: string, enum: [federal_opportunity, federal_pathway, state_pathway, curated_program] }
+        - name: status
+          in: query
+          required: false
+          schema: { type: string }
+        - $ref: '#/components/parameters/Limit'
+        - $ref: '#/components/parameters/Offset'
+      responses:
+        '200':
+          description: Matching records sorted by close_date; filters are search filters, never eligibility determinations
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/FundingSearch'
+        '400': { $ref: '#/components/responses/BadRequest' }
+        '404': { $ref: '#/components/responses/NotFound' }
+        '503': { $ref: '#/components/responses/Unavailable' }
+  /api/usa/sources:
+    get:
+      operationId: listUsaSourcesNational
+      summary: National sources — state package records with ?state=, else state×category coverage cells (alias /v1/usa/sources)
+      parameters:
+        - name: state
+          in: query
+          required: false
+          schema: { type: string }
+        - name: category
+          in: query
+          required: false
+          schema: { type: string, maxLength: 100 }
+        - name: verification
+          in: query
+          required: false
+          schema: { type: string, enum: [human_verified, connected, listed, unavailable] }
+        - name: q
+          in: query
+          required: false
+          schema: { type: string, maxLength: 140 }
+        - $ref: '#/components/parameters/Limit'
+        - $ref: '#/components/parameters/Offset'
+      responses:
+        '200':
+          description: Source records (state) or coverage cells with UNAVAILABLE cell URLs and detail_route (national)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/UsaSourcesNational'
+        '400': { $ref: '#/components/responses/BadRequest' }
+        '404': { $ref: '#/components/responses/NotFound' }
+        '503': { $ref: '#/components/responses/Unavailable' }
+  /api/usa/state/{state}/package:
+    get:
+      operationId: getUsaStatePackage
+      summary: Full state package — state, counties, sources, coverage (alias /v1/usa/state/{state}/package)
+      parameters:
+        - $ref: '#/components/parameters/UsaState'
+        - name: include
+          in: query
+          required: false
+          description: Comma list of state,counties,sources,coverage (default all).
+          schema: { type: string }
+      responses:
+        '200':
+          description: Package sections; any unpublished section is UNAVAILABLE, never invented
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/StatePackage'
+        '400': { $ref: '#/components/responses/BadRequest' }
+        '404': { $ref: '#/components/responses/NotFound' }
+        '503': { $ref: '#/components/responses/Unavailable' }
 components:
   securitySchemes:
     syncAdminToken:
@@ -337,6 +550,37 @@ components:
       schema:
         type: string
         pattern: '^[A-Za-z]{2}$|^[0-9]{2}$'
+
+    Limit:
+      name: limit
+      in: query
+      required: false
+      schema: { type: integer, minimum: 1 }
+    Offset:
+      name: offset
+      in: query
+      required: false
+      schema: { type: integer, minimum: 0, default: 0 }
+
+  responses:
+    BadRequest:
+      description: Invalid parameter
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/Error'
+    NotFound:
+      description: Unknown state
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/Error'
+    Unavailable:
+      description: Published snapshot not available yet (status UNAVAILABLE)
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/Error'
   schemas:
     Version:
       type: object
@@ -684,6 +928,109 @@ components:
           type: boolean
           const: false
       additionalProperties: true
+    NationalBase:
+      type: object
+      properties:
+        route: { type: string }
+        source_version: { type: string, example: '2.4.0' }
+        retrieved_at: { type: string, format: date-time }
+        eligibility_verified: { type: boolean, enum: [false] }
+        listed_is_verified: { type: boolean, enum: [false] }
+        note: { type: string }
+        total: { type: integer }
+        limit: { type: integer }
+        offset: { type: integer }
+        sources:
+          type: object
+          description: Per-snapshot provenance (url, OBSERVED/UNAVAILABLE status, as_of, cached).
+          additionalProperties: { type: object }
+    LighthouseAssessment:
+      type: object
+      properties:
+        id: { type: string }
+        name: { type: string }
+        kind: { type: ['string', 'null'] }
+        location: { type: string }
+        state: { type: string }
+        scored: { type: boolean }
+        assessment_status: { type: string, enum: [historical, candidate_unscored] }
+        vintage: { type: ['string', 'null'], example: '2026-11' }
+        dimensions:
+          type: ['object', 'null']
+          description: Exactly five dimensions, 0-100, preserved as supplied; null for unscored candidates.
+          properties:
+            financial: { type: number }
+            psychological_emotional: { type: number }
+            physical: { type: number }
+            vocational: { type: number }
+            spiritual: { type: number }
+        lighthouse_score: { type: ['number', 'null'], description: Separate from the five dimensions and from net_score. }
+        net_score: { type: ['number', 'null'] }
+        net_verdict: { type: ['string', 'null'], enum: [Positive, Negative, null] }
+        source_url: { type: ['string', 'null'] }
+        source_url_status: { type: string, example: UNAVAILABLE }
+        eligibility_verified: { type: boolean, enum: [false] }
+    LighthouseAssessments:
+      allOf:
+        - $ref: '#/components/schemas/NationalBase'
+        - type: object
+          properties:
+            historical: { type: boolean, enum: [true] }
+            incomplete: { type: boolean, enum: [true] }
+            dimensions: { type: array, items: { type: string } }
+            items: { type: array, items: { $ref: '#/components/schemas/LighthouseAssessment' } }
+    ResearchLedger:
+      allOf:
+        - $ref: '#/components/schemas/NationalBase'
+        - type: object
+          properties:
+            registry_id: { type: ['string', 'null'] }
+            counts: { type: object, additionalProperties: { type: integer } }
+            state_package_matrix: { type: array, items: { type: object } }
+            items: { type: array, items: { type: object } }
+    UsaStates:
+      allOf:
+        - $ref: '#/components/schemas/NationalBase'
+        - type: object
+          properties:
+            items: { type: array, items: { type: object } }
+    UsaCounties:
+      allOf:
+        - $ref: '#/components/schemas/NationalBase'
+        - type: object
+          properties:
+            state: { type: string }
+            state_fips: { type: string }
+            county_match_is_eligibility_decision: { type: boolean, enum: [false] }
+            items: { type: array, items: { type: object } }
+    FundingSearch:
+      allOf:
+        - $ref: '#/components/schemas/NationalBase'
+        - type: object
+          properties:
+            filter_is_eligibility_decision: { type: boolean, enum: [false] }
+            by_layer: { type: object, additionalProperties: { type: integer } }
+            items: { type: array, items: { type: object } }
+    UsaSourcesNational:
+      allOf:
+        - $ref: '#/components/schemas/NationalBase'
+        - type: object
+          properties:
+            items: { type: array, items: { type: object } }
+    StatePackage:
+      allOf:
+        - $ref: '#/components/schemas/NationalBase'
+        - type: object
+          properties:
+            state: { type: string }
+            state_fips: { type: string }
+            package:
+              type: object
+              properties:
+                state: { type: object }
+                counties: { type: object }
+                sources: { type: object }
+                coverage: { type: object }
     Error:
       type: object
       properties:

@@ -44,16 +44,102 @@ table{width:100%;border-collapse:collapse;font-size:13px}th,td{padding:9px 8px;t
 <div id="backend-status" class="small" role="status">Static audited snapshot · live database not connected</div>
 <div class="notice"><strong>Evidence caution.</strong> The catalog includes program pathways—not a list of confirmed awards. The United States Grant Matrix module now covers all 52 states/DC/PR: federal opportunities, 728 state pathways, and the 101-program curated catalog (as of 2026-12-19) integrated into the same national matrix as curated verified-depth records; their Indiana, Illinois, Kentucky and federal scope tags are data truth about those records, never a limit on who this platform serves — depth grows state by state for every community. Listed or connected is not verified — every record requires current NOFO review. HTTP checks do not verify grant eligibility or deadlines. Local state-administered and federal deadlines often differ. Documents you draft stay on your device.</div>
 <div class="nat-grid" aria-label="National registry counts"><div class="stat"><b>52</b><span>States, DC &amp; Puerto Rico</span></div><div class="stat"><b>3,222</b><span>Counties &amp; county-equivalents</span></div><div class="stat"><b>32,333</b><span>Cities, towns &amp; places</span></div><div class="stat"><b>36,421</b><span>Townships &amp; subdivisions</span></div><div class="stat"><b>1,922</b><span>Registered sources</span></div><div class="stat"><b>1,634</b><span>Human-verified beacons</span></div><div class="stat"><b>944</b><span>United States Grant Matrix records</span></div></div>
-<div class="nat-entry"><a href="./"><b>❤️ National Dashboard</b><span>Care resources, beacons, opportunities and deadlines for every state.</span></a><a href="./lighthouses.html"><b>🗼 Lighthouses</b><span>1,922 registered sources — 1,634 human-verified beacons, mapped and searchable.</span></a><label><b>Start with your state</b><span>Open your state dashboard — geography loads per state, nothing guessed.</span><select id="nat-state" aria-label="Choose your state"><option value="">Choose your state…</option><option value="AL">Alabama (AL)</option><option value="AK">Alaska (AK)</option><option value="AZ">Arizona (AZ)</option><option value="AR">Arkansas (AR)</option><option value="CA">California (CA)</option><option value="CO">Colorado (CO)</option><option value="CT">Connecticut (CT)</option><option value="DE">Delaware (DE)</option><option value="DC">District of Columbia (DC)</option><option value="FL">Florida (FL)</option><option value="GA">Georgia (GA)</option><option value="HI">Hawaii (HI)</option><option value="ID">Idaho (ID)</option><option value="IL">Illinois (IL)</option><option value="IN">Indiana (IN)</option><option value="IA">Iowa (IA)</option><option value="KS">Kansas (KS)</option><option value="KY">Kentucky (KY)</option><option value="LA">Louisiana (LA)</option><option value="ME">Maine (ME)</option><option value="MD">Maryland (MD)</option><option value="MA">Massachusetts (MA)</option><option value="MI">Michigan (MI)</option><option value="MN">Minnesota (MN)</option><option value="MS">Mississippi (MS)</option><option value="MO">Missouri (MO)</option><option value="MT">Montana (MT)</option><option value="NE">Nebraska (NE)</option><option value="NV">Nevada (NV)</option><option value="NH">New Hampshire (NH)</option><option value="NJ">New Jersey (NJ)</option><option value="NM">New Mexico (NM)</option><option value="NY">New York (NY)</option><option value="NC">North Carolina (NC)</option><option value="ND">North Dakota (ND)</option><option value="OH">Ohio (OH)</option><option value="OK">Oklahoma (OK)</option><option value="OR">Oregon (OR)</option><option value="PA">Pennsylvania (PA)</option><option value="PR">Puerto Rico (PR)</option><option value="RI">Rhode Island (RI)</option><option value="SC">South Carolina (SC)</option><option value="SD">South Dakota (SD)</option><option value="TN">Tennessee (TN)</option><option value="TX">Texas (TX)</option><option value="UT">Utah (UT)</option><option value="VT">Vermont (VT)</option><option value="VA">Virginia (VA)</option><option value="WA">Washington (WA)</option><option value="WV">West Virginia (WV)</option><option value="WI">Wisconsin (WI)</option><option value="WY">Wyoming (WY)</option></select></label><a href="./us-grant-matrix.html"><b>🇺🇸 United States Grant Matrix</b><span>All 52 states: federal opportunities, state pathways, curated catalog — every county, township, city.</span></a></div>
-<script>document.getElementById("nat-state").addEventListener("change",function(){if(this.value)location.href="./#"+this.value});</script>
+<div class="nat-entry"><a href="./"><b>❤️ National Dashboard</b><span>Care resources, beacons, opportunities and deadlines for every state.</span></a><a href="./lighthouses.html"><b>🗼 Lighthouses</b><span>1,922 registered sources — 1,634 human-verified beacons, mapped and searchable.</span></a><label><b>Start with your state</b><span>Drives every tool on this page for your state — jurisdiction, sources, pathways, pipeline, documents. Deep link: catalog.html?state=XX</span><select id="nat-state" aria-label="Choose your state"><option value="">Choose your state…</option><option value="AL">Alabama (AL)</option><option value="AK">Alaska (AK)</option><option value="AZ">Arizona (AZ)</option><option value="AR">Arkansas (AR)</option><option value="CA">California (CA)</option><option value="CO">Colorado (CO)</option><option value="CT">Connecticut (CT)</option><option value="DE">Delaware (DE)</option><option value="DC">District of Columbia (DC)</option><option value="FL">Florida (FL)</option><option value="GA">Georgia (GA)</option><option value="HI">Hawaii (HI)</option><option value="ID">Idaho (ID)</option><option value="IL">Illinois (IL)</option><option value="IN">Indiana (IN)</option><option value="IA">Iowa (IA)</option><option value="KS">Kansas (KS)</option><option value="KY">Kentucky (KY)</option><option value="LA">Louisiana (LA)</option><option value="ME">Maine (ME)</option><option value="MD">Maryland (MD)</option><option value="MA">Massachusetts (MA)</option><option value="MI">Michigan (MI)</option><option value="MN">Minnesota (MN)</option><option value="MS">Mississippi (MS)</option><option value="MO">Missouri (MO)</option><option value="MT">Montana (MT)</option><option value="NE">Nebraska (NE)</option><option value="NV">Nevada (NV)</option><option value="NH">New Hampshire (NH)</option><option value="NJ">New Jersey (NJ)</option><option value="NM">New Mexico (NM)</option><option value="NY">New York (NY)</option><option value="NC">North Carolina (NC)</option><option value="ND">North Dakota (ND)</option><option value="OH">Ohio (OH)</option><option value="OK">Oklahoma (OK)</option><option value="OR">Oregon (OR)</option><option value="PA">Pennsylvania (PA)</option><option value="PR">Puerto Rico (PR)</option><option value="RI">Rhode Island (RI)</option><option value="SC">South Carolina (SC)</option><option value="SD">South Dakota (SD)</option><option value="TN">Tennessee (TN)</option><option value="TX">Texas (TX)</option><option value="UT">Utah (UT)</option><option value="VT">Vermont (VT)</option><option value="VA">Virginia (VA)</option><option value="WA">Washington (WA)</option><option value="WV">West Virginia (WV)</option><option value="WI">Wisconsin (WI)</option><option value="WY">Wyoming (WY)</option></select></label><a href="./us-grant-matrix.html"><b>🇺🇸 United States Grant Matrix</b><span>All 52 states: federal opportunities, state pathways, curated catalog — every county, township, city.</span></a></div>
+<!-- nat-state change is handled by the all-state tools script at end of body: it drives jurisdiction/sources/pathways/pipeline/document tools and writes ?state=XX deep links; the state dashboard link (./#XX) is in the tools panel. -->
 <h2 id="grant-matrix">United States Grant Matrix — every state, every community, every family</h2><p class="small">This platform is for the entire United States — all states, all communities, all families. Every family is home, because all are God's creations and all His children. All are welcome; faith is our charter, never a gate on who is served. The full national module — federal opportunities plus pathways for every state — lives at <a href="./us-grant-matrix.html">United States Grant Matrix</a>. Start with your state above for your county, township and city geography; the catalog, picker, pipeline and document tools below serve every community, with the 101 curated records integrated into the same national matrix by scope tag.</p><div class="stat-grid" aria-live="polite"><div class="stat"><b id="pcount">—</b><span>Funding program pathways</span></div><div class="stat"><b>52</b><span>States, DC &amp; Puerto Rico served</span></div><div class="stat"><b id="dcount">—</b><span>Upcoming published deadlines</span></div><div class="stat"><b id="acount">—</b><span>Monitored links last run</span></div><div class="stat"><b id="tracked-count">0</b><span>User-tracked applications (this browser)</span></div></div>
 <p style="margin:10px 0"><a href="./lighthouses.html" style="font-weight:800">🗼 Lighthouses — state &amp; federal grant sources for every community</a></p>
 <p style="margin:10px 0"><a href="./care.html" style="font-weight:800">🕊️ Franchise of Grace — Beacons of Light, Crisis Watch, Positive News &amp; “Oak Grove Mercy” for every family</a></p>
 <p style="margin:10px 0"><a href="./" style="font-weight:800">❤️ i-CARE GODFirst Edition Dashboard — care resources, beacons &amp; grant opportunities for every state</a></p>
+<!-- All-state catalog tools (2026-12-26): one 52-state selector drives every tool below. -->
+<style>
+.ast-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.ast-card{border:1px solid #cfdce8;border-radius:12px;padding:12px;margin:8px 0;overflow-wrap:anywhere}
+.ast-card h4{margin:0 0 6px;font-size:1rem}
+.ast-tools label{display:block;font-weight:700;margin:8px 0}
+.ast-tools input,.ast-tools select,.ast-tools textarea{width:100%;min-height:44px;padding:10px;border:1px solid #9db4c6;border-radius:9px;font:inherit;box-sizing:border-box}
+.ast-tools textarea{min-height:76px}
+.ast-tools button,.ast-tools .action{min-height:44px}
+.ast-tools a:focus-visible,.ast-tools button:focus-visible,.ast-tools input:focus-visible,.ast-tools select:focus-visible,.ast-tools textarea:focus-visible{outline:3px solid #c99700;outline-offset:2px}
+.ast-preview{white-space:pre-wrap;overflow-wrap:anywhere;background:#f4f8fb;border:1px solid #cfdce8;border-radius:12px;padding:14px;max-height:480px;overflow:auto;font-size:.92rem}
+@media(max-width:480px){.ast-grid{grid-template-columns:1fr}.ast-tools button{width:100%;margin:4px 0}}
+</style>
+<section class="panel ast-tools" id="all-state-tools" aria-labelledby="ast-heading">
+<h2 id="ast-heading">All-state tools — every state, DC &amp; Puerto Rico</h2>
+<p class="small">Pick your state in <strong>“Start with your state”</strong> above (or open a deep link like
+<code>catalog.html?state=TX</code> / <code>catalog.html#TX</code>) and every tool here follows that one selection:
+jurisdiction entry, registered sources &amp; beacons, grant pathways &amp; deadlines, your per-state pipeline,
+and packet/letter document tools. The 101-program curated catalog and the 120-unit jurisdiction picker below remain
+the <strong>verified-depth worked example</strong> (federal + Indiana/Illinois/Kentucky nine counties) — a subset that
+shows the depth every state package is built to, not a boundary on who is served.</p>
+<p class="notice" role="note"><strong>Evidence guardrails:</strong> listed / connected / human-verified describe source
+identity and category evidence only — never proof of facilities, coverage, eligibility, deadlines, or amounts.
+Missing = <strong>UNAVAILABLE</strong>, never invented. Technology informs people; it never silently governs them —
+human authority remains final. Verify eligibility, deadlines, and amounts in the current official NOFO.</p>
+<p id="ast-status" class="small" role="status" aria-live="polite">Choose a state above to load its tools.</p>
+
+<div class="ast-grid">
+<div>
+<h3>1 · Your jurisdiction</h3>
+<p id="ast-jur-summary" class="small">Choose a state above. Geography, sources, pathways, pipeline and document tools all follow that one selection.</p>
+<label>County / county-equivalent<select id="ast-county"><option value="">Choose a state first</option></select></label>
+<label>City, town, village or place<input id="ast-place" autocomplete="address-level2" placeholder="e.g. your city or town"></label>
+<label>Township / subdivision<input id="ast-subdivision" placeholder="e.g. your township (if any)"></label>
+<p class="small">A jurisdiction-type match is a search filter, not an eligibility determination.</p>
+</div>
+
+<div>
+<h3>2 · My pipeline — <span id="ast-pipe-count">0</span> tracked</h3>
+<p class="small">Per-state, in this browser only (localStorage). Nothing is uploaded; no application is submitted.
+Add pathways or sources from the lists below.</p>
+<div id="ast-pipe-list"><p class="small">Choose a state to see its pipeline.</p></div>
+<button type="button" class="action" id="ast-pipe-export">Export this state’s pipeline (JSON)</button>
+</div>
+</div>
+
+<h3>3 · Registered sources &amp; beacons for your state</h3>
+<div class="ast-grid">
+<label>Search sources<input id="ast-src-q" type="search" placeholder="portal, housing, water, SPOC…"></label>
+<label>Verification level<select id="ast-src-ver"><option value="">All levels</option><option value="human_verified">Human-verified</option><option value="connected">Connected</option><option value="listed">Listed</option><option value="unavailable">UNAVAILABLE</option></select></label>
+<label>Category<select id="ast-src-cat"><option value="">All categories</option></select></label>
+</div>
+<p id="ast-src-count" class="small" aria-live="polite">Choose a state to load its registered sources.</p>
+<div id="ast-src-list"></div>
+<button type="button" class="action" id="ast-src-more" hidden>Show more sources</button>
+
+<h3>4 · Grant pathways &amp; deadlines</h3>
+<div class="ast-grid">
+<label>Search pathways &amp; federal opportunities<input id="ast-path-q" type="search" placeholder="flood, broadband, housing…"></label>
+<label><input id="ast-path-deadlines" type="checkbox" style="width:auto;min-height:auto"> Only records with a published deadline</label>
+</div>
+<p id="ast-path-count" class="small" aria-live="polite">Choose a state to load its pathways and federal opportunities.</p>
+<div id="ast-path-list"></div>
+<button type="button" class="action" id="ast-path-more" hidden>Show more pathways</button>
+
+<h3 id="ast-doc-heading">5 · Document tools — packet &amp; letter</h3>
+<p class="small">Builds an editable draft from your selected state, jurisdiction, and pathway. Draft only — not an
+official form, not a submission, and eligibility is NOT DETERMINED.</p>
+<div class="ast-grid">
+<label>Document type<select id="ast-doc-kind"><option value="packet">Application-preparation packet</option><option value="letter">Letter to program officer</option></select></label>
+<label>Applicant legal name<input id="ast-doc-applicant" autocomplete="organization" placeholder="City of … / County … / Township …"></label>
+<label>Program / pathway<input id="ast-doc-program" placeholder="Pick “Use in document tools” above, or type it"></label>
+<label>Official source URL<input id="ast-doc-url" inputmode="url" placeholder="https://…"></label>
+<label>Published deadline (only if official)<input id="ast-doc-deadline" placeholder="YYYY-MM-DD or leave blank = UNAVAILABLE"></label>
+<label>Project title<input id="ast-doc-title" placeholder="Stormwater improvements"></label>
+</div>
+<label>Documented need<textarea id="ast-doc-need" placeholder="Source-backed need, data year, provenance, baseline"></textarea></label>
+<label>Proposed scope<textarea id="ast-doc-scope" placeholder="Tasks, deliverables, schedule"></textarea></label>
+<p>
+<button type="button" class="action primary" id="ast-doc-build">Generate / update draft</button>
+<button type="button" class="action" id="ast-doc-download">Download Markdown</button>
+<button type="button" class="action" id="ast-doc-copy">Copy draft</button>
+</p>
+<pre class="ast-preview" id="ast-doc-preview" aria-live="polite">Choose a state and generate a draft.</pre>
+</section>
+
 <nav class="tabs" aria-label="Grant portal sections"><button class="tab active" data-tab="browse">Find grants</button><button class="tab" data-tab="pipeline">My pipeline</button><button class="tab" data-tab="portals">Source directory</button><button class="tab" data-tab="resources">Forms & resources</button><button class="tab" data-tab="draft">Document generator</button><button class="tab" data-tab="match">Cost-share model</button><button class="tab" data-tab="records">Public meeting records</button><button class="tab" data-tab="monitor">Source updates</button></nav>
 <section id="view-browse">
-<div class="panel" id="county-panel"><h2>Choose your community — every community is home</h2><p class="small">County filters show funding pathways administered in that state. A county match is NOT a determination that the specific city, township, district or department qualifies.</p><div class="countylist" id="county-list"></div></div>
-<div class="panel" id="jurisdiction-panel"><h2>Grants for your city, town, village or township</h2><p class="small">A grant can be open to one type of local government and closed to another. Start with your state above for national county, township and city geography (3,222 counties, 36,421 townships/subdivisions, 32,333 places). The applicant-type picker below currently carries 120 fully mapped units (Indiana, Illinois, Kentucky scope-tagged records) as the worked example every state package follows; Kentucky has no civil townships, so Kentucky counties list cities plus the county only.</p><div class="jur-picker"><label>Step 1 — County<select id="jur-county"><option value="">All mapped counties</option></select></label><label>Step 2 — I am / I live in<select id="jur-unit"><option value="">Choose a county first</option></select></label></div><p class="notice" id="jur-note" role="status" aria-live="polite">Programs that accept this type of applicant. A type match is not eligibility — verify eligibility in the NOFO.</p></div>
+<div class="panel" id="county-panel"><h2>Verified-depth worked example — 101 curated programs, nine counties</h2><p class="small">This curated catalog (101 programs) and the 120-unit jurisdiction picker below are the verified-depth worked example subset (federal + Indiana/Illinois/Kentucky). Every state is served by the all-state tools above and its state package. County filters show funding pathways administered in that state. A county match is NOT a determination that the specific city, township, district or department qualifies.</p><div class="countylist" id="county-list"></div></div>
+<div class="panel" id="jurisdiction-panel"><h2>120-unit jurisdiction picker (worked example) — city, town, village or township</h2><p class="small">A grant can be open to one type of local government and closed to another. Start with your state above for national county, township and city geography (3,222 counties, 36,421 townships/subdivisions, 32,333 places). The applicant-type picker below currently carries 120 fully mapped units (Indiana, Illinois, Kentucky scope-tagged records) as the worked example every state package follows; Kentucky has no civil townships, so Kentucky counties list cities plus the county only.</p><div class="jur-picker"><label>Step 1 — County<select id="jur-county"><option value="">All mapped counties</option></select></label><label>Step 2 — I am / I live in<select id="jur-unit"><option value="">Choose a county first</option></select></label></div><p class="notice" id="jur-note" role="status" aria-live="polite">Programs that accept this type of applicant. A type match is not eligibility — verify eligibility in the NOFO.</p></div>
 <div class="panel" id="filters"><h2>Find a funding pathway</h2><div class="controls"><label>Search programs, agencies and topics<input id="q" type="search" placeholder="flood, police, wastewater, housing…"></label><label>County<select id="county"><option value="">All mapped counties</option></select></label><label>Department / purpose<select id="sector"><option value="">All departments</option></select></label><label>Funding stage<select id="stage"><option value="">All stages</option><option value="deadline">Published deadline</option><option value="rolling">Rolling / ongoing</option><option value="other">Other / verify</option></select></label><label class="jurisdiction-control">Funding jurisdiction<select id="jurisdiction"><option value="">All jurisdictions</option><option value="FED">Federal</option><option value="IN">Indiana</option><option value="IL">Illinois</option><option value="KY">Kentucky</option></select></label></div><div class="toolrow"><button class="action" id="export-csv">Export filtered grant matrix (CSV)</button><button class="action" id="reset">Clear filters</button><span class="small" id="search-summary"></span></div></div>
 <div class="card-grid" id="card-list" aria-live="polite"></div><div class="toolrow"><button class="action" id="show-more">Show more grants</button></div></section>
 
@@ -192,4 +278,469 @@ $("#clear-draft").addEventListener("click",()=>{for(const e of $$("#view-draft i
 $("#download-doc").addEventListener("click",()=>{createDraft();download(currentHtml,fileStem()+".doc","application/msword")});$("#download-html").addEventListener("click",()=>{createDraft();download(currentHtml,fileStem()+".html","text/html;charset=utf-8")});$("#download-md").addEventListener("click",()=>{createDraft();download(currentMd,fileStem()+".md","text/markdown;charset=utf-8")});$("#download-json").addEventListener("click",()=>{createDraft();download(JSON.stringify(currentJson,null,2),fileStem()+".json","application/json")});$("#print-doc").addEventListener("click",()=>{createDraft();window.print()});$("#reload-audit").addEventListener("click",refreshAudit);$("#download-audit").addEventListener("click",()=>download(JSON.stringify(audit,null,2),"TriState-Source-Audit-"+today+".json","application/json"))}
 async function init(){register();try{const res=await (window.grantBackend?.getCatalog?.() ?? fetch("./data/catalog.json",{cache:"no-store"}));if(!res.ok)throw Error("Catalog request failed");catalog=await res.json();if(catalog.counties.length!==9)throw Error("Incorrect county coverage");renderCountyMenu();renderSectorMenu();resources();const sorted=[...catalog.programs].sort((a,b)=>a.name.localeCompare(b.name));for(const p of sorted)$("#doc-program").appendChild(new Option(p.name+" ("+p.scope+")",p.id));$("#doc-program").value="FEMA-FMA-2026";renderGrants();createDraft();initCommandCenter(catalog);refreshAudit()}catch(err){$("#card-list").innerHTML='<div class="panel"><h3>Catalog UNAVAILABLE</h3><p>Please reload this page, or open the source catalog in the GitHub repository. '+esc(err.message)+'</p></div>';console.error(err)}if("serviceWorker"in navigator&&location.protocol==="https:")navigator.serviceWorker.register("./service-worker.js").catch(()=>{})}
 init();
+</script>
+<script>
+"use strict";
+/* All-state catalog tools — i-CARE GODFirst Edition (2026-12-26).
+   One 52-state/DC/PR selector drives jurisdiction entry, state-package
+   sources/beacons, United States Grant Matrix pathways/deadlines, a
+   per-state local pipeline, and packet/letter document tools.
+   Guardrails: listed/connected/human-verified describe source identity
+   and category evidence only — never proof of facilities, coverage,
+   eligibility, deadlines, or amounts. Missing = UNAVAILABLE, never
+   invented. Human authority remains final; verify in the official NOFO.
+   Pipeline/document data stay in this browser (localStorage); nothing
+   is uploaded and no application is submitted. */
+(function () {
+  var $ = function (s) { return document.querySelector(s); };
+  var esc = function (v) {
+    return String(v == null ? "" : v).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  };
+  var httpsUrl = function (u) {
+    try { return new URL(u).protocol === "https:" ? u : ""; } catch (e) { return ""; }
+  };
+  var num = function (n) { return typeof n === "number" ? n.toLocaleString("en-US") : "UNAVAILABLE"; };
+
+  var state = {
+    code: "", pkg: null, geo: null, sources: [], pathways: [],
+    federal: [], counties: [], srcShown: 40, pathShown: 40, cache: {}
+  };
+
+  function status(msg) { var el = $("#ast-status"); if (el) el.textContent = msg; }
+
+  function getJSON(url) {
+    if (state.cache[url]) return Promise.resolve(state.cache[url]);
+    return fetch(url, { cache: "no-store" }).then(function (r) {
+      if (!r.ok) throw new Error(url + " " + r.status);
+      return r.json();
+    }).then(function (d) { state.cache[url] = d; return d; });
+  }
+  function getJSONOrNull(url) { return getJSON(url).catch(function () { return null; }); }
+  /* Geography shards can be ~1 MB and Pages ignores Range, so stream
+     only until the registry "count" (first bytes) is read, then cancel.
+     UNAVAILABLE on any failure — never guessed. */
+  function getCount(url) {
+    return fetch(url, { cache: "no-store" }).then(function (r) {
+      if (!r.ok) throw new Error(url + " " + r.status);
+      if (!r.body || !r.body.getReader) {
+        return r.text().then(function (t) {
+          var m = t.match(/"count"\s*:\s*(\d+)/);
+          return m ? Number(m[1]) : null;
+        });
+      }
+      var reader = r.body.getReader(), dec = new TextDecoder(), buf = "";
+      function step() {
+        return reader.read().then(function (res) {
+          if (res.done) return null;
+          buf += dec.decode(res.value, { stream: true });
+          var m = buf.match(/"count"\s*:\s*(\d+)/);
+          if (m) { reader.cancel().catch(function () {}); return Number(m[1]); }
+          if (buf.length > 8192) { reader.cancel().catch(function () {}); return null; }
+          return step();
+        });
+      }
+      return step();
+    }).catch(function () { return null; });
+  }
+
+  /* ---------- deep links: ?state=XX and #XX ---------- */
+  function codeFromLocation() {
+    var q = new URLSearchParams(location.search).get("state") || "";
+    var h = location.hash.replace("#", "");
+    var c = (/^[A-Za-z]{2}$/.test(q) ? q : /^[A-Za-z]{2}$/.test(h) ? h : "").toUpperCase();
+    return c;
+  }
+  function writeDeepLink(code) {
+    try {
+      var u = new URL(location.href);
+      u.searchParams.set("state", code);
+      u.hash = "";
+      history.replaceState(null, "", u.toString());
+    } catch (e) { /* file:// or restricted history: selection still works */ }
+  }
+
+  /* ---------- per-state local pipeline ---------- */
+  var STAGES = ["Prospects", "Pre-Qualification", "Drafting & Engineering", "Submitted"];
+  function pipeKey(code) { return "icare-pipeline-v2:" + code; }
+  function loadPipe(code) {
+    try {
+      var v = JSON.parse(localStorage.getItem(pipeKey(code)) || "[]");
+      return Array.isArray(v) ? v.filter(function (r) {
+        return r && r.id && r.title && STAGES.indexOf(r.stage) >= 0;
+      }).slice(0, 300) : [];
+    } catch (e) { return []; }
+  }
+  function savePipe(code, rows) {
+    try { localStorage.setItem(pipeKey(code), JSON.stringify(rows)); return true; }
+    catch (e) { status("Could not save to this browser. Export the pipeline JSON as a backup."); return false; }
+  }
+  function addToPipe(item) {
+    if (!state.code) { status("Choose a state first."); return; }
+    var rows = loadPipe(state.code);
+    if (rows.some(function (r) { return r.id === item.id; })) {
+      status("Already in your " + state.code + " pipeline: " + item.title);
+      return;
+    }
+    rows.push({
+      id: item.id, title: item.title, kind: item.kind || "pathway",
+      url: httpsUrl(item.url || ""), deadline: item.deadline || "",
+      jurisdiction: jurisdictionLabel(), stage: STAGES[0],
+      added_on: new Date().toISOString().slice(0, 10)
+    });
+    if (savePipe(state.code, rows)) {
+      renderPipe();
+      status("Added to your " + state.code + " pipeline (this browser only). No application was submitted.");
+    }
+  }
+  function renderPipe() {
+    var box = $("#ast-pipe-list"), rows = state.code ? loadPipe(state.code) : [];
+    $("#ast-pipe-count").textContent = String(rows.length);
+    if (!state.code) { box.innerHTML = "<p class=\"small\">Choose a state to see its pipeline.</p>"; return; }
+    if (!rows.length) {
+      box.innerHTML = "<p class=\"small\">No items yet for " + esc(state.code) +
+        ". Add a pathway or source below — records stay in this browser, per state.</p>";
+      return;
+    }
+    box.innerHTML = rows.map(function (r, i) {
+      return "<article class=\"ast-card\"><h4>" + esc(r.title) + "</h4>" +
+        "<p class=\"small\">" + esc(r.kind) + (r.jurisdiction ? " · " + esc(r.jurisdiction) : "") +
+        (r.deadline ? " · Deadline: " + esc(r.deadline) : " · Deadline: UNAVAILABLE — check official source") +
+        "<br>Added " + esc(r.added_on || "") + " · local planning record only</p>" +
+        "<label>Stage <select data-pipe-stage=\"" + i + "\" aria-label=\"Stage for " + esc(r.title) + "\">" +
+        STAGES.map(function (s) {
+          return "<option" + (s === r.stage ? " selected" : "") + ">" + esc(s) + "</option>";
+        }).join("") + "</select></label> " +
+        (r.url ? "<a href=\"" + esc(r.url) + "\" target=\"_blank\" rel=\"noopener noreferrer\">Official source</a> " : "") +
+        "<button type=\"button\" class=\"action\" data-pipe-remove=\"" + i + "\">Remove</button></article>";
+    }).join("");
+    box.querySelectorAll("[data-pipe-stage]").forEach(function (sel) {
+      sel.addEventListener("change", function () {
+        var rows2 = loadPipe(state.code);
+        rows2[Number(sel.dataset.pipeStage)].stage = sel.value;
+        savePipe(state.code, rows2); renderPipe();
+        status("Pipeline stage updated locally. This does not change the grant notice.");
+      });
+    });
+    box.querySelectorAll("[data-pipe-remove]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var rows2 = loadPipe(state.code);
+        rows2.splice(Number(btn.dataset.pipeRemove), 1);
+        savePipe(state.code, rows2); renderPipe();
+        status("Removed from your " + state.code + " pipeline.");
+      });
+    });
+  }
+
+  /* ---------- jurisdiction entry ---------- */
+  function jurisdictionLabel() {
+    var county = $("#ast-county").value, place = $("#ast-place").value.trim(),
+      sub = $("#ast-subdivision").value.trim(), parts = [];
+    if (place) parts.push(place);
+    if (sub) parts.push(sub);
+    if (county) parts.push(county);
+    if (state.pkg) parts.push(state.pkg.name + " (" + state.code + ")");
+    return parts.join(", ");
+  }
+  function renderJurisdiction() {
+    var p = state.pkg, g = state.geo || {};
+    $("#ast-jur-summary").innerHTML = p
+      ? "<strong>" + esc(p.name) + " (" + esc(p.code) + ")</strong> — " +
+        num(g.counties) + " counties &amp; county-equivalents · " +
+        num(g.places) + " cities, towns &amp; places · " +
+        num(g.subdivisions) + " townships &amp; subdivisions" +
+        " <span class=\"small\">(U.S. Census Bureau 2024 Gazetteer registry; a jurisdiction-type match is not eligibility)</span><br>" +
+        "<a href=\"./#" + esc(p.code) + "\">Open " + esc(p.name) + " dashboard (#" + esc(p.code) + ")</a> · " +
+        "<a href=\"data/state-packages/" + esc(p.code) + "/state.json\">State package (state.json)</a> · " +
+        "<a href=\"data/state-packages/" + esc(p.code) + "/sources.json\">sources.json</a> · " +
+        "<a href=\"data/state-packages/" + esc(p.code) + "/counties.json\">counties.json</a> · " +
+        "<a href=\"./us-grant-matrix.html#" + esc(p.code) + "\">Grant Matrix: " + esc(p.code) + "</a>"
+      : "Choose a state above. Geography, sources, pathways, pipeline and document tools all follow that one selection.";
+    var sel = $("#ast-county"), keep = sel.value;
+    sel.innerHTML = "<option value=\"\">County / county-equivalent (optional)</option>" +
+      state.counties.map(function (c) {
+        return "<option>" + esc(c.name) + "</option>";
+      }).join("");
+    if (keep) sel.value = keep;
+  }
+
+  /* ---------- sources / beacons ---------- */
+  function renderSources() {
+    var q = $("#ast-src-q").value.trim().toLowerCase(),
+      ver = $("#ast-src-ver").value, cat = $("#ast-src-cat").value;
+    var list = state.sources.filter(function (s) {
+      return (!ver || s.verification_level === ver) &&
+        (!cat || s.category === cat) &&
+        (!q || ((s.name || "") + " " + (s.category || "") + " " + (s.domain || "") +
+          " " + (s.notes || "")).toLowerCase().indexOf(q) >= 0);
+    });
+    $("#ast-src-count").textContent = state.code
+      ? list.length + " of " + state.sources.length + " registered sources for " + state.code +
+        " (identity/category evidence only — not proof of eligibility)"
+      : "Choose a state to load its registered sources.";
+    $("#ast-src-list").innerHTML = list.slice(0, state.srcShown).map(function (s, i) {
+      var u = httpsUrl(s.url || "");
+      return "<article class=\"ast-card\"><h4>" + esc(s.name || "Untitled source") + "</h4>" +
+        "<p class=\"small\"><span class=\"pill\">" + esc(s.verification_level || "UNAVAILABLE") + "</span> " +
+        "<span class=\"pill\">" + esc(s.category || "") + "</span> " +
+        "Last checked: " + esc(s.verified_live_date || s.last_checked || "UNAVAILABLE") + "</p>" +
+        (s.notes ? "<p class=\"small\">" + esc(String(s.notes).slice(0, 320)) + "</p>" : "") +
+        (u ? "<a href=\"" + esc(u) + "\" target=\"_blank\" rel=\"noopener noreferrer\">Official source</a> " : "<span class=\"small\">No official URL registered — UNAVAILABLE.</span> ") +
+        "<button type=\"button\" class=\"action\" data-src-add=\"" + esc(s.id || ("src-" + i)) + "\">Add to pipeline</button></article>";
+    }).join("") || "<p class=\"small\">No sources match. Missing data is UNAVAILABLE, never invented.</p>";
+    $("#ast-src-more").hidden = list.length <= state.srcShown;
+    $("#ast-src-list").querySelectorAll("[data-src-add]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var s = state.sources.find(function (x) { return (x.id || "") === btn.dataset.srcAdd; });
+        if (s) addToPipe({ id: "source:" + s.id, title: s.name, kind: "source/beacon", url: s.url });
+      });
+    });
+  }
+
+  /* ---------- pathways / deadlines ---------- */
+  function renderPathways() {
+    var q = $("#ast-path-q").value.trim().toLowerCase(),
+      onlyDeadlines = $("#ast-path-deadlines").checked;
+    var all = state.pathways.concat(state.federal);
+    var list = all.filter(function (r) {
+      return (!onlyDeadlines || r.close_date) &&
+        (!q || ((r.title || "") + " " + (r.agency || "") + " " +
+          (r.category_label || r.category || "")).toLowerCase().indexOf(q) >= 0);
+    }).sort(function (a, b) {
+      return (a.close_date || "9999-99-99") < (b.close_date || "9999-99-99") ? -1 : 1;
+    });
+    var dated = list.filter(function (r) { return r.close_date; }).length;
+    $("#ast-path-count").textContent = state.code
+      ? list.length + " records (" + state.pathways.length + " " + state.code +
+        " pathways/curated + " + state.federal.length + " federal); " + dated +
+        " carry a published deadline, the rest are UNAVAILABLE — never guessed."
+      : "Choose a state to load its pathways and federal opportunities.";
+    $("#ast-path-list").innerHTML = list.slice(0, state.pathShown).map(function (r) {
+      var u = httpsUrl(r.source_url || "");
+      return "<article class=\"ast-card\"><h4>" + esc(r.title || "Untitled record") + "</h4>" +
+        "<p class=\"small\"><span class=\"pill\">" + esc(r.state === "US" || r.state === "FED" ? "Federal" : (r.state || state.code)) + "</span> " +
+        "<span class=\"pill\">" + esc(r.category_label || r.category || "") + "</span> " +
+        "<span class=\"pill\">" + esc(r.status || "verify") + "</span><br>" +
+        (r.close_date ? "Deadline: <strong>" + esc(r.close_date) + "</strong>"
+          : "Deadline: UNAVAILABLE — pathway door, check on cadence " +
+            esc(r.refresh_cadence_days || "—") + "d") +
+        "<br>Eligibility examples: " + esc(r.eligibility_examples || "Verify in NOFO") +
+        " · Verification: " + esc(r.verification_level || "UNAVAILABLE") + "</p>" +
+        (u ? "<a href=\"" + esc(u) + "\" target=\"_blank\" rel=\"noopener noreferrer\">Official source</a> " : "") +
+        "<button type=\"button\" class=\"action\" data-path-add=\"" + esc(r.id || r.title || "") + "\">Add to pipeline</button> " +
+        "<button type=\"button\" class=\"action\" data-path-doc=\"" + esc(r.id || r.title || "") + "\">Use in document tools</button></article>";
+    }).join("") || "<p class=\"small\">No records match. Missing data is UNAVAILABLE, never invented.</p>";
+    $("#ast-path-more").hidden = list.length <= state.pathShown;
+    function findRec(id) {
+      return all.find(function (r) { return (r.id || r.title || "") === id; });
+    }
+    $("#ast-path-list").querySelectorAll("[data-path-add]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var r = findRec(btn.dataset.pathAdd);
+        if (r) addToPipe({ id: "matrix:" + (r.id || r.title), title: r.title,
+          kind: "pathway/opportunity", url: r.source_url, deadline: r.close_date || "" });
+      });
+    });
+    $("#ast-path-list").querySelectorAll("[data-path-doc]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var r = findRec(btn.dataset.pathDoc);
+        if (!r) return;
+        $("#ast-doc-program").value = r.title || "";
+        $("#ast-doc-url").value = httpsUrl(r.source_url || "");
+        $("#ast-doc-deadline").value = r.close_date || "";
+        buildDocument();
+        $("#ast-doc-heading").scrollIntoView({ behavior: "smooth", block: "start" });
+        status("Document tools now use: " + (r.title || "") +
+          (r.close_date ? "" : " (deadline UNAVAILABLE — verify in the official notice)"));
+      });
+    });
+  }
+
+  /* ---------- document tools: packet + letter ---------- */
+  function docModel() {
+    var v = function (id) { var el = $(id); return el ? el.value.trim() : ""; };
+    return {
+      applicant: v("#ast-doc-applicant") || v("#doc-applicant"),
+      program: v("#ast-doc-program"), url: v("#ast-doc-url"),
+      deadline: v("#ast-doc-deadline"), title: v("#ast-doc-title") || v("#doc-title"),
+      need: v("#ast-doc-need") || v("#doc-need"),
+      scope: v("#ast-doc-scope") || v("#doc-scope"),
+      jurisdiction: jurisdictionLabel() || "UNAVAILABLE — choose a state and jurisdiction above",
+      stateName: state.pkg ? state.pkg.name + " (" + state.code + ")" : "UNAVAILABLE"
+    };
+  }
+  function buildDocument() {
+    var m = docModel(), kind = $("#ast-doc-kind").value, today = new Date().toISOString().slice(0, 10);
+    var lines;
+    if (kind === "letter") {
+      lines = [
+        "# DRAFT letter — not an official form",
+        "", "Date: " + today,
+        "From: " + (m.applicant || "TBD — applicant legal name"),
+        "Jurisdiction: " + m.jurisdiction,
+        "Re: " + (m.program || "TBD — program/pathway") +
+          (m.deadline ? " (published deadline " + m.deadline + ")" : " (deadline UNAVAILABLE — verify in the official notice)"),
+        "",
+        "Dear Program Officer,",
+        "",
+        "We are preparing a project" + (m.title ? " — " + m.title : "") +
+          " serving " + m.jurisdiction + " and are writing to confirm current eligibility, " +
+          "required forms, match rules, and submission routing before we apply.",
+        "",
+        "Documented need: " + (m.need || "TBD — source-backed need, with data year and provenance."),
+        "",
+        "Proposed scope: " + (m.scope || "TBD — tasks, deliverables, schedule."),
+        "",
+        "Official reference we are working from: " + (m.url || "UNAVAILABLE — add the official source URL."),
+        "",
+        "Please tell us if a pre-application, state clearinghouse/SPOC routing, or " +
+          "intergovernmental review applies in " + m.stateName + ".",
+        "",
+        "Respectfully,", (m.applicant || "TBD"), "",
+        "---",
+        "Planning draft generated locally by i-CARE GODFirst Edition. Eligibility is NOT DETERMINED; " +
+          "the awarding agency's current notice controls. Human authority remains final."
+      ];
+    } else {
+      lines = [
+        "# DRAFT application-preparation packet — not an official form",
+        "",
+        "- Generated: " + today + " (locally, in this browser)",
+        "- State: " + m.stateName,
+        "- Jurisdiction: " + m.jurisdiction,
+        "- Applicant: " + (m.applicant || "TBD"),
+        "- Program/pathway: " + (m.program || "TBD"),
+        "- Official source: " + (m.url || "UNAVAILABLE"),
+        "- Published deadline: " + (m.deadline || "UNAVAILABLE — verify in the official notice; never guessed"),
+        "- Eligibility: NOT DETERMINED — verify in the current NOFO/agency guidance",
+        "",
+        "## Project", m.title || "TBD — project title",
+        "", "## Documented need", m.need || "TBD — source-backed risk/need, data year, provenance, baseline.",
+        "", "## Proposed scope", m.scope || "TBD — engineering tasks, deliverables, schedule.",
+        "",
+        "## Preparation checklist",
+        "1. Read the current official NOFO, attachments, applicant rules, and submitting-office guidance.",
+        "2. Applicant legal authority, authorized representative, governing-body resolution where required.",
+        "3. UEI and active SAM.gov registration when required; state registrations where required.",
+        "4. Budget, documented match commitment, procurement plan, BABA/prevailing-wage terms if triggered.",
+        "5. Environmental/historic review, permits, benefit population, and public-notice steps as triggered.",
+        "6. Confirm any " + m.stateName + " routing: state portal, clearinghouse/SPOC, or intergovernmental review.",
+        "",
+        "## Guardrails",
+        "Listed/connected/human-verified describe source identity/category evidence only — never proof of " +
+          "facilities, coverage, eligibility, deadlines, or amounts. Missing = UNAVAILABLE. " +
+          "This packet does not submit an application or certify eligibility. Human authority remains final."
+      ];
+    }
+    var text = lines.join("\n");
+    $("#ast-doc-preview").textContent = text;
+    return text;
+  }
+  function download(name, text, type) {
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([text], { type: type }));
+    a.download = name;
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function () { URL.revokeObjectURL(a.href); }, 4000);
+  }
+
+  /* ---------- state selection ---------- */
+  function selectState(code, announce) {
+    code = (code || "").toUpperCase();
+    if (!/^[A-Z]{2}$/.test(code)) return Promise.resolve();
+    state.code = code; state.srcShown = 40; state.pathShown = 40;
+    var sel = $("#nat-state"); if (sel && sel.value !== code) sel.value = code;
+    writeDeepLink(code);
+    status("Loading " + code + " package, geography, sources and pathways…");
+    return Promise.all([
+      getJSONOrNull("data/state-packages/index.json"),
+      getJSONOrNull("data/state-packages/" + code + "/sources.json"),
+      getJSONOrNull("data/us-grant-matrix/index.json"),
+      getJSONOrNull("data/us-grant-matrix/federal.json")
+    ]).then(function (res) {
+      var idx = res[0], src = res[1], midx = res[2], fed = res[3];
+      state.pkg = idx && (idx.packages || []).find(function (p) { return p.code === code; }) || null;
+      state.sources = src && src.sources || [];
+      state.federal = fed && fed.records || [];
+      var meta = midx && (midx.states || []).find(function (s) { return s.state === code; });
+      var fips = (state.pkg && state.pkg.fips) || (meta && meta.state_fips) || "";
+      var jobs = [
+        fips ? getJSONOrNull("data/us-grant-matrix/states/" + fips + ".json") : Promise.resolve(null),
+        fips ? getJSONOrNull("data/national/" + fips + "/counties.json") : Promise.resolve(null),
+        fips ? getCount("data/national/" + fips + "/places.json") : Promise.resolve(null),
+        fips ? getCount("data/national/" + fips + "/subdivisions.json") : Promise.resolve(null)
+      ];
+      return Promise.all(jobs).then(function (g) {
+        state.pathways = g[0] && g[0].records || [];
+        state.counties = g[1] && g[1].records || [];
+        state.geo = {
+          counties: g[1] ? (g[1].count != null ? g[1].count : state.counties.length) : null,
+          places: g[2], subdivisions: g[3]
+        };
+        var cats = Array.from(new Set(state.sources.map(function (s) { return s.category; }).filter(Boolean))).sort();
+        $("#ast-src-cat").innerHTML = "<option value=\"\">All categories</option>" +
+          cats.map(function (c) { return "<option>" + esc(c) + "</option>"; }).join("");
+        renderJurisdiction(); renderSources(); renderPathways(); renderPipe(); buildDocument();
+        status((state.pkg ? state.pkg.name : code) + " tools ready: " +
+          state.sources.length + " sources, " + state.pathways.length + " state pathways, " +
+          loadPipe(code).length + " pipeline items. Listed ≠ verified eligibility.");
+        if (announce) $("#ast-heading").scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    }).catch(function (err) {
+      status(code + " data UNAVAILABLE right now (" + err.message + "). Missing data is never invented — reload to retry.");
+      renderJurisdiction(); renderSources(); renderPathways(); renderPipe();
+    });
+  }
+
+  function init() {
+    var sel = $("#nat-state");
+    if (sel) {
+      sel.addEventListener("change", function () { if (sel.value) selectState(sel.value, true); });
+    }
+    ["ast-src-q", "ast-src-ver", "ast-src-cat"].forEach(function (id) {
+      document.getElementById(id).addEventListener("input", function () { state.srcShown = 40; renderSources(); });
+    });
+    ["ast-path-q", "ast-path-deadlines"].forEach(function (id) {
+      document.getElementById(id).addEventListener("input", function () { state.pathShown = 40; renderPathways(); });
+    });
+    $("#ast-src-more").addEventListener("click", function () { state.srcShown += 40; renderSources(); });
+    $("#ast-path-more").addEventListener("click", function () { state.pathShown += 40; renderPathways(); });
+    ["ast-county", "ast-place", "ast-subdivision"].forEach(function (id) {
+      document.getElementById(id).addEventListener("input", buildDocument);
+    });
+    $("#ast-pipe-export").addEventListener("click", function () {
+      download("icare-pipeline-" + (state.code || "none") + ".json", JSON.stringify({
+        schema: "icare.local-pipeline.v2", state: state.code,
+        exported_at: new Date().toISOString(),
+        notice: "Local planning records only; no agency validation or application submission.",
+        records: loadPipe(state.code)
+      }, null, 2), "application/json");
+    });
+    $("#ast-doc-build").addEventListener("click", buildDocument);
+    $("#ast-doc-kind").addEventListener("change", buildDocument);
+    $("#ast-doc-download").addEventListener("click", function () {
+      download("icare-" + $("#ast-doc-kind").value + "-" + (state.code || "state") + ".md",
+        buildDocument(), "text/markdown");
+    });
+    $("#ast-doc-copy").addEventListener("click", function () {
+      var text = buildDocument();
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function () { status("Draft copied."); },
+          function () { status("Copy unavailable — select the preview text manually."); });
+      } else { status("Copy unavailable — select the preview text manually."); }
+    });
+    window.addEventListener("hashchange", function () {
+      var c = codeFromLocation();
+      if (c && c !== state.code) selectState(c, false);
+    });
+    renderPipe(); buildDocument();
+    var initial = codeFromLocation();
+    if (initial) selectState(initial, false);
+  }
+
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
+  else init();
+})();
+
 </script></body></html>
