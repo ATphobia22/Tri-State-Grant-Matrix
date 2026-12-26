@@ -14,7 +14,7 @@ i-CARE GODFirst Edition is a free, public-interest community care and grant
 development platform for **every state, county, township, and city** — all
 52 states/DC/Puerto Rico, 3,222 counties, 32,333 places, and 36,421
 townships/subdivisions, with 762 registered state and federal "lighthouses"
-(official sources). It began in the nine-county Ohio–Wabash home region of
+(official sources). It is for the entire United States — all states, all communities, all families; every family is home. It began with curated records from
 Indiana, Illinois, and Kentucky, and it is built so a township of 300 on a
 small phone gets the same capability as a large city on desktop. All are
 welcome here, whatever your background or faith. Nobody has to share the
