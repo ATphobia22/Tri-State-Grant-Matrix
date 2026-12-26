@@ -4,10 +4,11 @@
  "state_fips": "34",
  "as_of": "2026-12-25",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 22,
+ "count": 34,
  "verification_counts": {
-  "human_verified": 21,
-  "connected": 1
+  "human_verified": 31,
+  "connected": 2,
+  "listed": 1
  },
  "sources": [
   {
@@ -472,6 +473,282 @@
     "verifier": "agent-review",
     "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "About - New Jersey Small Business Development Center (NJSBDC)"
+   }
+  },
+  {
+   "id": "beacon-nj-archdiocese-of-newark",
+   "state": "NJ",
+   "state_fips": "34",
+   "category": "church",
+   "name": "Archdiocese of Newark",
+   "url": "https://rcan.org/",
+   "domain": "rcan.org",
+   "official": false,
+   "discovered_via": "browser.search state council of churches / Catholic diocese / Episcopal diocese queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'Home - Archdiocese of Newark' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (church) — Archdiocese of Newark",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'Home - Archdiocese of Newark' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-nj-episcopal-diocese-of-new-jersey",
+   "state": "NJ",
+   "state_fips": "34",
+   "category": "church",
+   "name": "Episcopal Diocese of New Jersey",
+   "url": "https://dioceseofnj.org/",
+   "domain": "dioceseofnj.org",
+   "official": false,
+   "discovered_via": "browser.search state council of churches / Catholic diocese / Episcopal diocese queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'Home | Diocese of New Jersey' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (church) — Episcopal Diocese of New Jersey",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'Home | Diocese of New Jersey' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-nj-islamic-society-of-central-jersey",
+   "state": "NJ",
+   "state_fips": "34",
+   "category": "faith_community",
+   "name": "Islamic Society of Central Jersey",
+   "url": "https://iscj.org/",
+   "domain": "iscj.org",
+   "official": false,
+   "discovered_via": "browser.search Jewish federation / Islamic center / interfaith queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'ISCJ — Islamic Society of Central Jersey' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Islamic Society of Central Jersey",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'ISCJ — Islamic Society of Central Jersey' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-nj-fulfill",
+   "state": "NJ",
+   "state_fips": "34",
+   "category": "food_bank",
+   "name": "Fulfill",
+   "url": "https://fulfillnj.org/",
+   "domain": "fulfillnj.org",
+   "official": false,
+   "discovered_via": "browser.search food bank / hunger organization queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'FoodBank of Monmouth & Ocean Counties - Fulfill NJ' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (food bank) — Fulfill",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'FoodBank of Monmouth & Ocean Counties - Fulfill NJ' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-nj-newark-public-library",
+   "state": "NJ",
+   "state_fips": "34",
+   "category": "library",
+   "name": "Newark Public Library",
+   "url": "https://www.npl.org/",
+   "domain": "www.npl.org",
+   "official": false,
+   "discovered_via": "browser.search public library queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'Newark Public Library - Read Learn Know Grow' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (library) — Newark Public Library",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'Newark Public Library - Read Learn Know Grow' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-nj-new-jersey-prevention-network",
+   "state": "NJ",
+   "state_fips": "34",
+   "category": "recovery",
+   "name": "New Jersey Prevention Network",
+   "url": "https://www.njpn.org/",
+   "domain": "www.njpn.org",
+   "official": false,
+   "discovered_via": "browser.search addiction recovery community organization queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'New Jersey Prevention Network' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (recovery) — New Jersey Prevention Network",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'New Jersey Prevention Network' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-nj-new-jersey-association-of-area-agencies-on-aging-nj4a",
+   "state": "NJ",
+   "state_fips": "34",
+   "category": "senior_center",
+   "name": "New Jersey Association of Area Agencies on Aging (NJ4A)",
+   "url": "https://www.nj4a.org/",
+   "domain": "www.nj4a.org",
+   "official": false,
+   "discovered_via": "browser.search area agency on aging / senior services queries; official homepage fetched",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "NJ4A brochure/search evidence lists nj4a.org; site returned HTTP 403 on fetch, so not read directly. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (senior center) — New Jersey Association of Area Agencies on Aging (NJ4A)",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "NJ4A brochure/search evidence lists nj4a.org; site returned HTTP 403 on fetch, so not read directly."
+   }
+  },
+  {
+   "id": "beacon-nj-covenant-house-new-jersey",
+   "state": "NJ",
+   "state_fips": "34",
+   "category": "shelter",
+   "name": "Covenant House New Jersey",
+   "url": "https://covenanthousenj.org/",
+   "domain": "covenanthousenj.org",
+   "official": false,
+   "discovered_via": "browser.search homelessness coalition / shelter queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'Covenant House New Jersey' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (shelter) — Covenant House New Jersey",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'Covenant House New Jersey' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-nj-new-jersey-coalition-to-end-homelessness",
+   "state": "NJ",
+   "state_fips": "34",
+   "category": "shelter",
+   "name": "New Jersey Coalition to End Homelessness",
+   "url": "https://www.njceh.org/",
+   "domain": "www.njceh.org",
+   "official": false,
+   "discovered_via": "browser.search homelessness coalition / shelter queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Official homepage loads (HTTP 200) at the organization's domain; title/body not machine-readable in fetch, so identity rests on domain plus directory/search evidence. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (shelter) — New Jersey Coalition to End Homelessness",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official homepage loads (HTTP 200) at the organization's domain; title/body not machine-readable in fetch, so identity rests on domain plus directory/search evidence."
+   }
+  },
+  {
+   "id": "beacon-nj-community-hope",
+   "state": "NJ",
+   "state_fips": "34",
+   "category": "veterans",
+   "name": "Community Hope",
+   "url": "https://www.communityhope-nj.org/",
+   "domain": "www.communityhope-nj.org",
+   "official": false,
+   "discovered_via": "browser.search veterans service organization queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'Community Hope - Restoring Hope and Changing Lives Since 1985' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (veterans) — Community Hope",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'Community Hope - Restoring Hope and Changing Lives Since 1985' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-nj-newark-ymca",
+   "state": "NJ",
+   "state_fips": "34",
+   "category": "ymca_ywca",
+   "name": "Newark YMCA",
+   "url": "https://www.newarkymca.org/",
+   "domain": "www.newarkymca.org",
+   "official": false,
+   "discovered_via": "browser.search YMCA/YWCA association queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'YMCA OF NEWARK AND VICINITY' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (ymca ywca) — Newark YMCA",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'YMCA OF NEWARK AND VICINITY' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-nj-boys-girls-club-of-newark",
+   "state": "NJ",
+   "state_fips": "34",
+   "category": "youth",
+   "name": "Boys & Girls Club of Newark",
+   "url": "https://bgcn.org/",
+   "domain": "bgcn.org",
+   "official": false,
+   "discovered_via": "browser.search Boys & Girls Clubs / youth organization directory (Cause IQ) queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'The Boys & Girls Club of Newark' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (youth) — Boys & Girls Club of Newark",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'The Boys & Girls Club of Newark' confirms identity and category."
    }
   }
  ]

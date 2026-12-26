@@ -4,11 +4,12 @@
  "state_fips": "38",
  "as_of": "2026-12-25",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 27,
+ "count": 35,
  "verification_counts": {
   "unavailable": 1,
-  "human_verified": 25,
-  "connected": 1
+  "human_verified": 26,
+  "connected": 5,
+  "listed": 3
  },
  "sources": [
   {
@@ -588,6 +589,190 @@
     "verifier": "agent-review",
     "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Community Action Partnership of North Dakota"
+   }
+  },
+  {
+   "id": "beacon-nd-diocese-of-fargo",
+   "state": "ND",
+   "state_fips": "38",
+   "category": "church",
+   "name": "Diocese of Fargo",
+   "url": "https://www.fargodiocese.net/",
+   "domain": "www.fargodiocese.net",
+   "official": false,
+   "discovered_via": "browser.search Catholic diocese query",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official domain and address in official-page snippet | fargodiocese.org also appeared; confirm canonical domain. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (church) — Diocese of Fargo",
+   "address": "5201 Bishops Blvd. S., Suite A, Fargo, ND 58104-7605",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official domain and address in official-page snippet"
+   }
+  },
+  {
+   "id": "beacon-nd-islamic-society-of-fargo-moorhead",
+   "state": "ND",
+   "state_fips": "38",
+   "category": "faith_community",
+   "name": "Islamic Society of Fargo-Moorhead",
+   "url": "http://www.islamnd.org/",
+   "domain": "www.islamnd.org",
+   "official": false,
+   "discovered_via": "browser.search mosque/Islamic society query",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Official domain in search results Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('ISFM - Islamic Society of Fargo Moorhead'). | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Islamic Society of Fargo-Moorhead",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official domain in search results Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('ISFM - Islamic Society of Fargo Moorhead')."
+   }
+  },
+  {
+   "id": "beacon-nd-ymca-of-cass-and-clay-counties",
+   "state": "ND",
+   "state_fips": "38",
+   "category": "ymca_ywca",
+   "name": "YMCA of Cass and Clay Counties",
+   "url": "https://www.ymcacassclay.org/",
+   "domain": "www.ymcacassclay.org",
+   "official": false,
+   "discovered_via": "browser.search YMCA query",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Official domain in search results Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Home Page | YMCA OF THE NORTHERN SKY'). | Search evidence suggests rebrand to YMCA of the Northern Sky (ymcanorthernsky.org); confirm current name/domain. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (ymca ywca) — YMCA of Cass and Clay Counties",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official domain in search results Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Home Page | YMCA OF THE NORTHERN SKY')."
+   }
+  },
+  {
+   "id": "beacon-nd-ywca-cass-clay",
+   "state": "ND",
+   "state_fips": "38",
+   "category": "ymca_ywca",
+   "name": "YWCA Cass Clay",
+   "url": "https://www.ywcacassclay.org/",
+   "domain": "www.ywcacassclay.org",
+   "official": false,
+   "discovered_via": "browser.search YWCA query; official page opened",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official homepage read 2026-12-26: emergency shelter/supportive housing for women and children escaping violence/homelessness | Shelter is core program; categorized ymca_ywca. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (ymca ywca) — YWCA Cass Clay",
+   "address": "3000 S University Dr, Fargo, ND 58103",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official homepage read 2026-12-26: emergency shelter/supportive housing for women and children escaping violence/homelessness"
+   }
+  },
+  {
+   "id": "beacon-nd-boys-girls-club-of-the-red-river-valley",
+   "state": "ND",
+   "state_fips": "38",
+   "category": "youth",
+   "name": "Boys & Girls Club of the Red River Valley",
+   "url": "https://www.bgcrrv.org/",
+   "domain": "www.bgcrrv.org",
+   "official": false,
+   "discovered_via": "browser.search Boys & Girls Clubs query",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official domain in search results | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (youth) — Boys & Girls Club of the Red River Valley",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official domain in search results"
+   }
+  },
+  {
+   "id": "beacon-nd-valley-senior-services",
+   "state": "ND",
+   "state_fips": "38",
+   "category": "senior_center",
+   "name": "Valley Senior Services",
+   "url": "https://www.valleyseniorservices.org/senior-services/senior-centers",
+   "domain": "www.valleyseniorservices.org",
+   "official": false,
+   "discovered_via": "browser.search senior center query",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official senior-centers page via MN aging directory; official newsletter with Fargo address | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (senior center) — Valley Senior Services",
+   "address": "2801 32nd Ave S, Fargo, ND 58103",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official senior-centers page via MN aging directory; official newsletter with Fargo address"
+   }
+  },
+  {
+   "id": "beacon-nd-american-legion-department-of-north-dakota",
+   "state": "ND",
+   "state_fips": "38",
+   "category": "veterans",
+   "name": "American Legion Department of North Dakota",
+   "url": "https://www.ndlegion.org",
+   "domain": "www.ndlegion.org",
+   "official": false,
+   "discovered_via": "browser.search veterans organization query",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Website WWW.NDLEGION.ORG on Form 990 Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('ND Legion &#8211; Family First.'). | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (veterans) — American Legion Department of North Dakota",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Website WWW.NDLEGION.ORG on Form 990 Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('ND Legion &#8211; Family First.')."
+   }
+  },
+  {
+   "id": "beacon-nd-fargo-public-library",
+   "state": "ND",
+   "state_fips": "38",
+   "category": "library",
+   "name": "Fargo Public Library",
+   "url": "https://fargolibrary.org",
+   "domain": "fargolibrary.org",
+   "official": false,
+   "discovered_via": "browser.search library query; senior services newsletter",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "fargolibrary.org printed in Valley Senior Services newsletter; City of Fargo library pages confirm system Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('The City of Fargo - Library'). | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (library) — Fargo Public Library",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "fargolibrary.org printed in Valley Senior Services newsletter; City of Fargo library pages confirm system Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('The City of Fargo - Library')."
    }
   }
  ]

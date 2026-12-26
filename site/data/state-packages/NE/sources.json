@@ -4,10 +4,12 @@
  "state_fips": "31",
  "as_of": "2026-12-25",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 27,
+ "count": 35,
  "verification_counts": {
   "unavailable": 1,
-  "human_verified": 26
+  "human_verified": 27,
+  "connected": 5,
+  "listed": 2
  },
  "sources": [
   {
@@ -575,6 +577,190 @@
     "verifier": "agent-review",
     "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Mission & History: Family Housing Advisory Services — comprehensive housing counseling agency"
+   }
+  },
+  {
+   "id": "beacon-ne-archdiocese-of-omaha",
+   "state": "NE",
+   "state_fips": "31",
+   "category": "church",
+   "name": "Archdiocese of Omaha",
+   "url": "https://archomaha.org/about-us/",
+   "domain": "archomaha.org",
+   "official": false,
+   "discovered_via": "browser.search Catholic archdiocese query; official page opened",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official About page read 2026-12-26: 23 counties in northeast Nebraska | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (church) — Archdiocese of Omaha",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official About page read 2026-12-26: 23 counties in northeast Nebraska"
+   }
+  },
+  {
+   "id": "beacon-ne-jewish-federation-of-omaha",
+   "state": "NE",
+   "state_fips": "31",
+   "category": "faith_community",
+   "name": "Jewish Federation of Omaha",
+   "url": "https://www.jewishomaha.org/about-jewish-federation-of-omaha/",
+   "domain": "www.jewishomaha.org",
+   "official": false,
+   "discovered_via": "browser.search Jewish federation query",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Official about page in search results Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('About - Jewish Federation of Omaha'). | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Jewish Federation of Omaha",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official about page in search results Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('About - Jewish Federation of Omaha')."
+   }
+  },
+  {
+   "id": "beacon-ne-catholic-charities-of-the-archdiocese-of-omaha",
+   "state": "NE",
+   "state_fips": "31",
+   "category": "nonprofit",
+   "name": "Catholic Charities of the Archdiocese of Omaha",
+   "url": "https://www.ccomaha.org",
+   "domain": "www.ccomaha.org",
+   "official": false,
+   "discovered_via": "browser.search nonprofit query",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Website field WWW.CCOMAHA.ORG in Form 990-derived result Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Home - Catholic Charities of Omaha'). | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (nonprofit) — Catholic Charities of the Archdiocese of Omaha",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Website field WWW.CCOMAHA.ORG in Form 990-derived result Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Home - Catholic Charities of Omaha')."
+   }
+  },
+  {
+   "id": "beacon-ne-boys-girls-clubs-of-the-midlands",
+   "state": "NE",
+   "state_fips": "31",
+   "category": "youth",
+   "name": "Boys & Girls Clubs of the Midlands",
+   "url": "http://www.bgcomaha.org",
+   "domain": "www.bgcomaha.org",
+   "official": false,
+   "discovered_via": "browser.search Boys & Girls Clubs query",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Official domain in search results Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Home : Boys &amp; Girls Clubs of the Midlands'). | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (youth) — Boys & Girls Clubs of the Midlands",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official domain in search results Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Home : Boys &amp; Girls Clubs of the Midlands')."
+   }
+  },
+  {
+   "id": "beacon-ne-heartland-hope-mission",
+   "state": "NE",
+   "state_fips": "31",
+   "category": "food_bank",
+   "name": "Heartland Hope Mission",
+   "url": "https://heartlandhopemission.org/",
+   "domain": "heartlandhopemission.org",
+   "official": false,
+   "discovered_via": "browser.search food bank/mission query",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Official domain in search results Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Heartland Hope Mission | Omaha Food Pantry &amp; Family Support'). | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (food bank) — Heartland Hope Mission",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official domain in search results Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Heartland Hope Mission | Omaha Food Pantry &amp; Family Support')."
+   }
+  },
+  {
+   "id": "beacon-ne-open-door-mission",
+   "state": "NE",
+   "state_fips": "31",
+   "category": "shelter",
+   "name": "Open Door Mission",
+   "url": "https://opendoormission.org/get-help-2026/",
+   "domain": "opendoormission.org",
+   "official": false,
+   "discovered_via": "browser.search shelter/rescue mission query",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official get-help page in search results; Omaha | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (shelter) — Open Door Mission",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official get-help page in search results; Omaha"
+   }
+  },
+  {
+   "id": "beacon-ne-american-legion-department-of-nebraska",
+   "state": "NE",
+   "state_fips": "31",
+   "category": "veterans",
+   "name": "American Legion Department of Nebraska",
+   "url": "https://nebraskalegion.net/legion-baseball/",
+   "domain": "nebraskalegion.net",
+   "official": false,
+   "discovered_via": "browser.search veterans organization query",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official page snippet: department headquarters address in Lincoln | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (veterans) — American Legion Department of Nebraska",
+   "address": "150 NW 40th St Unit A, Lincoln, NE 68528",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official page snippet: department headquarters address in Lincoln"
+   }
+  },
+  {
+   "id": "beacon-ne-ymca-of-greater-omaha",
+   "state": "NE",
+   "state_fips": "31",
+   "category": "ymca_ywca",
+   "name": "YMCA of Greater Omaha",
+   "url": "https://metroymca.org/about",
+   "domain": "metroymca.org",
+   "official": false,
+   "discovered_via": "browser.search YMCA query",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Official about page snippet: 13 Omaha-area locations, youth development/healthy living/social responsibility Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('YMCA of Greater Omaha | YMCA of Greater Omaha'). | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (ymca ywca) — YMCA of Greater Omaha",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official about page snippet: 13 Omaha-area locations, youth development/healthy living/social responsibility Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('YMCA of Greater Omaha | YMCA of Greater Omaha')."
    }
   }
  ]

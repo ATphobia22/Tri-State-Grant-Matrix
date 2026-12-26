@@ -4,9 +4,10 @@
  "state_fips": "36",
  "as_of": "2026-12-25",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 22,
+ "count": 35,
  "verification_counts": {
-  "human_verified": 22
+  "human_verified": 34,
+  "connected": 1
  },
  "sources": [
   {
@@ -471,6 +472,305 @@
     "verifier": "agent-review",
     "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "NY Connects: Your Link to Long Term Services and Supports"
+   }
+  },
+  {
+   "id": "beacon-ny-archdiocese-of-new-york",
+   "state": "NY",
+   "state_fips": "36",
+   "category": "church",
+   "name": "Archdiocese of New York",
+   "url": "https://www.archny.org/",
+   "domain": "www.archny.org",
+   "official": false,
+   "discovered_via": "browser.search state council of churches / Catholic diocese / Episcopal diocese queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'Home - Archdiocese of New York' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (church) — Archdiocese of New York",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'Home - Archdiocese of New York' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-ny-episcopal-diocese-of-new-york",
+   "state": "NY",
+   "state_fips": "36",
+   "category": "church",
+   "name": "Episcopal Diocese of New York",
+   "url": "https://dioceseny.org/",
+   "domain": "dioceseny.org",
+   "official": false,
+   "discovered_via": "browser.search state council of churches / Catholic diocese / Episcopal diocese queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'The Episcopal Diocese of New York' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (church) — Episcopal Diocese of New York",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'The Episcopal Diocese of New York' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-ny-new-york-state-council-of-churches",
+   "state": "NY",
+   "state_fips": "36",
+   "category": "church",
+   "name": "New York State Council of Churches",
+   "url": "https://www.nyscoc.org/",
+   "domain": "www.nyscoc.org",
+   "official": false,
+   "discovered_via": "browser.search state council of churches / Catholic diocese / Episcopal diocese queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'NYSCOC - New York State Council of Churches' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (church) — New York State Council of Churches",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'NYSCOC - New York State Council of Churches' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-ny-city-harvest",
+   "state": "NY",
+   "state_fips": "36",
+   "category": "food_bank",
+   "name": "City Harvest",
+   "url": "https://www.cityharvest.org/",
+   "domain": "www.cityharvest.org",
+   "official": false,
+   "discovered_via": "browser.search food bank / hunger organization queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'Home - City Harvest' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (food bank) — City Harvest",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'Home - City Harvest' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-ny-the-new-york-public-library",
+   "state": "NY",
+   "state_fips": "36",
+   "category": "library",
+   "name": "The New York Public Library",
+   "url": "https://www.nypl.org/",
+   "domain": "www.nypl.org",
+   "official": false,
+   "discovered_via": "browser.search public library queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Official homepage loads (HTTP 200) at the organization's domain; title/body not machine-readable in fetch, so identity rests on domain plus directory/search evidence. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (library) — The New York Public Library",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official homepage loads (HTTP 200) at the organization's domain; title/body not machine-readable in fetch, so identity rests on domain plus directory/search evidence."
+   }
+  },
+  {
+   "id": "beacon-ny-mutual-aid-nyc",
+   "state": "NY",
+   "state_fips": "36",
+   "category": "mutual_aid",
+   "name": "Mutual Aid NYC",
+   "url": "https://mutualaid.nyc/",
+   "domain": "mutualaid.nyc",
+   "official": false,
+   "discovered_via": "browser.search mutual aid network queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'Mutual Aid NYC – Mutual Aid Groups and Resources for New York City' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (mutual aid) — Mutual Aid NYC",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'Mutual Aid NYC – Mutual Aid Groups and Resources for New York City' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-ny-catholic-charities-of-new-york",
+   "state": "NY",
+   "state_fips": "36",
+   "category": "nonprofit",
+   "name": "Catholic Charities of New York",
+   "url": "https://catholiccharitiesny.org/",
+   "domain": "catholiccharitiesny.org",
+   "official": false,
+   "discovered_via": "browser.search Catholic Charities / community foundation queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'Catholic Charities of New York' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (nonprofit) — Catholic Charities of New York",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'Catholic Charities of New York' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-ny-friends-of-recovery-new-york",
+   "state": "NY",
+   "state_fips": "36",
+   "category": "recovery",
+   "name": "Friends of Recovery New York",
+   "url": "https://for-ny.org/",
+   "domain": "for-ny.org",
+   "official": false,
+   "discovered_via": "browser.search addiction recovery community organization queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'WELCOME - Friends of Recovery - New York' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (recovery) — Friends of Recovery New York",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'WELCOME - Friends of Recovery - New York' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-ny-liveon-ny",
+   "state": "NY",
+   "state_fips": "36",
+   "category": "senior_center",
+   "name": "LiveOn NY",
+   "url": "https://www.liveon-ny.org/",
+   "domain": "www.liveon-ny.org",
+   "official": false,
+   "discovered_via": "browser.search area agency on aging / senior services queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'LiveOn NY' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (senior center) — LiveOn NY",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'LiveOn NY' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-ny-coalition-for-the-homeless",
+   "state": "NY",
+   "state_fips": "36",
+   "category": "shelter",
+   "name": "Coalition for the Homeless",
+   "url": "https://www.coalitionforthehomeless.org/",
+   "domain": "www.coalitionforthehomeless.org",
+   "official": false,
+   "discovered_via": "browser.search homelessness coalition / shelter queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'Home - Coalition For The Homeless' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (shelter) — Coalition for the Homeless",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'Home - Coalition For The Homeless' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-ny-black-veterans-for-social-justice",
+   "state": "NY",
+   "state_fips": "36",
+   "category": "veterans",
+   "name": "Black Veterans for Social Justice",
+   "url": "https://bvsj.org/",
+   "domain": "bvsj.org",
+   "official": false,
+   "discovered_via": "browser.search veterans service organization queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'BVSJ | Veteran Nonprofit | Housing, Employment & Support for All Veterans' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (veterans) — Black Veterans for Social Justice",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'BVSJ | Veteran Nonprofit | Housing, Employment & Support for All Veterans' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-ny-ymca-of-greater-new-york",
+   "state": "NY",
+   "state_fips": "36",
+   "category": "ymca_ywca",
+   "name": "YMCA of Greater New York",
+   "url": "https://ymcanyc.org/",
+   "domain": "ymcanyc.org",
+   "official": false,
+   "discovered_via": "browser.search YMCA/YWCA association queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'NYC’s YMCA: Gyms, Pools & Programs Near You | YMCA of Greater NY' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (ymca ywca) — YMCA of Greater New York",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'NYC’s YMCA: Gyms, Pools & Programs Near You | YMCA of Greater NY' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-ny-ywca-new-york-city",
+   "state": "NY",
+   "state_fips": "36",
+   "category": "ymca_ywca",
+   "name": "YWCA New York City",
+   "url": "https://ywcanyc.org/",
+   "domain": "ywcanyc.org",
+   "official": false,
+   "discovered_via": "browser.search YMCA/YWCA association queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'YWCA NYC Home - YWCA of the City of New York' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (ymca ywca) — YWCA New York City",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'YWCA NYC Home - YWCA of the City of New York' confirms identity and category."
    }
   }
  ]

@@ -4,10 +4,12 @@
  "state_fips": "39",
  "as_of": "2026-12-25",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 24,
+ "count": 32,
  "verification_counts": {
   "unavailable": 1,
-  "human_verified": 23
+  "human_verified": 24,
+  "connected": 3,
+  "listed": 4
  },
  "sources": [
   {
@@ -500,6 +502,190 @@
    "notes": "Open-confirmed: 48 agencies across Ohio's 88 counties; programs include emergency services, early childhood/adult education, financial literacy, job training, housing. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
    "purpose": "community action",
    "as_of": "2026-12-25"
+  },
+  {
+   "id": "beacon-oh-ohio-council-of-churches",
+   "state": "OH",
+   "state_fips": "39",
+   "category": "faith_community",
+   "name": "Ohio Council of Churches",
+   "url": "https://www.dohio.org/committees-commissions/the-ohio-council-of-churches",
+   "domain": "www.dohio.org",
+   "official": false,
+   "discovered_via": "browser.search state council of churches query",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Episcopal Diocese of Ohio page describing the council; council's own site not confirmed Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('The Ohio Council of Churches | The Episcopal Diocese of Ohio'). | Directory-style evidence; confirm council's own official URL before ingest. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Ohio Council of Churches",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Episcopal Diocese of Ohio page describing the council; council's own site not confirmed Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('The Ohio Council of Churches | The Episcopal Diocese of Ohio')."
+   }
+  },
+  {
+   "id": "beacon-oh-jewish-federation-of-cleveland",
+   "state": "OH",
+   "state_fips": "39",
+   "category": "faith_community",
+   "name": "Jewish Federation of Cleveland",
+   "url": "https://www.jewishcleveland.org",
+   "domain": "www.jewishcleveland.org",
+   "official": false,
+   "discovered_via": "browser.search Jewish federation query",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official domain in search results | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Jewish Federation of Cleveland",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official domain in search results"
+   }
+  },
+  {
+   "id": "beacon-oh-ymca-of-central-ohio",
+   "state": "OH",
+   "state_fips": "39",
+   "category": "ymca_ywca",
+   "name": "YMCA of Central Ohio",
+   "url": "https://www.ymcacolumbus.org/about/who-we-are",
+   "domain": "www.ymcacolumbus.org",
+   "official": false,
+   "discovered_via": "browser.search YMCA query",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Official about page in search results Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Who We Are | YMCA of Central Ohio'). | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (ymca ywca) — YMCA of Central Ohio",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official about page in search results Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Who We Are | YMCA of Central Ohio')."
+   }
+  },
+  {
+   "id": "beacon-oh-boys-girls-clubs-of-central-ohio",
+   "state": "OH",
+   "state_fips": "39",
+   "category": "youth",
+   "name": "Boys & Girls Clubs of Central Ohio",
+   "url": "https://www.bgccentralohio.org",
+   "domain": "www.bgccentralohio.org",
+   "official": false,
+   "discovered_via": "browser.search Boys & Girls Clubs query",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official domain in search results (bgccolumbus.org also appeared) | Confirm current canonical domain; two domains appeared. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (youth) — Boys & Girls Clubs of Central Ohio",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official domain in search results (bgccolumbus.org also appeared)"
+   }
+  },
+  {
+   "id": "beacon-oh-mid-ohio-food-collective",
+   "state": "OH",
+   "state_fips": "39",
+   "category": "food_bank",
+   "name": "Mid-Ohio Food Collective",
+   "url": "https://mofc.org/get-help",
+   "domain": "mofc.org",
+   "official": false,
+   "discovered_via": "browser.search food bank query; city partner listing",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Domain/path via City of Columbus partner page Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Find food | MOFC'). | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (food bank) — Mid-Ohio Food Collective",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Domain/path via City of Columbus partner page Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Find food | MOFC')."
+   }
+  },
+  {
+   "id": "beacon-oh-columbus-metropolitan-library",
+   "state": "OH",
+   "state_fips": "39",
+   "category": "library",
+   "name": "Columbus Metropolitan Library",
+   "url": "https://columbuslibrary.org",
+   "domain": "columbuslibrary.org",
+   "official": false,
+   "discovered_via": "browser.search library query",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official domain in search results | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (library) — Columbus Metropolitan Library",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official domain in search results"
+   }
+  },
+  {
+   "id": "beacon-oh-lss-faith-mission",
+   "state": "OH",
+   "state_fips": "39",
+   "category": "shelter",
+   "name": "LSS Faith Mission",
+   "url": "https://lssnetworkofhope.org/faithmission/",
+   "domain": "lssnetworkofhope.org",
+   "official": false,
+   "discovered_via": "browser.search shelter query; resource directory",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Website in Columbus resource guide; shelter identity in directory listings | Operated by Lutheran Social Services of Central Ohio per directory evidence. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (shelter) — LSS Faith Mission",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Website in Columbus resource guide; shelter identity in directory listings"
+   }
+  },
+  {
+   "id": "beacon-oh-american-legion-department-of-ohio",
+   "state": "OH",
+   "state_fips": "39",
+   "category": "veterans",
+   "name": "American Legion Department of Ohio",
+   "url": "https://ohiolegion.com/",
+   "domain": "ohiolegion.com",
+   "official": false,
+   "discovered_via": "browser.search veterans query; official page opened",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official homepage read 2026-12-26: patriotic veterans organization, Ohio department programs | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (veterans) — American Legion Department of Ohio",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official homepage read 2026-12-26: patriotic veterans organization, Ohio department programs"
+   }
   }
  ]
 }

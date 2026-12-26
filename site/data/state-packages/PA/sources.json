@@ -4,9 +4,9 @@
  "state_fips": "42",
  "as_of": "2026-12-25",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 23,
+ "count": 36,
  "verification_counts": {
-  "human_verified": 23
+  "human_verified": 36
  },
  "sources": [
   {
@@ -488,6 +488,305 @@
     "verifier": "agent-review",
     "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Community Action Association of Pennsylvania"
+   }
+  },
+  {
+   "id": "beacon-pa-archdiocese-of-philadelphia",
+   "state": "PA",
+   "state_fips": "42",
+   "category": "church",
+   "name": "Archdiocese of Philadelphia",
+   "url": "https://catholicchurchofphila.org/",
+   "domain": "catholicchurchofphila.org",
+   "official": false,
+   "discovered_via": "browser.search state council of churches / Catholic diocese / Episcopal diocese queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'Home - Archdiocese of Philadelphia' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (church) — Archdiocese of Philadelphia",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'Home - Archdiocese of Philadelphia' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-pa-episcopal-diocese-of-pennsylvania",
+   "state": "PA",
+   "state_fips": "42",
+   "category": "church",
+   "name": "Episcopal Diocese of Pennsylvania",
+   "url": "https://diopa.org/",
+   "domain": "diopa.org",
+   "official": false,
+   "discovered_via": "browser.search state council of churches / Catholic diocese / Episcopal diocese queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'The Episcopal Diocese of Pennsylvania | Welcome' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (church) — Episcopal Diocese of Pennsylvania",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'The Episcopal Diocese of Pennsylvania | Welcome' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-pa-pennsylvania-council-of-churches",
+   "state": "PA",
+   "state_fips": "42",
+   "category": "church",
+   "name": "Pennsylvania Council of Churches",
+   "url": "https://pachurches.org/",
+   "domain": "pachurches.org",
+   "official": false,
+   "discovered_via": "browser.search state council of churches / Catholic diocese / Episcopal diocese queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'Pennsylvania Council of Churches – We epitomize the power of Christian unity and the transformative potential of collabo' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (church) — Pennsylvania Council of Churches",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'Pennsylvania Council of Churches – We epitomize the power of Christian unity and the transformative potential of collabo' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-pa-cair-philadelphia",
+   "state": "PA",
+   "state_fips": "42",
+   "category": "faith_community",
+   "name": "CAIR-Philadelphia",
+   "url": "https://pa.cair.com/",
+   "domain": "pa.cair.com",
+   "official": false,
+   "discovered_via": "browser.search Jewish federation / Islamic center / interfaith queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'CAIR-Philadelphia Home - CAIR-Philadelphia' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — CAIR-Philadelphia",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'CAIR-Philadelphia Home - CAIR-Philadelphia' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-pa-jewish-federation-of-greater-philadelphia",
+   "state": "PA",
+   "state_fips": "42",
+   "category": "faith_community",
+   "name": "Jewish Federation of Greater Philadelphia",
+   "url": "https://jewishphilly.org/",
+   "domain": "jewishphilly.org",
+   "official": false,
+   "discovered_via": "browser.search Jewish federation / Islamic center / interfaith queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'Jewish Federation of Greater Philadelphia' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Jewish Federation of Greater Philadelphia",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'Jewish Federation of Greater Philadelphia' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-pa-philabundance",
+   "state": "PA",
+   "state_fips": "42",
+   "category": "food_bank",
+   "name": "Philabundance",
+   "url": "https://www.philabundance.org/",
+   "domain": "www.philabundance.org",
+   "official": false,
+   "discovered_via": "browser.search food bank / hunger organization queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'Nonprofit Food Bank and Charity in Philadelphia | Leading the Fight Against Hunger' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (food bank) — Philabundance",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'Nonprofit Food Bank and Charity in Philadelphia | Leading the Fight Against Hunger' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-pa-catholic-charities-of-philadelphia",
+   "state": "PA",
+   "state_fips": "42",
+   "category": "nonprofit",
+   "name": "Catholic Charities of Philadelphia",
+   "url": "https://ccphila.org/",
+   "domain": "ccphila.org",
+   "official": false,
+   "discovered_via": "browser.search Catholic Charities / community foundation queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'Home - Catholic Charities of Philadelphia' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (nonprofit) — Catholic Charities of Philadelphia",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'Home - Catholic Charities of Philadelphia' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-pa-pennsylvania-recovery-organizations-alliance",
+   "state": "PA",
+   "state_fips": "42",
+   "category": "recovery",
+   "name": "Pennsylvania Recovery Organizations Alliance",
+   "url": "https://pro-a.org/",
+   "domain": "pro-a.org",
+   "official": false,
+   "discovered_via": "browser.search addiction recovery community organization queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'PRO.A – PA Statewide Recovery Community' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (recovery) — Pennsylvania Recovery Organizations Alliance",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'PRO.A – PA Statewide Recovery Community' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-pa-philadelphia-corporation-for-aging",
+   "state": "PA",
+   "state_fips": "42",
+   "category": "senior_center",
+   "name": "Philadelphia Corporation for Aging",
+   "url": "https://pcacares.org/",
+   "domain": "pcacares.org",
+   "official": false,
+   "discovered_via": "browser.search area agency on aging / senior services queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'Home - Philadelphia Corporation For Aging (PCA)' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (senior center) — Philadelphia Corporation for Aging",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'Home - Philadelphia Corporation For Aging (PCA)' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-pa-project-home",
+   "state": "PA",
+   "state_fips": "42",
+   "category": "shelter",
+   "name": "Project HOME",
+   "url": "https://www.projecthome.org/",
+   "domain": "www.projecthome.org",
+   "official": false,
+   "discovered_via": "browser.search homelessness coalition / shelter queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'Project HOME' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (shelter) — Project HOME",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'Project HOME' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-pa-veterans-multi-service-center",
+   "state": "PA",
+   "state_fips": "42",
+   "category": "veterans",
+   "name": "Veterans Multi-Service Center",
+   "url": "https://www.vmcenter.org/",
+   "domain": "www.vmcenter.org",
+   "official": false,
+   "discovered_via": "browser.search veterans service organization queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'HOME - VMC' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (veterans) — Veterans Multi-Service Center",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'HOME - VMC' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-pa-greater-philadelphia-ymca",
+   "state": "PA",
+   "state_fips": "42",
+   "category": "ymca_ywca",
+   "name": "Greater Philadelphia YMCA",
+   "url": "https://www.philaymca.org/",
+   "domain": "www.philaymca.org",
+   "official": false,
+   "discovered_via": "browser.search YMCA/YWCA association queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'Home - Greater Philadelphia YMCA' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (ymca ywca) — Greater Philadelphia YMCA",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'Home - Greater Philadelphia YMCA' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-pa-boys-girls-clubs-of-philadelphia",
+   "state": "PA",
+   "state_fips": "42",
+   "category": "youth",
+   "name": "Boys & Girls Clubs of Philadelphia",
+   "url": "https://bgcphila.org/",
+   "domain": "bgcphila.org",
+   "official": false,
+   "discovered_via": "browser.search Boys & Girls Clubs / youth organization directory (Cause IQ) queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'Home - Kids Cafe - Boys & Girls Clubs of Philadelphia' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (youth) — Boys & Girls Clubs of Philadelphia",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'Home - Kids Cafe - Boys & Girls Clubs of Philadelphia' confirms identity and category."
    }
   }
  ]

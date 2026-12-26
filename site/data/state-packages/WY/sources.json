@@ -4,10 +4,11 @@
  "state_fips": "56",
  "as_of": "2026-12-25",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 24,
+ "count": 35,
  "verification_counts": {
   "unavailable": 3,
-  "human_verified": 21
+  "human_verified": 30,
+  "connected": 2
  },
  "sources": [
   {
@@ -517,6 +518,259 @@
     "verifier": "agent-review",
     "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Wyoming SBDC Network"
+   }
+  },
+  {
+   "id": "beacon-wy-diocese-of-cheyenne",
+   "state": "WY",
+   "state_fips": "56",
+   "category": "church",
+   "name": "Diocese of Cheyenne",
+   "url": "https://dcwy.org/",
+   "domain": "dcwy.org",
+   "official": false,
+   "discovered_via": "browser.search + browser.open official site",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site: 'Welcome to the Diocese of Cheyenne'; Catholic Community in Wyoming; parish search. 2121 Capitol Ave, Cheyenne, WY 82003-1468 | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (church) — Diocese of Cheyenne",
+   "address": "2121 Capitol Ave, Cheyenne, WY 82003-1468",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site: 'Welcome to the Diocese of Cheyenne'; Catholic Community in Wyoming; parish search. 2121 Capitol Ave, Cheyenne, WY 82003-1468"
+   }
+  },
+  {
+   "id": "beacon-wy-episcopal-church-in-wyoming",
+   "state": "WY",
+   "state_fips": "56",
+   "category": "church",
+   "name": "Episcopal Church in Wyoming",
+   "url": "https://episcopalwy.org/",
+   "domain": "episcopalwy.org",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Official site https://www.episcopalwy.org/ loaded (HTTP 200); no readable title extracted | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (church) — Episcopal Church in Wyoming",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official site https://www.episcopalwy.org/ loaded (HTTP 200); no readable title extracted"
+   }
+  },
+  {
+   "id": "beacon-wy-needs-inc",
+   "state": "WY",
+   "state_fips": "56",
+   "category": "food_bank",
+   "name": "Needs Inc.",
+   "url": "https://www.needsinc.org/",
+   "domain": "www.needsinc.org",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site https://www.needsinc.org/ (HTTP 200); page title: 'Needs, Inc.' | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (food bank) — Needs Inc.",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site https://www.needsinc.org/ (HTTP 200); page title: 'Needs, Inc.'"
+   }
+  },
+  {
+   "id": "beacon-wy-laramie-county-library-system",
+   "state": "WY",
+   "state_fips": "56",
+   "category": "library",
+   "name": "Laramie County Library System",
+   "url": "https://lclsonline.org/",
+   "domain": "lclsonline.org",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site https://lclsonline.org/ (HTTP 200); page title: 'Laramie County Library System' | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (library) — Laramie County Library System",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site https://lclsonline.org/ (HTTP 200); page title: 'Laramie County Library System'"
+   }
+  },
+  {
+   "id": "beacon-wy-natrona-county-library",
+   "state": "WY",
+   "state_fips": "56",
+   "category": "library",
+   "name": "Natrona County Library",
+   "url": "https://natronacountylibrary.org/",
+   "domain": "natronacountylibrary.org",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site https://www.natronacountylibrary.org/ (HTTP 200); page title: 'Home - Natrona County Library' | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (library) — Natrona County Library",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site https://www.natronacountylibrary.org/ (HTTP 200); page title: 'Home - Natrona County Library'"
+   }
+  },
+  {
+   "id": "beacon-wy-catholic-charities-of-wyoming",
+   "state": "WY",
+   "state_fips": "56",
+   "category": "nonprofit",
+   "name": "Catholic Charities of Wyoming",
+   "url": "https://charitieswyoming.org/",
+   "domain": "charitieswyoming.org",
+   "official": false,
+   "discovered_via": "browser.search + browser.open official site",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site: 'Catholic Charities of Wyoming'; mission serving/advocating for persons in need | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (nonprofit) — Catholic Charities of Wyoming",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site: 'Catholic Charities of Wyoming'; mission serving/advocating for persons in need"
+   }
+  },
+  {
+   "id": "beacon-wy-eastern-shoshone-tribe",
+   "state": "WY",
+   "state_fips": "56",
+   "category": "other",
+   "name": "Eastern Shoshone Tribe",
+   "url": "https://easternshoshone.org/",
+   "domain": "easternshoshone.org",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site https://easternshoshone.org/ (HTTP 200); page title: 'Tribal Government|Eastern Shoshone Tribe' | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (other) — Eastern Shoshone Tribe",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site https://easternshoshone.org/ (HTTP 200); page title: 'Tribal Government|Eastern Shoshone Tribe'"
+   }
+  },
+  {
+   "id": "beacon-wy-northern-arapaho-tribe",
+   "state": "WY",
+   "state_fips": "56",
+   "category": "other",
+   "name": "Northern Arapaho Tribe",
+   "url": "https://northernarapaho.com/",
+   "domain": "northernarapaho.com",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site https://northernarapaho.com/ (HTTP 200); page title: 'Northern Arapaho Tribe|' | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (other) — Northern Arapaho Tribe",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site https://northernarapaho.com/ (HTTP 200); page title: 'Northern Arapaho Tribe|'"
+   }
+  },
+  {
+   "id": "beacon-wy-wyoming-rescue-mission",
+   "state": "WY",
+   "state_fips": "56",
+   "category": "shelter",
+   "name": "Wyoming Rescue Mission",
+   "url": "https://wyomission.org/",
+   "domain": "wyomission.org",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Opened official site https://www.wyomission.org/ (HTTP 200); page title: 'Home' | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (shelter) — Wyoming Rescue Mission",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site https://www.wyomission.org/ (HTTP 200); page title: 'Home'"
+   }
+  },
+  {
+   "id": "beacon-wy-boys-girls-club-of-southeast-wyoming",
+   "state": "WY",
+   "state_fips": "56",
+   "category": "youth",
+   "name": "Boys & Girls Club of Southeast Wyoming",
+   "url": "https://www.bgcchey.org/",
+   "domain": "www.bgcchey.org",
+   "official": false,
+   "discovered_via": "browser.search + browser.open official site",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site: 'Boys & Girls Club of Southeast Wyoming', 515 West Jefferson Road, Cheyenne, Wyoming 82007 | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (youth) — Boys & Girls Club of Southeast Wyoming",
+   "address": "515 West Jefferson Road, Cheyenne, Wyoming 82007",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site: 'Boys & Girls Club of Southeast Wyoming', 515 West Jefferson Road, Cheyenne, Wyoming 82007"
+   }
+  },
+  {
+   "id": "beacon-wy-boys-girls-clubs-of-central-wyoming",
+   "state": "WY",
+   "state_fips": "56",
+   "category": "youth",
+   "name": "Boys & Girls Clubs of Central Wyoming",
+   "url": "https://www.bgccw.org/",
+   "domain": "www.bgccw.org",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site https://bgccw.org/ (HTTP 200); page title: 'Home - Boys & Girls Club' | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (youth) — Boys & Girls Clubs of Central Wyoming",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site https://bgccw.org/ (HTTP 200); page title: 'Home - Boys & Girls Club'"
    }
   }
  ]

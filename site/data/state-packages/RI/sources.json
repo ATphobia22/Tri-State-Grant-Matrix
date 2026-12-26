@@ -4,10 +4,10 @@
  "state_fips": "44",
  "as_of": "2026-12-25",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 22,
+ "count": 34,
  "verification_counts": {
-  "human_verified": 19,
-  "connected": 3
+  "human_verified": 30,
+  "connected": 4
  },
  "sources": [
   {
@@ -472,6 +472,282 @@
     "verifier": "agent-review",
     "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Rhode Island Aging and Disability Resource Center"
+   }
+  },
+  {
+   "id": "beacon-ri-episcopal-diocese-of-rhode-island",
+   "state": "RI",
+   "state_fips": "44",
+   "category": "church",
+   "name": "Episcopal Diocese of Rhode Island",
+   "url": "https://episcopalri.org/",
+   "domain": "episcopalri.org",
+   "official": false,
+   "discovered_via": "browser.search state council of churches / Catholic diocese / Episcopal diocese queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'Home - Episcopal Diocese of Rhode Island' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (church) — Episcopal Diocese of Rhode Island",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'Home - Episcopal Diocese of Rhode Island' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-ri-rhode-island-state-council-of-churches",
+   "state": "RI",
+   "state_fips": "44",
+   "category": "church",
+   "name": "Rhode Island State Council of Churches",
+   "url": "https://www.councilofchurchesri.org/",
+   "domain": "www.councilofchurchesri.org",
+   "official": false,
+   "discovered_via": "browser.search state council of churches / Catholic diocese / Episcopal diocese queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'Rhode Island State Council of Churches' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (church) — Rhode Island State Council of Churches",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'Rhode Island State Council of Churches' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-ri-jewish-alliance-of-greater-rhode-island",
+   "state": "RI",
+   "state_fips": "44",
+   "category": "faith_community",
+   "name": "Jewish Alliance of Greater Rhode Island",
+   "url": "https://www.jewishallianceri.org/",
+   "domain": "www.jewishallianceri.org",
+   "official": false,
+   "discovered_via": "browser.search Jewish federation / Islamic center / interfaith queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'Homepage - Main | Jewish Alliance of Greater Rhode Island' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Jewish Alliance of Greater Rhode Island",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'Homepage - Main | Jewish Alliance of Greater Rhode Island' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-ri-farm-fresh-rhode-island",
+   "state": "RI",
+   "state_fips": "44",
+   "category": "food_bank",
+   "name": "Farm Fresh Rhode Island",
+   "url": "https://www.farmfreshri.org/",
+   "domain": "www.farmfreshri.org",
+   "official": false,
+   "discovered_via": "browser.search food bank / hunger organization queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'Farm Fresh Rhode Island – A hub for local food since 2004' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (food bank) — Farm Fresh Rhode Island",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'Farm Fresh Rhode Island – A hub for local food since 2004' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-ri-rhode-island-communities-for-addiction-recovery-efforts",
+   "state": "RI",
+   "state_fips": "44",
+   "category": "recovery",
+   "name": "Rhode Island Communities for Addiction Recovery Efforts",
+   "url": "https://www.ricares.org/",
+   "domain": "www.ricares.org",
+   "official": false,
+   "discovered_via": "browser.search addiction recovery community organization queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'Ricares | Support Recovery Today' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (recovery) — Rhode Island Communities for Addiction Recovery Efforts",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'Ricares | Support Recovery Today' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-ri-senior-agenda-coalition-of-rhode-island",
+   "state": "RI",
+   "state_fips": "44",
+   "category": "senior_center",
+   "name": "Senior Agenda Coalition of Rhode Island",
+   "url": "https://sacri.org/",
+   "domain": "sacri.org",
+   "official": false,
+   "discovered_via": "browser.search area agency on aging / senior services queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'Senior Agenda Coalition of Rhode Island' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (senior center) — Senior Agenda Coalition of Rhode Island",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'Senior Agenda Coalition of Rhode Island' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-ri-amos-house",
+   "state": "RI",
+   "state_fips": "44",
+   "category": "shelter",
+   "name": "Amos House",
+   "url": "https://amoshouse.com/",
+   "domain": "amoshouse.com",
+   "official": false,
+   "discovered_via": "browser.search homelessness coalition / shelter queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'Amos House | Homepage' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (shelter) — Amos House",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'Amos House | Homepage' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-ri-operation-stand-down-rhode-island",
+   "state": "RI",
+   "state_fips": "44",
+   "category": "veterans",
+   "name": "Operation Stand Down Rhode Island",
+   "url": "https://osdri.org/",
+   "domain": "osdri.org",
+   "official": false,
+   "discovered_via": "browser.search veterans service organization queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'Operation Stand Down Rhode Island' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (veterans) — Operation Stand Down Rhode Island",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'Operation Stand Down Rhode Island' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-ri-ymca-of-greater-providence",
+   "state": "RI",
+   "state_fips": "44",
+   "category": "ymca_ywca",
+   "name": "YMCA of Greater Providence",
+   "url": "https://ymcagreaterprovidence.org/who-we-are",
+   "domain": "ymcagreaterprovidence.org",
+   "official": false,
+   "discovered_via": "browser.search YMCA/YWCA association queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official Who We Are page; title confirms YMCA of Greater Providence. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (ymca ywca) — YMCA of Greater Providence",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official Who We Are page; title confirms YMCA of Greater Providence."
+   }
+  },
+  {
+   "id": "beacon-ri-ywca-rhode-island",
+   "state": "RI",
+   "state_fips": "44",
+   "category": "ymca_ywca",
+   "name": "YWCA Rhode Island",
+   "url": "https://www.ywcari.org/",
+   "domain": "www.ywcari.org",
+   "official": false,
+   "discovered_via": "browser.search YMCA/YWCA association queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage; title 'YWCARI.org: YWCA Rhode Island' confirms identity (corrected domain). | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (ymca ywca) — YWCA Rhode Island",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage; title 'YWCARI.org: YWCA Rhode Island' confirms identity (corrected domain)."
+   }
+  },
+  {
+   "id": "beacon-ri-boys-girls-club-of-pawtucket",
+   "state": "RI",
+   "state_fips": "44",
+   "category": "youth",
+   "name": "Boys & Girls Club of Pawtucket",
+   "url": "https://bgcpawt.org/",
+   "domain": "bgcpawt.org",
+   "official": false,
+   "discovered_via": "browser.search Boys & Girls Clubs / youth organization directory (Cause IQ) queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fetched official homepage 2026-12-25; page title 'Boys & Girls Club of Pawtucket – Great Futures Start HERE.' confirms identity and category. | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (youth) — Boys & Girls Club of Pawtucket",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Fetched official homepage 2026-12-25; page title 'Boys & Girls Club of Pawtucket – Great Futures Start HERE.' confirms identity and category."
+   }
+  },
+  {
+   "id": "beacon-ri-boys-girls-clubs-of-providence",
+   "state": "RI",
+   "state_fips": "44",
+   "category": "youth",
+   "name": "Boys & Girls Clubs of Providence",
+   "url": "https://www.bgcprov.org/",
+   "domain": "www.bgcprov.org",
+   "official": false,
+   "discovered_via": "browser.search Boys & Girls Clubs / youth organization directory (Cause IQ) queries; official homepage fetched",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "IRS 990 directory evidence lists bgcprov.org as club website; site returned HTTP 403 on fetch, so not read directly. Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Boys &amp; Girls Club of Providence'). | Identity/category evidence only; services, hours, and eligibility not verified. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (youth) — Boys & Girls Clubs of Providence",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "IRS 990 directory evidence lists bgcprov.org as club website; site returned HTTP 403 on fetch, so not read directly. Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Boys &amp; Girls Club of Providence')."
    }
   }
  ]
