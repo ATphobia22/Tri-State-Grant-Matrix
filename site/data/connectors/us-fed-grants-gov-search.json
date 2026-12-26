@@ -1,0 +1,620 @@
+{
+  "schema": "tristate.connector-snapshot.v1",
+  "source_id": "us-fed-grants-gov-search",
+  "SourceURL": "https://api.grants.gov/v1/api/search2",
+  "VerifiedAt": "2026-12-26T06:10:25Z",
+  "Notes": "Grants.gov search2 observed listings; search2 has no state filter, so jurisdiction_code is a label, not a filter. Not proof of eligibility -- confirm in the current NOFO on Grants.gov.",
+  "evidence_label": "OBSERVED",
+  "eligibility_verified": false,
+  "record_count": 25,
+  "records": [
+    {
+      "opportunity_id": "grants-gov-355824",
+      "title": "Making America Healthy Again by Addressing Dementia Disparities",
+      "agency": "Office of the Assistant Secretary for Health",
+      "close_date": null,
+      "url": "https://www.grants.gov/search-results-detail/355824",
+      "jurisdiction_code": "US",
+      "source_id": "us-fed-grants-gov-search",
+      "evidence_label": "OBSERVED",
+      "eligibility_verified": false,
+      "open_date": "2024-08-01",
+      "status": "forecasted",
+      "extra": {
+        "number": "MP-CPI-25-001",
+        "agencyCode": "HHS-OPHS",
+        "cfdaList": [
+          "93.137"
+        ],
+        "docType": "forecast"
+      }
+    },
+    {
+      "opportunity_id": "grants-gov-355829",
+      "title": "Coordinating Center for Language Access Services",
+      "agency": "Office of the Assistant Secretary for Health",
+      "close_date": null,
+      "url": "https://www.grants.gov/search-results-detail/355829",
+      "jurisdiction_code": "US",
+      "source_id": "us-fed-grants-gov-search",
+      "evidence_label": "OBSERVED",
+      "eligibility_verified": false,
+      "open_date": "2024-08-01",
+      "status": "forecasted",
+      "extra": {
+        "number": "MP-CPI-25-003",
+        "agencyCode": "HHS-OPHS",
+        "cfdaList": [
+          "93.137"
+        ],
+        "docType": "forecast"
+      }
+    },
+    {
+      "opportunity_id": "grants-gov-355830",
+      "title": "Promoting Access with a Language Services Assistance Symbol",
+      "agency": "Office of the Assistant Secretary for Health",
+      "close_date": null,
+      "url": "https://www.grants.gov/search-results-detail/355830",
+      "jurisdiction_code": "US",
+      "source_id": "us-fed-grants-gov-search",
+      "evidence_label": "OBSERVED",
+      "eligibility_verified": false,
+      "open_date": "2024-08-01",
+      "status": "forecasted",
+      "extra": {
+        "number": "MP-CPI-25-004",
+        "agencyCode": "HHS-OPHS",
+        "cfdaList": [
+          "93.137"
+        ],
+        "docType": "forecast"
+      }
+    },
+    {
+      "opportunity_id": "grants-gov-356893",
+      "title": "Dissemination and Implementation Research in Health (R01 Clinical Trial Optional)",
+      "agency": "National Institutes of Health",
+      "close_date": "2028-01-07",
+      "url": "https://www.grants.gov/search-results-detail/356893",
+      "jurisdiction_code": "US",
+      "source_id": "us-fed-grants-gov-search",
+      "evidence_label": "OBSERVED",
+      "eligibility_verified": false,
+      "open_date": "2024-10-29",
+      "status": "posted",
+      "extra": {
+        "number": "PAR-25-144",
+        "agencyCode": "HHS-NIH11",
+        "cfdaList": [
+          "93.279",
+          "93.242",
+          "93.273",
+          "93.866",
+          "93.847",
+          "93.307",
+          "93.172",
+          "93.846",
+          "93.399",
+          "93.853",
+          "93.837",
+          "93.361",
+          "93.867",
+          "93.855",
+          "93.213",
+          "93.121",
+          "93.865",
+          "93.113",
+          "93.839",
+          "93.840",
+          "93.233",
+          "93.838",
+          "93.310"
+        ],
+        "docType": "synopsis"
+      }
+    },
+    {
+      "opportunity_id": "grants-gov-356920",
+      "title": "Dissemination and Implementation Research in Health (R21 Clinical Trial Optional)",
+      "agency": "National Institutes of Health",
+      "close_date": "2028-01-07",
+      "url": "https://www.grants.gov/search-results-detail/356920",
+      "jurisdiction_code": "US",
+      "source_id": "us-fed-grants-gov-search",
+      "evidence_label": "OBSERVED",
+      "eligibility_verified": false,
+      "open_date": "2024-10-31",
+      "status": "posted",
+      "extra": {
+        "number": "PAR-25-143",
+        "agencyCode": "HHS-NIH11",
+        "cfdaList": [
+          "93.279",
+          "93.242",
+          "93.273",
+          "93.989",
+          "93.307",
+          "93.172",
+          "93.866",
+          "93.399",
+          "93.846",
+          "93.361",
+          "93.173",
+          "93.121",
+          "93.113",
+          "93.855",
+          "93.865",
+          "93.213",
+          "93.853",
+          "93.310"
+        ],
+        "docType": "synopsis"
+      }
+    },
+    {
+      "opportunity_id": "grants-gov-356907",
+      "title": "Dissemination and Implementation Research in Health (R03 Clinical Trial Not Allowed)",
+      "agency": "National Institutes of Health",
+      "close_date": "2028-01-07",
+      "url": "https://www.grants.gov/search-results-detail/356907",
+      "jurisdiction_code": "US",
+      "source_id": "us-fed-grants-gov-search",
+      "evidence_label": "OBSERVED",
+      "eligibility_verified": false,
+      "open_date": "2024-10-30",
+      "status": "posted",
+      "extra": {
+        "number": "PAR-25-233",
+        "agencyCode": "HHS-NIH11",
+        "cfdaList": [
+          "93.399",
+          "93.242",
+          "93.121",
+          "93.279",
+          "93.310",
+          "93.113",
+          "93.853",
+          "93.172",
+          "93.989",
+          "93.273",
+          "93.865",
+          "93.866"
+        ],
+        "docType": "synopsis"
+      }
+    },
+    {
+      "opportunity_id": "grants-gov-357021",
+      "title": "Population Approaches to Reducing Alcohol-related Cancer Risk (R01 Clinical Trial Optional)",
+      "agency": "National Institutes of Health",
+      "close_date": "2027-01-07",
+      "url": "https://www.grants.gov/search-results-detail/357021",
+      "jurisdiction_code": "US",
+      "source_id": "us-fed-grants-gov-search",
+      "evidence_label": "OBSERVED",
+      "eligibility_verified": false,
+      "open_date": "2024-11-06",
+      "status": "posted",
+      "extra": {
+        "number": "PAR-25-221",
+        "agencyCode": "HHS-NIH11",
+        "cfdaList": [
+          "93.396",
+          "93.273"
+        ],
+        "docType": "synopsis"
+      }
+    },
+    {
+      "opportunity_id": "grants-gov-357308",
+      "title": "Neuromodulation/Neurostimulation Device Development for Mental Health Applications (R21 Clinical Trial Not Allowed)",
+      "agency": "National Institutes of Health",
+      "close_date": "2028-01-07",
+      "url": "https://www.grants.gov/search-results-detail/357308",
+      "jurisdiction_code": "US",
+      "source_id": "us-fed-grants-gov-search",
+      "evidence_label": "OBSERVED",
+      "eligibility_verified": false,
+      "open_date": "2024-11-21",
+      "status": "posted",
+      "extra": {
+        "number": "PAR-25-286",
+        "agencyCode": "HHS-NIH11",
+        "cfdaList": [
+          "93.242"
+        ],
+        "docType": "synopsis"
+      }
+    },
+    {
+      "opportunity_id": "grants-gov-357941",
+      "title": "Cutting-Edge Basic Research Awards (CEBRA) (R21 Clinical Trial Optional)",
+      "agency": "National Institutes of Health",
+      "close_date": "2027-08-11",
+      "url": "https://www.grants.gov/search-results-detail/357941",
+      "jurisdiction_code": "US",
+      "source_id": "us-fed-grants-gov-search",
+      "evidence_label": "OBSERVED",
+      "eligibility_verified": false,
+      "open_date": "2024-12-30",
+      "status": "posted",
+      "extra": {
+        "number": "PAR-25-101",
+        "agencyCode": "HHS-NIH11",
+        "cfdaList": [
+          "93.279"
+        ],
+        "docType": "synopsis"
+      }
+    },
+    {
+      "opportunity_id": "grants-gov-355936",
+      "title": "National Training Center for Title X and Teen Pregnancy Prevention (TPP)",
+      "agency": "Office of the Assistant Secretary for Health",
+      "close_date": null,
+      "url": "https://www.grants.gov/search-results-detail/355936",
+      "jurisdiction_code": "US",
+      "source_id": "us-fed-grants-gov-search",
+      "evidence_label": "OBSERVED",
+      "eligibility_verified": false,
+      "open_date": "2024-08-07",
+      "status": "forecasted",
+      "extra": {
+        "number": "AH-TPS-25-001",
+        "agencyCode": "HHS-OPHS",
+        "cfdaList": [
+          "93.297"
+        ],
+        "docType": "forecast"
+      }
+    },
+    {
+      "opportunity_id": "grants-gov-355937",
+      "title": "National Training Center for Title X and Teen Pregnancy Prevention (TPP)",
+      "agency": "Office of the Assistant Secretary for Health",
+      "close_date": null,
+      "url": "https://www.grants.gov/search-results-detail/355937",
+      "jurisdiction_code": "US",
+      "source_id": "us-fed-grants-gov-search",
+      "evidence_label": "OBSERVED",
+      "eligibility_verified": false,
+      "open_date": "2024-08-07",
+      "status": "forecasted",
+      "extra": {
+        "number": "PA-FPT-25-001",
+        "agencyCode": "HHS-OPHS",
+        "cfdaList": [
+          "93.260"
+        ],
+        "docType": "forecast"
+      }
+    },
+    {
+      "opportunity_id": "grants-gov-355831",
+      "title": "Pregnancy and Postpartum Hypertension Control Initiative",
+      "agency": "Office of the Assistant Secretary for Health",
+      "close_date": null,
+      "url": "https://www.grants.gov/search-results-detail/355831",
+      "jurisdiction_code": "US",
+      "source_id": "us-fed-grants-gov-search",
+      "evidence_label": "OBSERVED",
+      "eligibility_verified": false,
+      "open_date": "2024-08-01",
+      "status": "forecasted",
+      "extra": {
+        "number": "WH-AST-25-001",
+        "agencyCode": "HHS-OPHS",
+        "cfdaList": [
+          "93.088"
+        ],
+        "docType": "forecast"
+      }
+    },
+    {
+      "opportunity_id": "grants-gov-358676",
+      "title": "U.S. Embassy Cairo Public Diplomacy Section  Annual Program Statement",
+      "agency": "U.S. Mission to Egypt",
+      "close_date": null,
+      "url": "https://www.grants.gov/search-results-detail/358676",
+      "jurisdiction_code": "US",
+      "source_id": "us-fed-grants-gov-search",
+      "evidence_label": "OBSERVED",
+      "eligibility_verified": false,
+      "open_date": "2025-04-23",
+      "status": "forecasted",
+      "extra": {
+        "number": "PDS-CAIRO-001-FY25",
+        "agencyCode": "DOS-EGY",
+        "cfdaList": [
+          "19.040"
+        ],
+        "docType": "forecast"
+      }
+    },
+    {
+      "opportunity_id": "grants-gov-358687",
+      "title": "Broad Agency Announcement for Fundamental AI Research",
+      "agency": "Army Contracting Command Rock Island",
+      "close_date": null,
+      "url": "https://www.grants.gov/search-results-detail/358687",
+      "jurisdiction_code": "US",
+      "source_id": "us-fed-grants-gov-search",
+      "evidence_label": "OBSERVED",
+      "eligibility_verified": false,
+      "open_date": "2025-04-16",
+      "status": "forecasted",
+      "extra": {
+        "number": "W519TC-25-S-0001",
+        "agencyCode": "DOD-AMC-ACCRI",
+        "cfdaList": [
+          "12.431"
+        ],
+        "docType": "forecast"
+      }
+    },
+    {
+      "opportunity_id": "grants-gov-329436",
+      "title": "University Nuclear Leadership Program&ndash; Scholarship and Fellowship Support",
+      "agency": "Idaho Field Office",
+      "close_date": "2030-10-14",
+      "url": "https://www.grants.gov/search-results-detail/329436",
+      "jurisdiction_code": "US",
+      "source_id": "us-fed-grants-gov-search",
+      "evidence_label": "OBSERVED",
+      "eligibility_verified": false,
+      "open_date": "2020-10-15",
+      "status": "posted",
+      "extra": {
+        "number": "DE-FOA-0002265",
+        "agencyCode": "DOE-ID",
+        "cfdaList": [
+          "81.121"
+        ],
+        "docType": "synopsis"
+      }
+    },
+    {
+      "opportunity_id": "grants-gov-357568",
+      "title": "Research Enhancement Award Program (REAP) for Health Professional Schools and Graduate Schools (R15 Clinical Trial Not Allowed)",
+      "agency": "National Institutes of Health",
+      "close_date": "2028-01-07",
+      "url": "https://www.grants.gov/search-results-detail/357568",
+      "jurisdiction_code": "US",
+      "source_id": "us-fed-grants-gov-search",
+      "evidence_label": "OBSERVED",
+      "eligibility_verified": false,
+      "open_date": "2024-12-06",
+      "status": "posted",
+      "extra": {
+        "number": "PAR-25-298",
+        "agencyCode": "HHS-NIH11",
+        "cfdaList": [
+          "93.839",
+          "93.173",
+          "93.279",
+          "93.840",
+          "93.273",
+          "93.395",
+          "93.855",
+          "93.865",
+          "93.233",
+          "93.853",
+          "93.361",
+          "93.121",
+          "93.393",
+          "93.172",
+          "93.399",
+          "93.866",
+          "93.846",
+          "93.837",
+          "93.838",
+          "93.396",
+          "93.351",
+          "93.394",
+          "93.242",
+          "93.213",
+          "93.867",
+          "93.113",
+          "93.286"
+        ],
+        "docType": "synopsis"
+      }
+    },
+    {
+      "opportunity_id": "grants-gov-357288",
+      "title": "Screening, Brief Intervention and Referral to Treatment or Prevention (SBIRT/P) for alcohol, tobacco, and other drugs (ATOD) use and misuse in adult populations that experience health disparities (R01, Clinical Trial Required)",
+      "agency": "National Institutes of Health",
+      "close_date": "2027-05-07",
+      "url": "https://www.grants.gov/search-results-detail/357288",
+      "jurisdiction_code": "US",
+      "source_id": "us-fed-grants-gov-search",
+      "evidence_label": "OBSERVED",
+      "eligibility_verified": false,
+      "open_date": "2024-11-21",
+      "status": "posted",
+      "extra": {
+        "number": "PAR-26-001",
+        "agencyCode": "HHS-NIH11",
+        "cfdaList": [
+          "93.307",
+          "93.273",
+          "93.399",
+          "93.121",
+          "93.279",
+          "93.313"
+        ],
+        "docType": "synopsis"
+      }
+    },
+    {
+      "opportunity_id": "grants-gov-356690",
+      "title": "Interventions to expand cancer screening and preventive services to ADVANCE health in populations that experience health disparities (R01, Clinical Trial Required)",
+      "agency": "National Institutes of Health",
+      "close_date": "2027-01-07",
+      "url": "https://www.grants.gov/search-results-detail/356690",
+      "jurisdiction_code": "US",
+      "source_id": "us-fed-grants-gov-search",
+      "evidence_label": "OBSERVED",
+      "eligibility_verified": false,
+      "open_date": "2024-10-10",
+      "status": "posted",
+      "extra": {
+        "number": "PAR-25-098",
+        "agencyCode": "HHS-NIH11",
+        "cfdaList": [
+          "93.399",
+          "93.307",
+          "93.121",
+          "93.313"
+        ],
+        "docType": "synopsis"
+      }
+    },
+    {
+      "opportunity_id": "grants-gov-357730",
+      "title": "Leveraging Network Infrastructure to Conduct Innovative Research for Women, Children, Pregnant and Lactating Women, and Persons with Disabilities (UG3/UH3 - Clinical Trial Optional)",
+      "agency": "National Institutes of Health",
+      "close_date": "2027-11-15",
+      "url": "https://www.grants.gov/search-results-detail/357730",
+      "jurisdiction_code": "US",
+      "source_id": "us-fed-grants-gov-search",
+      "evidence_label": "OBSERVED",
+      "eligibility_verified": false,
+      "open_date": "2024-12-16",
+      "status": "posted",
+      "extra": {
+        "number": "PAR-25-311",
+        "agencyCode": "HHS-NIH11",
+        "cfdaList": [
+          "93.865",
+          "93.313"
+        ],
+        "docType": "synopsis"
+      }
+    },
+    {
+      "opportunity_id": "grants-gov-103313",
+      "title": "Climate Program Office for FY 2012",
+      "agency": "Department of Commerce",
+      "close_date": null,
+      "url": "https://www.grants.gov/search-results-detail/103313",
+      "jurisdiction_code": "US",
+      "source_id": "us-fed-grants-gov-search",
+      "evidence_label": "OBSERVED",
+      "eligibility_verified": false,
+      "open_date": "2011-07-06",
+      "status": "posted",
+      "extra": {
+        "number": "NOAA-OAR-CPO-2012-2003041",
+        "agencyCode": "DOC",
+        "cfdaList": [
+          "11.431"
+        ],
+        "docType": "synopsis"
+      }
+    },
+    {
+      "opportunity_id": "grants-gov-224533",
+      "title": "Sequestration Information",
+      "agency": "Headquarters",
+      "close_date": null,
+      "url": "https://www.grants.gov/search-results-detail/224533",
+      "jurisdiction_code": "US",
+      "source_id": "us-fed-grants-gov-search",
+      "evidence_label": "OBSERVED",
+      "eligibility_verified": false,
+      "open_date": "2013-03-04",
+      "status": "posted",
+      "extra": {
+        "number": "FOA-ALL",
+        "agencyCode": "DOE-01",
+        "docType": "synopsis"
+      }
+    },
+    {
+      "opportunity_id": "grants-gov-280970",
+      "title": "RFI - DOE Infrastructure Work Scope Development",
+      "agency": "Idaho Field Office",
+      "close_date": null,
+      "url": "https://www.grants.gov/search-results-detail/280970",
+      "jurisdiction_code": "US",
+      "source_id": "us-fed-grants-gov-search",
+      "evidence_label": "OBSERVED",
+      "eligibility_verified": false,
+      "open_date": "2016-01-14",
+      "status": "posted",
+      "extra": {
+        "number": "DE-SOL-0008318",
+        "agencyCode": "DOE-ID",
+        "cfdaList": [
+          "81.121"
+        ],
+        "docType": "synopsis"
+      }
+    },
+    {
+      "opportunity_id": "grants-gov-290351",
+      "title": "U.S. Mission Australia Annual Program Statement",
+      "agency": "U.S. Mission to Australia",
+      "close_date": null,
+      "url": "https://www.grants.gov/search-results-detail/290351",
+      "jurisdiction_code": "US",
+      "source_id": "us-fed-grants-gov-search",
+      "evidence_label": "OBSERVED",
+      "eligibility_verified": false,
+      "open_date": "2016-11-28",
+      "status": "posted",
+      "extra": {
+        "number": "PAS-AUS-FY2017-1",
+        "agencyCode": "DOS-AUS",
+        "cfdaList": [
+          "19.040"
+        ],
+        "docType": "synopsis"
+      }
+    },
+    {
+      "opportunity_id": "grants-gov-275109",
+      "title": "National Facilities",
+      "agency": "U.S. National Science Foundation",
+      "close_date": null,
+      "url": "https://www.grants.gov/search-results-detail/275109",
+      "jurisdiction_code": "US",
+      "source_id": "us-fed-grants-gov-search",
+      "evidence_label": "OBSERVED",
+      "eligibility_verified": false,
+      "open_date": "2015-03-13",
+      "status": "posted",
+      "extra": {
+        "number": "PD-05-1743",
+        "agencyCode": "NSF",
+        "cfdaList": [
+          "47.049"
+        ],
+        "docType": "synopsis"
+      }
+    },
+    {
+      "opportunity_id": "grants-gov-280932",
+      "title": "RFI - DOE R",
+      "agency": "Idaho Field Office",
+      "close_date": null,
+      "url": "https://www.grants.gov/search-results-detail/280932",
+      "jurisdiction_code": "US",
+      "source_id": "us-fed-grants-gov-search",
+      "evidence_label": "OBSERVED",
+      "eligibility_verified": false,
+      "open_date": "2016-01-14",
+      "status": "posted",
+      "extra": {
+        "number": "DE-SOL-0008246",
+        "agencyCode": "DOE-ID",
+        "cfdaList": [
+          "81.121"
+        ],
+        "docType": "synopsis"
+      }
+    }
+  ]
+}

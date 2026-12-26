@@ -3,15 +3,15 @@
   "manifest_type": "state_sources",
   "jurisdiction_code": "AZ",
   "jurisdiction_fips": "04",
-  "generated_at": "2026-12-25T23:09:37Z",
+  "generated_at": "2026-12-26T06:10:32Z",
   "as_of": "2026-12-25",
   "honesty": "Catalog/API/search success is not proof of verified facilities, coverage, or eligibility. Confirm eligibility, geography, and deadlines in the current NOFO and agency guidance before relying on any source. evidence_label reflects registry verification only (connected=OBSERVED, listed=DERIVED, unavailable=UNAVAILABLE); missing sources stay UNAVAILABLE and are never invented.",
   "counts": {
     "registry_entries": 14,
     "supplemental": 0,
     "sources": 14,
-    "registered": 12,
-    "unavailable": 2
+    "registered": 4,
+    "unavailable": 10
   },
   "sources": [
     {
@@ -30,8 +30,8 @@
         "SourceEvidence"
       ],
       "connector": "manual_review",
-      "verification_level": "listed",
-      "evidence_label": "DERIVED",
+      "verification_level": "human_verified",
+      "evidence_label": "UNAVAILABLE",
       "connection_status": "manual_review",
       "supplemental": false,
       "official": true,
@@ -156,8 +156,8 @@
         "SourceEvidence"
       ],
       "connector": "manual_review",
-      "verification_level": "listed",
-      "evidence_label": "DERIVED",
+      "verification_level": "human_verified",
+      "evidence_label": "UNAVAILABLE",
       "connection_status": "manual_review",
       "supplemental": false,
       "official": true,
@@ -181,8 +181,8 @@
         "SourceEvidence"
       ],
       "connector": "manual_review",
-      "verification_level": "listed",
-      "evidence_label": "DERIVED",
+      "verification_level": "human_verified",
+      "evidence_label": "UNAVAILABLE",
       "connection_status": "manual_review",
       "supplemental": false,
       "official": true,
@@ -206,8 +206,8 @@
         "SourceEvidence"
       ],
       "connector": "manual_review",
-      "verification_level": "listed",
-      "evidence_label": "DERIVED",
+      "verification_level": "human_verified",
+      "evidence_label": "UNAVAILABLE",
       "connection_status": "manual_review",
       "supplemental": false,
       "official": true,
@@ -231,8 +231,8 @@
         "SourceEvidence"
       ],
       "connector": "manual_review",
-      "verification_level": "listed",
-      "evidence_label": "DERIVED",
+      "verification_level": "human_verified",
+      "evidence_label": "UNAVAILABLE",
       "connection_status": "manual_review",
       "supplemental": false,
       "official": true,
@@ -256,8 +256,8 @@
         "SourceEvidence"
       ],
       "connector": "manual_review",
-      "verification_level": "listed",
-      "evidence_label": "DERIVED",
+      "verification_level": "human_verified",
+      "evidence_label": "UNAVAILABLE",
       "connection_status": "manual_review",
       "supplemental": false,
       "official": true,
@@ -306,8 +306,8 @@
         "SourceEvidence"
       ],
       "connector": "manual_review",
-      "verification_level": "listed",
-      "evidence_label": "DERIVED",
+      "verification_level": "human_verified",
+      "evidence_label": "UNAVAILABLE",
       "connection_status": "manual_review",
       "supplemental": false,
       "official": true,
@@ -331,8 +331,8 @@
         "SourceEvidence"
       ],
       "connector": "manual_review",
-      "verification_level": "listed",
-      "evidence_label": "DERIVED",
+      "verification_level": "human_verified",
+      "evidence_label": "UNAVAILABLE",
       "connection_status": "manual_review",
       "supplemental": false,
       "official": true,
