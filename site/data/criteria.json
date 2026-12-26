@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "title": "Application Criteria Library — i-CARE GODFirst Edition",
  "note": "Official sources only; UNAVAILABLE where not verified. Not legal advice; NOFO + award terms control.",
  "sections": [
@@ -362,6 +362,40 @@
      "source_url": "https://www.grants.gov/forms/forms-repository/sf-424-mandatory-family",
      "source_name": "Grants.gov SF-424 family",
      "as_of": "2026-12-25",
+     "verification": "official_source_read"
+    }
+   ]
+  },
+  {
+   "id": "faith-based-equal-treatment",
+   "title": "13. Faith-based equal treatment & beneficiary protections",
+   "audience": "both",
+   "items": [
+    {
+     "id": "fbci-equal-treatment",
+     "title": "Equal basis — no discrimination for or against",
+     "body_md": "Faith-based organizations are eligible on the same basis as any other organization for programs they are otherwise eligible for. No discrimination for or against an organization based on religion, religious belief, religious character, or lack thereof. There is no separate faith-based set-aside fund; decisions are by application and review. Principles: pluralism, nondiscrimination, evenhandedness, neutrality. Archived DOJ FBCI pages are historical — links/contacts may be outdated; verify current regulation, NOFO, and award terms. Not legal advice.",
+     "source_url": "https://www.justice.gov/archive/fbci/about.html",
+     "source_name": "DOJ FBCI About (archived, historical)",
+     "as_of": "2026-12-26",
+     "verification": "official_source_read_archived"
+    },
+    {
+     "id": "fbci-independence-separation",
+     "title": "Independence retained; separation + voluntary participation",
+     "body_md": "A participating faith-based organization retains independence, governance, and mission. Direct federal financial assistance must not support explicitly religious activities (worship, religious instruction, proselytization), subject to applicable constitutional/statutory requirements. Privately funded explicitly religious activities offered alongside funded services must be separate in time or location, and beneficiary participation must be purely voluntary. Facilities need not remove religious art, icons, scriptures, or symbols.",
+     "source_url": "https://import.ecfr.gov/api/renderer-import/v1/content/enhanced/2024-08-09/title-28?chapter=I&part=38",
+     "source_name": "28 CFR Part 38 (eCFR)",
+     "as_of": "2026-12-26",
+     "verification": "official_source_read"
+    },
+    {
+     "id": "fbci-beneficiary-notice",
+     "title": "Written beneficiary protections notice + report path",
+     "body_md": "Organizations providing federally supported social services must give written notice of beneficiary protections: no discrimination based on religion, belief, refusal to hold a belief, or refusal to attend/participate; no required attendance/participation in explicitly religious activities; separation in time/location; and beneficiaries may report violations. Rules must not advantage historic/well-established religions over other religions or sects. Reviewer/applicant check: notice present before enrollment, separation documented, report path named.",
+     "source_url": "https://www.govinfo.gov/content/pkg/CFR-2025-title28-vol1/pdf/CFR-2025-title28-vol1-sec37-12.pdf",
+     "source_name": "28 CFR Part 38 (govinfo, 2025 ed.)",
+     "as_of": "2026-12-26",
      "verification": "official_source_read"
     }
    ]

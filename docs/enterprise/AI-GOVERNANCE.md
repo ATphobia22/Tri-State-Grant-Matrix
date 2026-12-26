@@ -175,3 +175,26 @@ Changes to §§2–9 require an ADR and owner approval. The mission charter
 (§1) is Anthony's to amend; amendments are recorded with date and reason,
 and the equal-service commitment to all communities stands as the project's
 public promise.
+
+## 12. Equal treatment and beneficiary protections (DOJ FBCI / 28 CFR Part 38)
+
+Added 2026-12-26. Full mapping: [GODFIRST-AI-GUARDRAILS.md](GODFIRST-AI-GUARDRAILS.md) §11.
+
+- **Archived warning:** DOJ FBCI pages
+  (<https://www.justice.gov/archive/fbci/index.html>,
+  <https://www.justice.gov/archive/fbci/about.html>, accessed 2026-12-26)
+  are historical; links/contacts may be outdated. Current controlling text
+  cited is 28 CFR Part 38 (85 FR 82137; amended 89 FR 15713, Mar. 4, 2024)
+  via govinfo/eCFR. Verify current regulation + NOFO + award terms; not
+  legal advice.
+- **Governance controls:** pluralism, nondiscrimination, evenhandedness,
+  neutrality; no discrimination for/against religious character; no
+  set-aside or tradition boost; independence/mission retained; direct
+  federal funds not for explicitly religious activities; separation in
+  time/place + purely voluntary participation; symbols need not be removed;
+  written beneficiary protections notice with report path; no advantage for
+  historic/well-established religions; results-oriented peer/human review.
+- **AI/ranking audit addition:** any ranking, recommendation, pillar tag,
+  or coverage score is audited for tradition neutrality — evidence and
+  category fit only, never denomination or religious character. Explicitly
+  religious platform content stays tap-only and unconditioned.

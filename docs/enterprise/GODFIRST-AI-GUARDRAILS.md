@@ -146,6 +146,55 @@ belongs to a named human being, every time.
   "nothing exists" when a load failed, and error swallowing that hides
   incompleteness from the reader.
 
+## 11. Equal treatment — faith-based and community organizations (DOJ FBCI)
+
+Added 2026-12-26 at Anthony's direction from U.S. Department of Justice
+Faith-Based and Community Initiatives (FBCI) research.
+
+> **Archived-source warning:** the DOJ FBCI pages below are archived
+> historical material. Their links, contacts, and program details may be
+> outdated and must not be treated as current guidance. The controlling
+> current text cited here is 28 CFR Part 38; always verify the current
+> regulation, the NOFO, and the award terms before acting. This section is
+> platform policy mapping, not legal advice.
+
+Sources (accessed 2026-12-26):
+
+- DOJ FBCI home (archived):
+  <https://www.justice.gov/archive/fbci/index.html>
+- DOJ FBCI About / fact sheet (archived):
+  <https://www.justice.gov/archive/fbci/about.html>
+- 28 CFR Part 38, "Partnerships with Faith-Based and Other Neighborhood
+  Organizations" (current text; source 85 FR 82137, Dec. 17, 2020, as
+  amended at 89 FR 15713, Mar. 4, 2024), via govinfo/eCFR:
+  <https://www.govinfo.gov/content/pkg/CFR-2025-title28-vol1/pdf/CFR-2025-title28-vol1-sec37-12.pdf>
+  and
+  <https://import.ecfr.gov/api/renderer-import/v1/content/enhanced/2024-08-09/title-28?chapter=I&part=38>
+
+### Principles and platform mapping
+
+| FBCI / 28 CFR Part 38 principle | GODFirst platform guardrail |
+|---|---|
+| Delivery of social services should be results-oriented and value **pluralism, nondiscrimination, evenhandedness, and neutrality**. | Faith is our charter, never a gate on who is served. Every state, community, family, and tradition is served on the same evidence terms. |
+| **No discrimination for or against** an organization on the basis of religion, religious belief, religious character, or lack thereof in award/administration of federal funds; faith-based organizations are eligible on the same basis as any other organization for programs they are otherwise eligible for. | Beacon registration, search, and ranking are **tradition-neutral**: ranked by evidence, coverage, category fit, and verification level — never by denomination, tradition, or religious character. |
+| **No set-aside:** there is no separate faith-based fund; decisions are made through application and review. | No separate faith lane, boost, or quota in the registry, matrix, or recommendations. Same criteria, same review, for everyone. |
+| A participating faith-based organization **retains its independence**, governance, and mission, including definition, practice, and expression of its beliefs. | Listing a church or faith community never edits its identity or mission; the platform records source identity/category only. |
+| **Direct federal financial assistance must not support explicitly religious activities** (worship, religious instruction, proselytization), subject to applicable constitutional/statutory requirements. | Grant guidance separates fundable service activity from explicitly religious activity and tells applicants to verify in the NOFO/award terms; the platform never presents worship/instruction/proselytization as a federally fundable cost. |
+| Explicitly religious activities offered alongside a funded service must be **separate in time or place**, and beneficiary participation must be **purely voluntary**. | Explicitly religious content on this platform (song, dedication, Amazing Grace) is **tap-only, never autoplay, never a condition** of using data, tools, packets, or help. |
+| Facilities providing funded services need not remove **religious art, icons, scriptures, or symbols**. | A beacon's own symbols, name, and character are shown as they are; neutrality is evenhandedness, not erasure. |
+| **Beneficiary protections:** written notice that the organization may not discriminate based on religion, belief, refusal to hold a belief, or refusal to attend/participate; may not require attendance/participation; must separate privately funded explicitly religious activities in time or location; and beneficiaries may **report violations**. | Plain-language beneficiary protections notice is shown on the dashboard/homepage and care page: help is never conditioned on belief or participation, and concerns can be reported (to the provider/agency; this platform is not the awarding agency). |
+| Rules must not be construed to **advantage or disadvantage** faith-based organizations affiliated with historic or well-established religions or sects compared with other religions or sects. | No advantage for established traditions in coverage scoring, pillar tags, ordering, or verification effort; thinner coverage is a gap to close, not a ranking signal. |
+| **Results-oriented service and peer review:** funding decisions through careful application/review; citizens serve as peer reviewers. | Evidence labels, human review before catalog facts publish, human authority final — technology informs, it never silently governs. Scores are reflection aids, never eligibility proof. |
+
+### What this forbids here
+
+- Conditioning any platform help, data, packet, or referral on belief,
+  attendance, or participation.
+- Ranking, filtering out, or boosting beacons by tradition or religious
+  character.
+- Presenting archived FBCI contacts/links as current, or this mapping as
+  legal advice or an eligibility determination.
+
 ## How these guardrails apply to AI assistance
 
 AI tools may help draft code, documentation, and analysis for this platform.
