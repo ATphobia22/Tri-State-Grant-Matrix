@@ -56,6 +56,7 @@ class Element {
   replaceChildren(...nodes) { this.children = nodes; }
   cloneNode() { const out = new Element(this.tagName, this.id); out.value = this.value; out.textContent = this.textContent; return out; }
   setAttribute(name, value) { this.attrs[name] = value; }
+  removeAttribute(name) { delete this.attrs[name]; }
   scrollIntoView() {}
   focus() {}
   remove() {}
