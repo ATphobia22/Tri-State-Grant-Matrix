@@ -126,6 +126,7 @@ body.reduced *{transition:none!important;animation:none!important}
    <button type="button" id="lyrLights" aria-pressed="true">🗼 Lighthouses</button>
    <label>Basemap <select id="basemap"><option value="none">Clean (no tiles)</option><option value="light">Light (OSM)</option><option value="terrain">Terrain (OpenTopoMap)</option><option value="dark">Dark (OSM)</option></select></label>
    <label>Category <select id="catfilter"><option value="">All categories</option></select></label>
+   <fieldset id="pillarfilter" style="display:inline-flex;gap:4px;align-items:center;border:1px solid rgba(127,127,127,.4);border-radius:8px;padding:4px 8px"><legend style="font-size:.85em;padding:0 4px">Love · Grace · Mercy</legend><button type="button" data-pillar="" aria-pressed="true" style="min-height:44px">All</button><button type="button" data-pillar="love" aria-pressed="false" style="min-height:44px">❤️ Love</button><button type="button" data-pillar="grace" aria-pressed="false" style="min-height:44px">🕊️ Grace</button><button type="button" data-pillar="mercy" aria-pressed="false" style="min-height:44px">🌿 Mercy</button></fieldset>
    <label>Verification <select id="verfilter"><option value="">All levels</option><option value="human_verified">Human-verified</option><option value="connected">Connected</option><option value="listed">Listed</option><option value="unavailable">Unavailable</option></select></label>
    <button type="button" id="locateme">📍 Locate me</button>
    <button type="button" id="fullscreenmap">⛶ Fullscreen</button>
@@ -385,8 +386,8 @@ body.reduced *{transition:none!important;animation:none!important}
    <li>✅ Refresh: automatic every 6 hours (configurable steward rotation)</li>
    <li id="lastsync">Last sync: loading…</li></ul></section>
   <section class="card" id="rollout"><h2>🚀 National Rollout</h2><ul id="rolloutlist">
-   <li>✅ Populate beacons for all 50 states + DC + PR — 1,922 registered sources (2026-12-26)</li>
-   <li>✅ Human-verify beacons state by state (listed → connected → human-verified) — 1,634 human-verified identity/category, 15 listed with dated failure reasons (2026-12-25)</li>
+   <li>✅ Populate beacons for all 50 states + DC + PR — 2,112 registered sources (2026-12-26)</li>
+   <li>✅ Human-verify beacons state by state (listed → connected → human-verified) — 1,661 human-verified identity/category, 267 listed (176 new round-2 listed + 91 prior listed; 13 upgraded on 2026-12-26 re-open evidence, 8 kept listed with dated reasons, 83 not yet re-opened)</li>
    <li>✅ Deadline monitoring &amp; alerts — RSS (alerts.xml) + calendar (deadlines.ics) subscription and optional on-device browser notifications, from discovery snapshots + catalog safe dates; no server push, no email, no account</li>
    <li>✅ Coverage scoring (Covered / Thin / Gap) for every state — 47 Covered · 5 Thin · 0 Gap, mean 95.2 (2026-12-25)</li>
    <li>✅ Expanded program &amp; documentation templates — Grant Matrix pipeline, criteria library, printable packets</li>
@@ -462,6 +463,10 @@ async function load(){
   await selectState(pkg(hash)?hash:(pkg(home)?home:""),false);
  }catch(e){$("#ovtext").innerHTML="Data UNAVAILABLE right now ("+esc(e.message)+"). One Front Door still works: 911 · 988 · 211."}
 }
+let PILLAR="",PILLARMAP=null;
+function pillarOf(s){if(s.pillar)return[s.pillar];const m=PILLARMAP&&PILLARMAP[s.category];return m?[m.primary,m.secondary].filter(Boolean):[]}
+function pillarLabel(s){const p=pillarOf(s);return p.length?p.map(x=>({love:"❤️ Love",grace:"🕊️ Grace",mercy:"🌿 Mercy"}[x])).join(" · "):"UNAVAILABLE"}
+fetch("data/care/love-grace-mercy-tags.json").then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{PILLARMAP=d.category_map}).catch(()=>{const f=$("#pillarfilter");if(f)f.style.display="none"});
 function totals(){let s=0,h=0,c=0;for(const p of DATA.packages){s+=p.source_count||0;h+=(p.verification_counts||{}).human_verified||0;c+=p.county_count||0}return{sources:s,hv:h,counties:c}}
 function renderStats(){const t=totals();
  $("#livebadge").innerHTML="Live Integrations<br><b>✓ "+t.sources.toLocaleString()+" registered sources</b><br><b>✓ "+t.hv.toLocaleString()+" human-verified beacons</b><br><b>✓ Grants.gov discovery</b>";
@@ -477,7 +482,7 @@ function buildSelectors(){
  $("#statesel").innerHTML='<option value="">United States — All States</option>'+opts;
  $("#sethome").innerHTML='<option value="">United States — All States</option>'+opts;
  const cats=new Set();DATA.packages.forEach(()=>{});
- ["grants_spoc","emergency_management","housing_cdbg","transportation","environment_water","agriculture","education","health","economic_development","library_archives","energy","broadband","governor_legislature","open_data","food","legal_aid","aging","disability","veterans","childcare","community_action"].forEach(c=>cats.add(c));
+ ["grants_spoc","emergency_management","housing_cdbg","transportation","environment_water","agriculture","education","health","economic_development","library_archives","energy","broadband","governor_legislature","open_data","food","legal_aid","aging","disability","veterans","childcare","community_action","church","faith_community","nonprofit","community_center","ymca_ywca","youth","senior_center","library","food_bank","shelter","recovery","veterans","mutual_aid","aging_disability"].forEach(c=>cats.add(c));
  $("#catfilter").innerHTML='<option value="">All categories</option>'+[...cats].sort().map(c=>'<option>'+c+"</option>").join("");
 }
 function renderStateTable(filter=""){
@@ -542,11 +547,11 @@ function drawLights(){
  const cat=$("#catfilter").value,ver=$("#verfilter").value;let n=0;
  if(DATA.current&&DATA.currentSources.length){
   const rec=stateRec(DATA.current);
-  DATA.currentSources.filter(s=>(!cat||s.category===cat)&&(!ver||s.verification_level===ver)).forEach((s,i)=>{
+  DATA.currentSources.filter(s=>(!cat||s.category===cat)&&(!ver||s.verification_level===ver)&&(!PILLAR||pillarOf(s).includes(PILLAR))).forEach((s,i)=>{
    if(!rec)return;const j=jitter(s.id||s.name,i);n++;
    const cls={human_verified:"hv",connected:"conn",listed:"list",unavailable:"unav"}[s.verification_level]||"list";
    L.marker(dispPt(DATA.current,rec.lat+j[0],rec.lon+j[1]),{icon:lhIcon(cls),title:s.name,keyboard:true})
-    .bindPopup("🗼 <strong>"+esc(s.name)+"</strong><br>"+esc(s.category)+" · "+esc(s.verification_level)+'<br><a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.domain||s.url)+"</a><br><span class='small'>Approximate state-level position. Identity/category evidence only.</span>")
+    .bindPopup("🗼 <strong>"+esc(s.name)+"</strong><br>"+esc(pillarLabel(s))+" · "+esc(s.category)+" · "+esc(s.verification_level)+'<br><a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.domain||s.url)+"</a><br><span class='small'>Approximate state-level position. Identity/category evidence only.</span>")
     .addTo(lightLayer);});
  }else{
   for(const p of DATA.packages){const rec=stateRec(p.code);if(!rec)continue;n++;
@@ -573,8 +578,8 @@ async function selectState(code,updateHash=true){
 }
 function renderBeacons(list,title){
  const cat=$("#catfilter").value,ver=$("#verfilter").value;
- const rows=(list||[]).filter(s=>(!cat||s.category===cat)&&(!ver||s.verification_level===ver)).slice(0,30);
- $("#beaconlist").innerHTML="<h3>"+esc(title)+"</h3>"+(rows.length?rows.map(s=>'<p><strong>'+esc(s.name)+'</strong> '+vlabel(s.verification_level)+'<br><span class="small mut">'+esc(s.category||"")+'</span><br><a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.domain||s.url)+"</a></p>").join(""):'<p>UNAVAILABLE for this filter — no source invented.</p>');
+ const rows=(list||[]).filter(s=>(!cat||s.category===cat)&&(!ver||s.verification_level===ver)&&(!PILLAR||pillarOf(s).includes(PILLAR))).slice(0,30);const untagged=(list||[]).filter(s=>!pillarOf(s).length).length;
+ $("#beaconlist").innerHTML="<h3>"+esc(title)+(PILLAR?" · "+({love:"❤️ Love (provision)",grace:"🕊️ Grace (welcome)",mercy:"🌿 Mercy (restoration)"}[PILLAR]):"")+"</h3><p class=\"small mut\">"+rows.length+" shown · "+untagged+" untagged (UNAVAILABLE pillar, shown under All only)</p>"+(rows.length?rows.map(s=>'<p><strong>'+esc(s.name)+'</strong> '+vlabel(s.verification_level)+'<br><span class="small mut">'+esc(s.category||"")+'</span><br><a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.domain||s.url)+"</a></p>").join(""):'<p>UNAVAILABLE for this filter — no source invented.</p>');
  const crisis=(list||[]).filter(s=>/emergency|health|food|aging|disability/.test(s.category||"")).slice(0,5);
  $("#crisisbeacons").innerHTML=crisis.map(s=>'<p>'+esc(s.name)+" "+vlabel(s.verification_level)+"</p>").join("");
 }
@@ -617,8 +622,8 @@ function buildPacket(){
  "<p>Love · Grace · Mercy. Every family is home. This packet is research/preparation help, not a government determination. Eligibility, deadlines and amounts are controlled only by the official NOFO/source. Listed/connected/human-verified describe source identity/category evidence only.</p>"+
  "<h2>Summary</h2><p>"+(p?p.county_count+" counties · "+p.source_count+" sources · "+((p.verification_counts||{}).human_verified||0)+" human-verified":t.sources+" registered sources · "+t.hv+" human-verified beacons · 52 complete state packages")+"</p>"+
  "<h2>One Front Door</h2><p>911 Emergency · 988 Crisis Lifeline · 211 Food/Rent/Local Help</p>"+
- "<h2>Beacons &amp; Sources</h2><table><thead><tr><th>Name</th><th>Category</th><th>Verification</th><th>Source</th></tr></thead><tbody>"+
- srcs.map(s=>"<tr><td>"+esc(s.name)+"</td><td>"+esc(s.category||"")+"</td><td>"+esc(s.verification_level||"")+"</td><td>"+esc(s.url)+"</td></tr>").join("")+"</tbody></table>"+
+ "<h2>Beacons &amp; Sources</h2><table><thead><tr><th>Name</th><th>Pillar</th><th>Category</th><th>Verification</th><th>Source</th></tr></thead><tbody>"+
+ srcs.map(s=>"<tr><td>"+esc(s.name)+"</td><td>"+esc(pillarLabel(s))+"</td><td>"+esc(s.category||"")+"</td><td>"+esc(s.verification_level||"")+"</td><td>"+esc(s.url)+"</td></tr>").join("")+"</tbody></table>"+
  "<h2 class='pagebreak'>Federal Opportunities &amp; Deadlines</h2><table><thead><tr><th>Opportunity</th><th>Agency</th><th>Close</th></tr></thead><tbody>"+
  oppRows().slice(0,20).map(r=>"<tr><td>"+esc(r.title)+"</td><td>"+esc(r.agency)+"</td><td>"+esc(r.closeDate)+"</td></tr>").join("")+"</tbody></table>"+
  "<h2>Application Criteria Checklist</h2>"+(crit.length?crit.map(s=>"<h3>☐ "+esc(s.title)+"</h3><ul>"+(s.items||[]).map(i=>"<li>☐ "+esc(i.title)+" <span>("+esc(i.source_name||"official source")+", as of "+esc(i.as_of||"")+")</span></li>").join("")+"</ul>").join(""):"<p>Criteria UNAVAILABLE in this print — see Application Criteria page.</p>")+
@@ -629,6 +634,7 @@ function buildPacket(){
 /* events */
 $("#statesel").addEventListener("change",e=>selectState(e.target.value));
 $("#statesearch").addEventListener("input",e=>renderStateTable(e.target.value));
+document.querySelectorAll("#pillarfilter button").forEach(b=>b.addEventListener("click",()=>{PILLAR=b.dataset.pillar;document.querySelectorAll("#pillarfilter button").forEach(x=>x.setAttribute("aria-pressed",x===b?"true":"false"));drawLights();renderBeacons(DATA.currentSources.length?DATA.currentSources:DATA.federal.slice(0,14),DATA.current?pkg(DATA.current).name+" beacons":"Federal beacons")}));
 $("#catfilter").addEventListener("change",()=>{drawLights();renderBeacons(DATA.currentSources.length?DATA.currentSources:DATA.federal.slice(0,14),DATA.current?pkg(DATA.current).name+" beacons":"Federal beacons")});
 $("#verfilter").addEventListener("change",()=>{drawLights();renderBeacons(DATA.currentSources.length?DATA.currentSources:DATA.federal.slice(0,14),DATA.current?pkg(DATA.current).name+" beacons":"Federal beacons")});
 function toggle(id,layer){const b=$(id),on=b.getAttribute("aria-pressed")!=="true";b.setAttribute("aria-pressed",on);

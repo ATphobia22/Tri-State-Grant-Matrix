@@ -66,13 +66,63 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding-top:18px;color:v
     </p>
     <p class="small" id="song-note">If the player above does not load on this site yet, the download link plays the same recording from Anthony's original I-CARE-GODFirst page. The audio file (4,433,396 bytes) is being placed at <code>audio/oak-grove-mercy.mp3</code> on this platform.</p>
   </section>
+<!-- Care layer fragment: Amazing Grace (public domain, verified 2026-12-26 — see AMAZING-GRACE.md).
+     Verse 1 only (Newton's own; later stanza is anonymous). No recording; optional generated tones, tap-to-play. -->
+<section class="card" id="amazing-grace" aria-labelledby="amazing-grace-h">
+ <h2 id="amazing-grace-h">🕊️ Amazing Grace</h2>
+ <blockquote>
+  <p>Amazing grace! how sweet the sound,<br>
+  That saved a wretch like me!<br>
+  I once was lost, but now am found,<br>
+  Was blind, but now I see.</p>
+ </blockquote>
+ <p class="small mut">Words: John Newton, <em>Olney Hymns</em>, 1779. Tune: NEW BRITAIN
+ (American folk melody, early 1800s). Public domain.
+ Reference: <a href="https://hymnary.org/hymn/LUYH2013/691?highlight=longing&amp;media=text" target="_blank" rel="noopener">Hymnary.org — Amazing Grace</a> ·
+ <a href="https://www.mainlinechristian.org/hymns/amazing-grace/" target="_blank" rel="noopener">public-domain sheet music</a>.
+ Beside it, Anthony&rsquo;s own song: &ldquo;Oak Grove Mercy&rdquo; by Anthony Tucker (player above).</p>
+ <button type="button" id="ag-play" aria-pressed="false">▶ Play the melody (generated tones, no recording)</button>
+ <p class="small mut">Tap to play — it never starts on its own. Simple synthesized tones of the
+ public-domain tune; sing along, or just read.</p>
+ <script>
+ (function(){
+  var btn=document.getElementById("ag-play"); if(!btn) return;
+  // NEW BRITAIN, G major. [note, beats] — verse 1. Coordinator listen-check before ship.
+  var seq=[["D4",1],["G4",2],["B4",1],["G4",2],["B4",1],["A4",3],["G4",2],["E4",1],["D4",3],
+           ["D4",1],["G4",2],["B4",1],["G4",2],["B4",1],["A4",3],["D5",4],
+           ["B4",1],["D5",2],["B4",1],["G4",2],["B4",1],["A4",3],["G4",2],["E4",1],["D4",3],
+           ["D4",1],["G4",2],["B4",1],["G4",2],["B4",1],["A4",3],["G4",4]];
+  var freq={D4:293.66,E4:329.63,G4:392.00,A4:440.00,B4:493.88,D5:587.33};
+  var ctx=null,playing=false,timers=[];
+  function stop(){timers.forEach(clearTimeout);timers=[];playing=false;
+    btn.setAttribute("aria-pressed","false");btn.textContent="▶ Play the melody (generated tones, no recording)";}
+  btn.addEventListener("click",function(){
+    if(playing){stop();return;}
+    ctx=ctx||new (window.AudioContext||window.webkitAudioContext)();
+    if(ctx.state==="suspended")ctx.resume();
+    playing=true;btn.setAttribute("aria-pressed","true");btn.textContent="⏸ Stop the melody";
+    var beat=0.55,t=ctx.currentTime+0.05;
+    seq.forEach(function(n){
+      var o=ctx.createOscillator(),g=ctx.createGain();
+      o.type="sine";o.frequency.value=freq[n[0]];
+      g.gain.setValueAtTime(0.0001,t);
+      g.gain.exponentialRampToValueAtTime(0.18,t+0.04);
+      g.gain.exponentialRampToValueAtTime(0.0001,t+n[1]*beat-0.03);
+      o.connect(g);g.connect(ctx.destination);o.start(t);o.stop(t+n[1]*beat);
+      t+=n[1]*beat;
+    });
+    timers.push(setTimeout(stop,(t-ctx.currentTime)*1000+100));
+  });
+ })();
+ </script>
+</section>
 
   <h2>Franchise of Grace</h2>
   <p>A franchise usually spreads a business. A Franchise of Grace spreads <strong>care</strong> — the same welcome, the same honest labels, the same doors to help, planted in every community until no family is far from a beacon. Its three pillars:</p>
   <div class="grid">
-    <div class="card"><h3>❤️ Love</h3><p>See the person first. Every community, every family, every neighbor — past, present and future — is worth showing up for.</p></div>
-    <div class="card"><h3>🕊️ Grace</h3><p>Help without a belief test, a worthiness test, or a shame test. Forgiveness first: a mistake is not a person's whole story.</p></div>
-    <div class="card"><h3>🌿 Mercy</h3><p>Meet the need in front of you — food, shelter, safety, work, healing — and walk with people toward the next door, not just point at it.</p></div>
+    <div class="card"><h3>❤️ Love</h3><p>Provision you can hold: food, shelter, housing, meals, mutual aid — meeting the material need in front of you, person first.</p></div>
+    <div class="card"><h3>🕊️ Grace</h3><p>The open door: welcome and wayfinding without a belief, worthiness, or shame test — 211, libraries, community and faith doors, youth and learning, walking people to the next door.</p></div>
+    <div class="card"><h3>🌿 Mercy</h3><p>Restoration: crisis, recovery, counseling and family support — forgiveness first; a mistake is not a person's whole story.</p></div>
   </div>
   <p>The original family snapshot mapped <strong>61 beacons across 22 towns</strong> as its worked example (November 2026 snapshot — hours and services change, so always call 211 or the organization to confirm). The national platform carries that same model to all 52 states/DC/PR through the <a href="./">Dashboard beacons</a> and the <a href="./lighthouses.html">Lighthouses registry</a> — 808 registered source entries, 620 human-verified, every one labeled listed, connected, human-verified or UNAVAILABLE. A listing is never proof of facilities, coverage or eligibility.</p>
 
@@ -111,6 +161,34 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding-top:18px;color:v
   <p>A beacon is any verified door to help — food pantry, shelter, clinic, church, library, extension office, agency, nonprofit — that a family can actually reach. On this platform beacons live in the registry with evidence labels and timestamps, tended by per-state steward agents, and proposals for change wait for human approval.</p>
   <p><a href="./">Find beacons in your state →</a> · <a href="./lighthouses.html">Search the Lighthouses registry →</a></p>
 
+<!-- Care layer fragment: positive news / beacons. Data: data/positive-beacons.json.
+     Registered human-verified sources only; no invented stories/quotes/outcomes. -->
+<section class="card" id="positive-beacons" aria-labelledby="positive-beacons-h">
+ <h2 id="positive-beacons-h">🌿 Positive News First — beacons already shining</h2>
+ <p>We lead with what is healing: real, registered doors to help in communities across the
+ United States. Each beacon below is human-verified for identity/category only — that never
+ proves services, hours, coverage, or eligibility. Confirm current details on the official
+ site, or call <a href="tel:211">211</a> for local help. Emergency
+ <a href="tel:911">911</a> · Crisis <a href="tel:988">988</a>.</p>
+ <ul>
+  <li data-pillar="grace"><strong>Point Township Church of the Nazarene (&quot;The Point of Grace&quot;)</strong> (IN) · 🕊️ Grace · church<br>Human-verified church beacon in the Indiana package, added 2026-12-26 (general location: Point Township, Posey County). Identity/category only — confirm current details on the official site.<br><a href="https://point-township-church.atphobia22.workers.dev/" target="_blank" rel="noopener">Official site</a></li>
+  <li data-pillar="love"><strong>Second Harvest Food Bank of Greater New Orleans and Acadiana</strong> (LA) · ❤️ Love · food_bank<br>Registered human-verified food bank beacon (LA) in the 2026-12-25 beacon deep search. Identity/category only — no services, hours, or eligibility asserted; confirm on the official site.<br><a href="https://no-hunger.org/" target="_blank" rel="noopener">Official site</a></li>
+  <li data-pillar="love"><strong>Montana Rescue Mission</strong> (MT) · ❤️ Love · shelter<br>Registered human-verified shelter beacon (MT) in the 2026-12-25 beacon deep search. Identity/category only — no services, hours, or eligibility asserted; confirm on the official site.<br><a href="https://montanarescuemission.org/" target="_blank" rel="noopener">Official site</a></li>
+  <li data-pillar="mercy"><strong>New Jersey Prevention Network</strong> (NJ) · 🌿 Mercy · recovery<br>Registered human-verified recovery / prevention beacon (NJ) in the 2026-12-25 beacon deep search. Identity/category only — no services, hours, or eligibility asserted; confirm on the official site.<br><a href="https://www.njpn.org/" target="_blank" rel="noopener">Official site</a></li>
+  <li data-pillar="grace"><strong>Portland Public Library</strong> (ME) · 🕊️ Grace · library<br>Registered human-verified public library beacon (ME) in the 2026-12-25 beacon deep search. Identity/category only — no services, hours, or eligibility asserted; confirm on the official site.<br><a href="https://www.portlandlibrary.org/" target="_blank" rel="noopener">Official site</a></li>
+  <li data-pillar="grace"><strong>YWCA Cass Clay</strong> (ND) · 🕊️ Grace · ymca_ywca<br>Registered human-verified ywca beacon (ND) in the 2026-12-25 beacon deep search. Identity/category only — no services, hours, or eligibility asserted; confirm on the official site.<br><a href="https://www.ywcacassclay.org/" target="_blank" rel="noopener">Official site</a></li>
+  <li data-pillar="mercy"><strong>Black Veterans for Social Justice</strong> (NY) · 🌿 Mercy · veterans<br>Registered human-verified veterans organization beacon (NY) in the 2026-12-25 beacon deep search. Identity/category only — no services, hours, or eligibility asserted; confirm on the official site.<br><a href="https://bvsj.org/" target="_blank" rel="noopener">Official site</a></li>
+  <li data-pillar="love"><strong>Meals on Wheels People</strong> (OR) · ❤️ Love · senior_center<br>Registered human-verified senior / meals organization beacon (OR) in the 2026-12-25 beacon deep search. Identity/category only — no services, hours, or eligibility asserted; confirm on the official site.<br><a href="https://www.mowp.org/" target="_blank" rel="noopener">Official site</a></li>
+  <li data-pillar="grace"><strong>Boys &amp; Girls Clubs of Greater Manchester</strong> (NH) · 🕊️ Grace · youth<br>Registered human-verified youth organization beacon (NH) in the 2026-12-25 beacon deep search. Identity/category only — no services, hours, or eligibility asserted; confirm on the official site.<br><a href="https://bgcgm.org/" target="_blank" rel="noopener">Official site</a></li>
+  <li data-pillar="love"><strong>Byrd Barr Place</strong> (WA) · ❤️ Love · mutual_aid<br>Registered human-verified mutual aid / community support beacon (WA) in the 2026-12-25 beacon deep search. Identity/category only — no services, hours, or eligibility asserted; confirm on the official site.<br><a href="https://byrdbarrplace.org/" target="_blank" rel="noopener">Official site</a></li>
+  <li data-pillar="grace"><strong>Watts Labor Community Action Committee</strong> (CA) · 🕊️ Grace · community_center<br>Registered human-verified community center beacon (CA) in the 2026-12-25 beacon deep search. Identity/category only — no services, hours, or eligibility asserted; confirm on the official site.<br><a href="https://wlcac.org/" target="_blank" rel="noopener">Official site</a></li>
+  <li data-pillar="love"><strong>Habitat for Humanity of Metro Louisville</strong> (KY) · ❤️ Love · nonprofit<br>Registered human-verified nonprofit beacon (KY) in the 2026-12-25 beacon deep search. Identity/category only — no services, hours, or eligibility asserted; confirm on the official site.<br><a href="https://louisvillehabitat.org/" target="_blank" rel="noopener">Official site</a></li>
+  <li data-pillar="grace"><strong>Catholic Charities Jackson</strong> (MS) · 🕊️ Grace · faith_community<br>Registered human-verified faith-community organization beacon (MS) in the 2026-12-25 beacon deep search. Identity/category only — no services, hours, or eligibility asserted; confirm on the official site.<br><a href="https://www.catholiccharitiesjackson.org/" target="_blank" rel="noopener">Official site</a></li>
+ </ul>
+ <p class="small mut">Pillar tags (Love/Grace/Mercy) describe the kind of door on this
+ platform only — never an organization&rsquo;s theology. See the tagging scheme.</p>
+</section>
+
   <section class="card" aria-labelledby="lh-h">
     <h3 id="lh-h">The Lighthouse Test — for a business or organization</h3>
     <p class="small">An editorial reflection from the original project: does this place light its community, or dim it? Rate each dimension −2 (harms) to +2 (heals). Negative-output points are shown, not hidden. This is your assessment, labeled as such — never a government rating.</p>
@@ -133,6 +211,28 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding-top:18px;color:v
 
   <h2>Historical Evidence &amp; Generational Integrity</h2>
   <p>The original project kept a Historical Evidence Library — case files scored for Generational Integrity: did this decision protect children and grandchildren, or spend their future? That framework now guides the whole platform: date your evidence, keep provenance, score honestly, label what is UNAVAILABLE, and build what outlasts us. Six worked case files live in the source project as its family snapshot; new case work belongs in the open, with sources anyone can check.</p>
+
+<!-- Care layer fragment: timeline. Data: data/timeline.json. Facts cited per item; nothing invented. -->
+<section class="card" id="timeline" aria-labelledby="timeline-h">
+ <h2 id="timeline-h">🕊️ Love, Grace &amp; Mercy across time — how we got here</h2>
+ <p>From a family snapshot of beacons to a national platform for every state, community and
+ family — all are God&rsquo;s creations and all His children. All are welcome; faith is our
+ charter, never a gate on who is served.</p>
+ <ol>
+  <li><strong><time datetime="2026-11">2026-11</time> — Family snapshot — 61 beacons, 22 towns</strong><br>Original I-CARE-GODFirst family snapshot (November 2026) mapped 61 beacons across 22 towns as the worked example; legacy Love/Grace/Mercy registry: 277 source records, 259 entities, pillar candidates Love 45 / Grace 112 / Mercy 96.<br><span class="small mut">Source: care.html (staged dashboard-home copy); source-archive love-grace-mercy.json as_of 2026-11</span></li>
+  <li><strong><time datetime="2026-12-08">2026-12-08</time> — Posey County Historical Society grant calendar built</strong><br>Grant calendar built for the Posey County Historical Society; handoff unconfirmed after their 2026-12-15 space deadline.<br><span class="small mut">Source: grant-system.md</span></li>
+  <li><strong><time datetime="2026-12-19">2026-12-19</time> — Curated catalog as of this date — 101 programs</strong><br>101 curated Tri-State programs (verified-depth subset) in what became the United States Grant Matrix module; federated-bindings-only rule in SECURITY.md dated 2026-12-19.<br><span class="small mut">Source: grant-system.md</span></li>
+  <li><strong><time datetime="2026-12-24">2026-12-24</time> — Mount Vernon enrichment live</strong><br>Mount Vernon CivicPlus enrichment (official website, City Hall, 12 grant-routing rows) live since 2026-12-24; 120 jurisdiction units across 9 counties as worked example.<br><span class="small mut">Source: grant-system.md</span></li>
+  <li><strong><time datetime="2026-12-25">2026-12-25</time> — i-CARE GODFirst Edition — national platform</strong><br>Anthony named it i-CARE GODFirst Edition (17:11 CST) for the entire United States (correction 21:19 CST): all states, communities and families are home; faith never a service gate. Repo renamed ATphobia22/i-CARE-GODFirst-USA, public owner-only. Site tri-state-grant-matrix.pages.dev; Worker v2.3.0.<br><span class="small mut">Source: grant-system.md</span></li>
+  <li><strong><time datetime="2026-12-25">2026-12-25</time> — 52 state packages + national layers live</strong><br>All 52 four-file state packages live (1,254 sources, 946 human-verified); Census 2024 geography 52 / 3,222 counties / 32,333 places / 36,421 subdivisions; 808 lighthouse sources; Grant Matrix 944 records; care.html (Franchise of Grace, Crisis Watch, Positive News First) and Oak Grove Mercy by Anthony Tucker woven in (MP3 binary upload pending, source link live).<br><span class="small mut">Source: grant-system.md</span></li>
+  <li><strong><time datetime="2026-12-25">2026-12-25</time> — Beacon deep search — +661 community beacons</strong><br>661 community beacons added across every state (churches/faith all traditions, nonprofits, community centers, YMCA/YWCA, youth, senior, library, food bank, shelter, recovery, veterans, mutual aid, tribal/Native); totals 1,921 sources / 1,633 human-verified.<br><span class="small mut">Source: grant-system.md beacon deep search entry</span></li>
+  <li><strong><time datetime="2026-12-26">2026-12-26</time> — Point Township Church beacon + dedication</strong><br>Point Township Church of the Nazarene added as human-verified Indiana church beacon (1,922 / 1,634). Anthony&#x27;s dedication to his parents Bill and Beverly Tucker, Point Township Community and Church Family added as footer on every public page + README, attributed Anthony John Tucker.<br><span class="small mut">Source: grant-system.md 2026-12-26 entry; task brief</span></li>
+  <li><strong><time datetime="2026-12-26">2026-12-26</time> — Dashboard becomes the homepage</strong><br>Full-map dashboard is now home (site/index.html == dashboard.html, canonical /); old homepage tools preserved at /catalog; service worker v17. Worker v2.4.0 national APIs landed same day, warnings [].<br><span class="small mut">Source: grant-system.md 2026-12-26 entries</span></li>
+   <li><strong><time datetime="2026-12-26">2026-12-26</time> — Beacon round 2 + care layer — 2,112 sources</strong><br>190 beacons added across all 52 packages (14 human-verified, 176 listed), 13 listed upgraded on re-open evidence; totals 2,112 sources / 1,661 human-verified. Love/Grace/Mercy tagging, positive beacons, this timeline and public-domain Amazing Grace added.<br><span class="small mut">Source: docs/enterprise/FINISH-ALL-2026-12-26.md</span></li>
+ </ol>
+ <p class="small mut">Dedicated to Bill and Beverly Tucker, the Point Township Community and
+ Church Family — Anthony John Tucker. Song: &ldquo;Oak Grove Mercy&rdquo; by Anthony Tucker.</p>
+</section>
 
   <section class="card" aria-labelledby="doc-h">
     <h2 id="doc-h">Document Center — make it here, nothing uploaded</h2>

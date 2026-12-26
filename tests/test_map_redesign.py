@@ -17,4 +17,4 @@ def test_headers():
     assert "tile.opentopomap.org" in H and "geolocation=(self)" in H
 def test_checklist_honest():
     assert D.split("rolloutlist")[1].split("</ul>")[0].count("✅")==6
-    assert "no push/email alerts" in D
+    assert "no server push, no email" in D

@@ -6,7 +6,7 @@ def test_dashboard_is_homepage():
     assert idx==dash
     assert 'Full Map' in idx and 'Dedicated to my Parents Bill and Beverly Tucker' in idx
     assert 'rel="canonical" href="https://tri-state-grant-matrix.pages.dev/"' in idx
-    assert '1,922' in idx and '1,634' in idx
+    assert '2,112' in idx and '1,661' in idx
 def test_catalog_preserved_and_linked():
     cat=read('site/catalog.html')
     assert 'Grant Catalog' in cat and 'rel="canonical" href="https://tri-state-grant-matrix.pages.dev/catalog"' in cat
@@ -15,4 +15,4 @@ def test_routing_metadata():
     sm=read('site/sitemap.xml'); assert '/catalog</loc>' in sm and '/dashboard</loc>' not in sm
     man=json.loads(read('site/manifest.webmanifest')); assert man['start_url']=='/'
     assert any(s['url']=='/catalog' for s in man['shortcuts'])
-    sw=read('site/service-worker.js'); assert 'catalog.html' in sw and 'v17' in sw
+    sw=read('site/service-worker.js'); assert 'catalog.html' in sw and 'v18' in sw

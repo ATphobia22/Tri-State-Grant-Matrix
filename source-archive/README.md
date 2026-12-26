@@ -8,5 +8,8 @@ source implementation for reference. It is not deployed, not executed in CI, and
 its outdated claims (state-package counts, GitHub Pages hosting) are superseded by
 BUILD_REPORT.md and docs/PROJECT-STATE.md. Secrets were never copied (.env.example
 names only). Binaries (Oak Grove Mercy MP3, hero.webp, beacons-map.png) require
-browser upload. Remaining source files and quarantined address-bearing files are
-listed in the landing report until fetched/redacted.
+browser upload. The 3 formerly quarantined address-bearing files landed redacted 2026-12-26
+(data/seed/MANIFEST.json, scripts/validate-seed.py, tests/test_seed_data.py;
+street-address literals replaced with placeholders, general location only).
+Source branch-unique content remains UNAVAILABLE (GitHub 429 stop 2026-12-26;
+see docs/enterprise/FINISH-ALL-2026-12-26.md).

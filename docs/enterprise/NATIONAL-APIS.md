@@ -73,7 +73,7 @@ ledger sections.
 All 52 packages (50 states + DC + PR) from
 `data/state-packages/index.json` joined with `data/coverage-scores.json`
 (score, band, unavailable categories; `UNAVAILABLE` when unscored).
-Live snapshot at build time: 1,922 package sources, 1,634
+Live snapshot at build time: 2,112 package sources, 1,661
 human-verified. Params: `q`, `limit` (≤100), `offset`.
 
 ### `GET /api/usa/counties?state_fips=18`
@@ -103,7 +103,7 @@ With `state`: that state package's full source records
 Without `state`: the national registry coverage matrix
 (`data/national/sources/index.json`) expanded to state×category cells
 (728 cells); cell URLs are `UNAVAILABLE` by design with a
-`detail_route` into the state package — the 1,922 package source
+`detail_route` into the state package — the 2,112 package source
 records live in per-state files and are not fanned out per request.
 Params: `limit` (≤500), `offset`.
 
