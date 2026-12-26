@@ -4,16 +4,17 @@
  "state_fips": "30",
  "name": "Montana",
  "vintage": "BAS27/Gazetteer-2024",
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "county_count": 56,
  "source_url": "https://tigerweb.geo.census.gov/tigerwebmain/Files/bas27/tigerweb_bas27_county_mt.html",
  "data_status": "complete",
  "scope": "Four-file state package: README.md, state.json, counties.json, sources.json",
  "package_status": "complete",
- "source_count": 36,
+ "source_count": 38,
  "verification_counts": {
   "unavailable": 1,
-  "human_verified": 35
+  "human_verified": 35,
+  "listed": 2
  },
  "files": [
   "README.md",

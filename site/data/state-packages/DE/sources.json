@@ -2,12 +2,13 @@
  "schema": "icare.state_package.sources.v1",
  "state_code": "DE",
  "state_fips": "10",
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 34,
+ "count": 37,
  "verification_counts": {
-  "human_verified": 30,
-  "connected": 4
+  "human_verified": 31,
+  "connected": 4,
+  "listed": 2
  },
  "sources": [
   {
@@ -713,6 +714,61 @@
     "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
     "evidence": "Official homepage loads (HTTP 200) at the organization's domain; title/body not machine-readable in fetch, so identity rests on domain plus directory/search evidence."
    }
+  },
+  {
+   "id": "beacon2-de-nami-delaware",
+   "state": "DE",
+   "state_fips": "10",
+   "category": "recovery",
+   "name": "NAMI Delaware",
+   "url": "https://www.namidelaware.org",
+   "domain": "www.namidelaware.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; CONFLICT namide.org also seen; verify open",
+   "verification_level": "human_verified",
+   "notes": "Official homepage opened 2026-12-26: NAMI Delaware mental illness support/education/advocacy (resolves namide.org vs namidelaware.org; email domain namide.org also shown) | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (recovery) — NAMI Delaware",
+   "address": null,
+   "as_of": "2026-12-26",
+   "verified_live_date": "2026-12-26",
+   "verification": {
+    "verified_at": "2026-12-26",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official homepage opened 2026-12-26: NAMI Delaware mental illness support/education/advocacy (resolves namide.org vs namidelaware.org; email domain namide.org also shown)"
+   }
+  },
+  {
+   "id": "beacon2-de-the-arc-of-delaware",
+   "state": "DE",
+   "state_fips": "10",
+   "category": "disability",
+   "name": "The Arc of Delaware",
+   "url": "http://www.thearcofdelaware.org",
+   "domain": "www.thearcofdelaware.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; website field in directory snippet",
+   "verification_level": "listed",
+   "notes": "website field in directory snippet | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (disability) — The Arc of Delaware",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-de-delaware-head-start-association",
+   "state": "DE",
+   "state_fips": "10",
+   "category": "childcare",
+   "name": "Delaware Head Start Association",
+   "url": "https://www.deheadstart.org",
+   "domain": "www.deheadstart.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; STN directory",
+   "verification_level": "listed",
+   "notes": "STN directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (childcare) — Delaware Head Start Association",
+   "address": null,
+   "as_of": "2026-12-26"
   }
  ]
 }

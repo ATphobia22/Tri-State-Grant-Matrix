@@ -2,13 +2,13 @@
  "schema": "icare.state_package.sources.v1",
  "state_code": "MS",
  "state_fips": "28",
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 34,
+ "count": 37,
  "verification_counts": {
   "connected": 5,
   "human_verified": 26,
-  "listed": 3
+  "listed": 6
  },
  "sources": [
   {
@@ -744,6 +744,54 @@
     "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
     "evidence": "Official page loaded (HTTP 200); page title: 'Home | Extra Table FEEDS' confirms identity/category."
    }
+  },
+  {
+   "id": "beacon2-ms-nami-mississippi",
+   "state": "MS",
+   "state_fips": "28",
+   "category": "recovery",
+   "name": "NAMI Mississippi",
+   "url": "http://www.namims.org",
+   "domain": "www.namims.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; NAMI state list",
+   "verification_level": "listed",
+   "notes": "NAMI state list | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (recovery) — NAMI Mississippi",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-ms-mississippi-head-start-association",
+   "state": "MS",
+   "state_fips": "28",
+   "category": "childcare",
+   "name": "Mississippi Head Start Association",
+   "url": "https://www.msheadstart.org",
+   "domain": "www.msheadstart.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; STN directory",
+   "verification_level": "listed",
+   "notes": "STN directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (childcare) — Mississippi Head Start Association",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-ms-hindu-temple-society-of-mississippi",
+   "state": "MS",
+   "state_fips": "28",
+   "category": "faith_community",
+   "name": "Hindu Temple Society of Mississippi",
+   "url": "http://www.htsm.org/2010Website/htsm/index.htm",
+   "domain": "www.htsm.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; temple directory listing (old path)",
+   "verification_level": "listed",
+   "notes": "temple directory listing (old path) | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Hindu Temple Society of Mississippi",
+   "address": null,
+   "as_of": "2026-12-26"
   }
  ]
 }

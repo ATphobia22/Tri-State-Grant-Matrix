@@ -2,13 +2,14 @@
  "schema": "icare.state_package.sources.v1",
  "state_code": "CO",
  "state_fips": "08",
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 39,
+ "count": 43,
  "verification_counts": {
   "unavailable": 1,
   "human_verified": 37,
-  "connected": 1
+  "connected": 1,
+  "listed": 4
  },
  "sources": [
   {
@@ -830,6 +831,70 @@
     "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
     "evidence": "Opened official site https://www.bgcmd.org/ (HTTP 200); page title: 'Homepage - Boys and Girls Clubs of Metro Denver'"
    }
+  },
+  {
+   "id": "beacon2-co-nami-colorado",
+   "state": "CO",
+   "state_fips": "08",
+   "category": "recovery",
+   "name": "NAMI Colorado",
+   "url": "https://namicolorado.org/",
+   "domain": "namicolorado.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; NAMI affiliate directory",
+   "verification_level": "listed",
+   "notes": "NAMI affiliate directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (recovery) — NAMI Colorado",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-co-the-arc-of-colorado",
+   "state": "CO",
+   "state_fips": "08",
+   "category": "disability",
+   "name": "The Arc of Colorado",
+   "url": "https://www.thearcofco.org/",
+   "domain": "www.thearcofco.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; official site in search",
+   "verification_level": "listed",
+   "notes": "official site in search | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (disability) — The Arc of Colorado",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-co-colorado-head-start-association",
+   "state": "CO",
+   "state_fips": "08",
+   "category": "childcare",
+   "name": "Colorado Head Start Association",
+   "url": "https://www.coloradoheadstartassociation.org",
+   "domain": "www.coloradoheadstartassociation.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; STN 2026 directory",
+   "verification_level": "listed",
+   "notes": "STN 2026 directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (childcare) — Colorado Head Start Association",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-co-cair-colorado",
+   "state": "CO",
+   "state_fips": "08",
+   "category": "faith_community",
+   "name": "CAIR Colorado",
+   "url": "https://co.cair.com",
+   "domain": "co.cair.com",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; CAIR chapters directory",
+   "verification_level": "listed",
+   "notes": "CAIR chapters directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — CAIR Colorado",
+   "address": null,
+   "as_of": "2026-12-26"
   }
  ]
 }

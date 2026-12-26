@@ -2,12 +2,12 @@
  "schema": "icare.state_package.sources.v1",
  "state_code": "IA",
  "state_fips": "19",
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 30,
+ "count": 34,
  "verification_counts": {
   "human_verified": 23,
-  "listed": 2,
+  "listed": 6,
   "connected": 5
  },
  "sources": [
@@ -658,6 +658,70 @@
     "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
     "evidence": "Official homepage in search results (Department of Iowa) Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Home - The American Legion of Iowa')."
    }
+  },
+  {
+   "id": "beacon2-ia-nami-iowa",
+   "state": "IA",
+   "state_fips": "19",
+   "category": "recovery",
+   "name": "NAMI Iowa",
+   "url": "https://namiiowa.org/",
+   "domain": "namiiowa.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; NAMI affiliate directory",
+   "verification_level": "listed",
+   "notes": "NAMI affiliate directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (recovery) — NAMI Iowa",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-ia-the-arc-of-iowa",
+   "state": "IA",
+   "state_fips": "19",
+   "category": "disability",
+   "name": "The Arc of Iowa",
+   "url": "https://www.thearcofiowa.org/",
+   "domain": "www.thearcofiowa.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; GuideStar profile website field",
+   "verification_level": "listed",
+   "notes": "GuideStar profile website field | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (disability) — The Arc of Iowa",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-ia-iowa-head-start-association",
+   "state": "IA",
+   "state_fips": "19",
+   "category": "childcare",
+   "name": "Iowa Head Start Association",
+   "url": "https://www.iowaheadstart.com",
+   "domain": "www.iowaheadstart.com",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; STN directory",
+   "verification_level": "listed",
+   "notes": "STN directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (childcare) — Iowa Head Start Association",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-ia-cair-iowa",
+   "state": "IA",
+   "state_fips": "19",
+   "category": "faith_community",
+   "name": "CAIR-Iowa",
+   "url": "https://cair-iowa.org",
+   "domain": "cair-iowa.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; CAIR chapters directory",
+   "verification_level": "listed",
+   "notes": "CAIR chapters directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — CAIR-Iowa",
+   "address": null,
+   "as_of": "2026-12-26"
   }
  ]
 }

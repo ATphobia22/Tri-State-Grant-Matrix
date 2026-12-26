@@ -2,12 +2,13 @@
  "schema": "icare.state_package.sources.v1",
  "state_code": "MT",
  "state_fips": "30",
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 36,
+ "count": 38,
  "verification_counts": {
   "unavailable": 1,
-  "human_verified": 35
+  "human_verified": 35,
+  "listed": 2
  },
  "sources": [
   {
@@ -734,6 +735,38 @@
     "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
     "evidence": "Opened official site https://www.ywcamissoula.org/ (HTTP 200); page title: 'YWCA Missoula - Eliminating Racism, Empowering Women'"
    }
+  },
+  {
+   "id": "beacon2-mt-nami-montana",
+   "state": "MT",
+   "state_fips": "30",
+   "category": "recovery",
+   "name": "NAMI Montana",
+   "url": "http://www.namimt.org",
+   "domain": "www.namimt.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; NAMI state list",
+   "verification_level": "listed",
+   "notes": "NAMI state list | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (recovery) — NAMI Montana",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-mt-montana-head-start-association",
+   "state": "MT",
+   "state_fips": "30",
+   "category": "childcare",
+   "name": "Montana Head Start Association",
+   "url": "https://www.mtheadstart.org",
+   "domain": "www.mtheadstart.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; STN directory",
+   "verification_level": "listed",
+   "notes": "STN directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (childcare) — Montana Head Start Association",
+   "address": null,
+   "as_of": "2026-12-26"
   }
  ]
 }

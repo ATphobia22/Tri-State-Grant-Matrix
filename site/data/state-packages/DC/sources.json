@@ -2,12 +2,13 @@
  "schema": "icare.state_package.sources.v1",
  "state_code": "DC",
  "state_fips": "11",
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 36,
+ "count": 38,
  "verification_counts": {
   "human_verified": 35,
-  "connected": 1
+  "connected": 1,
+  "listed": 2
  },
  "sources": [
   {
@@ -801,6 +802,38 @@
     "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
     "evidence": "Fetched official homepage 2026-12-25; page title 'BGCGW' confirms identity and category."
    }
+  },
+  {
+   "id": "beacon2-dc-nami-dc",
+   "state": "DC",
+   "state_fips": "11",
+   "category": "recovery",
+   "name": "NAMI DC",
+   "url": "http://www.namidc.org",
+   "domain": "www.namidc.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; NAMI state list",
+   "verification_level": "listed",
+   "notes": "NAMI state list | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (recovery) — NAMI DC",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-dc-habitat-for-humanity-of-washington-d-c-northern-virginia",
+   "state": "DC",
+   "state_fips": "11",
+   "category": "housing_community",
+   "name": "Habitat for Humanity of Washington, D.C. & Northern Virginia",
+   "url": "https://www.habitatdcnova.org/",
+   "domain": "www.habitatdcnova.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; website field",
+   "verification_level": "listed",
+   "notes": "website field | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (housing) — Habitat for Humanity of Washington, D.C. & Northern Virginia",
+   "address": null,
+   "as_of": "2026-12-26"
   }
  ]
 }

@@ -4,16 +4,16 @@
  "state_fips": "19",
  "name": "Iowa",
  "vintage": "BAS27/Gazetteer-2024",
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "county_count": 99,
  "source_url": "https://tigerweb.geo.census.gov/tigerwebmain/Files/bas27/tigerweb_bas27_county_ia.html",
  "data_status": "complete",
  "scope": "Four-file state package: README.md, state.json, counties.json, sources.json",
  "package_status": "complete",
- "source_count": 30,
+ "source_count": 34,
  "verification_counts": {
   "human_verified": 23,
-  "listed": 2,
+  "listed": 6,
   "connected": 5
  },
  "files": [

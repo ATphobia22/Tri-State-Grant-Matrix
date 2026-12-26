@@ -2,14 +2,14 @@
  "schema": "icare.state_package.sources.v1",
  "state_code": "KS",
  "state_fips": "20",
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 34,
+ "count": 38,
  "verification_counts": {
   "unavailable": 1,
   "human_verified": 25,
   "connected": 6,
-  "listed": 2
+  "listed": 6
  },
  "sources": [
   {
@@ -759,6 +759,70 @@
     "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
     "evidence": "Library online access at wichitalibrary.org stated in library notice reproduced in search results Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Wichita Public Library')."
    }
+  },
+  {
+   "id": "beacon2-ks-nami-kansas",
+   "state": "KS",
+   "state_fips": "20",
+   "category": "recovery",
+   "name": "NAMI Kansas",
+   "url": "http://www.namikansas.org",
+   "domain": "www.namikansas.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; NAMI state list; note other source said site would not load Nov2026",
+   "verification_level": "listed",
+   "notes": "NAMI state list; note other source said site would not load Nov2026 | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (recovery) — NAMI Kansas",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-ks-kansas-head-start-association",
+   "state": "KS",
+   "state_fips": "20",
+   "category": "childcare",
+   "name": "Kansas Head Start Association",
+   "url": "https://www.ksheadstart.org",
+   "domain": "www.ksheadstart.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; STN + 990 website",
+   "verification_level": "listed",
+   "notes": "STN + 990 website | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (childcare) — Kansas Head Start Association",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-ks-jewish-federation-of-greater-kansas-city",
+   "state": "KS",
+   "state_fips": "20",
+   "category": "faith_community",
+   "name": "Jewish Federation of Greater Kansas City",
+   "url": "https://www.jewishkansascity.org",
+   "domain": "www.jewishkansascity.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; JFNA directory",
+   "verification_level": "listed",
+   "notes": "JFNA directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Jewish Federation of Greater Kansas City",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-ks-cair-kansas",
+   "state": "KS",
+   "state_fips": "20",
+   "category": "faith_community",
+   "name": "CAIR Kansas",
+   "url": "https://cairkansas.org",
+   "domain": "cairkansas.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; CAIR chapters directory",
+   "verification_level": "listed",
+   "notes": "CAIR chapters directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — CAIR Kansas",
+   "address": null,
+   "as_of": "2026-12-26"
   }
  ]
 }

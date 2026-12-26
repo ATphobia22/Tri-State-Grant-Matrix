@@ -2,13 +2,13 @@
  "schema": "icare.state_package.sources.v1",
  "state_code": "KY",
  "state_fips": "21",
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 35,
+ "count": 40,
  "verification_counts": {
   "human_verified": 29,
   "connected": 1,
-  "listed": 5
+  "listed": 10
  },
  "sources": [
   {
@@ -308,7 +308,7 @@
    "discovered_via": "browser.search (open-data portal lists)",
    "verified_live_date": "2026-12-25",
    "verification_level": "listed",
-   "notes": "Spending-transparency search, not a general open-data catalog; KyGovMaps GIS portal named in search without a captured URL - re-verify before use. Listed/connected only - not proof of verified facilities, coverage, or eligibility. | 2026-12-25 completion pass: Registered opendoor.ky.gov spending search failed DNS/network; search found only archived OpenDoor copy on transportation.ky.gov and old references, no current official portal opened/confirmed; keep listed. | 2026-12-25 rollout re-open attempted: network/DNS/timeout fetch failure. Kept listed; not retried.",
+   "notes": "Spending-transparency search, not a general open-data catalog; KyGovMaps GIS portal named in search without a captured URL - re-verify before use. Listed/connected only - not proof of verified facilities, coverage, or eligibility. | 2026-12-25 completion pass: Registered opendoor.ky.gov spending search failed DNS/network; search found only archived OpenDoor copy on transportation.ky.gov and old references, no current official portal opened/confirmed; keep listed. | 2026-12-25 rollout re-open attempted: network/DNS/timeout fetch failure. Kept listed; not retried. | 2026-12-26 listed re-open sample: Re-open 2026-12-26 fetch failed (network/DNS/timeout, no HTTP status). Keep listed; check whether OpenDoor moved. Identity/category evidence only — never proof of facilities, coverage, or eligibility.",
    "purpose": "Spending-transparency search, not a general open-data catalog; KyGovMaps GIS portal named in search without a captured URL - re-verify before use. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
   },
@@ -754,6 +754,86 @@
     "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
     "evidence": "Official domain evidenced in browser.search results/directories for this organization; direct fetch returned HTTP no response (bot/Cloudflare block), so not upgraded."
    }
+  },
+  {
+   "id": "beacon2-ky-nami-kentucky",
+   "state": "KY",
+   "state_fips": "21",
+   "category": "recovery",
+   "name": "NAMI Kentucky",
+   "url": "http://www.namiky.org",
+   "domain": "www.namiky.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; NAMI state list",
+   "verification_level": "listed",
+   "notes": "NAMI state list | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (recovery) — NAMI Kentucky",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-ky-the-arc-of-kentucky",
+   "state": "KY",
+   "state_fips": "21",
+   "category": "disability",
+   "name": "The Arc of Kentucky",
+   "url": "https://www.arcofky.org",
+   "domain": "www.arcofky.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; www.arcofky.org in Arc brochure snippet",
+   "verification_level": "listed",
+   "notes": "www.arcofky.org in Arc brochure snippet | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (disability) — The Arc of Kentucky",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-ky-kentucky-head-start-association",
+   "state": "KY",
+   "state_fips": "21",
+   "category": "childcare",
+   "name": "Kentucky Head Start Association",
+   "url": "https://www.headstartky.org",
+   "domain": "www.headstartky.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; STN directory (2026 lists facebook; domain earlier)",
+   "verification_level": "listed",
+   "notes": "STN directory (2026 lists facebook; domain earlier) | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (childcare) — Kentucky Head Start Association",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-ky-jewish-community-of-louisville",
+   "state": "KY",
+   "state_fips": "21",
+   "category": "faith_community",
+   "name": "Jewish Community of Louisville",
+   "url": "https://www.jewishlouisville.org",
+   "domain": "www.jewishlouisville.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; JFNA directory",
+   "verification_level": "listed",
+   "notes": "JFNA directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Jewish Community of Louisville",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-ky-cair-kentucky",
+   "state": "KY",
+   "state_fips": "21",
+   "category": "faith_community",
+   "name": "CAIR Kentucky",
+   "url": "https://cairkentucky.com",
+   "domain": "cairkentucky.com",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; CAIR chapters directory",
+   "verification_level": "listed",
+   "notes": "CAIR chapters directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — CAIR Kentucky",
+   "address": null,
+   "as_of": "2026-12-26"
   }
  ]
 }

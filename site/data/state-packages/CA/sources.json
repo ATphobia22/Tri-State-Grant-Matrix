@@ -2,13 +2,13 @@
  "schema": "icare.state_package.sources.v1",
  "state_code": "CA",
  "state_fips": "06",
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 58,
+ "count": 63,
  "verification_counts": {
   "connected": 3,
-  "human_verified": 48,
-  "listed": 7
+  "human_verified": 50,
+  "listed": 10
  },
  "sources": [
   {
@@ -718,12 +718,12 @@
    "domain": "feedoc.org",
    "official": false,
    "discovered_via": "browser.search + California CDSS / CA Association of Food Banks member directory route + official site fetch 2026-12-25",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Official domain identified via browser.search/directory route; direct fetch 2026-12-25 returned HTTP 403 (bot check) — directory/search evidence only, not read in full. | Public/official beacon only; no services, hours, or eligibility asserted — verify at official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "verified_live_date": "2026-12-26",
+   "verification_level": "human_verified",
+   "notes": "Official domain identified via browser.search/directory route; direct fetch 2026-12-25 returned HTTP 403 (bot check) — directory/search evidence only, not read in full. | Public/official beacon only; no services, hours, or eligibility asserted — verify at official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate. | 2026-12-26 listed re-open sample: Opened 2026-12-26: 'Second Harvest Food Bank of Orange County', food distribution via partner network in Orange County. Identity/category evidence only — never proof of facilities, coverage, or eligibility.",
    "purpose": "Community beacon (food bank) — Second Harvest Food Bank of Orange County",
    "address": null,
-   "as_of": "2026-12-25",
+   "as_of": "2026-12-26",
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
@@ -1028,6 +1028,93 @@
     "verifier": "agent-review",
     "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
     "evidence": "Opened official site 2026-12-25 (HTTP 200); page title: \"EMPOWERING YOUTH TO REACH THEIR FULL POTENTIAL | Big Brothers Big Sisters of Greater Los Angeles\" — identity/category match."
+   }
+  },
+  {
+   "id": "beacon2-ca-nami-california",
+   "state": "CA",
+   "state_fips": "06",
+   "category": "recovery",
+   "name": "NAMI California",
+   "url": "https://namica.org/",
+   "domain": "namica.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; NAMI affiliate directory state office website",
+   "verification_level": "listed",
+   "notes": "NAMI affiliate directory state office website | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (recovery) — NAMI California",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-ca-head-start-california",
+   "state": "CA",
+   "state_fips": "06",
+   "category": "childcare",
+   "name": "Head Start California",
+   "url": "https://headstartca.org",
+   "domain": "headstartca.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; GuideStar website headstartca.org",
+   "verification_level": "listed",
+   "notes": "GuideStar website headstartca.org | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (childcare) — Head Start California",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-ca-jewish-federation-of-greater-los-angeles",
+   "state": "CA",
+   "state_fips": "06",
+   "category": "faith_community",
+   "name": "Jewish Federation of Greater Los Angeles",
+   "url": "https://www.jewishla.org",
+   "domain": "www.jewishla.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; JFNA directory",
+   "verification_level": "listed",
+   "notes": "JFNA directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Jewish Federation of Greater Los Angeles",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-ca-cair-california",
+   "state": "CA",
+   "state_fips": "06",
+   "category": "faith_community",
+   "name": "CAIR California",
+   "url": "https://ca.cair.com",
+   "domain": "ca.cair.com",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; CAIR chapters directory",
+   "verification_level": "listed",
+   "notes": "CAIR chapters directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — CAIR California",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-ca-salam-islamic-center",
+   "state": "CA",
+   "state_fips": "06",
+   "category": "faith_community",
+   "name": "SALAM Islamic Center",
+   "url": "https://salamcenter.org/",
+   "domain": "salamcenter.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; listing website",
+   "verification_level": "human_verified",
+   "notes": "Official homepage opened 2026-12-26: SALAM Islamic Center, mosque & community center Sacramento | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — SALAM Islamic Center",
+   "address": null,
+   "as_of": "2026-12-26",
+   "verified_live_date": "2026-12-26",
+   "verification": {
+    "verified_at": "2026-12-26",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official homepage opened 2026-12-26: SALAM Islamic Center, mosque & community center Sacramento"
    }
   }
  ]

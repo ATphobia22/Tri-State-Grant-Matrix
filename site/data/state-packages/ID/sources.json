@@ -2,13 +2,14 @@
  "schema": "icare.state_package.sources.v1",
  "state_code": "ID",
  "state_fips": "16",
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 39,
+ "count": 42,
  "verification_counts": {
   "connected": 3,
   "unavailable": 1,
-  "human_verified": 35
+  "human_verified": 37,
+  "listed": 1
  },
  "sources": [
   {
@@ -600,6 +601,68 @@
     "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
     "evidence": "Opened official site: mission to inspire/empower young people; Ada County clubs"
    }
+  },
+  {
+   "id": "beacon2-id-nami-idaho",
+   "state": "ID",
+   "state_fips": "16",
+   "category": "recovery",
+   "name": "NAMI Idaho",
+   "url": "http://idahonami.org",
+   "domain": "idahonami.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; CONFLICT namiidaho.org also seen; verify",
+   "verification_level": "human_verified",
+   "notes": "Official homepage opened 2026-12-26: Welcome to NAMI Idaho (resolves idahonami.org vs namiidaho.org; assets on namiidaho.org) | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (recovery) — NAMI Idaho",
+   "address": null,
+   "as_of": "2026-12-26",
+   "verified_live_date": "2026-12-26",
+   "verification": {
+    "verified_at": "2026-12-26",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official homepage opened 2026-12-26: Welcome to NAMI Idaho (resolves idahonami.org vs namiidaho.org; assets on namiidaho.org)"
+   }
+  },
+  {
+   "id": "beacon2-id-idaho-head-start-association",
+   "state": "ID",
+   "state_fips": "16",
+   "category": "childcare",
+   "name": "Idaho Head Start Association",
+   "url": "https://www.idahohsa.org/",
+   "domain": "www.idahohsa.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; official site in search",
+   "verification_level": "human_verified",
+   "notes": "Official homepage opened 2026-12-26: Idaho Head Start Association, Head Start/Early Head Start programs | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (childcare) — Idaho Head Start Association",
+   "address": null,
+   "as_of": "2026-12-26",
+   "verified_live_date": "2026-12-26",
+   "verification": {
+    "verified_at": "2026-12-26",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official homepage opened 2026-12-26: Idaho Head Start Association, Head Start/Early Head Start programs"
+   }
+  },
+  {
+   "id": "beacon2-id-hare-krishna-temple-boise",
+   "state": "ID",
+   "state_fips": "16",
+   "category": "faith_community",
+   "name": "Hare Krishna Temple, Boise",
+   "url": "http://newbiharvan.com/default.aspx",
+   "domain": "newbiharvan.com",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; temple directory listing",
+   "verification_level": "listed",
+   "notes": "temple directory listing | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Hare Krishna Temple, Boise",
+   "address": null,
+   "as_of": "2026-12-26"
   }
  ]
 }

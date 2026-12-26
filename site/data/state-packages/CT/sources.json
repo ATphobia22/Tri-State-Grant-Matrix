@@ -2,12 +2,13 @@
  "schema": "icare.state_package.sources.v1",
  "state_code": "CT",
  "state_fips": "09",
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 37,
+ "count": 40,
  "verification_counts": {
   "human_verified": 36,
-  "connected": 1
+  "connected": 1,
+  "listed": 3
  },
  "sources": [
   {
@@ -837,6 +838,54 @@
     "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
     "evidence": "Fetched official homepage 2026-12-25; page title 'Wakeman Boys & Girls Club of Fairfield and Bridgeport' confirms identity and category."
    }
+  },
+  {
+   "id": "beacon2-ct-nami-connecticut",
+   "state": "CT",
+   "state_fips": "09",
+   "category": "recovery",
+   "name": "NAMI Connecticut",
+   "url": "https://www.namict.org",
+   "domain": "www.namict.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; NAMI state list www.namict.org",
+   "verification_level": "listed",
+   "notes": "NAMI state list www.namict.org | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (recovery) — NAMI Connecticut",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-ct-connecticut-head-start-association",
+   "state": "CT",
+   "state_fips": "09",
+   "category": "childcare",
+   "name": "Connecticut Head Start Association",
+   "url": "https://ctheadstart.org/find-a-program/",
+   "domain": "ctheadstart.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; find-a-program locator URL in snippet",
+   "verification_level": "listed",
+   "notes": "find-a-program locator URL in snippet | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (childcare) — Connecticut Head Start Association",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-ct-cair-connecticut",
+   "state": "CT",
+   "state_fips": "09",
+   "category": "faith_community",
+   "name": "CAIR Connecticut",
+   "url": "https://cair-ct.com",
+   "domain": "cair-ct.com",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; CAIR chapters directory",
+   "verification_level": "listed",
+   "notes": "CAIR chapters directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — CAIR Connecticut",
+   "address": null,
+   "as_of": "2026-12-26"
   }
  ]
 }

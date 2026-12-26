@@ -2,13 +2,13 @@
  "schema": "icare.state_package.sources.v1",
  "state_code": "GA",
  "state_fips": "13",
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 34,
+ "count": 39,
  "verification_counts": {
   "connected": 1,
   "human_verified": 30,
-  "listed": 3
+  "listed": 8
  },
  "sources": [
   {
@@ -745,6 +745,86 @@
     "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
     "evidence": "Official page loaded (HTTP 200); page title: 'YWCA Greater Atlanta | Advocacy | Social Justice | Education' confirms identity/category."
    }
+  },
+  {
+   "id": "beacon2-ga-nami-georgia",
+   "state": "GA",
+   "state_fips": "13",
+   "category": "recovery",
+   "name": "NAMI Georgia",
+   "url": "http://www.namiga.org/",
+   "domain": "www.namiga.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; NAMI state list",
+   "verification_level": "listed",
+   "notes": "NAMI state list | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (recovery) — NAMI Georgia",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-ga-the-arc-of-georgia",
+   "state": "GA",
+   "state_fips": "13",
+   "category": "disability",
+   "name": "The Arc of Georgia",
+   "url": "https://www.thearcofgeorgia.org",
+   "domain": "www.thearcofgeorgia.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; Georgia ADA office snippet www.thearcofgeorgia.org",
+   "verification_level": "listed",
+   "notes": "Georgia ADA office snippet www.thearcofgeorgia.org | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (disability) — The Arc of Georgia",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-ga-georgia-head-start-association",
+   "state": "GA",
+   "state_fips": "13",
+   "category": "childcare",
+   "name": "Georgia Head Start Association",
+   "url": "https://www.georgiaheadstart.org",
+   "domain": "www.georgiaheadstart.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; STN directory",
+   "verification_level": "listed",
+   "notes": "STN directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (childcare) — Georgia Head Start Association",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-ga-jewish-federation-of-greater-atlanta",
+   "state": "GA",
+   "state_fips": "13",
+   "category": "faith_community",
+   "name": "Jewish Federation of Greater Atlanta",
+   "url": "https://www.jewishatlanta.org",
+   "domain": "www.jewishatlanta.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; JFNA directory",
+   "verification_level": "listed",
+   "notes": "JFNA directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Jewish Federation of Greater Atlanta",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-ga-cair-georgia",
+   "state": "GA",
+   "state_fips": "13",
+   "category": "faith_community",
+   "name": "CAIR Georgia",
+   "url": "https://cairgeorgia.com",
+   "domain": "cairgeorgia.com",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; CAIR chapters directory",
+   "verification_level": "listed",
+   "notes": "CAIR chapters directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — CAIR Georgia",
+   "address": null,
+   "as_of": "2026-12-26"
   }
  ]
 }
