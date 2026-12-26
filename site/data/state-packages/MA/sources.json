@@ -3,11 +3,11 @@
  "state_code": "MA",
  "state_fips": "25",
  "as_of": "2026-12-25",
- "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 18,
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only \u2014 never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "count": 22,
  "verification_counts": {
-  "human_verified": 14,
-  "listed": 4
+  "human_verified": 16,
+  "listed": 6
  },
  "sources": [
   {
@@ -15,7 +15,7 @@
    "state": "MA",
    "state_fips": "25",
    "category": "grants_spoc",
-   "name": "Massachusetts — Locating a Grant Posting (COMMBUYS public view)",
+   "name": "Massachusetts \u2014 Locating a Grant Posting (COMMBUYS public view)",
    "url": "https://www.mass.gov/info-details/locating-a-grant-posting-public-view",
    "domain": "mass.gov",
    "official": true,
@@ -26,7 +26,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Locating a Grant Posting (Public View) | Mass.gov; COMMBUYS grants"
    },
    "purpose": "Discretionary state grant postings are posted through COMMBUYS. EEA Grants Management System covers EEA agencies only, not statewide.",
@@ -48,7 +48,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "MEMA Contact Information and Staff Directory; Massachusetts Emergency Management Agency"
    },
    "purpose": "MEMA contact/staff directory entry on Mass.gov.",
@@ -70,7 +70,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Executive Office of Housing and Livable Communities | Mass.gov"
    },
    "purpose": "CDBG/community development. MassHousing is the separate housing finance agency.",
@@ -92,7 +92,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Massachusetts Department of Transportation | Mass.gov"
    },
    "purpose": "transportation",
@@ -110,14 +110,14 @@
    "discovered_via": "browser.search + ECOS/EPA pointer",
    "verified_live_date": "2026-12-25",
    "verification_level": "human_verified",
-   "notes": "Environment/water; SRF-related water funding via MassDEP/Massachusetts Clean Water Trust — verify program page before use.",
+   "notes": "Environment/water; SRF-related water funding via MassDEP/Massachusetts Clean Water Trust \u2014 verify program page before use.",
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Massachusetts Department of Environmental Protection | Mass.gov"
    },
-   "purpose": "Environment/water; SRF-related water funding via MassDEP/Massachusetts Clean Water Trust — verify program page before use.",
+   "purpose": "Environment/water; SRF-related water funding via MassDEP/Massachusetts Clean Water Trust \u2014 verify program page before use.",
    "as_of": "2026-12-25"
   },
   {
@@ -136,7 +136,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Massachusetts Department of Agricultural Resources"
    },
    "purpose": "agriculture",
@@ -158,7 +158,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Massachusetts Department of Elementary and Secondary Education"
    },
    "purpose": "education",
@@ -180,7 +180,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Executive Office of Health and Human Services (Massachusetts EOHHS)"
    },
    "purpose": "health_human_services",
@@ -202,7 +202,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Massachusetts Office of Business Development | Mass.gov"
    },
    "purpose": "Within Executive Office of Economic Development.",
@@ -224,7 +224,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Massachusetts Board of Library Commissioners - MBLC"
    },
    "purpose": "State library agency.",
@@ -246,7 +246,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Massachusetts Department of Energy Resources (DOER)"
    },
    "purpose": "State energy office.",
@@ -268,7 +268,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Massachusetts Broadband Institute | MBI"
    },
    "purpose": "Division of Massachusetts Technology Collaborative; BEAD administrator. Non-.gov domain.",
@@ -279,7 +279,7 @@
    "state": "MA",
    "state_fips": "25",
    "category": "governor_legislature",
-   "name": "Office of the Governor — Massachusetts (Mass.gov org page)",
+   "name": "Office of the Governor \u2014 Massachusetts (Mass.gov org page)",
    "url": "https://www.mass.gov/orgs/governor-maura-healey-and-lt-governor-kim-driscoll",
    "domain": "mass.gov",
    "official": true,
@@ -290,7 +290,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Governor Maura Healey and Lt. Governor Kim Driscoll | Mass.gov"
    },
    "purpose": "Org-page slug names current officeholders and may change. Legislature: malegislature.gov.",
@@ -312,7 +312,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Massachusetts Data Hub"
    },
    "purpose": "Statewide data catalog.",
@@ -331,7 +331,7 @@
    "discovered_via": "National Council of Nonprofits state-association directory (councilofnonprofits.org/find-your-state-association), opened/read 2026-12-25",
    "verified_live_date": null,
    "verification_level": "listed",
-   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified.",
+   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified. | 2026-12-25 completion pass: browser.open returned HTTP 429 rate-limit this pass; page not opened/confirmed, so kept listed (not retried).",
    "purpose": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified.",
    "as_of": "2026-12-25"
   },
@@ -348,7 +348,7 @@
    "discovered_via": "USDA NIFA Land-grant University Website Directory (Extension filter), opened/read 2026-12-25; supplementary state extension lists in search results",
    "verified_live_date": null,
    "verification_level": "listed",
-   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass.",
+   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass. | 2026-12-25 completion pass: browser.open returned HTTP 429 rate-limit this pass; page not opened/confirmed, so kept listed (not retried).",
    "purpose": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass.",
    "as_of": "2026-12-25"
   },
@@ -363,9 +363,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "APLU Members page (aplu.org/members), opened/read 2026-12-25; land-grant institution gateway",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted. | 2026-12-25 completion pass: Opened; title/heading \"UMass Amherst\", university research/teaching content.",
    "purpose": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted.",
    "as_of": "2026-12-25"
   },
@@ -375,15 +375,79 @@
    "name": "United Way of Massachusetts Bay",
    "url": "https://unitedwaymassbay.org/",
    "official": false,
-   "verification_level": "listed",
+   "verification_level": "human_verified",
    "discovered_via": "browser.search 2026-12-25 (official site in results; not opened)",
-   "notes": "Eastern Massachusetts United Way. Listed only.",
+   "notes": "Eastern Massachusetts United Way. Listed only. | 2026-12-25 completion pass: Opened; title \"Home - United Way of Massachusetts Bay\".",
    "state": "MA",
    "state_fips": "25",
    "domain": "unitedwaymassbay.org",
    "sector": "nonprofit_edu",
-   "verified_live_date": null,
+   "verified_live_date": "2026-12-25",
    "purpose": "Eastern Massachusetts United Way. Listed only.",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-ma-211-mass211-mass-2-1-1",
+   "state": "MA",
+   "state_fips": "25",
+   "category": "211",
+   "name": "Mass211 (Mass 2-1-1)",
+   "url": "https://mass211.org/",
+   "domain": "mass211.org",
+   "official": false,
+   "discovered_via": "mass.gov official directories (MEMA 2-1-1, options counseling)",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. mass.gov MEMA page snippet: Mass 2-1-1 created/staffed by United Way, 24/7, Commonwealth primary telephone information call center, links mass211.org. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "211",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-ma-food-bank-the-greater-boston-food-bank",
+   "state": "MA",
+   "state_fips": "25",
+   "category": "food_bank",
+   "name": "The Greater Boston Food Bank",
+   "url": "https://www.gbfb.org/need-food/",
+   "domain": "www.gbfb.org",
+   "official": false,
+   "discovered_via": "mass.gov official directories (MEMA 2-1-1, options counseling)",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Snippet: need-food network of 600+ agencies across 9 counties/190 towns in Eastern Massachusetts (regional scope, not statewide). Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "food_bank",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-ma-legal-aid-massachusetts-legal-assistance-corporation",
+   "state": "MA",
+   "state_fips": "25",
+   "category": "legal_aid",
+   "name": "Massachusetts Legal Assistance Corporation",
+   "url": "https://mlac.org/help/",
+   "domain": "mlac.org",
+   "official": false,
+   "discovered_via": "mass.gov official directories (MEMA 2-1-1, options counseling)",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Snippet: largest funder of Massachusetts civil legal aid; help page directories to regional organizations (MLAC itself does not give advice). Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "legal_aid",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-ma-aging-adrc-massoptions-adrc-options-counseling-mass-gov",
+   "state": "MA",
+   "state_fips": "25",
+   "category": "aging_adrc",
+   "name": "MassOptions / ADRC Options Counseling (Mass.gov)",
+   "url": "https://www.mass.gov/info-details/options-counseling",
+   "domain": "www.mass.gov",
+   "official": true,
+   "discovered_via": "mass.gov official directories (MEMA 2-1-1, options counseling)",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Snippet: official front door to Aging & Disability Resource Centers / Aging Services Access Points options counseling. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "aging_adrc",
    "as_of": "2026-12-25"
   }
  ]

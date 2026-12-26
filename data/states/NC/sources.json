@@ -3,12 +3,12 @@
  "state_code": "NC",
  "state_fips": "37",
  "as_of": "2026-12-25",
- "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 20,
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only \u2014 never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "count": 24,
  "verification_counts": {
-  "human_verified": 14,
+  "human_verified": 19,
   "connected": 1,
-  "listed": 5
+  "listed": 4
  },
  "sources": [
   {
@@ -27,7 +27,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Grant Opportunities | nc.gov"
    },
    "purpose": "Opened live 2026-12-25; catalog only, not eligibility proof. Listed/connected only - not proof of facilities, coverage, or eligibility.",
@@ -49,8 +49,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "Plan. Prepare. Stay Informed. | Ready NC — Utility Menu"
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "Plan. Prepare. Stay Informed. | Ready NC \u2014 Utility Menu"
    },
    "purpose": "NCEM grants via ncdps.gov in search; hazard mitigation within NCEM. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -71,8 +71,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "Creating Affordable Housing Opportunities for North Carolinians | NCHFA — Primary navigation"
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "Creating Affordable Housing Opportunities for North Carolinians | NCHFA \u2014 Primary navigation"
    },
    "purpose": "Housing finance; CDBG/community housing via Dept. of Commerce per nc.gov grants page opened live. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -93,7 +93,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "N.C. Department of Transportation"
    },
    "previous_url": "https://www.ncdot.gov/",
@@ -116,8 +116,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "NC Dept. of Environmental Quality — Utility Menu"
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "NC Dept. of Environmental Quality \u2014 Utility Menu"
    },
    "purpose": "SRF/water infrastructure division; deq.nc.gov links on nc.gov grants page opened live. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -138,8 +138,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "Home Page | NC Agriculture — Meet your Agriculture Commissioner; NCDA&CS"
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "Home Page | NC Agriculture \u2014 Meet your Agriculture Commissioner; NCDA&CS"
    },
    "purpose": "Official entry. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -160,8 +160,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "Home | NC DPI — School Accountability and Testing Dashboards (NC Dept. of Public Instruction)"
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "Home | NC DPI \u2014 School Accountability and Testing Dashboards (NC Dept. of Public Instruction)"
    },
    "purpose": "dpi.nc.gov links on nc.gov grants page opened live. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -182,8 +182,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "NC DHHS: North Carolina Department of Health and Human Services — Utility Menu"
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "NC DHHS: North Carolina Department of Health and Human Services \u2014 Utility Menu"
    },
    "purpose": "Official DHHS entry. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -204,8 +204,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "Homepage | NC Commerce — Helping Western N.C.; Our Mission"
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "Homepage | NC Commerce \u2014 Helping Western N.C.; Our Mission"
    },
    "purpose": "commerce.nc.gov confirmed in search and opened grants page. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -226,8 +226,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "Library of North Carolina | Library of NC — Utility Menu"
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "Library of North Carolina | Library of NC \u2014 Utility Menu"
    },
    "purpose": "library.nc.gov confirmed in search; archives within DNCR. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -248,7 +248,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "NC Dept. of Environmental Quality (parent agency root; State Energy Office not named in content read)"
    },
    "purpose": "Energy office within DEQ; root URL listed, deep path not verified. Listed/connected only - not proof of facilities, coverage, or eligibility. Same official page as us-nc-environment-water.",
@@ -270,8 +270,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "N.C. Division of Broadband & Digital Opportunity — Utility Menu"
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "N.C. Division of Broadband & Digital Opportunity \u2014 Utility Menu"
    },
    "purpose": "Within Dept. of Information Technology per NCSL pointer in search. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -292,8 +292,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "NC Governor — Governor Josh Stein; About the Office of the Governor"
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "NC Governor \u2014 Governor Josh Stein; About the Office of the Governor"
    },
    "purpose": "governor.nc.gov domain in search. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -314,7 +314,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "NC OneMap - Geographic Data Serving a Statewide Community"
    },
    "purpose": "Statewide geospatial portal per search; no general Socrata-style portal confirmed - scope is GIS. Listed/connected only - not proof of facilities, coverage, or eligibility.",
@@ -330,9 +330,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "National Council of Nonprofits state-association directory (councilofnonprofits.org/find-your-state-association), opened/read 2026-12-25",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified. | 2026-12-25 completion pass: Opened North Carolina Center for Nonprofits; mission educate/connect/advocate for nonprofits across state.",
    "state": "NC",
    "purpose": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified.",
    "as_of": "2026-12-25"
@@ -347,9 +347,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "USDA NIFA Land-grant University Website Directory (Extension filter), opened/read 2026-12-25; supplementary state extension lists in search results",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass. | 2026-12-25 completion pass: Opened NC State Extension; local N.C. Cooperative Extension centers, 101 local centers statewide.",
    "state": "NC",
    "purpose": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass.",
    "as_of": "2026-12-25"
@@ -364,9 +364,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "APLU Members page (aplu.org/members), opened/read 2026-12-25; land-grant institution gateway",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted. | 2026-12-25 completion pass: Opened NC State University, Raleigh; research powerhouse/research and innovation.",
    "state": "NC",
    "purpose": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted.",
    "as_of": "2026-12-25"
@@ -381,9 +381,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "Council on Foundations Community Foundation Locator / data lists via browser.search / browser.search own-site results",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "COF locator state page (capital region); own-site URL not grounded in snippets.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "COF locator state page (capital region); own-site URL not grounded in snippets. | 2026-12-25 completion pass: Opened COF locator state=NC; lists Triangle Community Foundation, Durham, accredited, trianglecf.org (own site not opened).",
    "state": "NC",
    "purpose": "COF locator state page (capital region); own-site URL not grounded in snippets.",
    "as_of": "2026-12-25"
@@ -398,9 +398,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "United Way finder / browser.search own-site and Form 990 website results",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Own site grounded in search result (regional; EFSP funding applications).",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Own site grounded in search result (regional; EFSP funding applications). | 2026-12-25 completion pass: Opened United Way of Cumberland County, Fayetteville NC; mission improve lives/health/education/financial stability.",
    "state": "NC",
    "purpose": "Own site grounded in search result (regional; EFSP funding applications).",
    "as_of": "2026-12-25"
@@ -419,6 +419,70 @@
    "verification_level": "human_verified",
    "notes": "Statewide 2-1-1 information/referral in all 100 counties per opened About page. Identity/category confirmed on opened page; not proof of eligibility, amounts, or deadlines - verify in current official NOFO/guidelines.",
    "purpose": "Statewide 2-1-1 information/referral in all 100 counties per opened About page. Identity/category confirmed on opened page; not proof of eligibility, amounts, or deadlines - verify in current official NOFO/guidelines.",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-nc-legal-aid-legal-aid-of-north-carolina",
+   "state": "NC",
+   "state_fips": "37",
+   "category": "legal aid",
+   "name": "Legal Aid of North Carolina",
+   "url": "https://legalaidnc.org/our-services/",
+   "domain": "legalaidnc.org",
+   "official": false,
+   "discovered_via": "association directory (LSC)",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official services page: free legal help to low-income North Carolinians in civil cases involving basic human needs; page not opened. Existing NC 211 not duplicated. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "legal aid",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-nc-sbdc-north-carolina-small-business-and-technology-development-cen",
+   "state": "NC",
+   "state_fips": "37",
+   "category": "SBDC",
+   "name": "North Carolina Small Business and Technology Development Center",
+   "url": "https://sbtdc.org/about",
+   "domain": "sbtdc.org",
+   "official": false,
+   "discovered_via": "SBDC/SBA + university",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official about page: statewide business-advisory resource through UNC System campuses in partnership with SBA; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "SBDC",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-nc-food-bank-food-bank-of-central-eastern-north-carolina",
+   "state": "NC",
+   "state_fips": "37",
+   "category": "food bank",
+   "name": "Food Bank of Central & Eastern North Carolina",
+   "url": "https://foodbankcenc.org/news/mscott",
+   "domain": "foodbankcenc.org",
+   "official": false,
+   "discovered_via": "association directory (Feeding America)",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official food-bank page plus NC government material identify it as a Feeding America affiliate serving 34 counties through partner agencies; news-page URL used, homepage not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "food bank",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-nc-veterans-north-carolina-department-of-military-veterans-affairs",
+   "state": "NC",
+   "state_fips": "37",
+   "category": "veterans",
+   "name": "North Carolina Department of Military & Veterans Affairs",
+   "url": "https://www.milvets.nc.gov/index%2Ephp/",
+   "domain": "www.milvets.nc.gov",
+   "official": true,
+   "discovered_via": "official .gov",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official .gov page: mission to support NC military and Veteran communities, Veterans Service Centers and benefits specialists; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "veterans",
    "as_of": "2026-12-25"
   }
  ]

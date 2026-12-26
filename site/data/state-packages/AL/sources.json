@@ -3,11 +3,11 @@
  "state_code": "AL",
  "state_fips": "01",
  "as_of": "2026-12-25",
- "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 19,
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only \u2014 never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "count": 23,
  "verification_counts": {
-  "human_verified": 14,
-  "listed": 5
+  "human_verified": 19,
+  "listed": 4
  },
  "sources": [
   {
@@ -26,8 +26,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "ADECA – Impacting Alabama — Low-Income Home Energy Assistance (LIHEAP)"
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "ADECA \u2013 Impacting Alabama \u2014 Low-Income Home Energy Assistance (LIHEAP)"
    },
    "purpose": "ADECA programs/CDBG/energy/broadband in search; SPOC/clearinghouse routing to verify. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -48,7 +48,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Alabama Emergency Management Agency (EMA)"
    },
    "purpose": "EMA grants portal grants.ema.alabama.gov in search; hazard mitigation within AEMA. Listed/connected only - not proof of facilities, coverage, or eligibility.",
@@ -70,8 +70,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "Home | AHFA — Affordable Housing Means Stronger Communities"
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "Home | AHFA \u2014 Affordable Housing Means Stronger Communities"
    },
    "purpose": "Housing finance; CDBG admin ADECA per programs list in search. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -92,8 +92,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "ALDOT.gov — ALDOT Landing Page"
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "ALDOT.gov \u2014 ALDOT Landing Page"
    },
    "purpose": "Official ALDOT entry. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -114,8 +114,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "Home | Alabama Department of Environmental Management — Utility Menu"
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "Home | Alabama Department of Environmental Management \u2014 Utility Menu"
    },
    "purpose": "ADEM named in search; SRF/water within. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -136,7 +136,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Alabama Agriculture & Industries"
    },
    "purpose": "Official entry. Listed/connected only - not proof of facilities, coverage, or eligibility.",
@@ -158,7 +158,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Alabama State Department of Education - Alabama Achieves - ALSDE"
    },
    "purpose": "Official ALSDE site. Listed/connected only - not proof of facilities, coverage, or eligibility.",
@@ -180,8 +180,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "Alabama Department of Public Health (ADPH) — Newsroom"
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "Alabama Department of Public Health (ADPH) \u2014 Newsroom"
    },
    "purpose": "ADPH data pages in search; Human Resources separate dhr.alabama.gov. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -202,8 +202,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "Made in Alabama - Alabama Department of Commerce — Data: Alabama’s outdoor recreation accounted for $7.3B in economic activity, 73,180 jobs in 2025"
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "Made in Alabama - Alabama Department of Commerce \u2014 Data: Alabama\u2019s outdoor recreation accounted for $7.3B in economic activity, 73,180 jobs in 2025"
    },
    "purpose": "Official commerce entry. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -220,7 +220,7 @@
    "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
    "verified_live_date": "2026-12-25",
    "verification_level": "listed",
-   "notes": "Archives separate archives.alabama.gov - verify. Listed/connected only - not proof of facilities, coverage, or eligibility. [2026-12-25 verify: registered URL dead; candidate canonical https://statelibrary.alabama.gov not yet opened/verified.]",
+   "notes": "Archives separate archives.alabama.gov - verify. Listed/connected only - not proof of facilities, coverage, or eligibility. [2026-12-25 verify: registered URL dead; candidate canonical https://statelibrary.alabama.gov not yet opened/verified.] | 2026-12-25 completion pass: Registered apls.alabama.gov failed to resolve/open; search found official Inform Alabama listing APLS website https://statelibrary.alabama.gov and aplsws2.apls.state.al.us, but correction open was rate-limited (429) so not confirmed/opened in this pass; keep listed.",
    "purpose": "Archives separate archives.alabama.gov - verify. Listed/connected only - not proof of facilities, coverage, or eligibility. [2026-12-25 verify: registered URL dead; candidate canonical https://statelibrary.alabama.gov not yet opened/verified.]",
    "as_of": "2026-12-25"
   },
@@ -240,8 +240,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "ADECA – Impacting Alabama — Low-Income Home Energy Assistance (LIHEAP)"
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "ADECA \u2013 Impacting Alabama \u2014 Low-Income Home Energy Assistance (LIHEAP)"
    },
    "purpose": "Energy programs listed under ADECA in search; root listed. Listed/connected only - not proof of facilities, coverage, or eligibility. Same official page as us-al-grants-spoc.",
    "as_of": "2026-12-25"
@@ -262,8 +262,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "ADECA – Impacting Alabama — Low-Income Home Energy Assistance (LIHEAP)"
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "ADECA \u2013 Impacting Alabama \u2014 Low-Income Home Energy Assistance (LIHEAP)"
    },
    "purpose": "Broadband/BEAD programs under ADECA in search; root listed. Listed/connected only - not proof of facilities, coverage, or eligibility. Same official page as us-al-grants-spoc.",
    "as_of": "2026-12-25"
@@ -284,8 +284,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "The Office of Alabama Governor — Newsroom (governor.alabama.gov)"
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "The Office of Alabama Governor \u2014 Newsroom (governor.alabama.gov)"
    },
    "purpose": "Governor entry. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -306,7 +306,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "State of Alabama - Open.alabama.gov"
    },
    "purpose": "Cited in portal directories in search; verify current scope/live status. Listed/connected only - not proof of facilities, coverage, or eligibility.",
@@ -322,9 +322,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "National Council of Nonprofits state-association directory (councilofnonprofits.org/find-your-state-association), opened/read 2026-12-25",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified. | 2026-12-25 completion pass: Opened title 'Alabama Association of Nonprofits | AAN'; page discusses AAN member survey, nonprofit funding/advocacy.",
    "state": "AL",
    "purpose": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified.",
    "as_of": "2026-12-25"
@@ -339,9 +339,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "USDA NIFA Land-grant University Website Directory (Extension filter), opened/read 2026-12-25; supplementary state extension lists in search results",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass. | 2026-12-25 completion pass: Opened title 'Alabama Cooperative Extension System'; text: primary outreach for land-grant mission of Alabama A&M and Auburn, partners in every county.",
    "state": "AL",
    "purpose": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass.",
    "as_of": "2026-12-25"
@@ -356,9 +356,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "APLU Members page (aplu.org/members), opened/read 2026-12-25; land-grant institution gateway",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted. | 2026-12-25 completion pass: Opened 'Auburn University Homepage'; research and land-grant extension sections confirm university gateway.",
    "state": "AL",
    "purpose": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted.",
    "as_of": "2026-12-25"
@@ -373,9 +373,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "Council on Foundations Community Foundation Locator / data lists via browser.search / browser.search own-site results",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "COF locator state page (Montgomery); foundation own-site URL not grounded in snippets, locator used, not guessed.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "COF locator state page (Montgomery); foundation own-site URL not grounded in snippets, locator used, not guessed. | 2026-12-25 completion pass: Opened COF Community Foundation Locator state=AL; lists Central Alabama Community Foundation, Inc., Montgomery, with cacfinfo.org link (own site not opened).",
    "state": "AL",
    "purpose": "COF locator state page (Montgomery); foundation own-site URL not grounded in snippets, locator used, not guessed.",
    "as_of": "2026-12-25"
@@ -394,6 +394,70 @@
    "verification_level": "human_verified",
    "notes": "Statewide 2-1-1 information/referral; referral only, no direct services per opened FAQ. Identity/category confirmed on opened page; not proof of eligibility, amounts, or deadlines - verify in current official NOFO/guidelines.",
    "purpose": "Statewide 2-1-1 information/referral; referral only, no direct services per opened FAQ. Identity/category confirmed on opened page; not proof of eligibility, amounts, or deadlines - verify in current official NOFO/guidelines.",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-al-food-bank-feeding-alabama",
+   "state": "AL",
+   "state_fips": "01",
+   "category": "food bank",
+   "name": "Feeding Alabama",
+   "url": "https://Alfoodbanks.org/",
+   "domain": "Alfoodbanks.org",
+   "official": false,
+   "discovered_via": "association directory (Feeding America)",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Search result: unites four Feeding America member food banks and four affiliated food banks across all 67 Alabama counties; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "food bank",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-al-legal-aid-legal-services-alabama",
+   "state": "AL",
+   "state_fips": "01",
+   "category": "legal aid",
+   "name": "Legal Services Alabama",
+   "url": "https://legalservicesalabama.org/",
+   "domain": "legalservicesalabama.org",
+   "official": false,
+   "discovered_via": "association directory (LSC)",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened page: provides civil legal aid / free civil legal advocacy to low-income Alabamians; funded in part by Legal Services Corporation. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "legal aid",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-al-sbdc-alabama-small-business-development-center-network",
+   "state": "AL",
+   "state_fips": "01",
+   "category": "SBDC",
+   "name": "Alabama Small Business Development Center Network",
+   "url": "https://sbdc.ua.edu/",
+   "domain": "sbdc.ua.edu",
+   "official": false,
+   "discovered_via": "SBDC/SBA + university",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "University of Alabama SBDC page describes statewide network assistance, tools, training and education for entrepreneurs; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "SBDC",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-al-aging-alabama-department-of-senior-services",
+   "state": "AL",
+   "state_fips": "01",
+   "category": "aging",
+   "name": "Alabama Department of Senior Services",
+   "url": "https://alabamaageline.gov/about/",
+   "domain": "alabamaageline.gov",
+   "official": true,
+   "discovered_via": "official .gov / ACL aging route",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official .gov about page: cabinet-level agency administering programs for senior citizens, people with disabilities and caregivers, Older Americans Act programs across 67 counties via Area Agencies on Aging, working with ACL; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "aging",
    "as_of": "2026-12-25"
   }
  ]

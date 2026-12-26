@@ -3,12 +3,12 @@
  "state_code": "WI",
  "state_fips": "55",
  "as_of": "2026-12-25",
- "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 17,
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only \u2014 never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "count": 22,
  "verification_counts": {
   "unavailable": 1,
-  "human_verified": 13,
-  "listed": 3
+  "human_verified": 16,
+  "listed": 5
  },
  "sources": [
   {
@@ -23,7 +23,7 @@
    "discovered_via": "OMB/HHS EO 12372 SPOC list (July 2026) + browser.search",
    "verified_live_date": null,
    "verification_level": "unavailable",
-   "notes": "Wisconsin not listed on July 2026 SPOC list (non-participant, no SPOC); no statewide grant listing found - check individual agencies. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "notes": "Wisconsin not listed on July 2026 SPOC list (non-participant, no SPOC); no statewide grant listing found - check individual agencies. Listed/connected only - not proof of verified facilities, coverage, or eligibility. | 2026-12-25 completion pass: Opened/read official HHS EO 12372 SPOC list (July 2026, akaprod-www.hhs.gov PDF): state not listed; list states unlisted states chose not to participate and have no SPOC. Remains unavailable; no non-SPOC alternate added as SPOC.",
    "purpose": "Wisconsin not listed on July 2026 SPOC list (non-participant, no SPOC); no statewide grant listing found - check individual agencies. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
   },
@@ -43,7 +43,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Wisconsin Emergency Management and fits emergency_management category. Identity only, no eligibility assessed."
    },
    "purpose": "Current wem.wi.gov domain (older dma.wi.gov path superseded). Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -65,7 +65,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Wisconsin Housing and Economic Development Authority and fits housing_community category. Identity only, no eligibility assessed."
    },
    "purpose": "State HFA; non-.gov authority domain per NCSHA/HUD listing. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -87,7 +87,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Wisconsin Department of Transportation and fits transportation category. Identity only, no eligibility assessed."
    },
    "purpose": "Homepage URL as returned in search. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -109,7 +109,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Wisconsin Department of Natural Resources and fits environment_water category. Identity only, no eligibility assessed."
    },
    "purpose": "Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -131,7 +131,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Wisconsin Department of Agriculture, Trade and Consumer Protection and fits agriculture category. Identity only, no eligibility assessed."
    },
    "purpose": "Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -153,7 +153,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Wisconsin Department of Public Instruction and fits education category. Identity only, no eligibility assessed."
    },
    "purpose": "Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -175,7 +175,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Wisconsin Department of Health Services and fits health_human_services category. Identity only, no eligibility assessed."
    },
    "purpose": "Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -197,7 +197,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; WEDC About page describes Wisconsin economic development mission/partners; identity/category confirmed."
    },
    "purpose": "Opened live 2026-12-25. Quasi-governmental lead economic development agency; non-.gov domain. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -219,7 +219,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Wisconsin DPI, Libraries and fits library_archives category. Identity only, no eligibility assessed."
    },
    "purpose": "State library function sits in DPI Division for Libraries, Technology, and Community Learning. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -241,7 +241,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Registered root URL fetch failed (network/no-status); search cross-check gave canonical PSC homepage, which was opened and identifies Public Service Commission of Wisconsin with utility/grant content."
    },
    "previous_url": "https://psc.wi.gov",
@@ -264,7 +264,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Wisconsin Broadband Office (PSC), State Broadband Plan and fits broadband category. Identity only, no eligibility assessed."
    },
    "purpose": "WBO housed within PSC per PSC broadband FAQ in search results. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -286,7 +286,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Office of the Governor of Wisconsin and fits governor_legislature category. Identity only, no eligibility assessed."
    },
    "purpose": "Governor entry (incumbent-named domain; will change with administration); legislature at legis.wisconsin.gov. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -308,7 +308,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies GeoData@Wisconsin and fits open_data category. Identity only, no eligibility assessed."
    },
    "purpose": "Geospatial open-data geoportal (UW-Madison/SCO, non-.gov); no general-purpose state open-data portal confirmed in search. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -325,9 +325,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "USDA NIFA Land-grant University Website Directory (Extension filter), opened/read 2026-12-25; supplementary state extension lists in search results",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass. | 2026-12-25 completion pass: Opened/read: 'Extension - University of Wisconsin-Madison', Wisconsin 4-H, program areas across Wisconsin, brings university research to people of Wisconsin.",
    "purpose": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass.",
    "as_of": "2026-12-25"
   },
@@ -342,9 +342,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "APLU Members page (aplu.org/members), opened/read 2026-12-25; land-grant institution gateway",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted. | 2026-12-25 completion pass: Opened/read: wisconsin.edu now branded 'Universities of Wisconsin' (13 universities, $2B research/sponsored research); same URL, name updated from UW System. Gateway.",
    "purpose": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted.",
    "as_of": "2026-12-25"
   },
@@ -359,10 +359,90 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "United Way finder / browser.search own-site and Form 990 website results",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Domain grounded in search result (Madison, capital region). | 2026-12-25 completion pass: Opened/read: 'United Way of Dane County', donations/211/community well-being in Dane County.",
+   "purpose": "Domain grounded in search result (Madison, capital region).",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-wi-211-211-wisconsin",
+   "state": "WI",
+   "state_fips": "55",
+   "category": "211",
+   "name": "211 Wisconsin",
+   "url": "https://211wisconsin.communityos.org/",
+   "domain": "211wisconsin.communityos.org",
+   "official": false,
+   "discovered_via": "foundation/UW finder",
    "verified_live_date": null,
    "verification_level": "listed",
-   "notes": "Domain grounded in search result (Madison, capital region).",
-   "purpose": "Domain grounded in search result (Madison, capital region).",
+   "notes": "Public-private partnership incl. local United Ways, all 72 counties + Native Nations, 24/7; dial 211 / 877-947-2211, text ZIP to 898211 (evers.wi.gov / dhs.wisconsin.gov). Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "211",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-wi-aging-wisconsin-aging-and-disability-resource-centers-adrcs",
+   "state": "WI",
+   "state_fips": "55",
+   "category": "aging",
+   "name": "Wisconsin Aging and Disability Resource Centers (ADRCs)",
+   "url": "https://www.dhs.wisconsin.gov/adrc/index.htm",
+   "domain": "www.dhs.wisconsin.gov",
+   "official": true,
+   "discovered_via": "official .gov",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Unbiased aging/disability information, 844-WIS-ADRC, benefit specialists. Category also covers disability. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "aging",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-wi-food-bank-feeding-wisconsin",
+   "state": "WI",
+   "state_fips": "55",
+   "category": "food bank",
+   "name": "Feeding Wisconsin",
+   "url": "https://www.feedingwi.org/about/",
+   "domain": "www.feedingwi.org",
+   "official": false,
+   "discovered_via": "association directory",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Statewide association of six Feeding America food banks, 1,000+ local programs, all 72 counties (dcf.wisconsin.gov listing). Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "food bank",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-wi-legal-aid-legal-action-of-wisconsin",
+   "state": "WI",
+   "state_fips": "55",
+   "category": "legal aid",
+   "name": "Legal Action of Wisconsin",
+   "url": "https://www.legalaction.org/",
+   "domain": "www.legalaction.org",
+   "official": false,
+   "discovered_via": "official .gov",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Merged with Judicare Jan 1, 2026 for unified statewide legal aid incl. Tribal Nations; 855-947-2529 (dhs.wisconsin.gov / legis.wisconsin.gov listings). Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "legal aid",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-wi-sbdc-wisconsin-sbdc-network",
+   "state": "WI",
+   "state_fips": "55",
+   "category": "SBDC",
+   "name": "Wisconsin SBDC Network",
+   "url": "https://wisconsinsbdc.org/",
+   "domain": "wisconsinsbdc.org",
+   "official": false,
+   "discovered_via": "extension",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Nationally accredited, Universities of Wisconsin campuses, statewide incl. virtual services. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "SBDC",
    "as_of": "2026-12-25"
   }
  ]

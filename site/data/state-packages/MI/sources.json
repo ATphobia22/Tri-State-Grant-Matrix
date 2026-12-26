@@ -3,12 +3,12 @@
  "state_code": "MI",
  "state_fips": "26",
  "as_of": "2026-12-25",
- "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 18,
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only \u2014 never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "count": 23,
  "verification_counts": {
   "unavailable": 1,
-  "human_verified": 4,
-  "listed": 12,
+  "human_verified": 15,
+  "listed": 6,
   "connected": 1
  },
  "sources": [
@@ -24,7 +24,7 @@
    "discovered_via": "OMB/HHS EO 12372 SPOC list (July 2026) + browser.search",
    "verified_live_date": null,
    "verification_level": "unavailable",
-   "notes": "Michigan not listed on July 2026 SPOC list (non-participant, no SPOC); no statewide grant listing found - check individual agencies. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "notes": "Michigan not listed on July 2026 SPOC list (non-participant, no SPOC); no statewide grant listing found - check individual agencies. Listed/connected only - not proof of verified facilities, coverage, or eligibility. | 2026-12-25 completion pass: Opened/read official HHS EO 12372 SPOC list (July 2026, akaprod-www.hhs.gov PDF): state not listed; list states unlisted states chose not to participate and have no SPOC. Remains unavailable; no non-SPOC alternate added as SPOC.",
    "purpose": "Michigan not listed on July 2026 SPOC list (non-participant, no SPOC); no statewide grant listing found - check individual agencies. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
   },
@@ -44,7 +44,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Michigan State Police, Emergency Management and Homeland Security Division and fits emergency_management category. Identity only, no eligibility assessed."
    },
    "purpose": "Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -66,7 +66,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Michigan State Housing Development Authority and fits housing_community category. Identity only, no eligibility assessed."
    },
    "purpose": "Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -88,7 +88,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Michigan Department of Transportation and fits transportation category. Identity only, no eligibility assessed."
    },
    "purpose": "Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -110,7 +110,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Michigan Department of Environment, Great Lakes, and Energy and fits environment_water category. Identity only, no eligibility assessed."
    },
    "purpose": "Also state energy/climate office home. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -128,7 +128,7 @@
    "discovered_via": "NASDA/MASDA pointer + browser.search",
    "verified_live_date": "2026-12-25",
    "verification_level": "listed",
-   "notes": "Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "notes": "Listed/connected only - not proof of verified facilities, coverage, or eligibility. | 2026-12-25 completion pass: browser.open returned upstream 429 rate-limit; request not repeated per instruction, identity/category not read this pass. Kept listed/blocked.",
    "purpose": "Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
   },
@@ -143,8 +143,8 @@
    "official": true,
    "discovered_via": "browser.search (state agency listings)",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "URL from older state listing; re-verify path before program use. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification_level": "human_verified",
+   "notes": "URL from older state listing; re-verify path before program use. Listed/connected only - not proof of verified facilities, coverage, or eligibility. | 2026-12-25 completion pass: Opened/read: 'Michigan Department of Education', State Board of Education, grants, MI School Data (copy crawled 2026-12-08).",
    "purpose": "URL from older state listing; re-verify path before program use. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
   },
@@ -159,8 +159,8 @@
    "official": true,
    "discovered_via": "browser.search",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only - not proof of verified facilities, coverage, or eligibility. | 2026-12-25 completion pass: Opened/read: 'Michigan Department of Health & Human Services', food/cash assistance, Medicaid, MI Bridges.",
    "purpose": "Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
   },
@@ -175,8 +175,8 @@
    "official": true,
    "discovered_via": "browser.search",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Quasi-governmental MEDC; non-.gov official domain per search listings. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification_level": "human_verified",
+   "notes": "Quasi-governmental MEDC; non-.gov official domain per search listings. Listed/connected only - not proof of verified facilities, coverage, or eligibility. | 2026-12-25 completion pass: Opened/read: 'Michigan Economic Development Corporation' (MEDC), business/community economic development funding.",
    "purpose": "Quasi-governmental MEDC; non-.gov official domain per search listings. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
   },
@@ -191,8 +191,8 @@
    "official": true,
    "discovered_via": "browser.search (IMLS/state library lists)",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only - not proof of verified facilities, coverage, or eligibility. | 2026-12-25 completion pass: Opened/read: 'Library of Michigan', serving Michigan since 1828, services for libraries/public, Michigan eLibrary.",
    "purpose": "Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
   },
@@ -207,8 +207,8 @@
    "official": true,
    "discovered_via": "browser.search (PUC directories)",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Energy/utility regulator. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification_level": "human_verified",
+   "notes": "Energy/utility regulator. Listed/connected only - not proof of verified facilities, coverage, or eligibility. | 2026-12-25 completion pass: Opened/read: 'Michigan Public Service Commission', regulator for Michigan energy and utility sectors.",
    "purpose": "Energy/utility regulator. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
   },
@@ -224,7 +224,7 @@
    "discovered_via": "Michigan LEO bureaus/agencies page via browser.search",
    "verified_live_date": "2026-12-25",
    "verification_level": "listed",
-   "notes": "LEO page lists Michigan High Speed Internet Office among its agencies. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "notes": "LEO page lists Michigan High Speed Internet Office among its agencies. Listed/connected only - not proof of verified facilities, coverage, or eligibility. | 2026-12-25 completion pass: browser.open returned upstream 429 rate-limit; request not repeated per instruction, identity/category not read this pass. Kept listed/blocked.",
    "purpose": "LEO page lists Michigan High Speed Internet Office among its agencies. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
   },
@@ -239,8 +239,8 @@
    "official": true,
    "discovered_via": "browser.search (governor website lists)",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Governor entry (incumbent-named path; will change with administration). Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification_level": "human_verified",
+   "notes": "Governor entry (incumbent-named path; will change with administration). Listed/connected only - not proof of verified facilities, coverage, or eligibility. | 2026-12-25 completion pass: Opened/read: 'Governor Gretchen Whitmer', Executive Office of the Governor, contact/executive orders. Note fetched copy crawled 2024-11-08.",
    "purpose": "Governor entry (incumbent-named path; will change with administration). Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
   },
@@ -260,7 +260,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "browser.open blocked by upstream 429 rate limit; not opened, level kept. Search cross-check supports official identity/category, but no human verification claimed."
    },
    "purpose": "Opened live 2026-12-25; portal notes Dec 2026 provider transition, dataset/API URLs changing. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -277,9 +277,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "National Council of Nonprofits state-association directory (councilofnonprofits.org/find-your-state-association), opened/read 2026-12-25",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified. | 2026-12-25 completion pass: Opened/read: 'Michigan Nonprofit Association' homepage title/heading (fetched text thin: name + phone).",
    "purpose": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified.",
    "as_of": "2026-12-25"
   },
@@ -294,9 +294,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "USDA NIFA Land-grant University Website Directory (Extension filter), opened/read 2026-12-25; supplementary state extension lists in search results",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass. | 2026-12-25 completion pass: Opened/read: 'MSU Extension' - 'We're Michigan State University Extension', experts in all 83 counties, USDA cooperative extension footer.",
    "purpose": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass.",
    "as_of": "2026-12-25"
   },
@@ -311,9 +311,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "APLU Members page (aplu.org/members), opened/read 2026-12-25; land-grant institution gateway",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted. | 2026-12-25 completion pass: Opened/read: Michigan State University homepage, 'nation's premier land-grant university', research university; gateway not grants-office page.",
    "purpose": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted.",
    "as_of": "2026-12-25"
   },
@@ -328,10 +328,90 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "Council on Foundations Community Foundation Locator / data lists via browser.search / browser.search own-site results",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Grants page grounded in search result. | 2026-12-25 completion pass: Opened/read: Community Foundation for Southeast Michigan grants page, community grants program for southeast Michigan nonprofits.",
+   "purpose": "Grants page grounded in search result.",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-mi-211-michigan-211",
+   "state": "MI",
+   "state_fips": "26",
+   "category": "211",
+   "name": "Michigan 211",
+   "url": "https://mi211.org/about-2-1-1",
+   "domain": "mi211.org",
+   "official": false,
+   "discovered_via": "official .gov",
    "verified_live_date": null,
    "verification_level": "listed",
-   "notes": "Grants page grounded in search result.",
-   "purpose": "Grants page grounded in search result.",
+   "notes": "Free service, seven regional contact centers, MDHHS partner (michigan.gov listing). Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "211",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-mi-food-bank-food-bank-council-of-michigan",
+   "state": "MI",
+   "state_fips": "26",
+   "category": "food bank",
+   "name": "Food Bank Council of Michigan",
+   "url": "https://www.fbcmich.org/",
+   "domain": "www.fbcmich.org",
+   "official": false,
+   "discovered_via": "association directory",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "State association; 7 Feeding America food banks, all 83 counties. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "food bank",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-mi-legal-aid-michigan-legal-help",
+   "state": "MI",
+   "state_fips": "26",
+   "category": "legal aid",
+   "name": "Michigan Legal Help",
+   "url": "https://michiganlegalhelp.org/about-us",
+   "domain": "michiganlegalhelp.org",
+   "official": false,
+   "discovered_via": "foundation/UW finder",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Free online legal information/tools and Guide to Legal Help triage/referral; not legal advice (courts.michigan.gov / Michigan State Bar Foundation). Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "legal aid",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-mi-sbdc-michigan-sbdc",
+   "state": "MI",
+   "state_fips": "26",
+   "category": "SBDC",
+   "name": "Michigan SBDC",
+   "url": "https://michigansbdc.org/",
+   "domain": "michigansbdc.org",
+   "official": false,
+   "discovered_via": "official .gov",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "No-cost consulting, 10 regional offices, all 83 counties, hosted by Grand Valley State University. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "SBDC",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-mi-veterans-michigan-veterans-affairs-agency-mvaa",
+   "state": "MI",
+   "state_fips": "26",
+   "category": "veterans",
+   "name": "Michigan Veterans Affairs Agency (MVAA)",
+   "url": "https://www.michigan.gov/mvaa",
+   "domain": "www.michigan.gov",
+   "official": true,
+   "discovered_via": "official .gov",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Open-confirmed: Michigan Veteran Resource Service Center 1-800-MICH-VET (1-800-642-4838), Veteran Service Officer locator at Michigan.gov/VSO. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "veterans",
    "as_of": "2026-12-25"
   }
  ]

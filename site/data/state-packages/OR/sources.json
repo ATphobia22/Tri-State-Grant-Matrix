@@ -3,16 +3,16 @@
  "state_code": "OR",
  "state_fips": "41",
  "as_of": "2026-12-25",
- "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 24,
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only \u2014 never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "count": 29,
  "verification_counts": {
   "connected": 5,
-  "human_verified": 12,
-  "listed": 7
+  "human_verified": 23,
+  "listed": 1
  },
  "sources": [
   {
-   "name": "U.S. Census Bureau TIGERweb — Oregon counties",
+   "name": "U.S. Census Bureau TIGERweb \u2014 Oregon counties",
    "url": "https://tigerweb.geo.census.gov/tigerwebmain/Files/bas27/tigerweb_bas27_county_or.html",
    "purpose": "Official BAS27 GEOIDs for 36 Oregon county-equivalents.",
    "source_type": "federal_primary",
@@ -171,10 +171,11 @@
    "purpose": "nonprofit association discovery for Oregon. Source identity only; not verified facilities, coverage, or eligibility.",
    "source_type": "nonprofit_edu",
    "category": "nonprofit_association",
-   "verification_level": "listed",
+   "verification_level": "human_verified",
    "as_of": "2026-12-25",
-   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified. Reused deduped from live registry nonprofit-edu/41.json (as_of 2026-12-25).",
-   "id": "pkg-or-nonprofit-association-of-oregon"
+   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified. Reused deduped from live registry nonprofit-edu/41.json (as_of 2026-12-25). | 2026-12-25 completion pass: Opened nonprofitoregon.org: 'Nonprofit Association of Oregon', 'statewide membership association for the nonprofit sector', Oregon grant opportunities.",
+   "id": "pkg-or-nonprofit-association-of-oregon",
+   "verified_live_date": "2026-12-25"
   },
   {
    "name": "Oregon State University Extension Service",
@@ -182,10 +183,11 @@
    "purpose": "extension discovery for Oregon. Source identity only; not verified facilities, coverage, or eligibility.",
    "source_type": "nonprofit_edu",
    "category": "extension",
-   "verification_level": "listed",
+   "verification_level": "human_verified",
    "as_of": "2026-12-25",
-   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass. Reused deduped from live registry nonprofit-edu/41.json (as_of 2026-12-25).",
-   "id": "pkg-or-oregon-state-university-extension-service"
+   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass. Reused deduped from live registry nonprofit-edu/41.json (as_of 2026-12-25). | 2026-12-25 completion pass: Opened extension.oregonstate.edu: 'OSU Extension Service', active across Oregon, Extension catalog/events/4-H.",
+   "id": "pkg-or-oregon-state-university-extension-service",
+   "verified_live_date": "2026-12-25"
   },
   {
    "name": "Oregon State University",
@@ -193,10 +195,11 @@
    "purpose": "university grants discovery for Oregon. Source identity only; not verified facilities, coverage, or eligibility.",
    "source_type": "nonprofit_edu",
    "category": "university_grants",
-   "verification_level": "listed",
+   "verification_level": "human_verified",
    "as_of": "2026-12-25",
-   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted. Reused deduped from live registry nonprofit-edu/41.json (as_of 2026-12-25).",
-   "id": "pkg-or-oregon-state-university"
+   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted. Reused deduped from live registry nonprofit-edu/41.json (as_of 2026-12-25). | 2026-12-25 completion pass: Opened 'Oregon State University' homepage; statewide university/research and Extension gateway confirmed.",
+   "id": "pkg-or-oregon-state-university",
+   "verified_live_date": "2026-12-25"
   },
   {
    "name": "211info (Oregon 211)",
@@ -210,7 +213,7 @@
    "id": "pkg-or-211info-oregon-211"
   },
   {
-   "name": "Oregon Community Foundation — Grants",
+   "name": "Oregon Community Foundation \u2014 Grants",
    "url": "https://oregoncf.org/grants-and-scholarships/grants",
    "category": "community_foundation",
    "purpose": "Statewide community foundation grant discovery; confirm current cycles on official page.",
@@ -232,15 +235,16 @@
    "id": "pkg-or-united-way-of-the-columbia-willamette"
   },
   {
-   "name": "USDA Rural Development — Community Facilities",
+   "name": "USDA Rural Development \u2014 Community Facilities",
    "url": "https://www.rd.usda.gov/programs-services/community-facilities/community-facilities-direct-loan-grant-program",
    "purpose": "Federal loans/grants for essential community facilities in rural areas.",
    "source_type": "federal_primary",
    "category": "federal_grants",
-   "verification_level": "listed",
-   "notes": "Template baseline from complete HI package; not re-opened this pass.",
+   "verification_level": "human_verified",
+   "notes": "Template baseline from complete HI package; not re-opened this pass. | 2026-12-25 completion pass: Opened USDA Rural Development page: 'Community Facilities Direct Loan & Grant Program', affordable funding/grants for essential community facilities in rural areas. (Same federal/national URL opened once this pass; applies to this state package entry.)",
    "id": "pkg-or-usda-rural-development-community-facilities",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verified_live_date": "2026-12-25"
   },
   {
    "name": "Grants.gov",
@@ -248,10 +252,11 @@
    "purpose": "Official federal opportunity search.",
    "source_type": "federal_primary",
    "category": "federal_grants",
-   "verification_level": "listed",
-   "notes": "Template baseline from complete HI package; not re-opened this pass.",
+   "verification_level": "human_verified",
+   "notes": "Template baseline from complete HI package; not re-opened this pass. | 2026-12-25 completion pass: Opened Grants.gov homepage: 'Explore federal grant opportunities', federal funding opportunities search/eligibility. (Same federal/national URL opened once this pass; applies to this state package entry.)",
    "id": "pkg-or-grants-gov",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verified_live_date": "2026-12-25"
   },
   {
    "name": "988 Suicide & Crisis Lifeline",
@@ -259,10 +264,11 @@
    "purpose": "24/7 free confidential support.",
    "source_type": "federal_resource",
    "category": "crisis",
-   "verification_level": "listed",
-   "notes": "Template baseline from complete HI package; not re-opened this pass.",
+   "verification_level": "human_verified",
+   "notes": "Template baseline from complete HI package; not re-opened this pass. | 2026-12-25 completion pass: Opened 988lifeline.org: '988 Suicide & Crisis Lifeline', 24/7/365 free confidential call/text/chat. (Same federal/national URL opened once this pass; applies to this state package entry.)",
    "id": "pkg-or-988-suicide-crisis-lifeline",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verified_live_date": "2026-12-25"
   },
   {
    "name": "United Way 211 National Locator",
@@ -270,9 +276,90 @@
    "purpose": "National entry to find local 211.",
    "source_type": "national_resource",
    "category": "state_211",
-   "verification_level": "listed",
-   "notes": "Template baseline from complete HI package; not re-opened this pass.",
+   "verification_level": "human_verified",
+   "notes": "Template baseline from complete HI package; not re-opened this pass. | 2026-12-25 completion pass: Opened 211.org: 'Call 211 for Essential Community Services | United Way 211', Find your local 211. (Same federal/national URL opened once this pass; applies to this state package entry.)",
    "id": "pkg-or-united-way-211-national-locator",
+   "as_of": "2026-12-25",
+   "verified_live_date": "2026-12-25"
+  },
+  {
+   "id": "pkg-or-food-bank-oregon-food-bank",
+   "state": "OR",
+   "state_fips": "41",
+   "category": "food_bank",
+   "name": "Oregon Food Bank",
+   "url": "https://www.oregonfoodbank.org/find-support",
+   "domain": "www.oregonfoodbank.org",
+   "official": false,
+   "discovered_via": "official_.gov (oregon.gov food security listing) -> own site",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened own Find Support page: free groceries/meals/produce network, 21 regional food banks and 1,200+ sites in Oregon/SW Washington. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "food_bank",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-or-sbdc-oregon-small-business-development-center-network",
+   "state": "OR",
+   "state_fips": "41",
+   "category": "sbdc",
+   "name": "Oregon Small Business Development Center Network",
+   "url": "https://www.oregon.gov/biz/programs/SBDC/Pages/default.aspx",
+   "domain": "www.oregon.gov",
+   "official": true,
+   "discovered_via": "official_.gov (oregon.gov/Business Oregon)",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened oregon.gov Business Oregon page: OSBDCN 17 regional centers hosted by community colleges, one-on-one advising, capital access/market research/global trade. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "sbdc",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-or-community-action-community-action-partnership-of-oregon",
+   "state": "OR",
+   "state_fips": "41",
+   "category": "community_action",
+   "name": "Community Action Partnership of Oregon",
+   "url": "https://www.caporegon.org/",
+   "domain": "www.caporegon.org",
+   "official": false,
+   "discovered_via": "association directory (state Community Action association); CSBG plan oregon.gov listing",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened own homepage: State Association for Oregon Community Action Network, low-income Oregonians, veterans/homelessness programs across 26 rural counties, 17 CAAs + OHDC. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "community_action",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-or-aging-disability-oregon-department-of-human-services-aging-and-people-with-di",
+   "state": "OR",
+   "state_fips": "41",
+   "category": "aging_disability",
+   "name": "Oregon Department of Human Services - Aging and People with Disabilities",
+   "url": "https://www.oregon.gov/odhs/agency/Pages/apd.aspx",
+   "domain": "www.oregon.gov",
+   "official": true,
+   "discovered_via": "official_.gov (oregon.gov/ODHS)",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Opened oregon.gov page returned official title 'Oregon Department of Human Services: Aging and People with Disabilities' with .gov banner but body text not extracted; search listing described vision/services for older adults and people with disabilities, ADRC, Salem contact. Marked listed, not confirmed, for thin open. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "aging_disability",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-or-legal-aid-legal-aid-services-of-oregon",
+   "state": "OR",
+   "state_fips": "41",
+   "category": "legal_aid",
+   "name": "Legal Aid Services of Oregon",
+   "url": "https://lasoregon.org/",
+   "domain": "lasoregon.org",
+   "official": false,
+   "discovered_via": "official_.gov (oregon.gov low-cost legal services listing) -> own site",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened own homepage: legal services program to achieve justice for low-income communities of Oregon; housing, homelessness, older adults/disabilities, farmworker/Native American programs noted. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "legal_aid",
    "as_of": "2026-12-25"
   }
  ]

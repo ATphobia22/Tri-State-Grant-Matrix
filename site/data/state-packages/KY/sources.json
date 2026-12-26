@@ -3,12 +3,12 @@
  "state_code": "KY",
  "state_fips": "21",
  "as_of": "2026-12-25",
- "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 19,
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only \u2014 never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "count": 23,
  "verification_counts": {
-  "human_verified": 11,
-  "listed": 7,
-  "connected": 1
+  "human_verified": 18,
+  "connected": 1,
+  "listed": 4
  },
  "sources": [
   {
@@ -27,7 +27,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "State Grants - Kentucky Department for Local Government"
    },
    "purpose": "SPOC entity is DLG per July 2026 list. Already in 9-county catalog resource 'Kentucky DLG state grants' and many DLG programs (KY-DLG-CDBG-*, KY-DLG-LWCF, KY-DLG-DRA). Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -49,8 +49,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "Rebuild and Recover | Kentucky Emergency Management Division — Disaster Recovery and Mitigation (browser.open; direct fetch 403)"
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "Rebuild and Recover | Kentucky Emergency Management Division \u2014 Disaster Recovery and Mitigation (browser.open; direct fetch 403)"
    },
    "purpose": "Already in 9-county catalog: KY-KYEM-HMA; homeland security grants also catalogued via KOHS (KY-KOHS-SHSP, homelandsecurity.ky.gov). Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -71,7 +71,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Kentucky Housing Corporation | Affordable Housing in Kentucky"
    },
    "previous_url": "http://www.kentuckyhousing.org",
@@ -94,7 +94,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Department of Rural and Municipal Aid | KYTC"
    },
    "purpose": "Already in 9-county catalog: KY-KYTC-ROAD/BRIDGE/TAP/5311. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -116,7 +116,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Section 319(h) Grant Program Funding - Kentucky Energy and Environment Cabinet"
    },
    "purpose": "Already in 9-county catalog: KY-EEC-319/ENV/WASTETIRE; water finance also catalogued via KIA (KY-KIA-A, KY-KIA-F). Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -138,8 +138,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "The Kentucky Department of Agriculture — Ag Commissioner Shell statement on passage of Farm Bill"
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "The Kentucky Department of Agriculture \u2014 Ag Commissioner Shell statement on passage of Farm Bill"
    },
    "previous_url": "http://www.kyagr.com/",
    "purpose": "Official KDA site is kyagr.com (non-.gov) per multiple listings; staff emails @ky.gov. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -161,7 +161,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Homepage - Kentucky Department of Education"
    },
    "previous_url": "https://education.ky.gov/Pages/default.aspx",
@@ -184,7 +184,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "CHFS Home - Cabinet for Health and Family Services"
    },
    "previous_url": "https://www.chfs.ky.gov",
@@ -197,13 +197,13 @@
    "state_fips": "21",
    "category": "economic_development",
    "name": "Kentucky Cabinet for Economic Development",
-   "url": "https://www.newkentuckyhome.ky.gov",
+   "url": "https://newkentuckyhome.ky.gov/",
    "domain": "newkentuckyhome.ky.gov",
    "official": true,
    "discovered_via": "browser.search + 9-county catalog",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Cabinet site per listing; local-government economic development already in 9-county catalog via DLG (KY-DLG-CDBG-ED, KY-DLG-LGEDF). Listed/connected only - not proof of verified facilities, coverage, or eligibility. [2026-12-25 verify: registered URL dead; candidate canonical https://newkentuckyhome.ky.gov/ not yet opened/verified.]",
+   "verification_level": "human_verified",
+   "notes": "Cabinet site per listing; local-government economic development already in 9-county catalog via DLG (KY-DLG-CDBG-ED, KY-DLG-LGEDF). Listed/connected only - not proof of verified facilities, coverage, or eligibility. [2026-12-25 verify: registered URL dead; candidate canonical https://newkentuckyhome.ky.gov/ not yet opened/verified.] | 2026-12-25 completion pass: Registered www URL noted dead; search found official New Kentucky Home/Kentucky Cabinet for Economic Development at non-www URL and opened it: megasites/economic development, investment/jobs.",
    "purpose": "Cabinet site per listing; local-government economic development already in 9-county catalog via DLG (KY-DLG-CDBG-ED, KY-DLG-LGEDF). Listed/connected only - not proof of verified facilities, coverage, or eligibility. [2026-12-25 verify: registered URL dead; candidate canonical https://newkentuckyhome.ky.gov/ not yet opened/verified.]",
    "as_of": "2026-12-25"
   },
@@ -223,7 +223,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Home - Kentucky Department for Libraries and Archives"
    },
    "previous_url": "https://kdla.ky.gov",
@@ -246,8 +246,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "KY PSC Home — Kentucky Public Service Commission (identity confirmed; energy-specific function not explicit in content read)"
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "KY PSC Home \u2014 Kentucky Public Service Commission (identity confirmed; energy-specific function not explicit in content read)"
    },
    "purpose": "Energy/utility regulator; energy/environment programs already in 9-county catalog via EEC. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -268,7 +268,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Welcome - Office of Broadband Development"
    },
    "purpose": "Administered with Kentucky Infrastructure Authority, already in 9-county catalog for water finance (KY-KIA-A/F). Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -290,7 +290,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Welcome - Kentucky Governor Andy Beshear"
    },
    "purpose": "Governor entry; legislature via Legislative Research Commission (named in KY SOS links). Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -308,7 +308,7 @@
    "discovered_via": "browser.search (open-data portal lists)",
    "verified_live_date": "2026-12-25",
    "verification_level": "listed",
-   "notes": "Spending-transparency search, not a general open-data catalog; KyGovMaps GIS portal named in search without a captured URL - re-verify before use. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "notes": "Spending-transparency search, not a general open-data catalog; KyGovMaps GIS portal named in search without a captured URL - re-verify before use. Listed/connected only - not proof of verified facilities, coverage, or eligibility. | 2026-12-25 completion pass: Registered opendoor.ky.gov spending search failed DNS/network; search found only archived OpenDoor copy on transportation.ky.gov and old references, no current official portal opened/confirmed; keep listed.",
    "purpose": "Spending-transparency search, not a general open-data catalog; KyGovMaps GIS portal named in search without a captured URL - re-verify before use. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
   },
@@ -323,9 +323,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "National Council of Nonprofits state-association directory (councilofnonprofits.org/find-your-state-association), opened/read 2026-12-25",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified. | 2026-12-25 completion pass: Opened: Kentucky Nonprofit Network is state association of charitable nonprofit organizations.",
    "purpose": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified.",
    "as_of": "2026-12-25"
   },
@@ -340,9 +340,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "USDA NIFA Land-grant University Website Directory (Extension filter), opened/read 2026-12-25; supplementary state extension lists in search results",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass. | 2026-12-25 completion pass: Opened University of Kentucky Cooperative Extension Services home; UK Extension farms/food/communities.",
    "purpose": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass.",
    "as_of": "2026-12-25"
   },
@@ -357,9 +357,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "APLU Members page (aplu.org/members), opened/read 2026-12-25; land-grant institution gateway",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted. | 2026-12-25 completion pass: Opened University of Kentucky home; colleges/research building confirm university gateway.",
    "purpose": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted.",
    "as_of": "2026-12-25"
   },
@@ -374,9 +374,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "Council on Foundations Community Foundation Locator / data lists via browser.search / browser.search own-site results",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Own site grounded in search result.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Own site grounded in search result. | 2026-12-25 completion pass: Opened Who We Are: Community Foundation of Louisville, community foundation/501(c)(3), grantmaking in Louisville.",
    "purpose": "Own site grounded in search result.",
    "as_of": "2026-12-25"
   },
@@ -391,10 +391,74 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "United Way finder / browser.search own-site and Form 990 website results",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Impact page grounded in search result (Louisville). | 2026-12-25 completion pass: Opened Metro United Way Impact; Greater Louisville seven-county region, funding nonprofits/community.",
+   "purpose": "Impact page grounded in search result (Louisville).",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-ky-211-kentucky-211",
+   "state": "KY",
+   "state_fips": "21",
+   "category": "211",
+   "name": "Kentucky 211",
+   "url": "https://kentucky211.org/",
+   "domain": "kentucky211.org",
+   "official": false,
+   "discovered_via": "United Way / 211 finder",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened page: United Way 211 service, representatives available 24/7, connects to food, housing, bills, mental-health and other essential services; county selector covers Kentucky counties. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "211",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-ky-food-bank-feeding-kentucky",
+   "state": "KY",
+   "state_fips": "21",
+   "category": "food bank",
+   "name": "Feeding Kentucky",
+   "url": "https://feedingky.org/",
+   "domain": "feedingky.org",
+   "official": false,
+   "discovered_via": "association directory (Feeding America) + official .gov cross-check",
    "verified_live_date": null,
    "verification_level": "listed",
-   "notes": "Impact page grounded in search result (Louisville).",
-   "purpose": "Impact page grounded in search result (Louisville).",
+   "notes": "Kentucky legislature minutes and Feeding Kentucky materials: statewide network of seven member (Feeding America) food banks and 800+ partner agencies across 120 counties; correct domain feedingky.org confirmed in its own documents, homepage not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "food bank",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-ky-sbdc-kentucky-small-business-development-center",
+   "state": "KY",
+   "state_fips": "21",
+   "category": "SBDC",
+   "name": "Kentucky Small Business Development Center",
+   "url": "https://kentuckysbdc.com/",
+   "domain": "kentuckysbdc.com",
+   "official": false,
+   "discovered_via": "SBDC/SBA + university",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "University of Kentucky listing: no-cost confidential business coaching, planning, capital access, marketing and training statewide; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "SBDC",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-ky-legal-aid-appalred-legal-aid",
+   "state": "KY",
+   "state_fips": "21",
+   "category": "legal aid",
+   "name": "AppalReD Legal Aid",
+   "url": "https://www.ardfky.org",
+   "domain": "www.ardfky.org",
+   "official": false,
+   "discovered_via": "official .gov cross-check + LSC",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Kentucky government material: free civil legal help to eligible low-income people in 37 eastern/south-central Kentucky counties, disaster legal-aid partner; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "legal aid",
    "as_of": "2026-12-25"
   }
  ]

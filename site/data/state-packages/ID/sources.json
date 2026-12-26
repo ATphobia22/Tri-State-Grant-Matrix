@@ -3,16 +3,16 @@
  "state_code": "ID",
  "state_fips": "16",
  "as_of": "2026-12-25",
- "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 24,
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only \u2014 never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "count": 28,
  "verification_counts": {
-  "connected": 1,
-  "human_verified": 14,
-  "listed": 9
+  "connected": 2,
+  "human_verified": 25,
+  "listed": 1
  },
  "sources": [
   {
-   "name": "U.S. Census Bureau TIGERweb — Idaho counties",
+   "name": "U.S. Census Bureau TIGERweb \u2014 Idaho counties",
    "url": "https://tigerweb.geo.census.gov/tigerwebmain/Files/bas27/tigerweb_bas27_county_id.html",
    "purpose": "Official BAS27 GEOIDs for 44 Idaho county-equivalents.",
    "source_type": "federal_primary",
@@ -160,21 +160,24 @@
    "purpose": "Official Idaho source for open data discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
    "source_type": "state_official",
    "category": "open_data",
-   "verification_level": "listed",
+   "verification_level": "connected",
    "as_of": "2026-12-25",
-   "notes": "Geospatial hub; catalog only. Listed/connected only; not proof of verified facilities, coverage, or eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/16.json (as_of 2026-12-25).",
-   "id": "pkg-id-idaho-geospatial-office-open-data-hub"
+   "notes": "Geospatial hub; catalog only. Listed/connected only; not proof of verified facilities, coverage, or eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/16.json (as_of 2026-12-25). | 2026-12-25 completion pass: Opened: fetched but no readable text extracted, identity not confirmed on page; search: gis.idaho.gov says authoritative state agency GIS via Open Data Hub, hub URL gis-idaho.hub.arcgis.com. Connected/ambiguous.",
+   "id": "pkg-id-idaho-geospatial-office-open-data-hub",
+   "verified_live_date": "2026-12-25"
   },
   {
    "name": "Idaho Nonprofit Center",
-   "url": "https://www.idahononprofits.org/",
+   "url": "https://www.idahocf.org/nonprofit-center",
    "purpose": "nonprofit association discovery for Idaho. Source identity only; not verified facilities, coverage, or eligibility.",
    "source_type": "nonprofit_edu",
    "category": "nonprofit_association",
-   "verification_level": "listed",
+   "verification_level": "human_verified",
    "as_of": "2026-12-25",
-   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified. Reused deduped from live registry nonprofit-edu/16.json (as_of 2026-12-25).",
-   "id": "pkg-id-idaho-nonprofit-center"
+   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified. Reused deduped from live registry nonprofit-edu/16.json (as_of 2026-12-25). | 2026-12-25 completion pass: Original idahononprofits.org returned error page; search showed IdahoNonprofits.org now IdahoCF.org after merger into Idaho Community Foundation. Opened corrected page: Nonprofit Center, ICF capacity-building branch, Idaho designated Nonprofit State Association (NCN).",
+   "id": "pkg-id-idaho-nonprofit-center",
+   "domain": "www.idahocf.org",
+   "verified_live_date": "2026-12-25"
   },
   {
    "name": "University of Idaho Extension",
@@ -182,10 +185,11 @@
    "purpose": "extension discovery for Idaho. Source identity only; not verified facilities, coverage, or eligibility.",
    "source_type": "nonprofit_edu",
    "category": "extension",
-   "verification_level": "listed",
+   "verification_level": "human_verified",
    "as_of": "2026-12-25",
-   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass. Reused deduped from live registry nonprofit-edu/16.json (as_of 2026-12-25).",
-   "id": "pkg-id-university-of-idaho-extension"
+   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass. Reused deduped from live registry nonprofit-edu/16.json (as_of 2026-12-25). | 2026-12-25 completion pass: Opened uidaho.edu/extension: University of Idaho Extension, offices in 42 Idaho counties, land-grant network.",
+   "id": "pkg-id-university-of-idaho-extension",
+   "verified_live_date": "2026-12-25"
   },
   {
    "name": "University of Idaho",
@@ -193,10 +197,11 @@
    "purpose": "university grants discovery for Idaho. Source identity only; not verified facilities, coverage, or eligibility.",
    "source_type": "nonprofit_edu",
    "category": "university_grants",
-   "verification_level": "listed",
+   "verification_level": "human_verified",
    "as_of": "2026-12-25",
-   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted. Reused deduped from live registry nonprofit-edu/16.json (as_of 2026-12-25).",
-   "id": "pkg-id-university-of-idaho"
+   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted. Reused deduped from live registry nonprofit-edu/16.json (as_of 2026-12-25). | 2026-12-25 completion pass: Opened uidaho.edu: University of Idaho, state's land-grant/R1 university.",
+   "id": "pkg-id-university-of-idaho",
+   "verified_live_date": "2026-12-25"
   },
   {
    "name": "United Way of Treasure Valley",
@@ -204,10 +209,11 @@
    "purpose": "united way discovery for Idaho. Source identity only; not verified facilities, coverage, or eligibility.",
    "source_type": "nonprofit_edu",
    "category": "united_way",
-   "verification_level": "listed",
+   "verification_level": "human_verified",
    "as_of": "2026-12-25",
-   "notes": "Domain grounded in search result (Boise, capital region). Reused deduped from live registry nonprofit-edu/16.json (as_of 2026-12-25).",
-   "id": "pkg-id-united-way-of-treasure-valley"
+   "notes": "Domain grounded in search result (Boise, capital region). Reused deduped from live registry nonprofit-edu/16.json (as_of 2026-12-25). | 2026-12-25 completion pass: Opened unitedwaytv.org: United Way of Treasure Valley, Idaho community impact/findhelpidaho.",
+   "id": "pkg-id-united-way-of-treasure-valley",
+   "verified_live_date": "2026-12-25"
   },
   {
    "name": "211 Idaho CareLine (Idaho Department of Health and Welfare)",
@@ -221,7 +227,7 @@
    "id": "pkg-id-211-idaho-careline-idaho-department-of-health-and-welfare"
   },
   {
-   "name": "Idaho Community Foundation — Forever Idaho Funds",
+   "name": "Idaho Community Foundation \u2014 Forever Idaho Funds",
    "url": "https://www.idahocf.org/forever-idaho-funds",
    "category": "community_foundation",
    "purpose": "Statewide community foundation grant discovery; confirm current cycles and eligibility on official page.",
@@ -232,15 +238,16 @@
    "id": "pkg-id-idaho-community-foundation-forever-idaho-funds"
   },
   {
-   "name": "USDA Rural Development — Community Facilities",
+   "name": "USDA Rural Development \u2014 Community Facilities",
    "url": "https://www.rd.usda.gov/programs-services/community-facilities/community-facilities-direct-loan-grant-program",
    "purpose": "Federal loans/grants for essential community facilities in rural areas.",
    "source_type": "federal_primary",
    "category": "federal_grants",
-   "verification_level": "listed",
-   "notes": "Template baseline from complete HI package; not re-opened this pass.",
+   "verification_level": "human_verified",
+   "notes": "Template baseline from complete HI package; not re-opened this pass. | 2026-12-25 completion pass: Opened rd.usda.gov Community Facilities Direct Loan & Grant Program: affordable funding for essential community facilities in rural areas, loans+grants (same URL opened once, applies to AZ/ID/NV entries).",
    "id": "pkg-id-usda-rural-development-community-facilities",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verified_live_date": "2026-12-25"
   },
   {
    "name": "Grants.gov",
@@ -248,10 +255,11 @@
    "purpose": "Official federal opportunity search.",
    "source_type": "federal_primary",
    "category": "federal_grants",
-   "verification_level": "listed",
-   "notes": "Template baseline from complete HI package; not re-opened this pass.",
+   "verification_level": "human_verified",
+   "notes": "Template baseline from complete HI package; not re-opened this pass. | 2026-12-25 completion pass: Opened grants.gov: federal grant opportunities search, eligibility/how to apply (same URL opened once, applies to AZ/ID/NV entries).",
    "id": "pkg-id-grants-gov",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verified_live_date": "2026-12-25"
   },
   {
    "name": "988 Suicide & Crisis Lifeline",
@@ -259,10 +267,11 @@
    "purpose": "24/7 free confidential support.",
    "source_type": "federal_resource",
    "category": "crisis",
-   "verification_level": "listed",
-   "notes": "Template baseline from complete HI package; not re-opened this pass.",
+   "verification_level": "human_verified",
+   "notes": "Template baseline from complete HI package; not re-opened this pass. | 2026-12-25 completion pass: Opened 988lifeline.org: 988 Suicide & Crisis Lifeline, 24/7/365 free confidential (same URL opened once, applies to AZ/ID/NV entries).",
    "id": "pkg-id-988-suicide-crisis-lifeline",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verified_live_date": "2026-12-25"
   },
   {
    "name": "United Way 211 National Locator",
@@ -270,9 +279,74 @@
    "purpose": "National entry to find local 211.",
    "source_type": "national_resource",
    "category": "state_211",
-   "verification_level": "listed",
-   "notes": "Template baseline from complete HI package; not re-opened this pass.",
+   "verification_level": "human_verified",
+   "notes": "Template baseline from complete HI package; not re-opened this pass. | 2026-12-25 completion pass: Opened 211.org: United Way 211, find your local 211, confidential community services (same URL opened once, applies to AZ/ID/NV entries).",
    "id": "pkg-id-united-way-211-national-locator",
+   "as_of": "2026-12-25",
+   "verified_live_date": "2026-12-25"
+  },
+  {
+   "id": "pkg-id-food-bank-the-idaho-foodbank",
+   "state": "ID",
+   "state_fips": "16",
+   "category": "food_bank",
+   "name": "The Idaho Foodbank",
+   "url": "https://idahofoodbank.org",
+   "domain": "idahofoodbank.org",
+   "official": false,
+   "discovered_via": "official .gov cross-check (ICOA report names Idaho Foodbank CSFP) then open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened idahofoodbank.org: serves about 179,000 people monthly through 400+ partners in 44 counties. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "food_bank",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-id-legal-aid-idaho-legal-aid-services",
+   "state": "ID",
+   "state_fips": "16",
+   "category": "legal_aid",
+   "name": "Idaho Legal Aid Services",
+   "url": "https://idaholegalaid.org",
+   "domain": "idaholegalaid.org",
+   "official": false,
+   "discovered_via": "official .gov cross-check (aging.idaho.gov contract) then open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened idaholegalaid.org: free civil legal help to low-income Idahoans, seniors, vulnerable communities statewide; Boise admin office. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "legal_aid",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-id-sbdc-idaho-small-business-development-center",
+   "state": "ID",
+   "state_fips": "16",
+   "category": "sbdc",
+   "name": "Idaho Small Business Development Center",
+   "url": "https://idahosbdc.org/",
+   "domain": "idahosbdc.org",
+   "official": false,
+   "discovered_via": "official .gov (commerce.idaho.gov) then open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened idahosbdc.org: no-cost professional business consulting for Idahoans, six regional centers. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "sbdc",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-id-aging-idaho-commission-on-aging",
+   "state": "ID",
+   "state_fips": "16",
+   "category": "aging",
+   "name": "Idaho Commission on Aging",
+   "url": "https://aging.idaho.gov/",
+   "domain": "aging.idaho.gov",
+   "official": true,
+   "discovered_via": "official .gov search",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Search result aging.idaho.gov homepage: 'Supporting the well-being of aging Idahoans', find local Area Agency on Aging; SFY2025 annual report PDF on same domain opened confirming ICOA mission/programs. Homepage itself not opened (rate limit), so listed. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "aging",
    "as_of": "2026-12-25"
   }
  ]

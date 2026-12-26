@@ -3,11 +3,12 @@
  "state_code": "MO",
  "state_fips": "29",
  "as_of": "2026-12-25",
- "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 21,
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only \u2014 never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "count": 26,
  "verification_counts": {
-  "human_verified": 16,
-  "listed": 5
+  "human_verified": 22,
+  "connected": 1,
+  "listed": 3
  },
  "sources": [
   {
@@ -26,7 +27,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page identifies Missouri Office of Administration. Federal Assistance/SPOC role not stated on homepage; identity confirmed, SPOC designation from registry source."
    },
    "purpose": "SPOC entity per July 2026 list (Office of Administration, Federal Assistance); oa.mo.gov domain from MO agency portal table. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -48,7 +49,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Missouri State Emergency Management Agency and fits emergency_management category. Identity only, no eligibility assessed."
    },
    "purpose": "Within Department of Public Safety (dps.mo.gov per MO portal). Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -70,7 +71,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Missouri Housing Development Commission and fits housing_community category. Identity only, no eligibility assessed."
    },
    "purpose": "State HFA; non-.gov authority domain per NCSHA/HUD listing. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -92,7 +93,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Missouri Department of Transportation and fits transportation category. Identity only, no eligibility assessed."
    },
    "purpose": "Official MoDOT domain is modot.org (non-.gov) per MO portal table. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -114,7 +115,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Missouri Department of Natural Resources and fits environment_water category. Identity only, no eligibility assessed."
    },
    "purpose": "Portal notes DNR energy role as well. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -136,7 +137,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Missouri Department of Agriculture and fits agriculture category. Identity only, no eligibility assessed."
    },
    "purpose": "Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -158,7 +159,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Missouri Department of Elementary and Secondary Education and fits education category. Identity only, no eligibility assessed."
    },
    "purpose": "Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -180,7 +181,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Missouri Department of Health and Senior Services and fits health_human_services category. Identity only, no eligibility assessed."
    },
    "purpose": "Opened live 2026-12-25. Social services via Department of Social Services (dss.mo.gov per MO portal). Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -202,7 +203,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Missouri Department of Economic Development and fits economic_development category. Identity only, no eligibility assessed."
    },
    "purpose": "Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -224,7 +225,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Missouri State Library (Secretary of State) and fits library_archives category. Identity only, no eligibility assessed."
    },
    "purpose": "Archives also under Secretary of State. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -246,7 +247,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Missouri Public Service Commission and fits energy category. Identity only, no eligibility assessed."
    },
    "purpose": "Energy/utility regulator. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -268,7 +269,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Registered URL returned HTTP 404 (dead); search cross-check gave current DED Office of Broadband Development page, opened and confirms identity/category."
    },
    "previous_url": "https://ded.mo.gov/content/broadbanddevelopment",
@@ -291,7 +292,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Office of the Governor of Missouri and fits governor_legislature category. Identity only, no eligibility assessed."
    },
    "purpose": "Governor entry. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -313,7 +314,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Missouri Open Data Portal and fits open_data category. Identity only, no eligibility assessed."
    },
    "purpose": "URL as listed in portal directories (http); re-verify https canonical. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -330,9 +331,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "National Council of Nonprofits state-association directory (councilofnonprofits.org/find-your-state-association), opened/read 2026-12-25",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified. | 2026-12-25 completion pass: Opened/read: 'Network for Strong Communities' (NSC), nonprofit strategic/educational/admin services, St. Louis region focus in fetched text; statewide nonprofit-association category ambiguous. Connected.",
    "state": "MO",
    "purpose": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified.",
    "as_of": "2026-12-25"
@@ -348,9 +349,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "USDA NIFA Land-grant University Website Directory (Extension filter), opened/read 2026-12-25; supplementary state extension lists in search results",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass. | 2026-12-25 completion pass: Opened/read: 'MU Extension', University of Missouri extension solving Missouri agriculture/economic/health challenges.",
    "state": "MO",
    "purpose": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass.",
    "as_of": "2026-12-25"
@@ -366,9 +367,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "APLU Members page (aplu.org/members), opened/read 2026-12-25; land-grant institution gateway",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted. | 2026-12-25 completion pass: Opened/read: University of Missouri (Mizzou), Columbia MO address, research/hands-on learning; gateway not grants-office page.",
    "state": "MO",
    "purpose": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted.",
    "as_of": "2026-12-25"
@@ -379,14 +380,14 @@
    "state_code": "MO",
    "category": "community_foundation",
    "name": "Greater Kansas City Community Foundation",
-   "url": "https://cof.org/page/community-foundation-locator?state=MO",
-   "domain": "cof.org",
+   "url": "https://www.growyourgiving.org/",
+   "domain": "www.growyourgiving.org",
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "Council on Foundations Community Foundation Locator / data lists via browser.search / browser.search own-site results",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "COF locator state page; own-site URL not grounded in snippets.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "COF locator state page; own-site URL not grounded in snippets. | 2026-12-25 completion pass: Opened COF locator (MO) listing Greater Kansas City Community Foundation with own site growyourgiving.org, then opened/read own site: GKCCF, donor-advised funds, $9B granted, Kansas City MO.",
    "state": "MO",
    "purpose": "COF locator state page; own-site URL not grounded in snippets.",
    "as_of": "2026-12-25"
@@ -396,7 +397,7 @@
    "state": "MO",
    "state_fips": "29",
    "category": "housing_community_cdbg",
-   "name": "Missouri Department of Economic Development — Community Development Block Grant (CDBG) Program",
+   "name": "Missouri Department of Economic Development \u2014 Community Development Block Grant (CDBG) Program",
    "url": "https://ded.mo.gov/cdbg/program-documents",
    "domain": "ded.mo.gov",
    "official": true,
@@ -407,8 +408,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "Opened official URL 2026-12-25; page title/content confirms Missouri Department of Economic Development — Community Development Block Grant (CDBG) Program identity and housing_community_cdbg category fit."
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL 2026-12-25; page title/content confirms Missouri Department of Economic Development \u2014 Community Development Block Grant (CDBG) Program identity and housing_community_cdbg category fit."
    },
    "purpose": "State CDBG entry point. Listing only; no deadlines, amounts, coverage, or eligibility verified in this package.",
    "as_of": "2026-12-25"
@@ -418,7 +419,7 @@
    "state": "MO",
    "state_fips": "29",
    "category": "emergency_management_hazard_mitigation",
-   "name": "Missouri State Emergency Management Agency (SEMA) — All-Hazard Planning Program",
+   "name": "Missouri State Emergency Management Agency (SEMA) \u2014 All-Hazard Planning Program",
    "url": "http://sema.dps.mo.gov/programs/all-hazards_planning.php",
    "domain": "sema.dps.mo.gov",
    "official": true,
@@ -429,8 +430,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "Opened official URL 2026-12-25; page title/content confirms Missouri State Emergency Management Agency (SEMA) — All-Hazard Planning Program identity and emergency_management_hazard_mitigation category fit."
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL 2026-12-25; page title/content confirms Missouri State Emergency Management Agency (SEMA) \u2014 All-Hazard Planning Program identity and emergency_management_hazard_mitigation category fit."
    },
    "purpose": "SEMA planning entry; page notes 114 counties + independent City of St. Louis. Listing only; no deadlines, amounts, coverage, or eligibility verified in this package.",
    "as_of": "2026-12-25"
@@ -441,14 +442,94 @@
    "state_fips": "29",
    "category": "united_way",
    "name": "United Way of Greater Kansas City",
-   "url": "https://www.unitedway.org/local/united-states/missouri/united-way-of-greater-kansas-city",
-   "domain": "www.unitedway.org",
+   "url": "http://www.unitedwaygkc.org/",
+   "domain": "www.unitedwaygkc.org",
    "official": false,
    "discovered_via": "browser.search official-source query 2026-12-25",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "United Way Worldwide local listing from search; not opened, listed only. Listing only; no deadlines, amounts, coverage, or eligibility verified in this package. | 2026-12-25 completion pass: Opened/read United Way Worldwide listing for United Way of Greater Kansas City (Kansas City MO), followed its 'Visit Our Website' link and opened/read own site unitedwaygkc.org confirming identity/mission.",
+   "purpose": "United Way Worldwide local listing from search; not opened, listed only. Listing only; no deadlines, amounts, coverage, or eligibility verified in this package.",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-mo-211-united-way-211-missouri",
+   "state": "MO",
+   "state_fips": "29",
+   "category": "211",
+   "name": "United Way 211 Missouri",
+   "url": "https://www.211helps.org/about-us/",
+   "domain": "www.211helps.org",
+   "official": false,
+   "discovered_via": "foundation/UW finder",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Open-confirmed: database of thousands of nonprofits in Missouri/Illinois, phone/chat/text/app, data across 99 MO counties + 9 SW IL counties; with Kansas City 211 covers entire state; dial 211 / 1-800-427-4626. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "211",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-mo-food-bank-feeding-missouri",
+   "state": "MO",
+   "state_fips": "29",
+   "category": "food bank",
+   "name": "Feeding Missouri",
+   "url": "https://feedingmissouri.org",
+   "domain": "feedingmissouri.org",
+   "official": false,
+   "discovered_via": "association directory",
    "verified_live_date": null,
    "verification_level": "listed",
-   "notes": "United Way Worldwide local listing from search; not opened, listed only. Listing only; no deadlines, amounts, coverage, or eligibility verified in this package.",
-   "purpose": "United Way Worldwide local listing from search; not opened, listed only. Listing only; no deadlines, amounts, coverage, or eligibility verified in this package.",
+   "notes": "Coalition of six food banks, all 114 counties + St. Louis City (governor.mo.gov listing). Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "food bank",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-mo-legal-aid-legal-aid-of-western-missouri",
+   "state": "MO",
+   "state_fips": "29",
+   "category": "legal aid",
+   "name": "Legal Aid of Western Missouri",
+   "url": "https://lawmo.org/",
+   "domain": "lawmo.org",
+   "official": false,
+   "discovered_via": "official .gov",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Open-confirmed: free civil (non-criminal) legal assistance, serves 40 western Missouri counties, offices Kansas City/Joplin/St. Joseph/Warrensburg; listed by dss.mo.gov. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "legal aid",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-mo-sbdc-missouri-sbdc",
+   "state": "MO",
+   "state_fips": "29",
+   "category": "SBDC",
+   "name": "Missouri SBDC",
+   "url": "https://sbdc.missouri.edu/about/who-we-are",
+   "domain": "sbdc.missouri.edu",
+   "official": false,
+   "discovered_via": "extension",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Program of University of Missouri Extension + SBA. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "SBDC",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-mo-community-action-missouri-community-action-network",
+   "state": "MO",
+   "state_fips": "29",
+   "category": "community action",
+   "name": "Missouri Community Action Network",
+   "url": "https://www.communityaction.org/history.html",
+   "domain": "www.communityaction.org",
+   "official": false,
+   "discovered_via": "USA.gov/federal",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Statewide association of Community Action Agencies; listed in federal ACF state association contacts. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "community action",
    "as_of": "2026-12-25"
   }
  ]

@@ -3,10 +3,10 @@
  "state_code": "MD",
  "state_fips": "24",
  "as_of": "2026-12-25",
- "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 18,
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only \u2014 never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "count": 22,
  "verification_counts": {
-  "human_verified": 14,
+  "human_verified": 18,
   "listed": 4
  },
  "sources": [
@@ -26,8 +26,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "Governor's Grants Office — Tracking federal funding opportunities"
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "Governor's Grants Office \u2014 Tracking federal funding opportunities"
    },
    "purpose": "Clearinghouse intergovernmental review found in search (planning.maryland.gov); verify SPOC routing. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -48,8 +48,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "Pages - MDEM Home — Maryland Department of Emergency Management"
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "Pages - MDEM Home \u2014 Maryland Department of Emergency Management"
    },
    "previous_url": "https://mdem.maryland.gov/",
    "purpose": "Hazard mitigation/PA/HMGP via MDEM in search results. Listed/connected only - not proof of facilities, coverage, or eligibility.",
@@ -71,8 +71,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "Maryland Department of Housing and Community Development — Making places people want to call home"
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "Maryland Department of Housing and Community Development \u2014 Making places people want to call home"
    },
    "purpose": "CDBG/housing finance entry; DHCD pages in search. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -93,8 +93,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "Home — Maryland Department of Transportation"
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "Home \u2014 Maryland Department of Transportation"
    },
    "previous_url": "https://mdot.maryland.gov/",
    "purpose": "Official MDOT entry. Listed/connected only - not proof of facilities, coverage, or eligibility.",
@@ -116,7 +116,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Maryland Department of the Environment"
    },
    "previous_url": "https://mde.maryland.gov/",
@@ -139,7 +139,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Maryland Department of Agriculture"
    },
    "purpose": "MDA domain confirmed in search. Listed/connected only - not proof of facilities, coverage, or eligibility.",
@@ -161,8 +161,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "Maryland State Department of Education — Shape the next generation of Maryland students"
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "Maryland State Department of Education \u2014 Shape the next generation of Maryland students"
    },
    "previous_url": "https://marylandpublicschools.org/",
    "purpose": "Official MSDE public schools site. Listed/connected only - not proof of facilities, coverage, or eligibility.",
@@ -184,8 +184,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "Maryland Department of Health Home — ​ COVID-19 Information ​​"
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "Maryland Department of Health Home \u2014 \u200b COVID-19 Information \u200b\u200b"
    },
    "previous_url": "https://health.maryland.gov/",
    "purpose": "Human Services separate: dhs.maryland.gov. Listed/connected only - not proof of facilities, coverage, or eligibility.",
@@ -207,8 +207,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "Maryland Department of Commerce — Building a Stronger, More Competitive Maryland Economy"
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "Maryland Department of Commerce \u2014 Building a Stronger, More Competitive Maryland Economy"
    },
    "purpose": "Official commerce entry. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -229,8 +229,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "Maryland State Library Agency — Maryland State Library Agency (MSLA)"
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "Maryland State Library Agency \u2014 Maryland State Library Agency (MSLA)"
    },
    "previous_url": "https://msla.maryland.gov/",
    "purpose": "Archives: Maryland State Archives msa.maryland.gov confirmed in search. Listed/connected only - not proof of facilities, coverage, or eligibility.",
@@ -252,7 +252,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Maryland Energy Administration"
    },
    "previous_url": "https://energy.maryland.gov/",
@@ -275,7 +275,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Broadband Equity Access and Deployment | Maryland Department of Housing and Community Development"
    },
    "purpose": "BEAD page found in search. Listed/connected only - not proof of facilities, coverage, or eligibility.",
@@ -297,7 +297,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "The Office of Governor Wes Moore"
    },
    "purpose": "Legislature domain in search snippet. Listed/connected only - not proof of facilities, coverage, or eligibility.",
@@ -319,8 +319,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "Open Data | opendata.maryland.gov — Alert"
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "Open Data | opendata.maryland.gov \u2014 Alert"
    },
    "purpose": "Named in portal directories/search snippets. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -336,9 +336,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "National Council of Nonprofits state-association directory (councilofnonprofits.org/find-your-state-association), opened/read 2026-12-25",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified. | 2026-12-25 completion pass: Opened; title \"Home - Maryland Nonprofits\"; \"Maryland Nonprofits has been a trusted partner championing nonprofits across Maryland.\"",
    "purpose": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified.",
    "as_of": "2026-12-25"
   },
@@ -353,9 +353,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "USDA NIFA Land-grant University Website Directory (Extension filter), opened/read 2026-12-25; supplementary state extension lists in search results",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass. | 2026-12-25 completion pass: Opened; title \"University of Maryland Extension\", land-grant extension programming areas.",
    "purpose": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass.",
    "as_of": "2026-12-25"
   },
@@ -370,9 +370,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "APLU Members page (aplu.org/members), opened/read 2026-12-25; land-grant institution gateway",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted. | 2026-12-25 completion pass: Opened; \"University of Maryland\" heading, \"Flagship Institution of the State of Maryland\", College Park address in footer.",
    "purpose": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted.",
    "as_of": "2026-12-25"
   },
@@ -387,10 +387,74 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "Council on Foundations Community Foundation Locator / data lists via browser.search / browser.search own-site results",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Apply-for-grant page grounded in search result. | 2026-12-25 completion pass: Opened; title \"Apply for a Grant | Baltimore Community Foundation\"; \"At the Baltimore Community Foundation...\" (no eligibility/deadline claim made).",
+   "purpose": "Apply-for-grant page grounded in search result.",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-md-211-211-maryland",
+   "state": "MD",
+   "state_fips": "24",
+   "category": "211",
+   "name": "211 Maryland",
+   "url": "https://211md.org/about/",
+   "domain": "211md.org",
+   "official": false,
+   "discovered_via": "ACL-style ADRC (Maryland Access Point) + legal-aid/food-bank own-site search",
    "verified_live_date": null,
    "verification_level": "listed",
-   "notes": "Apply-for-grant page grounded in search result.",
-   "purpose": "Apply-for-grant page grounded in search result.",
+   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Snippet: Maryland Information Network, state-authorized 211 administrator with regional call centers. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "211",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-md-food-bank-maryland-food-bank",
+   "state": "MD",
+   "state_fips": "24",
+   "category": "food_bank",
+   "name": "Maryland Food Bank",
+   "url": "https://mdfoodbank.org/find-food/",
+   "domain": "mdfoodbank.org",
+   "official": false,
+   "discovered_via": "ACL-style ADRC (Maryland Access Point) + legal-aid/food-bank own-site search",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. UMD Extension/MD DHS snippets link mdfoodbank.org find-food; note Montgomery & Prince George's counties are served by Capital Area Food Bank per MD DHS. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "food_bank",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-md-legal-aid-maryland-legal-aid",
+   "state": "MD",
+   "state_fips": "24",
+   "category": "legal_aid",
+   "name": "Maryland Legal Aid",
+   "url": "https://www.mdlab.org/get-help-services/",
+   "domain": "www.mdlab.org",
+   "official": false,
+   "discovered_via": "ACL-style ADRC (Maryland Access Point) + legal-aid/food-bank own-site search",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Snippet: free civil legal services, 12 offices statewide. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "legal_aid",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-md-aging-adrc-maryland-access-point-map",
+   "state": "MD",
+   "state_fips": "24",
+   "category": "aging_adrc",
+   "name": "Maryland Access Point (MAP)",
+   "url": "https://aging.maryland.gov/programs-and-services/maryland-access-point",
+   "domain": "aging.maryland.gov",
+   "official": true,
+   "discovered_via": "ACL-style ADRC (Maryland Access Point) + legal-aid/food-bank own-site search",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Snippet: Dept. of Aging No Wrong Door Aging & Disability Resource Center. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "aging_adrc",
    "as_of": "2026-12-25"
   }
  ]

@@ -3,12 +3,12 @@
  "state_code": "WV",
  "state_fips": "54",
  "as_of": "2026-12-25",
- "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 20,
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only \u2014 never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "count": 24,
  "verification_counts": {
-  "human_verified": 14,
-  "listed": 5,
-  "unavailable": 1
+  "human_verified": 20,
+  "unavailable": 1,
+  "listed": 3
  },
  "sources": [
   {
@@ -27,8 +27,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "Grants.wv.gov — Funding Opportunities, Federal Funding Opportunities and Resources, grant dashboards"
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "Grants.wv.gov \u2014 Funding Opportunities, Federal Funding Opportunities and Resources, grant dashboards"
    },
    "previous_url": "https://grants.wv.gov/",
    "purpose": "Grants.wv.gov resources pages in search; verify SPOC/clearinghouse function. Listed/connected only - not proof of facilities, coverage, or eligibility.",
@@ -50,8 +50,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "WV Emergency Management — News"
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "WV Emergency Management \u2014 News"
    },
    "purpose": "Grants page emd.wv.gov/grants in search; hazard mitigation within. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -67,8 +67,8 @@
    "official": true,
    "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Housing finance; CDBG admin within Dept. of Economic Development - verify. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification_level": "human_verified",
+   "notes": "Housing finance; CDBG admin within Dept. of Economic Development - verify. Listed/connected only - not proof of facilities, coverage, or eligibility. | 2026-12-25 completion pass: Opened West Virginia Housing Development Fund; state housing finance agency, affordable housing, Charleston.",
    "purpose": "Housing finance; CDBG admin within Dept. of Economic Development - verify. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
   },
@@ -88,8 +88,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "WV Department of Transportation — News"
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "WV Department of Transportation \u2014 News"
    },
    "purpose": "Official WVDOT entry. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -110,8 +110,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "WV Department of Environmental Protection — Highlights"
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "WV Department of Environmental Protection \u2014 Highlights"
    },
    "previous_url": "https://dep.wv.gov/",
    "purpose": "SRF/water within DEP. Listed/connected only - not proof of facilities, coverage, or eligibility.",
@@ -133,8 +133,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "Home Page : West Virginia Department of Agriculture — West Virginia Department of Agriculture, Kent Leonhardt, Commissioner"
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "Home Page : West Virginia Department of Agriculture \u2014 West Virginia Department of Agriculture, Kent Leonhardt, Commissioner"
    },
    "purpose": "Official entry. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -155,8 +155,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "West Virginia Department of Education | WVDE — Utility"
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "West Virginia Department of Education | WVDE \u2014 Utility"
    },
    "purpose": "Official WVDE site (non-.gov state domain). Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -177,8 +177,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "WV Department of Health — News"
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "WV Department of Health \u2014 News"
    },
    "purpose": "Post-DHHR split; Human Services separate humanservices.wv.gov - verify current structure. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -199,8 +199,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "West Virginia Division of Economic Development — Welcome to West Virginia"
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "West Virginia Division of Economic Development \u2014 Welcome to West Virginia"
    },
    "purpose": "Official economic development entry. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -221,8 +221,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "West Virginia State Library — Every West Virginia Library is a Place to Explore, Discover, and Create!"
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "West Virginia State Library \u2014 Every West Virginia Library is a Place to Explore, Discover, and Create!"
    },
    "previous_url": "https://librarycommission.wv.gov/",
    "purpose": "Archives/culture separate - verify. Listed/connected only - not proof of facilities, coverage, or eligibility.",
@@ -244,8 +244,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "West Virginia Office of Energy - — Our Mission"
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "West Virginia Office of Energy - \u2014 Our Mission"
    },
    "purpose": "State energy office site; verify domain ownership via wv.gov portal. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -266,7 +266,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "West Virginia Broadband Investment Plan - WV Broadband"
    },
    "purpose": "Broadband.wv.gov confirmed in search/governor release. Listed/connected only - not proof of facilities, coverage, or eligibility.",
@@ -288,8 +288,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "WV Office of the Governor Patrick Morrisey — News"
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "WV Office of the Governor Patrick Morrisey \u2014 News"
    },
    "purpose": "Governor entry. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -306,7 +306,7 @@
    "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
    "verified_live_date": null,
    "verification_level": "unavailable",
-   "notes": "Search 2026-12-25: portal directories state no general statewide portal; WV GIS Technical Center clearinghouse and WVDOT open data are topic-specific only. Listed as unavailable, not guessed. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "notes": "Search 2026-12-25: portal directories state no general statewide portal; WV GIS Technical Center clearinghouse and WVDOT open data are topic-specific only. Listed as unavailable, not guessed. Listed/connected only - not proof of facilities, coverage, or eligibility. | 2026-12-25 completion pass: Search official/topic sources: no general statewide open-data portal; only WV GIS Technical Center clearinghouse and WVDOT topic portals, so keep unavailable with no URL added.",
    "purpose": "Search 2026-12-25: portal directories state no general statewide portal; WV GIS Technical Center clearinghouse and WVDOT open data are topic-specific only. Listed as unavailable, not guessed. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
   },
@@ -320,9 +320,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "National Council of Nonprofits state-association directory (councilofnonprofits.org/find-your-state-association), opened/read 2026-12-25",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified. | 2026-12-25 completion pass: Opened West Virginia Nonprofit Association; build capacity within WV nonprofit organizations.",
    "state": "WV",
    "purpose": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified.",
    "as_of": "2026-12-25"
@@ -337,9 +337,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "USDA NIFA Land-grant University Website Directory (Extension filter), opened/read 2026-12-25; supplementary state extension lists in search results",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass. | 2026-12-25 completion pass: Opened WVU Extension, West Virginia University; statewide Extension programming, Morgantown.",
    "state": "WV",
    "purpose": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass.",
    "as_of": "2026-12-25"
@@ -354,9 +354,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "browser.search: wvu.edu",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted. | 2026-12-25 completion pass: Opened West Virginia University, Morgantown; graduate programs and research/award news.",
    "state": "WV",
    "purpose": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted.",
    "as_of": "2026-12-25"
@@ -371,9 +371,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "Council on Foundations Community Foundation Locator / data lists via browser.search / browser.search own-site results",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Own site grounded in search result.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Own site grounded in search result. | 2026-12-25 completion pass: Opened Parkersburg Area Community Foundation; 501(c)(3), charitable funds, Community Foundations National Standards, Parkersburg WV.",
    "state": "WV",
    "purpose": "Own site grounded in search result.",
    "as_of": "2026-12-25"
@@ -408,6 +408,70 @@
    "verification_level": "human_verified",
    "notes": "Agency data center/open-data hub opened. Topic-specific only; statewide general open-data portal remains UNAVAILABLE (see us-wv-open-data). Identity/category confirmed on opened page; not proof of eligibility, amounts, or deadlines - verify in current official NOFO/guidelines.",
    "purpose": "Agency data center/open-data hub opened. Topic-specific only; statewide general open-data portal remains UNAVAILABLE (see us-wv-open-data). Identity/category confirmed on opened page; not proof of eligibility, amounts, or deadlines - verify in current official NOFO/guidelines.",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-wv-food-bank-mountaineer-food-bank",
+   "state": "WV",
+   "state_fips": "54",
+   "category": "food bank",
+   "name": "Mountaineer Food Bank",
+   "url": "https://mountaineerfoodbank.org/",
+   "domain": "mountaineerfoodbank.org",
+   "official": false,
+   "discovered_via": "association directory (Feeding America)",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened homepage: Feeding America member fighting hunger across 48 of 55 WV counties, serving families, seniors and veterans. Existing WV 211 not duplicated. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "food bank",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-wv-legal-aid-legal-aid-of-west-virginia",
+   "state": "WV",
+   "state_fips": "54",
+   "category": "legal aid",
+   "name": "Legal Aid of West Virginia",
+   "url": "https://legalaidwv.org/our-programs/legal-services/",
+   "domain": "legalaidwv.org",
+   "official": false,
+   "discovered_via": "association directory (LSC) + official .gov cross-check",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official page: free information, advice and representation on civil legal issues including housing, benefits, family and veterans issues; WV .gov legal-aid resources list corroborates; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "legal aid",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-wv-sbdc-west-virginia-small-business-development-center",
+   "state": "WV",
+   "state_fips": "54",
+   "category": "SBDC",
+   "name": "West Virginia Small Business Development Center",
+   "url": "https://wvsbdc.com/about-wv-sbdc/",
+   "domain": "wvsbdc.com",
+   "official": false,
+   "discovered_via": "SBDC/SBA directory",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official about page: statewide network providing tools, training and connections for starting/growing small business, America's SBDC accreditation; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "SBDC",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-wv-aging-west-virginia-bureau-of-senior-services",
+   "state": "WV",
+   "state_fips": "54",
+   "category": "aging",
+   "name": "West Virginia Bureau of Senior Services",
+   "url": "https://www.wv.gov/agencies/senior-services-bureau",
+   "domain": "www.wv.gov",
+   "official": true,
+   "discovered_via": "official .gov / ACL aging route",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official wv.gov agency page: cabinet-level lead entity for programs serving older West Virginians, partnering with ~140 local organizations; agency website listed as wvseniorservices.gov; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "aging",
    "as_of": "2026-12-25"
   }
  ]

@@ -3,12 +3,12 @@
  "state_code": "UT",
  "state_fips": "49",
  "as_of": "2026-12-25",
- "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 20,
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only \u2014 never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "count": 24,
  "verification_counts": {
-  "human_verified": 13,
-  "listed": 6,
-  "connected": 1
+  "human_verified": 18,
+  "connected": 2,
+  "listed": 4
  },
  "sources": [
   {
@@ -27,7 +27,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened gopb.utah.gov/funding-resources/: Utah Governor's Office of Planning and Budget funding portal/federal grants confirms grants_spoc identity/category."
    },
    "sector": "official_registry",
@@ -50,7 +50,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened dem.utah.gov: Utah Division of Emergency Management, Be Ready Utah/EOC confirms identity+emergency_management."
    },
    "sector": "official_registry",
@@ -68,8 +68,8 @@
    "official": true,
    "discovered_via": "NCSHA directory pointer + browser.search cross-check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "NCSHA HFA; Housing & Community Development in Workforce Services. Listed/connected only; not proof of verified facilities, coverage, or eligibility. Verification pass 2026-12-25: utahhousingcorp.org returned 403 Forbidden (stale crawl); search cross-check confirms Utah Housing Corporation is Utah housing finance agency for affordable housing/LIHTC. Level kept, not opened.",
+   "verification_level": "connected",
+   "notes": "NCSHA HFA; Housing & Community Development in Workforce Services. Listed/connected only; not proof of verified facilities, coverage, or eligibility. Verification pass 2026-12-25: utahhousingcorp.org returned 403 Forbidden (stale crawl); search cross-check confirms Utah Housing Corporation is Utah housing finance agency for affordable housing/LIHTC. Level kept, not opened. | 2026-12-25 completion pass: Opened utahhousingcorp.org: 403 Forbidden (stale crawl 2024-06-08), identity not confirmed on page. Connected/ambiguous.",
    "sector": "official_registry",
    "purpose": "NCSHA HFA; Housing & Community Development in Workforce Services. Listed/connected only; not proof of verified facilities, coverage, or eligibility. Verification pass 2026-12-25: utahhousingcorp.org returned 403 Forbidden (stale crawl); search cross-check confirms Utah Housing Corporation is Utah housing finance agency for affordable housing/LIHTC. Level kept, not opened.",
    "as_of": "2026-12-25"
@@ -90,7 +90,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened udot.utah.gov: Utah Department of Transportation (UDOT) news/projects confirms identity+transportation."
    },
    "sector": "official_registry",
@@ -113,7 +113,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened deq.utah.gov: 'Utah Department of Environmental Quality', air/land/water confirms identity+environment_water."
    },
    "sector": "official_registry",
@@ -136,7 +136,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened ag.utah.gov: 'Utah Department of Agriculture and Food' confirms identity+agriculture."
    },
    "sector": "official_registry",
@@ -159,7 +159,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened schools.utah.gov: 'Utah State Board of Education (USBE)', K-12/licensing confirms identity+education."
    },
    "sector": "official_registry",
@@ -182,7 +182,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened dhhs.utah.gov: 'Utah Department of Health & Human Services' confirms identity+health_human_services."
    },
    "sector": "official_registry",
@@ -205,7 +205,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened business.utah.gov: Utah Governor's Office of Economic Development (GOED) confirms identity+economic_development."
    },
    "sector": "official_registry",
@@ -228,7 +228,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened library.utah.gov: 'Utah State Library Division', library services/grants confirms identity+library_archives."
    },
    "sector": "official_registry",
@@ -251,7 +251,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened utah.gov/energy/: Utah Office of Energy Development, state energy plan confirms identity+energy (assets on energy.utah.gov)."
    },
    "sector": "official_registry",
@@ -274,7 +274,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened broadband.utah.gov: Utah Broadband Center, statewide broadband strategy confirms identity+broadband."
    },
    "sector": "official_registry",
@@ -297,7 +297,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened governor.utah.gov: 'Governor Spencer J. Cox', Office of the Governor confirms identity+governor_legislature."
    },
    "sector": "official_registry",
@@ -332,9 +332,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "National Council of Nonprofits state-association directory (councilofnonprofits.org/find-your-state-association), opened/read 2026-12-25",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified. | 2026-12-25 completion pass: Opened utahnonprofits.org: Utah Nonprofits Association (UNA), strengthening Utah nonprofits statewide.",
    "state": "UT",
    "purpose": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified.",
    "as_of": "2026-12-25"
@@ -350,9 +350,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "USDA NIFA Land-grant University Website Directory (Extension filter), opened/read 2026-12-25; supplementary state extension lists in search results",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass. | 2026-12-25 completion pass: Opened extension.usu.edu: Utah State University Extension, research-based programs throughout Utah, land-grant mission.",
    "state": "UT",
    "purpose": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass.",
    "as_of": "2026-12-25"
@@ -368,9 +368,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "browser.search: usu.edu",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted. | 2026-12-25 completion pass: Opened usu.edu: Utah State University, land-grant/space-grant, sponsored awards/research.",
    "state": "UT",
    "purpose": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted.",
    "as_of": "2026-12-25"
@@ -386,9 +386,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "United Way finder / browser.search own-site and Form 990 website results",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Own site grounded in search result (Salt Lake City, capital).",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Own site grounded in search result (Salt Lake City, capital). | 2026-12-25 completion pass: Opened uw.org/about-us: United Way of Salt Lake, Utah families basic needs/education, 211 Utah history.",
    "state": "UT",
    "purpose": "Own site grounded in search result (Salt Lake City, capital).",
    "as_of": "2026-12-25"
@@ -410,7 +410,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened https://uw.org/basic-needs/ 2026-12-25; page title/content confirms 211 Utah (United Way of Salt Lake / United Ways of Utah) identity and category fit. Identity only; eligibility/coverage/deadlines/amounts not verified."
    },
    "purpose": "Page opened confirms 211 Utah identity and United Ways of Utah support; coverage counts on page deliberately not recorded as verified coverage.",
@@ -427,10 +427,74 @@
    "official": false,
    "sector": "state_package_supplement",
    "discovered_via": "browser.search 2026-12-25 (page not opened)",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fills nonprofit-edu community_foundation gap at listed level: own-site URL grounded in search results (Form 990 website field), page not opened this pass. | 2026-12-25 completion pass: Opened utahcf.org: Community Foundation of Utah, philanthropy/donor-nonprofit services, Salt Lake City.",
+   "purpose": "Fills nonprofit-edu community_foundation gap at listed level: own-site URL grounded in search results (Form 990 website field), page not opened this pass.",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-ut-aging-utah-division-of-aging-and-adult-services",
+   "state": "UT",
+   "state_fips": "49",
+   "category": "aging",
+   "name": "Utah Division of Aging and Adult Services",
+   "url": "https://daas.utah.gov/about/",
+   "domain": "daas.utah.gov",
+   "official": true,
+   "discovered_via": "official .gov search",
    "verified_live_date": null,
    "verification_level": "listed",
-   "notes": "Fills nonprofit-edu community_foundation gap at listed level: own-site URL grounded in search results (Form 990 website field), page not opened this pass.",
-   "purpose": "Fills nonprofit-edu community_foundation gap at listed level: own-site URL grounded in search results (Form 990 website field), page not opened this pass.",
+   "notes": "Search only (browser.open 429, not read): daas.utah.gov/about, Utah's State Unit on Aging under Older Americans Act, link to Area Agencies on Aging, Adult Protective Services. Kept listed. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "aging",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-ut-disability-disability-law-center-utah",
+   "state": "UT",
+   "state_fips": "49",
+   "category": "disability",
+   "name": "Disability Law Center (Utah)",
+   "url": "https://disabilitylawcenter.org/",
+   "domain": "disabilitylawcenter.org",
+   "official": false,
+   "discovered_via": "association/P&A directory search + official .gov cross-check (wic.utah.gov)",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Search only (open rate-limited): disabilitylawcenter.org, governor-designated Utah Protection & Advocacy agency, free statewide services regardless of income. Kept listed. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "disability",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-ut-food-bank-utah-food-bank",
+   "state": "UT",
+   "state_fips": "49",
+   "category": "food_bank",
+   "name": "Utah Food Bank",
+   "url": "https://www.utahfoodbank.org",
+   "domain": "www.utahfoodbank.org",
+   "official": false,
+   "discovered_via": "official .gov cross-check (schools.utah.gov/wic.utah.gov) + food bank search",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Search only (open rate-limited): utahfoodbank.org statewide food assistance network/pantry referrals; schools.utah.gov/WIC referrals describe statewide distribution to partner pantries. Kept listed. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "food_bank",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-ut-housing-counseling-community-development-corporation-of-utah-cdcu",
+   "state": "UT",
+   "state_fips": "49",
+   "category": "housing_counseling",
+   "name": "Community Development Corporation of Utah (CDCU)",
+   "url": "https://cdcutah.org/blog/homeownership-feels-out-of-reach-heres-how-to-get-there-anyway",
+   "domain": "cdcutah.org",
+   "official": false,
+   "discovered_via": "federal directory (consumerfinance.gov HUD counselor list) search",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Search only (open rate-limited): cdcutah.org free one-on-one HUD-certified housing counseling/homebuyer education; CFPB HUD-approved counselor list includes CDCU for mortgage/rental counseling. Kept listed. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "housing_counseling",
    "as_of": "2026-12-25"
   }
  ]

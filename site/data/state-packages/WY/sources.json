@@ -3,12 +3,12 @@
  "state_code": "WY",
  "state_fips": "56",
  "as_of": "2026-12-25",
- "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 20,
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only \u2014 never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "count": 24,
  "verification_counts": {
-  "unavailable": 4,
-  "human_verified": 13,
-  "listed": 3
+  "unavailable": 3,
+  "human_verified": 17,
+  "listed": 4
  },
  "sources": [
   {
@@ -23,7 +23,7 @@
    "discovered_via": "browser.search (association directories, USA.gov/official portals cross-check)",
    "verified_live_date": null,
    "verification_level": "unavailable",
-   "notes": "OMB EO 12372 SPOC list (July 2026) does not list Wyoming; no SPOC found in search.",
+   "notes": "OMB EO 12372 SPOC list (July 2026) does not list Wyoming; no SPOC found in search. | 2026-12-25 completion pass: Search found no current official Wyoming EO 12372 SPOC; prior note OMB July 2026 list does not list Wyoming. Kept unavailable.",
    "sector": "official_registry",
    "purpose": "OMB EO 12372 SPOC list (July 2026) does not list Wyoming; no SPOC found in search.",
    "as_of": "2026-12-25"
@@ -44,7 +44,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened hls.wyo.gov: 'Wyoming Department of Homeland Security - Preparing Wyoming to respond to and recover from all-hazards', grant opportunities; confirms emergency_management."
    },
    "sector": "official_registry",
@@ -67,7 +67,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened wyomingcda.com: 'WCDA - Wyoming Community Development Authority', state housing finance/LIHTC/HOME content confirms identity+housing_community."
    },
    "sector": "official_registry",
@@ -90,7 +90,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened dot.state.wy.us: WYDOT content, 'Wyoming Department of Transportation' named, highways/driver services confirms identity+transportation."
    },
    "sector": "official_registry",
@@ -113,7 +113,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened deq.wyoming.gov: 'Wyoming Department of Environmental Quality', mission to protect Wyoming environment confirms identity+environment_water."
    },
    "sector": "official_registry",
@@ -136,7 +136,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened agriculture.wy.gov: 'Wyoming Dept. of Agriculture', divisions incl. pesticide/plant industry confirms identity+agriculture."
    },
    "sector": "official_registry",
@@ -159,7 +159,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened edu.wyoming.gov: 'Wyoming Department of Education' welcome/assessments/standards confirms identity+education."
    },
    "sector": "official_registry",
@@ -182,7 +182,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened health.wyo.gov: 'Wyoming Department of Health', Medicaid/CHIP/vital records confirms identity+health_human_services."
    },
    "sector": "official_registry",
@@ -205,7 +205,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened wyomingbusiness.org: Wyoming Business Council, 'state economic development agency' mission confirms identity+economic_development."
    },
    "sector": "official_registry",
@@ -228,7 +228,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened library.wyo.gov: 'Wyoming State Library', GoWYLD/databases/LSTA confirms identity+library_archives."
    },
    "sector": "official_registry",
@@ -251,7 +251,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened wyoenergy.org: 'Wyoming Energy Authority', mission to advance Wyoming energy confirms identity+energy."
    },
    "sector": "official_registry",
@@ -274,7 +274,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened wyomingbusiness.org (Wyoming Business Council) for economic-development entry; homepage broadband mention thin, but search cross-check confirms WBC houses Wyoming Broadband Office/State Broadband Program and BEAD implementation, confirming identity+broadband."
    },
    "sector": "official_registry",
@@ -297,7 +297,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened governor.wyo.gov: 'Governor Mark Gordon', Wyoming's 33rd Governor confirms identity+governor_legislature."
    },
    "sector": "official_registry",
@@ -316,7 +316,7 @@
    "discovered_via": "browser.search (association directories, USA.gov/official portals cross-check)",
    "verified_live_date": null,
    "verification_level": "unavailable",
-   "notes": "Searched state open data portal; no general official portal URL verified (GIS hub references only).",
+   "notes": "Searched state open data portal; no general official portal URL verified (GIS hub references only). | 2026-12-25 completion pass: Search found only narrower portals (WyOpen transparency checkbook, Wyoming Geospatial Hub/GIS, State Data Center), no general official state open-data portal confirmed. Kept unavailable, GIS/transparency not substituted.",
    "sector": "official_registry",
    "purpose": "Searched state open data portal; no general official portal URL verified (GIS hub references only).",
    "as_of": "2026-12-25"
@@ -332,9 +332,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "National Council of Nonprofits state-association directory (councilofnonprofits.org/find-your-state-association), opened/read 2026-12-25",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified. | 2026-12-25 completion pass: Opened wynonprofit.org: Wyoming Nonprofit Network, Wyoming official association for nonprofits.",
    "state": "WY",
    "purpose": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified.",
    "as_of": "2026-12-25"
@@ -350,9 +350,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "USDA NIFA Land-grant University Website Directory (Extension filter), opened/read 2026-12-25; supplementary state extension lists in search results",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass. | 2026-12-25 completion pass: Opened uwyo.edu/uwe: University of Wyoming Extension, 4-H/ag/nutrition/community programs.",
    "state": "WY",
    "purpose": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass.",
    "as_of": "2026-12-25"
@@ -368,9 +368,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "APLU Members page (aplu.org/members), opened/read 2026-12-25; land-grant institution gateway",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted. | 2026-12-25 completion pass: Opened uwyo.edu: University of Wyoming, Laramie, R1 research university.",
    "state": "WY",
    "purpose": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted.",
    "as_of": "2026-12-25"
@@ -392,7 +392,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened https://wycf.org/grants-scholarships/grants/grant-faqs 2026-12-25; page title/content confirms Wyoming Community Foundation identity and category fit. Identity only; eligibility/coverage/deadlines/amounts not verified."
    },
    "purpose": "Fills nonprofit-edu community_foundation gap. Grant FAQ page opened confirms foundation/grantmaking identity; deadlines/amounts/eligibility deliberately not recorded.",
@@ -403,16 +403,16 @@
    "state": "WY",
    "state_fips": "56",
    "category": "united_way",
-   "name": "UNAVAILABLE",
-   "url": null,
-   "domain": null,
+   "name": "Was unavailable. Search: Wyoming Dept of Health lists Wyoming 211 visit wyoming2",
+   "url": "https://wyoming211.org/",
+   "domain": "wyoming211.org",
    "official": false,
    "sector": "state_package_supplement",
    "discovered_via": "browser.search 2026-12-25 + nonprofit-edu gaps",
-   "verified_live_date": null,
-   "verification_level": "unavailable",
-   "notes": "Wyoming United Way / Wyoming 2-1-1 — own-site URL not grounded verbatim this pass (only a dated one-pager PDF found); recorded UNAVAILABLE rather than guessing. Dial 211.",
-   "purpose": "Wyoming United Way / Wyoming 2-1-1 — own-site URL not grounded verbatim this pass (only a dated one-pager PDF found); recorded UNAVAILABLE rather than guessing. Dial 211.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Wyoming United Way / Wyoming 2-1-1 \u2014 own-site URL not grounded verbatim this pass (only a dated one-pager PDF found); recorded UNAVAILABLE rather than guessing. Dial 211. | 2026-12-25 completion pass: Was unavailable. Search: Wyoming Dept of Health lists Wyoming 211 visit wyoming211.org; opened own site: 'Wyoming 211 - Resources for Wyomingites... free and confidential... Dial 2-1-1'. Fills united_way/211 slot.",
+   "purpose": "Wyoming United Way / Wyoming 2-1-1 \u2014 own-site URL not grounded verbatim this pass (only a dated one-pager PDF found); recorded UNAVAILABLE rather than guessing. Dial 211.",
    "as_of": "2026-12-25"
   },
   {
@@ -428,8 +428,72 @@
    "discovered_via": "browser.search 2026-12-25 + nonprofit-edu gaps",
    "verified_live_date": null,
    "verification_level": "unavailable",
-   "notes": "Wyoming has no EO 12372 SPOC (see grants_spoc unavailable entry); no single official state grants portal verified this pass — UNAVAILABLE, not substituted.",
-   "purpose": "Wyoming has no EO 12372 SPOC (see grants_spoc unavailable entry); no single official state grants portal verified this pass — UNAVAILABLE, not substituted.",
+   "notes": "Wyoming has no EO 12372 SPOC (see grants_spoc unavailable entry); no single official state grants portal verified this pass \u2014 UNAVAILABLE, not substituted. | 2026-12-25 completion pass: No EO 12372 SPOC and no single official Wyoming state grants portal confirmed in search. Kept unavailable.",
+   "purpose": "Wyoming has no EO 12372 SPOC (see grants_spoc unavailable entry); no single official state grants portal verified this pass \u2014 UNAVAILABLE, not substituted.",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-wy-legal-aid-legal-aid-of-wyoming",
+   "state": "WY",
+   "state_fips": "56",
+   "category": "legal_aid",
+   "name": "Legal Aid of Wyoming",
+   "url": "https://www.lawyoming.org/",
+   "domain": "www.lawyoming.org",
+   "official": false,
+   "discovered_via": "official .gov directory (ag.wyo.gov/health.wyo.gov) search",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Search only (open rate-limited): lawyoming.org free civil legal help, hotline 1-877-432-9955, apply online; ag.wyo.gov lists Legal Aid of Wyoming for low-income Wyoming residents incl. Tribal Court representation per FAQ summary. Kept listed. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "legal_aid",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-wy-food-bank-food-bank-of-wyoming-find-food",
+   "state": "WY",
+   "state_fips": "56",
+   "category": "food_bank",
+   "name": "Food Bank of Wyoming \u2014 Find Food",
+   "url": "https://wyomingfoodbank.org/find-food/",
+   "domain": "wyomingfoodbank.org",
+   "official": false,
+   "discovered_via": "food bank/Feeding America-style search + justice.gov elder resources cross-check",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Search only (open rate-limited): wyomingfoodbank.org/find-food official locator for free food distributions by address/city/ZIP, Evansville HQ. Kept listed. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "food_bank",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-wy-veterans-wyoming-veterans-commission-veterans-resources-wyoming-dept-",
+   "state": "WY",
+   "state_fips": "56",
+   "category": "veterans",
+   "name": "Wyoming Veterans Commission / Veterans' Resources (Wyoming Dept. of Health)",
+   "url": "https://health.wyo.gov/aging/veteranshome/veterans-resources/",
+   "domain": "health.wyo.gov",
+   "official": true,
+   "discovered_via": "official .gov search",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Search only (open rate-limited): health.wyo.gov veterans resources, Wyoming Veterans Commission develops programs/benefits, Veterans Service Officers help with state/federal benefits and VA claims, hotline 1-800-833-5987. Kept listed. Note health.wyo.gov root was in stage URL set; this subpage is new. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "veterans",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-wy-sbdc-wyoming-sbdc-network-services",
+   "state": "WY",
+   "state_fips": "56",
+   "category": "sbdc",
+   "name": "Wyoming SBDC Network \u2014 Services",
+   "url": "https://www.wyomingsbdc.org/services",
+   "domain": "www.wyomingsbdc.org",
+   "official": false,
+   "discovered_via": "official .gov cross-check (inventors.wyo.gov) + association search",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Search only (open rate-limited): wyomingsbdc.org/services, no-cost confidential advising/training, University of Wyoming/Wyoming Business Council/SBA partnership covering every county. Kept listed. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "sbdc",
    "as_of": "2026-12-25"
   }
  ]

@@ -3,12 +3,12 @@
  "state_code": "FL",
  "state_fips": "12",
  "as_of": "2026-12-25",
- "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 18,
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only \u2014 never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "count": 22,
  "verification_counts": {
   "connected": 2,
-  "human_verified": 9,
-  "listed": 7
+  "human_verified": 15,
+  "listed": 5
  },
  "sources": [
   {
@@ -27,7 +27,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "The Florida Department of Financial Services | MyFloridaCFO.com (agency identity confirmed; Catalog of State Financial Assistance not confirmed in content read)"
    },
    "purpose": "CSFA catalog (apps.fldfs.com) in search; SPOC/clearinghouse routing to verify. Root listed. Listed/connected only - not proof of facilities, coverage, or eligibility.",
@@ -49,8 +49,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "Home | Florida Disaster — Learn About Florida Hazards (floridadisaster.org, FL Division of Emergency Management)"
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "Home | Florida Disaster \u2014 Learn About Florida Hazards (floridadisaster.org, FL Division of Emergency Management)"
    },
    "purpose": "Mitigation/HMGP/FMA pages floridadisaster.org in search. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -71,7 +71,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Florida Housing Finance Corporation"
    },
    "purpose": "Housing finance; CDBG via FloridaCommerce - verify. Listed/connected only - not proof of facilities, coverage, or eligibility.",
@@ -93,8 +93,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "Home (fdot.gov) — FDOT / Orlando headings in page content"
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "Home (fdot.gov) \u2014 FDOT / Orlando headings in page content"
    },
    "purpose": "Official FDOT entry. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -115,8 +115,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "Welcome to Florida Department of Environmental Protection — Restoring America’s Everglades"
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "Welcome to Florida Department of Environmental Protection \u2014 Restoring America\u2019s Everglades"
    },
    "purpose": "SRF/water within DEP. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -137,8 +137,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "Home - Florida Department of Agriculture & Consumer Services — Florida Department of Agriculture and Consumer Services"
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "Home - Florida Department of Agriculture & Consumer Services \u2014 Florida Department of Agriculture and Consumer Services"
    },
    "purpose": "Official entry. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -159,7 +159,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Florida Department of Education Home (browser.open; direct fetch 403)"
    },
    "purpose": "Official entry. Listed/connected only - not proof of facilities, coverage, or eligibility.",
@@ -181,8 +181,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "Florida Department of Health — children’s dental health"
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "Florida Department of Health \u2014 children\u2019s dental health"
    },
    "purpose": "Children and Families separate myflfamilies.com. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -199,7 +199,7 @@
    "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
    "verified_live_date": "2026-12-25",
    "verification_level": "listed",
-   "notes": "Former DEO; commerce entry. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "notes": "Former DEO; commerce entry. Listed/connected only - not proof of facilities, coverage, or eligibility. | 2026-12-25 completion pass: Open attempt rate-limited 429; not read/confirmed in this pass, keep listed.",
    "purpose": "Former DEO; commerce entry. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
   },
@@ -219,8 +219,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "Florida Department of State — Other Resources"
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "Florida Department of State \u2014 Other Resources"
    },
    "purpose": "Library-archives within Dept. of State; root listed. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -241,7 +241,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Home - Florida Department of Agriculture & Consumer Services (parent agency root; Office of Energy not named in content read)"
    },
    "purpose": "Energy office within FDACS; root listed, deep path not verified. Listed/connected only - not proof of facilities, coverage, or eligibility. Same official page as us-fl-agriculture.",
@@ -259,7 +259,7 @@
    "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
    "verified_live_date": "2026-12-25",
    "verification_level": "listed",
-   "notes": "Office within Commerce/DEO per NCSL/NTIA in search; root listed. Listed/connected only - not proof of facilities, coverage, or eligibility. Same official page as us-fl-economic-development.",
+   "notes": "Office within Commerce/DEO per NCSL/NTIA in search; root listed. Listed/connected only - not proof of facilities, coverage, or eligibility. Same official page as us-fl-economic-development. | 2026-12-25 completion pass: Same FloridaCommerce URL as economic-development; open attempt rate-limited 429, broadband office not read/confirmed, keep listed.",
    "purpose": "Office within Commerce/DEO per NCSL/NTIA in search; root listed. Listed/connected only - not proof of facilities, coverage, or eligibility. Same official page as us-fl-economic-development.",
    "as_of": "2026-12-25"
   },
@@ -279,7 +279,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Governor Ron DeSantis | Executive Office of the Governor (browser.open title; direct fetch bot-check page)"
    },
    "purpose": "Governor entry. Listed/connected only - not proof of facilities, coverage, or eligibility.",
@@ -291,13 +291,13 @@
    "state_fips": "12",
    "category": "open_data",
    "name": "Florida Geospatial Open Data (GIO / DEP)",
-   "url": "https://geodata.myflorida.com/",
-   "domain": "geodata.myflorida.com",
+   "url": "https://geodata.floridagio.gov/",
+   "domain": "geodata.floridagio.gov",
    "official": true,
    "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Geospatial hub per portal directories in search; scope is GIS, verify current hub URL. Listed/connected only - not proof of facilities, coverage, or eligibility.",
+   "verification_level": "human_verified",
+   "notes": "Geospatial hub per portal directories in search; scope is GIS, verify current hub URL. Listed/connected only - not proof of facilities, coverage, or eligibility. | 2026-12-25 completion pass: Registered geodata.myflorida.com returned 404; search found Florida Geospatial Open Data Portal at geodata.floridagio.gov and opened it: open data downloads, GIS datasets from state agencies/partners, DEP collaboration.",
    "purpose": "Geospatial hub per portal directories in search; scope is GIS, verify current hub URL. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
   },
@@ -311,9 +311,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "National Council of Nonprofits state-association directory (councilofnonprofits.org/find-your-state-association), opened/read 2026-12-25",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified. | 2026-12-25 completion pass: Opened: 'Florida Nonprofit Alliance is the state association for nonprofits in Florida.'",
    "state": "FL",
    "purpose": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified.",
    "as_of": "2026-12-25"
@@ -328,9 +328,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "USDA NIFA Land-grant University Website Directory (Extension filter), opened/read 2026-12-25; supplementary state extension lists in search results",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass. | 2026-12-25 completion pass: Opened UF/IFAS 'Solutions for Your Life' page headed UF/IFAS Extension.",
    "state": "FL",
    "purpose": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass.",
    "as_of": "2026-12-25"
@@ -345,9 +345,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "APLU Members page (aplu.org/members), opened/read 2026-12-25; land-grant institution gateway",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted. | 2026-12-25 completion pass: Opened University of Florida home; research/discoveries and Gainesville address confirm university gateway.",
    "state": "FL",
    "purpose": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted.",
    "as_of": "2026-12-25"
@@ -362,11 +362,75 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "Council on Foundations Community Foundation Locator / data lists via browser.search / browser.search own-site results",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Annual competitive grants page grounded in search result.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Annual competitive grants page grounded in search result. | 2026-12-25 completion pass: Opened Annual Competitive Grants: Community Foundation Tampa Bay competitive grants for nonprofits, Tampa/St. Petersburg offices.",
    "state": "FL",
    "purpose": "Annual competitive grants page grounded in search result.",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-fl-211-florida-211-network",
+   "state": "FL",
+   "state_fips": "12",
+   "category": "211",
+   "name": "Florida 211 Network",
+   "url": "https://fl211.org/about-us/",
+   "domain": "fl211.org",
+   "official": false,
+   "discovered_via": "United Way / 211 finder",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened page: 24/7 free confidential resource connecting to food, housing, utilities, health care, child care, employment and disaster help; 11 nationally accredited centers. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "211",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-fl-food-bank-feeding-florida",
+   "state": "FL",
+   "state_fips": "12",
+   "category": "food bank",
+   "name": "Feeding Florida",
+   "url": "https://www.feedingflorida.org/find-food-now/",
+   "domain": "www.feedingflorida.org",
+   "official": false,
+   "discovered_via": "association directory (Feeding America)",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official find-food page lists member food banks; association page: statewide association, 9 member food banks serving all 67 counties, Feeding America state partner; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "food bank",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-fl-sbdc-florida-sbdc-network",
+   "state": "FL",
+   "state_fips": "12",
+   "category": "SBDC",
+   "name": "Florida SBDC Network",
+   "url": "https://floridasbdc.org/",
+   "domain": "floridasbdc.org",
+   "official": false,
+   "discovered_via": "SBDC/SBA + university",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official fact sheet on floridasbdc.org: one-on-one no-cost confidential consulting, training and research; statewide partnership, SBA-funded, hosted by University of West Florida; homepage itself not opened, domain taken from official fact sheet. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "SBDC",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-fl-aging-florida-department-of-elder-affairs",
+   "state": "FL",
+   "state_fips": "12",
+   "category": "aging",
+   "name": "Florida Department of Elder Affairs",
+   "url": "https://elderaffairs.org/contact-us/",
+   "domain": "elderaffairs.org",
+   "official": false,
+   "discovered_via": "official state agency / ACL aging route",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official contact page identifies Florida Department of Elder Affairs, Elder Helpline and SHINE Medicare counseling; designated State Unit on Aging per department overview; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "aging",
    "as_of": "2026-12-25"
   }
  ]

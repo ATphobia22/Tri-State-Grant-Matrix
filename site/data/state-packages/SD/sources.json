@@ -3,13 +3,13 @@
  "state_code": "SD",
  "state_fips": "46",
  "as_of": "2026-12-25",
- "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 21,
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only \u2014 never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "count": 27,
  "verification_counts": {
-  "unavailable": 4,
-  "connected": 1,
-  "human_verified": 13,
-  "listed": 3
+  "unavailable": 1,
+  "connected": 3,
+  "human_verified": 17,
+  "listed": 6
  },
  "sources": [
   {
@@ -24,7 +24,7 @@
    "discovered_via": "browser.search (association directories, USA.gov/official portals cross-check)",
    "verified_live_date": null,
    "verification_level": "unavailable",
-   "notes": "OMB EO 12372 SPOC list (July 2026) does not list South Dakota; no SPOC found in search.",
+   "notes": "OMB EO 12372 SPOC list (July 2026) does not list South Dakota; no SPOC found in search. | 2026-12-25 completion pass: Search: Federal Register lists South Dakota EO 12372 non-participating; only historical (1993-94) clearinghouse listings found. No current official SD SPOC page.",
    "purpose": "OMB EO 12372 SPOC list (July 2026) does not list South Dakota; no SPOC found in search.",
    "as_of": "2026-12-25"
   },
@@ -44,7 +44,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened DPS landing; Department of Public Safety identity in title, page body only 'Loading...', emergency-management category not read. Connected only."
    },
    "purpose": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
@@ -66,7 +66,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms South Dakota Housing Development Authority identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "NCSHA HFA. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
@@ -88,7 +88,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms South Dakota Department of Transportation identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
@@ -110,7 +110,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms SD Dept of Agriculture and Natural Resources identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "ECOS member agency. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
@@ -132,7 +132,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms South Dakota Department of Education identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
@@ -154,7 +154,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms South Dakota Dept of Social Services identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "Dept. of Health separate at doh.sd.gov. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
@@ -176,7 +176,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms SD Governor's Office of Economic Development identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
@@ -198,7 +198,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms South Dakota State Library identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
@@ -209,14 +209,14 @@
    "state": "SD",
    "state_fips": "46",
    "category": "energy",
-   "name": "UNAVAILABLE",
-   "url": null,
-   "domain": null,
+   "name": "Search+open official sd.gov page read: BHRA/Office of State Engineer Statewide E",
+   "url": "https://www.sd.gov/sdng?id=kb_article_view&sysparm_article=KB0044724",
+   "domain": "www.sd.gov",
    "official": false,
    "discovered_via": "browser.search (association directories, USA.gov/official portals cross-check)",
-   "verified_live_date": null,
-   "verification_level": "unavailable",
-   "notes": "Searched state energy office; Energy Management Office found via sd.gov (BHRA/State Engineer), no standalone official URL verified.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Searched state energy office; Energy Management Office found via sd.gov (BHRA/State Engineer), no standalone official URL verified. | 2026-12-25 completion pass: Search+open official sd.gov page read: BHRA/Office of State Engineer Statewide Energy Management; 'Energy Management Office coordinates state's purchases and efficient use of energy', SD State Energy Plan implemented by Energy Management Office, State Energy Loan Program.",
    "purpose": "Searched state energy office; Energy Management Office found via sd.gov (BHRA/State Engineer), no standalone official URL verified.",
    "as_of": "2026-12-25"
   },
@@ -236,7 +236,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Registered connectsd.sd.gov unresolvable (dead). Search cross-check (official SD news) points to GOED ConnectSD page; opened corrected page confirms ConnectSD broadband identity/category."
    },
    "previous_url": "https://connectsd.sd.gov/",
@@ -259,7 +259,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Office of the Governor of South Dakota identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
@@ -281,7 +281,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms OPEN SD identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "Transparency/financial portal. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
@@ -300,7 +300,7 @@
    "discovered_via": "National Council of Nonprofits state-association directory (councilofnonprofits.org/find-your-state-association), opened/read 2026-12-25",
    "verified_live_date": null,
    "verification_level": "listed",
-   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified.",
+   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified. | 2026-12-25 completion pass: Open failed DNS/network for sdnonprofitnetwork.org. Search confirms identity: NCN directory lists South Dakota Nonprofit Network for SD; SDPB/others give sdnonprofitnetwork.org. Site not read - kept listed, no corrected URL.",
    "state": "SD",
    "purpose": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified.",
    "as_of": "2026-12-25"
@@ -316,9 +316,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "USDA NIFA Land-grant University Website Directory (Extension filter), opened/read 2026-12-25; supplementary state extension lists in search results",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass. | 2026-12-25 completion pass: Opened/read extension.sdstate.edu: 'SDSU Extension... outreach arm of our state's land grant, South Dakota State University', research-based info for farmers/communities/families/youth.",
    "state": "SD",
    "purpose": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass.",
    "as_of": "2026-12-25"
@@ -334,9 +334,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "APLU Members page (aplu.org/members), opened/read 2026-12-25; land-grant institution gateway",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted. | 2026-12-25 completion pass: Opened/read sdstate.edu: 'South Dakota State University... premier land-grant university' identity confirmed, but homepage admissions-focused, no research/grants content visible - connected/ambiguous for university_grants.",
    "state": "SD",
    "purpose": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted.",
    "as_of": "2026-12-25"
@@ -346,7 +346,7 @@
    "state": "SD",
    "state_fips": "46",
    "category": "housing_community_cdbg",
-   "name": "South Dakota Governor's Office of Economic Development — Community Development Block Grants",
+   "name": "South Dakota Governor's Office of Economic Development \u2014 Community Development Block Grants",
    "url": "https://sdgoed.com/program/community-development-block-grants/",
    "domain": "sdgoed.com",
    "official": true,
@@ -357,8 +357,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "Opened official URL 2026-12-25; page title/content confirms South Dakota Governor's Office of Economic Development — Community Development Block Grants identity and housing_community_cdbg category fit."
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL 2026-12-25; page title/content confirms South Dakota Governor's Office of Economic Development \u2014 Community Development Block Grants identity and housing_community_cdbg category fit."
    },
    "purpose": "State CDBG entry point. Listing only; no deadlines, amounts, coverage, or eligibility verified in this package.",
    "as_of": "2026-12-25"
@@ -368,7 +368,7 @@
    "state": "SD",
    "state_fips": "46",
    "category": "emergency_management_hazard_mitigation",
-   "name": "South Dakota Office of Emergency Management — Hazard Mitigation",
+   "name": "South Dakota Office of Emergency Management \u2014 Hazard Mitigation",
    "url": "https://www.sd.gov/dps?id=cs_kb_article_view&sysparm_article=KB0043356",
    "domain": "www.sd.gov",
    "official": true,
@@ -379,8 +379,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "Opened official URL 2026-12-25; page title/content confirms South Dakota Office of Emergency Management — Hazard Mitigation identity and emergency_management_hazard_mitigation category fit."
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL 2026-12-25; page title/content confirms South Dakota Office of Emergency Management \u2014 Hazard Mitigation identity and emergency_management_hazard_mitigation category fit."
    },
    "purpose": "SD OEM mitigation entry; Enhanced Hazard Mitigation Plan linked from page. Listing only; no deadlines, amounts, coverage, or eligibility verified in this package.",
    "as_of": "2026-12-25"
@@ -390,7 +390,7 @@
    "state": "SD",
    "state_fips": "46",
    "category": "energy_state_energy_program",
-   "name": "South Dakota Energy Management Office — State Energy Plan / State Energy Office",
+   "name": "South Dakota Energy Management Office \u2014 State Energy Plan / State Energy Office",
    "url": "https://www.sd.gov/sdng?id=kb_article_view&sysparm_article=KB0044724",
    "domain": "www.sd.gov",
    "official": true,
@@ -401,8 +401,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "Opened official URL 2026-12-25; page title/content confirms South Dakota Energy Management Office — State Energy Plan / State Energy Office identity and energy_state_energy_program category fit."
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL 2026-12-25; page title/content confirms South Dakota Energy Management Office \u2014 State Energy Plan / State Energy Office identity and energy_state_energy_program category fit."
    },
    "purpose": "Fills registry energy UNAVAILABLE gap; page confirms State Energy Plan implemented by Energy Management Office. Listing only; no deadlines, amounts, coverage, or eligibility verified in this package.",
    "as_of": "2026-12-25"
@@ -412,14 +412,14 @@
    "state": "SD",
    "state_fips": "46",
    "category": "community_foundation",
-   "name": "UNAVAILABLE",
-   "url": null,
-   "domain": null,
+   "name": "Search+open own site read: 'Community Foundations | South Dakota Community Found",
+   "url": "https://www.sdcommunityfoundation.org/local-impact/community-foundations",
+   "domain": "www.sdcommunityfoundation.org",
    "official": false,
    "discovered_via": "browser.search official-source query 2026-12-25",
-   "verified_live_date": null,
-   "verification_level": "unavailable",
-   "notes": "South Dakota Community Foundation named in nonprofit-edu gap record; own-site URL not grounded this pass. UNAVAILABLE rather than guessing a domain. Listing only; no deadlines, amounts, coverage, or eligibility verified in this package.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "South Dakota Community Foundation named in nonprofit-edu gap record; own-site URL not grounded this pass. UNAVAILABLE rather than guessing a domain. Listing only; no deadlines, amounts, coverage, or eligibility verified in this package. | 2026-12-25 completion pass: Search+open own site read: 'Community Foundations | South Dakota Community Foundation', SD communities/Community Savings Accounts, Pierre address, grant initiatives. Homepage https://www.sdcommunityfoundation.org/ shown on page.",
    "purpose": "South Dakota Community Foundation named in nonprofit-edu gap record; own-site URL not grounded this pass. UNAVAILABLE rather than guessing a domain. Listing only; no deadlines, amounts, coverage, or eligibility verified in this package.",
    "as_of": "2026-12-25"
   },
@@ -428,15 +428,111 @@
    "state": "SD",
    "state_fips": "46",
    "category": "united_way",
-   "name": "UNAVAILABLE",
-   "url": null,
-   "domain": null,
+   "name": "Search found no statewide SD United Way, only local affiliates. Opened/read Siou",
+   "url": "https://www.seuw.org/unitedistheway",
+   "domain": "www.seuw.org",
    "official": false,
    "discovered_via": "browser.search official-source query 2026-12-25",
-   "verified_live_date": null,
-   "verification_level": "unavailable",
-   "notes": "No United Way entry in nonprofit-edu shard and no own-site URL grounded this pass. UNAVAILABLE rather than guessing. Listing only; no deadlines, amounts, coverage, or eligibility verified in this package.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "No United Way entry in nonprofit-edu shard and no own-site URL grounded this pass. UNAVAILABLE rather than guessing. Listing only; no deadlines, amounts, coverage, or eligibility verified in this package. | 2026-12-25 completion pass: Search found no statewide SD United Way, only local affiliates. Opened/read Sioux Empire United Way (seuw.org) confirming United Way identity, Sioux Falls/Sioux Empire scope regional not statewide - connected/ambiguous.",
    "purpose": "No United Way entry in nonprofit-edu shard and no own-site URL grounded this pass. UNAVAILABLE rather than guessing. Listing only; no deadlines, amounts, coverage, or eligibility verified in this package.",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-sd-211-211-helpline-helpline-center",
+   "state": "SD",
+   "state_fips": "46",
+   "category": "211",
+   "name": "211 Helpline \u2014 Helpline Center",
+   "url": "https://www.helplinecenter.org/services/211-helpline/",
+   "domain": "www.helplinecenter.org",
+   "official": false,
+   "discovered_via": "official .gov (Dakota At Home) + organization site",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened 2026-12-25: 211 non-emergency helpline connecting individuals with community/government services (financial assistance, health care, disaster response, food); accessible in South Dakota since 2001; specialists 24/7; South Dakota's only accredited Inform USA provider. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "211",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-sd-food-bank-feeding-south-dakota",
+   "state": "SD",
+   "state_fips": "46",
+   "category": "food_bank",
+   "name": "Feeding South Dakota",
+   "url": "https://www.feedingsouthdakota.org/mobile",
+   "domain": "www.feedingsouthdakota.org",
+   "official": false,
+   "discovered_via": "official .gov directory (Dakota At Home) + Feeding America route",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Dakota At Home .gov listings identify Feeding South Dakota, 'Works to eliminate hunger in South Dakota,' website https://www.feedingsouthdakota.org/mobile; organization press release: state's largest hunger-relief organization serving all 66 counties. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "food_bank",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-sd-legal-aid-dakota-plains-legal-services",
+   "state": "SD",
+   "state_fips": "46",
+   "category": "legal_aid",
+   "name": "Dakota Plains Legal Services",
+   "url": "https://www.dpls.org/",
+   "domain": "www.dpls.org",
+   "official": false,
+   "discovered_via": "association directory (Legal Services Corporation route) + organization site",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Organization search result: nonprofit providing free legal assistance to low-income individuals, older Americans, and veterans; eight offices; serves communities across South Dakota and North Dakota including nine tribal nations. Multi-state service noted. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "legal_aid",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-sd-veterans-south-dakota-department-of-veterans-affairs",
+   "state": "SD",
+   "state_fips": "46",
+   "category": "veterans",
+   "name": "South Dakota Department of Veterans Affairs",
+   "url": "https://www.vetaffairs.sd.gov",
+   "domain": "www.vetaffairs.sd.gov",
+   "official": true,
+   "discovered_via": "official .gov + federal VA state directory",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Dakota At Home .gov search result lists Claims Office, South Dakota Department of Veterans Affairs, https://www.vetaffairs.sd.gov, assists veterans/dependents preparing VA benefit claims; VA.gov guide listed SD veterans site. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "veterans",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-sd-voad-south-dakota-voad",
+   "state": "SD",
+   "state_fips": "46",
+   "category": "VOAD",
+   "name": "South Dakota VOAD",
+   "url": "https://www.southdakotavoad.org/",
+   "domain": "www.southdakotavoad.org",
+   "official": false,
+   "discovered_via": "association directory (National VOAD) + official .gov listing",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Organization search result: 501(c)(3) membership association of more than 30 voluntary disaster-response organizations, South Dakota affiliate of National VOAD; Dakota At Home .gov lists website and disaster-coordination role. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "VOAD",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-sd-sbdc-south-dakota-small-business-development-center",
+   "state": "SD",
+   "state_fips": "46",
+   "category": "SBDC",
+   "name": "South Dakota Small Business Development Center",
+   "url": "https://www.usd.edu/Academics/Colleges-and-Schools/beacom-school-of-business/Small-Business-Development-Center",
+   "domain": "www.usd.edu",
+   "official": false,
+   "discovered_via": "federal SBA / university-hosted SBDC + official .gov directory",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "USD search result: SD SBDC part of nationwide network, professional/confidential/no-cost consulting (startup, planning, market research, financing, expansion), offices in Sioux Falls, Rapid City, Aberdeen, Watertown, Pierre, Yankton; Dakota At Home lists sdbusinesshelp.com. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "SBDC",
    "as_of": "2026-12-25"
   }
  ]

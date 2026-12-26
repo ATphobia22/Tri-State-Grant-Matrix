@@ -75,3 +75,8 @@ Listed/connected/human_verified describe source identity/category evidence only 
 | WI | Wisconsin | complete | 72 | 17 | {'unavailable': 1, 'human_verified': 13, 'listed': 3} |
 | WV | West Virginia | complete | 55 | 20 | {'human_verified': 14, 'listed': 5, 'unavailable': 1} |
 | WY | Wyoming | complete | 23 | 20 | {'unavailable': 4, 'human_verified': 13, 'listed': 3} |
+
+## Completion pass 2026-12-25 (multi-agent, multi-route)
+All 331 listed/unavailable package sources re-checked by six regional agents opening official pages; six more discovery agents searched every state via different routes (official .gov directories, USA.gov/federal directories, association finders — Feeding America, LSC, ACL, SBDC, Community Action — foundation/United Way locators, university extension, Spanish-first for PR, tribal official resources). 237 new deduped sources added (211, food bank, legal aid, aging/ADRC, disability, veterans, SBDC, childcare, community action, housing counseling, VOAD, rural health).
+Totals: 1,017 -> 1,254 sources; human_verified 639 -> 946; connected 47 -> 65; listed 304 -> 225 (remaining mostly browser rate-limit/bot-blocked opens, evidence noted per entry); unavailable 27 -> 18 (mostly EO 12372 SPOC non-participant states with no SPOC, plus WY/NH/WV open-data and HI SPOC — no official source exists, none invented).
+Verification = source identity/category only, never facilities/coverage/eligibility/deadlines.

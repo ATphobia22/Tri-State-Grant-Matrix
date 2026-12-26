@@ -3,11 +3,11 @@
  "state_code": "MN",
  "state_fips": "27",
  "as_of": "2026-12-25",
- "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 18,
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only \u2014 never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "count": 23,
  "verification_counts": {
   "unavailable": 1,
-  "human_verified": 12,
+  "human_verified": 17,
   "listed": 5
  },
  "sources": [
@@ -23,7 +23,7 @@
    "discovered_via": "OMB/HHS EO 12372 SPOC list (July 2026) + browser.search/browser.open",
    "verified_live_date": null,
    "verification_level": "unavailable",
-   "notes": "Minnesota not listed on July 2026 SPOC list (non-participant, no SPOC). Alternate lighthouse opened live 2026-12-25: Office of Grants Management, https://mn.gov/admin/business/grants (statewide grantmaking standards + grant opportunity finder, not a SPOC). Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "notes": "Minnesota not listed on July 2026 SPOC list (non-participant, no SPOC). Alternate lighthouse opened live 2026-12-25: Office of Grants Management, https://mn.gov/admin/business/grants (statewide grantmaking standards + grant opportunity finder, not a SPOC). Listed/connected only - not proof of verified facilities, coverage, or eligibility. | 2026-12-25 completion pass: Opened/read official HHS EO 12372 SPOC list (July 2026, akaprod-www.hhs.gov PDF): state not listed; list states unlisted states chose not to participate and have no SPOC. Remains unavailable; no non-SPOC alternate added as SPOC.",
    "purpose": "Minnesota not listed on July 2026 SPOC list (non-participant, no SPOC). Alternate lighthouse opened live 2026-12-25: Office of Grants Management, https://mn.gov/admin/business/grants (statewide grantmaking standards + grant opportunity finder, not a SPOC). Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
   },
@@ -43,7 +43,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Minnesota Homeland Security and Emergency Management (DPS) and fits emergency_management category. Identity only, no eligibility assessed."
    },
    "purpose": "Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -65,7 +65,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Minnesota Housing and fits housing_community category. Identity only, no eligibility assessed."
    },
    "purpose": "State HFA. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -87,7 +87,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Minnesota Department of Transportation and fits transportation category. Identity only, no eligibility assessed."
    },
    "purpose": "Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -109,7 +109,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Minnesota Pollution Control Agency and fits environment_water category. Identity only, no eligibility assessed."
    },
    "purpose": "Water/environment regulator; DNR is companion natural-resources agency. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -131,7 +131,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Minnesota Department of Agriculture and fits agriculture category. Identity only, no eligibility assessed."
    },
    "purpose": "Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -153,7 +153,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Minnesota Department of Education and fits education category. Identity only, no eligibility assessed."
    },
    "purpose": "Portal lists education.state.mn.us; education.mn.gov also appears in state documents - re-verify canonical homepage. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -175,7 +175,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Minnesota Department of Health and fits health_human_services category. Identity only, no eligibility assessed."
    },
    "purpose": "Human services via Department of Human Services (mn.gov/dhs per search listings). Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -197,7 +197,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Minnesota Department of Employment and Economic Development and fits economic_development category. Identity only, no eligibility assessed."
    },
    "purpose": "Principal economic development agency per MN portal/MMB. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -215,7 +215,7 @@
    "discovered_via": "browser.search (state library lists, IMLS)",
    "verified_live_date": "2026-12-25",
    "verification_level": "listed",
-   "notes": "Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "notes": "Listed/connected only - not proof of verified facilities, coverage, or eligibility. | 2026-12-25 completion pass: Opened URL but fetched page is bot 'Quick security check / Verify you are human' block; identity/category not read. Kept listed/blocked, no corrected URL asserted.",
    "purpose": "Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
   },
@@ -235,7 +235,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Minnesota Public Utilities Commission and fits energy category. Identity only, no eligibility assessed."
    },
    "purpose": "Energy/utility regulator; Commerce Dept. also carries energy/telecom roles per MN portal. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -257,7 +257,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Minnesota Office of Broadband Development (DEED) and fits broadband category. Identity only, no eligibility assessed."
    },
    "purpose": "Established within DEED per Minn. Stat. 116J.39 in search results. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -279,7 +279,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Office of the Governor of Minnesota and fits governor_legislature category. Identity only, no eligibility assessed."
    },
    "purpose": "Governor entry; URL as listed in search (http). Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -301,7 +301,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Registered gisdata.mn.gov fetched with no extractable text; search notice says Commons moved to gis.data.mn.gov, which was opened and identifies Minnesota Geospatial Commons open geospatial data."
    },
    "previous_url": "https://gisdata.mn.gov",
@@ -319,9 +319,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "National Council of Nonprofits state-association directory (councilofnonprofits.org/find-your-state-association), opened/read 2026-12-25",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified. | 2026-12-25 completion pass: Opened/read: 'Minnesota Council of Nonprofits', 'largest statewide association of nonprofits', 2,200+ nonprofit members.",
    "purpose": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified.",
    "as_of": "2026-12-25"
   },
@@ -336,9 +336,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "USDA NIFA Land-grant University Website Directory (Extension filter), opened/read 2026-12-25; supplementary state extension lists in search results",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass. | 2026-12-25 completion pass: Opened/read: 'Extension at the University of Minnesota', Minnesota 4-H, Extension courses/researchers/educators.",
    "purpose": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass.",
    "as_of": "2026-12-25"
   },
@@ -348,14 +348,14 @@
    "state_code": "MN",
    "category": "university_grants",
    "name": "University of Minnesota",
-   "url": "https://www1.umn.edu/",
-   "domain": "www1.umn.edu",
+   "url": "https://twin-cities.umn.edu/",
+   "domain": "twin-cities.umn.edu",
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "APLU Members page (aplu.org/members), opened/read 2026-12-25; land-grant institution gateway",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted. | 2026-12-25 completion pass: Original www1.umn.edu failed as unresolvable. Search (official UMN identity guide: 'Visit umn.edu') + opened/read corrected twin-cities.umn.edu: 'University of Minnesota Twin Cities', research opportunities; gateway not grants-office page.",
    "purpose": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted.",
    "as_of": "2026-12-25"
   },
@@ -370,10 +370,90 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "Council on Foundations Community Foundation Locator / data lists via browser.search / browser.search own-site results",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Own site grounded in search result (capital region). | 2026-12-25 completion pass: Opened/read: 'Saint Paul & Minnesota Foundation', 'Minnesota's largest community foundation', grants to nonprofits.",
+   "purpose": "Own site grounded in search result (capital region).",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-mn-211-minnesota-211-united-way-211",
+   "state": "MN",
+   "state_fips": "27",
+   "category": "211",
+   "name": "Minnesota 211 / United Way 211",
+   "url": "https://211unitedway.org/for-community-service-providers/",
+   "domain": "211unitedway.org",
+   "official": false,
+   "discovered_via": "foundation/UW finder",
    "verified_live_date": null,
    "verification_level": "listed",
-   "notes": "Own site grounded in search result (capital region).",
-   "purpose": "Own site grounded in search result (capital region).",
+   "notes": "24/7, all 87 counties, operated/supported by United Way (mn.gov listing). Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "211",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-mn-legal-aid-lawhelpmn-org-legal-services-state-support",
+   "state": "MN",
+   "state_fips": "27",
+   "category": "legal aid",
+   "name": "LawHelpMN.org (Legal Services State Support)",
+   "url": "https://www.mnlegalservices.org/more-about-us",
+   "domain": "www.mnlegalservices.org",
+   "official": false,
+   "discovered_via": "official .gov",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Administers LawHelpMN.org: statewide directory of free/reduced-price legal services, fact sheets, DIY forms, live chat (mn.gov law library / mncourts.gov listings). Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "legal aid",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-mn-sbdc-minnesota-sbdc",
+   "state": "MN",
+   "state_fips": "27",
+   "category": "SBDC",
+   "name": "Minnesota SBDC",
+   "url": "https://mn.gov/deed/business/help/sbdc/overview/index.jsp",
+   "domain": "mn.gov",
+   "official": true,
+   "discovered_via": "official .gov",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Statewide SBDC network, nine regional centers (MN DEED official overview). Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "SBDC",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-mn-aging-minnesota-aging-pathways",
+   "state": "MN",
+   "state_fips": "27",
+   "category": "aging",
+   "name": "Minnesota Aging Pathways",
+   "url": "https://mn.gov/board-on-aging/direct-services/aging-pathways",
+   "domain": "mn.gov",
+   "official": true,
+   "discovered_via": "official .gov",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Free statewide service, Board on Aging + area agencies on aging, ADRC/SHIP/SMP designations, 800-333-2433; formerly Senior LinkAge Line. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "aging",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-mn-food-bank-second-harvest-heartland",
+   "state": "MN",
+   "state_fips": "27",
+   "category": "food bank",
+   "name": "Second Harvest Heartland",
+   "url": "https://www.2harvest.org/find-food",
+   "domain": "www.2harvest.org",
+   "official": false,
+   "discovered_via": "foundation/UW finder",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Open-confirmed find-food page: supports hundreds of MN food shelves, SNAP/CSFP help, call/text 866-844-3663; largest MN food bank (GuideStar profile). Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "food bank",
    "as_of": "2026-12-25"
   }
  ]

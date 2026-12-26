@@ -3,12 +3,12 @@
  "state_code": "NM",
  "state_fips": "35",
  "as_of": "2026-12-25",
- "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 19,
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only \u2014 never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "count": 23,
  "verification_counts": {
-  "connected": 1,
-  "human_verified": 12,
-  "listed": 6
+  "connected": 2,
+  "human_verified": 19,
+  "listed": 2
  },
  "sources": [
   {
@@ -44,7 +44,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened nmdhsem.org: New Mexico Department of Homeland Security and Emergency Management, all-hazards preparedness confirms identity+emergency_management."
    },
    "sector": "official_registry",
@@ -67,7 +67,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened housingnm.org: 'Housing New Mexico | MFA' (NM Mortgage Finance Authority), affordable housing/mortgage content confirms identity+housing_community."
    },
    "sector": "official_registry",
@@ -90,7 +90,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened dot.nm.gov: 'Welcome to the New Mexico Department of Transportation' confirms identity+transportation."
    },
    "sector": "official_registry",
@@ -113,7 +113,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened env.nm.gov: 'New Mexico Environment Department', surface water quality/Clean Water Act content confirms identity+environment_water."
    },
    "sector": "official_registry",
@@ -126,13 +126,13 @@
    "state_fips": "35",
    "category": "agriculture",
    "name": "New Mexico Department of Agriculture",
-   "url": "https://www.nmda.nmsu.edu/",
-   "domain": "nmda.nmsu.edu",
+   "url": "https://www.nmdeptag.nmsu.edu",
+   "domain": "www.nmdeptag.nmsu.edu",
    "official": true,
    "discovered_via": "NASDA member pointer + browser.search cross-check",
    "verified_live_date": "2026-12-25",
    "verification_level": "listed",
-   "notes": "NASDA member; housed at NMSU. Listed/connected only; not proof of verified facilities, coverage, or eligibility. Verification pass 2026-12-25: browser.open fetch failed without HTTP status; search cross-check confirms NMDA (New Mexico Department of Agriculture, under NMSU) at nmda.nmsu.edu domain. Level kept, not opened.",
+   "notes": "NASDA member; housed at NMSU. Listed/connected only; not proof of verified facilities, coverage, or eligibility. Verification pass 2026-12-25: browser.open fetch failed without HTTP status; search cross-check confirms NMDA (New Mexico Department of Agriculture, under NMSU) at nmda.nmsu.edu domain. Level kept, not opened. | 2026-12-25 completion pass: Original nmda.nmsu.edu fetch failed unresolvable; search: NMDA own releases say 'NMDA website: NMDeptAg.nmsu.edu'. Corrected URL also fetch-failed unresolvable in this tool, so not read/confirmed; kept listed with corrected URL from search.",
    "sector": "official_registry",
    "purpose": "NASDA member; housed at NMSU. Listed/connected only; not proof of verified facilities, coverage, or eligibility. Verification pass 2026-12-25: browser.open fetch failed without HTTP status; search cross-check confirms NMDA (New Mexico Department of Agriculture, under NMSU) at nmda.nmsu.edu domain. Level kept, not opened.",
    "as_of": "2026-12-25"
@@ -148,8 +148,8 @@
    "official": true,
    "discovered_via": "official state portal/agency directory + browser.search cross-check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility. Verification pass 2026-12-25: ped.nm.gov fetch served stale maintenance page (crawled 2025-09-19), identity not confirmed on page; search cross-check confirms ped.nm.gov/web.ped.nm.gov is New Mexico Public Education Department. Level kept.",
+   "verification_level": "connected",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility. Verification pass 2026-12-25: ped.nm.gov fetch served stale maintenance page (crawled 2025-09-19), identity not confirmed on page; search cross-check confirms ped.nm.gov/web.ped.nm.gov is New Mexico Public Education Department. Level kept. | 2026-12-25 completion pass: Opened ped.nm.gov: stale maintenance page (crawled 2025-09-19), identity not confirmed on page. Connected/ambiguous, kept below human_verified.",
    "sector": "official_registry",
    "purpose": "Listed/connected only; not proof of verified facilities, coverage, or eligibility. Verification pass 2026-12-25: ped.nm.gov fetch served stale maintenance page (crawled 2025-09-19), identity not confirmed on page; search cross-check confirms ped.nm.gov/web.ped.nm.gov is New Mexico Public Education Department. Level kept.",
    "as_of": "2026-12-25"
@@ -170,7 +170,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened nmhealth.org: 'New Mexico Department of Health', public health offices/programs confirms identity+health_human_services."
    },
    "sector": "official_registry",
@@ -193,7 +193,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Registered gonm.biz now serves unrelated Thai online-casino content (identity mismatch/dead). Search found official NM Economic Development Department at edd.newmexico.gov; opened it: NM EDD regional economic development content confirms identity+economic_development."
    },
    "sector": "official_registry",
@@ -216,7 +216,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened srca.nm.gov: NM State Records Center and Archives, preserves public records confirms identity+library_archives."
    },
    "sector": "official_registry",
@@ -239,7 +239,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened emnrd.nm.gov: NM Energy, Minerals and Natural Resources Dept, ECAM clean energy programs confirms identity+energy."
    },
    "sector": "official_registry",
@@ -262,7 +262,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened connect.nm.gov: NM Office of Broadband Access & Expansion, broadband deployment confirms identity+broadband."
    },
    "sector": "official_registry",
@@ -285,7 +285,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened governor.state.nm.us: 'Office of the Governor - Michelle Lujan Grisham' confirms identity+governor_legislature."
    },
    "sector": "official_registry",
@@ -308,7 +308,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened ssp.nm.gov: NM Sunshine Portal, official transparency portal with budget/expenditure data confirms identity+open_data."
    },
    "sector": "official_registry",
@@ -326,9 +326,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "National Council of Nonprofits state-association directory (councilofnonprofits.org/find-your-state-association), opened/read 2026-12-25",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified. | 2026-12-25 completion pass: Opened nmthrives.org: New Mexico Thrives, leadership/support for robust resilient NM nonprofits.",
    "state": "NM",
    "purpose": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified.",
    "as_of": "2026-12-25"
@@ -344,9 +344,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "USDA NIFA Land-grant University Website Directory (Extension filter), opened/read 2026-12-25; supplementary state extension lists in search results",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass. | 2026-12-25 completion pass: Opened extension.nmsu.edu: New Mexico Cooperative Extension Service (CES), part of NMSU, staff in all 33 counties.",
    "state": "NM",
    "purpose": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass.",
    "as_of": "2026-12-25"
@@ -362,9 +362,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "APLU Members page (aplu.org/members), opened/read 2026-12-25; land-grant institution gateway",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted. | 2026-12-25 completion pass: Opened nmsu.edu: New Mexico State University, NM first land-grant university.",
    "state": "NM",
    "purpose": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted.",
    "as_of": "2026-12-25"
@@ -380,9 +380,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "Council on Foundations Community Foundation Locator / data lists via browser.search / browser.search own-site results",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "History page grounded in search result; rebranded New Mexico Foundation.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "History page grounded in search result; rebranded New Mexico Foundation. | 2026-12-25 completion pass: Opened nmcf.org/history: New Mexico Community Foundation history, rebranded New Mexico Foundation 2019, statewide grantmaking.",
    "state": "NM",
    "purpose": "History page grounded in search result; rebranded New Mexico Foundation.",
    "as_of": "2026-12-25"
@@ -392,7 +392,7 @@
    "state": "NM",
    "state_fips": "35",
    "category": "united_way_211",
-   "name": "United Way of North Central New Mexico — 211 Helpline",
+   "name": "United Way of North Central New Mexico \u2014 211 Helpline",
    "url": "https://uwncnm.org/211-can-help/",
    "domain": "uwncnm.org",
    "official": false,
@@ -404,10 +404,74 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "Opened https://uwncnm.org/211-can-help/ 2026-12-25; page title/content confirms United Way of North Central New Mexico — 211 Helpline identity and category fit. Identity only; eligibility/coverage/deadlines/amounts not verified."
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "Opened https://uwncnm.org/211-can-help/ 2026-12-25; page title/content confirms United Way of North Central New Mexico \u2014 211 Helpline identity and category fit. Identity only; eligibility/coverage/deadlines/amounts not verified."
    },
    "purpose": "Fills nonprofit-edu united_way gap (formerly United Way of Central New Mexico, renamed per its site). 211 network identity confirmed; coverage/eligibility not verified.",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-nm-legal-aid-new-mexico-legal-aid",
+   "state": "NM",
+   "state_fips": "35",
+   "category": "legal_aid",
+   "name": "New Mexico Legal Aid",
+   "url": "https://www.newmexicolegalaid.org/",
+   "domain": "www.newmexicolegalaid.org",
+   "official": false,
+   "discovered_via": "official .gov cross-check (governor.nm.gov/aging.nm.gov) then open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened newmexicolegalaid.org: free legal aid, call 1-833-545-4357 or apply online, education/advice/representation. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "legal_aid",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-nm-food-bank-roadrunner-food-bank",
+   "state": "NM",
+   "state_fips": "35",
+   "category": "food_bank",
+   "name": "Roadrunner Food Bank",
+   "url": "https://www.rrfb.org/find-help/find-food/",
+   "domain": "www.rrfb.org",
+   "official": false,
+   "discovered_via": "association/food bank search",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened rrfb.org/find-food: New Mexico's largest food bank, hundreds of partner locations, food finder map, rural filter guidance. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "food_bank",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-nm-veterans-new-mexico-department-of-veterans-services",
+   "state": "NM",
+   "state_fips": "35",
+   "category": "veterans",
+   "name": "New Mexico Department of Veterans' Services",
+   "url": "https://www.dvs.nm.gov/event/mobile-outreach-vehicle-in-bloomfield-3/",
+   "domain": "www.dvs.nm.gov",
+   "official": true,
+   "discovered_via": "official .gov search",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened dvs.nm.gov event page: NMDVS Veteran Service Officers help with VA and NM state benefit applications, healthcare/compensation/pension/education guidance; main line 1-866-433-8387. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "veterans",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-nm-aging-new-mexico-aging-long-term-services-department-altsd",
+   "state": "NM",
+   "state_fips": "35",
+   "category": "aging",
+   "name": "New Mexico Aging & Long-Term Services Department (ALTSD)",
+   "url": "https://www.aging.nm.gov/home-2/",
+   "domain": "www.aging.nm.gov",
+   "official": true,
+   "discovered_via": "official .gov search",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Search only (open rate-limited): aging.nm.gov official site, ADRC/Medicare help 800-432-2080, Aging Network Division, Adult Protective Services intake. Not opened, so listed. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "aging",
    "as_of": "2026-12-25"
   }
  ]

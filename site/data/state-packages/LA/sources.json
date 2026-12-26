@@ -3,12 +3,12 @@
  "state_code": "LA",
  "state_fips": "22",
  "as_of": "2026-12-25",
- "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 18,
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only \u2014 never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "count": 22,
  "verification_counts": {
-  "connected": 2,
-  "human_verified": 13,
-  "listed": 3
+  "connected": 3,
+  "human_verified": 15,
+  "listed": 4
  },
  "sources": [
   {
@@ -16,7 +16,7 @@
    "state": "LA",
    "state_fips": "22",
    "category": "grants_spoc",
-   "name": "Louisiana SPOC — Office of Management and Finance, LA Department of Environmental Quality (LDEQ)",
+   "name": "Louisiana SPOC \u2014 Office of Management and Finance, LA Department of Environmental Quality (LDEQ)",
    "url": "https://www.deq.louisiana.gov/contact-us",
    "domain": "deq.louisiana.gov",
    "official": true,
@@ -27,7 +27,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened LDEQ contact page; identity and Office of Management and Finance confirmed, but page SPOC reference is incident reporting, EO 12372 SPOC category not confirmed on page. Connected only."
    },
    "purpose": "Federal SPOC lists (incl. July 2026 list in search results) designate LDEQ Office of Management and Finance, Baton Rouge, as Louisiana's SPOC. No dedicated official Louisiana intergovernmental-review/SPOC page found; LDEQ contact page listed as official entry point. Note LDEQ also uses 'SPOC' for incident/complaint reporting, a different function. Listing only.",
@@ -49,7 +49,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Governor's Office of Homeland Security and Emergency Preparedness identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "Page opened live 2026-12-25. Listing only; no coverage/eligibility verified.",
@@ -71,7 +71,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Louisiana Housing Corporation identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "Listing only.",
@@ -93,7 +93,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Louisiana Dept of Transportation and Development identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "Exact homepage URL confirmed in search results. Listing only.",
@@ -115,7 +115,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Louisiana Department of Environmental Quality identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "Coastal/water also involves Coastal Protection and Restoration Authority (coastal.la.gov per state directory). Listing only.",
@@ -137,7 +137,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Louisiana Dept of Agriculture and Forestry identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "Listing only.",
@@ -159,7 +159,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Louisiana Department of Education identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "doe.louisiana.gov host confirmed in official results (e.g. data-and-reports page). Listing only.",
@@ -181,7 +181,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Louisiana Department of Health identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "Department of Children and Family Services is separate. Listing only.",
@@ -203,7 +203,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Louisiana Economic Development identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "State directory listed opportunitylouisiana.com; current official pages are on opportunitylouisiana.gov. Listing only.",
@@ -225,7 +225,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms State Library of Louisiana identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "Under Department of Culture, Recreation and Tourism; State Archives sits with Secretary of State (sos.la.gov per state directory). Listing only.",
@@ -247,7 +247,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened DENR page; identity confirmed but page is labeled Archive Site, current canonical entry not confirmed. Connected only."
    },
    "purpose": "Formerly Department of Natural Resources (legacy dnr.louisiana.gov); Louisiana Public Service Commission regulates utilities separately. Listing only.",
@@ -269,7 +269,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Louisiana Office of Broadband Development ConnectLA identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "Housed within Division of Administration. Listing only; coverage not verified.",
@@ -291,7 +291,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Office of the Governor of Louisiana identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "Governor domain from official Louisiana agency directory. Legislature entry point: www.legis.la.gov (shown verbatim in search results). Listing only.",
@@ -313,7 +313,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Louisiana Checkbook identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "No general-purpose data.la.gov open data portal found in search; Checkbook is the official searchable state spending/contracts transparency portal with downloadable data. Catalog presence is not proof of completeness. Listing only.",
@@ -329,9 +329,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "National Council of Nonprofits state-association directory (councilofnonprofits.org/find-your-state-association), opened/read 2026-12-25",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified. | 2026-12-25 completion pass: Opened Louisiana Alliance for Nonprofits; 'Louisiana's only statewide organization of nonprofits'.",
    "state": "LA",
    "purpose": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified.",
    "as_of": "2026-12-25"
@@ -346,9 +346,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "USDA NIFA Land-grant University Website Directory (Extension filter), opened/read 2026-12-25; supplementary state extension lists in search results",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass. | 2026-12-25 completion pass: Opened LSU AgCenter home with agriculture/gardening news; extracted text did not explicitly confirm Extension role, so connected not human_verified.",
    "state": "LA",
    "purpose": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass.",
    "as_of": "2026-12-25"
@@ -363,9 +363,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "APLU Members page (aplu.org/members), opened/read 2026-12-25; land-grant institution gateway",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted. | 2026-12-25 completion pass: Opened LSU Baton Rouge; top research university, Louisiana flagship, research activity.",
    "state": "LA",
    "purpose": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted.",
    "as_of": "2026-12-25"
@@ -384,6 +384,70 @@
    "verification_level": "human_verified",
    "notes": "Community foundation competitive grants page opened; regional (greater Baton Rouge/south Louisiana), not statewide. Identity/category confirmed on opened page; not proof of eligibility, amounts, or deadlines - verify in current official NOFO/guidelines.",
    "purpose": "Community foundation competitive grants page opened; regional (greater Baton Rouge/south Louisiana), not statewide. Identity/category confirmed on opened page; not proof of eligibility, amounts, or deadlines - verify in current official NOFO/guidelines.",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-la-211-louisiana-211-statewide-network",
+   "state": "LA",
+   "state_fips": "22",
+   "category": "211",
+   "name": "Louisiana 211 Statewide Network",
+   "url": "https://www.louisiana211.org/accessing-211-help",
+   "domain": "www.louisiana211.org",
+   "official": false,
+   "discovered_via": "United Way / 211 finder",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official page: dial 211 or text ZIP to 898-211, live specialists 24/7 anywhere in Louisiana; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "211",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-la-food-bank-feeding-louisiana",
+   "state": "LA",
+   "state_fips": "22",
+   "category": "food bank",
+   "name": "Feeding Louisiana",
+   "url": "https://www.feedinglouisiana.org/our-members",
+   "domain": "www.feedinglouisiana.org",
+   "official": false,
+   "discovered_via": "association directory (Feeding America)",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official members page: state food-bank association of five Feeding America member food banks serving all 64 parishes; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "food bank",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-la-sbdc-louisiana-small-business-development-center",
+   "state": "LA",
+   "state_fips": "22",
+   "category": "SBDC",
+   "name": "Louisiana Small Business Development Center",
+   "url": "https://louisianasbdc.org/locations/",
+   "domain": "louisianasbdc.org",
+   "official": false,
+   "discovered_via": "SBDC/SBA directory",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official locations page: no-cost consulting network serving 64 parishes; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "SBDC",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-la-legal-aid-southeast-louisiana-legal-services",
+   "state": "LA",
+   "state_fips": "22",
+   "category": "legal aid",
+   "name": "Southeast Louisiana Legal Services",
+   "url": "https://slls.org/en/get-help/",
+   "domain": "slls.org",
+   "official": false,
+   "discovered_via": "association directory (LSC)",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official get-help page: free legal advice and representation in civil matters to low-income individuals in southeast Louisiana; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "legal aid",
    "as_of": "2026-12-25"
   }
  ]

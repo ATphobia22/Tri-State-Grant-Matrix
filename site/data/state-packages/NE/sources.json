@@ -3,12 +3,12 @@
  "state_code": "NE",
  "state_fips": "31",
  "as_of": "2026-12-25",
- "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 20,
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only \u2014 never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "count": 26,
  "verification_counts": {
-  "unavailable": 2,
-  "human_verified": 14,
-  "listed": 4
+  "unavailable": 1,
+  "human_verified": 19,
+  "listed": 6
  },
  "sources": [
   {
@@ -23,7 +23,7 @@
    "discovered_via": "browser.search (association directories, USA.gov/official portals cross-check)",
    "verified_live_date": null,
    "verification_level": "unavailable",
-   "notes": "OMB EO 12372 SPOC list (July 2026) does not list Nebraska; no SPOC found in search.",
+   "notes": "OMB EO 12372 SPOC list (July 2026) does not list Nebraska; no SPOC found in search. | 2026-12-25 completion pass: Search: EPA doc says SPOCs eliminated in Kansas and Nebraska; Federal Register lists Nebraska EO 12372 non-participating. No current official NE SPOC page.",
    "purpose": "OMB EO 12372 SPOC list (July 2026) does not list Nebraska; no SPOC found in search.",
    "as_of": "2026-12-25"
   },
@@ -43,7 +43,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Nebraska Emergency Management Agency identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
@@ -65,7 +65,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Nebraska Investment Finance Authority identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "State housing finance authority. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
@@ -87,7 +87,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Nebraska Department of Transportation identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
@@ -109,7 +109,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened dee.nebraska.gov; page is DWEE with assets on dwee.nebraska.gov, identity/category confirmed. Canonical domain corrected."
    },
    "previous_url": "https://dee.nebraska.gov/",
@@ -132,7 +132,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Nebraska Department of Agriculture identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "NASDA member. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
@@ -154,7 +154,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Nebraska Department of Education identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
@@ -176,7 +176,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Nebraska Dept of Health and Human Services identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
@@ -198,7 +198,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Nebraska Dept of Economic Development identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
@@ -220,7 +220,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Nebraska Library Commission identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
@@ -242,7 +242,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Nebraska Broadband Office identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
@@ -264,7 +264,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Office of the Governor of Nebraska identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
@@ -286,7 +286,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms NebraskaMAP Open Data identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "Statewide GIS open data; catalog only. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
@@ -303,9 +303,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "National Council of Nonprofits state-association directory (councilofnonprofits.org/find-your-state-association), opened/read 2026-12-25",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified. | 2026-12-25 completion pass: Opened/read nonprofitam.org: 'Nonprofit Association of the Midlands (NAM) is the only membership organization in Nebraska dedicated exclusively to working with nonprofits in the Midlands, including Western Iowa.'",
    "state": "NE",
    "purpose": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified.",
    "as_of": "2026-12-25"
@@ -321,9 +321,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "USDA NIFA Land-grant University Website Directory (Extension filter), opened/read 2026-12-25; supplementary state extension lists in search results",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass. | 2026-12-25 completion pass: Opened/read extension.unl.edu: 'Nebraska Extension... connecting them with resources, research, and innovation of the University of Nebraska', 83 county offices.",
    "state": "NE",
    "purpose": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass.",
    "as_of": "2026-12-25"
@@ -339,9 +339,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "browser.search: research.unl.edu",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Office of Research and Innovation named in search result from research.unl.edu.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Office of Research and Innovation named in search result from research.unl.edu. | 2026-12-25 completion pass: Opened/read research.unl.edu: title 'UNL | Office of Research and Innovation', Funding Announcements, sponsored awards, grant writing seminar.",
    "state": "NE",
    "purpose": "Office of Research and Innovation named in search result from research.unl.edu.",
    "as_of": "2026-12-25"
@@ -357,9 +357,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "United Way finder / browser.search own-site and Form 990 website results",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Website grounded in search results (Omaha).",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Website grounded in search results (Omaha). | 2026-12-25 completion pass: Opened/read unitedwaymidlands.org: 'United Way of the Midlands', Omaha-Council Bluffs metro programs.",
    "state": "NE",
    "purpose": "Website grounded in search results (Omaha).",
    "as_of": "2026-12-25"
@@ -369,7 +369,7 @@
    "state": "NE",
    "state_fips": "31",
    "category": "housing_community_cdbg",
-   "name": "Nebraska Department of Economic Development — Community Development Block Grant (CDBG)",
+   "name": "Nebraska Department of Economic Development \u2014 Community Development Block Grant (CDBG)",
    "url": "https://opportunity.nebraska.gov/programs/community/cdbg/",
    "domain": "opportunity.nebraska.gov",
    "official": true,
@@ -380,8 +380,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "Opened official URL 2026-12-25; page title/content confirms Nebraska Department of Economic Development — Community Development Block Grant (CDBG) identity and housing_community_cdbg category fit."
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL 2026-12-25; page title/content confirms Nebraska Department of Economic Development \u2014 Community Development Block Grant (CDBG) identity and housing_community_cdbg category fit."
    },
    "purpose": "State CDBG entry point. Listing only; no deadlines, amounts, coverage, or eligibility verified in this package.",
    "as_of": "2026-12-25"
@@ -391,7 +391,7 @@
    "state": "NE",
    "state_fips": "31",
    "category": "emergency_management_hazard_mitigation",
-   "name": "Nebraska Emergency Management Agency (NEMA) — Hazard Mitigation / State Hazard Mitigation Plan",
+   "name": "Nebraska Emergency Management Agency (NEMA) \u2014 Hazard Mitigation / State Hazard Mitigation Plan",
    "url": "https://nema.nebraska.gov/hazard-mitigation.php",
    "domain": "nema.nebraska.gov",
    "official": true,
@@ -402,8 +402,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "Opened official URL 2026-12-25; page title/content confirms Nebraska Emergency Management Agency (NEMA) — Hazard Mitigation / State Hazard Mitigation Plan identity and emergency_management_hazard_mitigation category fit."
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL 2026-12-25; page title/content confirms Nebraska Emergency Management Agency (NEMA) \u2014 Hazard Mitigation / State Hazard Mitigation Plan identity and emergency_management_hazard_mitigation category fit."
    },
    "purpose": "NEMA Hazard Mitigation Unit / SHMP entry. Listing only; no deadlines, amounts, coverage, or eligibility verified in this package.",
    "as_of": "2026-12-25"
@@ -413,15 +413,111 @@
    "state": "NE",
    "state_fips": "31",
    "category": "community_foundation",
-   "name": "UNAVAILABLE",
-   "url": null,
-   "domain": null,
+   "name": "Search grounded own site: IRS Form 990 / GuideStar list Omaha Community Foundati",
+   "url": "https://www.omahafoundation.org",
+   "domain": "www.omahafoundation.org",
    "official": false,
    "discovered_via": "browser.search official-source query 2026-12-25",
    "verified_live_date": null,
-   "verification_level": "unavailable",
-   "notes": "Omaha Community Foundation named in nonprofit-edu gap record; own-site URL not grounded this pass. UNAVAILABLE rather than guessing a domain. Listing only; no deadlines, amounts, coverage, or eligibility verified in this package.",
+   "verification_level": "listed",
+   "notes": "Omaha Community Foundation named in nonprofit-edu gap record; own-site URL not grounded this pass. UNAVAILABLE rather than guessing a domain. Listing only; no deadlines, amounts, coverage, or eligibility verified in this package. | 2026-12-25 completion pass: Search grounded own site: IRS Form 990 / GuideStar list Omaha Community Foundation website www.omahafoundation.org. Open attempt blocked 429 rate-limit, not retried, so corrected URL at listed level only, not human_verified.",
    "purpose": "Omaha Community Foundation named in nonprofit-edu gap record; own-site URL not grounded this pass. UNAVAILABLE rather than guessing a domain. Listing only; no deadlines, amounts, coverage, or eligibility verified in this package.",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-ne-211-nebraska-211-ne211",
+   "state": "NE",
+   "state_fips": "31",
+   "category": "211",
+   "name": "Nebraska 211 (NE211)",
+   "url": "https://ne211.org/",
+   "domain": "ne211.org",
+   "official": false,
+   "discovered_via": "foundation/United Way + official .gov mention",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Nebraska Legislature search result: NE211 statewide confidential helpline operated by United Way of the Midlands, https://ne211.org/; United Way material: serves all 93 Nebraska counties, dial 211/text ZIP. Distinct NE211 source, not existing United Way homepage. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "211",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-ne-food-bank-food-bank-for-the-heartland",
+   "state": "NE",
+   "state_fips": "31",
+   "category": "food_bank",
+   "name": "Food Bank for the Heartland",
+   "url": "https://foodbankheartland.org/",
+   "domain": "foodbankheartland.org",
+   "official": false,
+   "discovered_via": "association directory (Feeding America) then organization site",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened 2026-12-25: mission to eliminate hunger in the Heartland; 'serve individuals, families, and communities in 93 counties across Nebraska and western Iowa.' Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "food_bank",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-ne-legal-aid-legal-aid-of-nebraska",
+   "state": "NE",
+   "state_fips": "31",
+   "category": "legal_aid",
+   "name": "Legal Aid of Nebraska",
+   "url": "https://www.legalaidofnebraska.org",
+   "domain": "www.legalaidofnebraska.org",
+   "official": false,
+   "discovered_via": "official .gov (Nebraska Judicial Branch) + university resource page",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Nebraska Judicial Branch search result lists Legal Aid of Nebraska AccessLine and apply online at www.legalaidofnebraska.org; UNO page: serves people with limited resources in children/families, debt/finances, housing, income/benefits. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "legal_aid",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-ne-sbdc-nebraska-small-business-development-center-nebraska-sbdc-nbd",
+   "state": "NE",
+   "state_fips": "31",
+   "category": "SBDC",
+   "name": "Nebraska Small Business Development Center (Nebraska SBDC / NBDC)",
+   "url": "https://www.unomaha.edu/nebraska-business-development-center/business-start-and-growth/index.php",
+   "domain": "www.unomaha.edu",
+   "official": false,
+   "discovered_via": "federal SBA / university-hosted SBDC (extension-adjacent university route)",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "UNO search result: Nebraska SBDC program of NBDC offers confidential consulting to entrepreneurs/small business owners, no/low cost, part of America's SBDC/SBA program; NBDC hosted by UNO with offices across Nebraska. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "SBDC",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-ne-veterans-nebraska-department-of-veterans-affairs",
+   "state": "NE",
+   "state_fips": "31",
+   "category": "veterans",
+   "name": "Nebraska Department of Veterans' Affairs",
+   "url": "https://veterans.nebraska.gov/region-6-community-support-services-bellevue-fremont-omaha",
+   "domain": "veterans.nebraska.gov",
+   "official": true,
+   "discovered_via": "official .gov + federal VA state directory",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official Nebraska veterans site search result lists community support services and department central/state service offices; VA.gov guide listed Nebraska veterans resource in older form. Region page used as exact found URL, not claimed as homepage. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "veterans",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-ne-housing-counseling-family-housing-advisory-services-inc",
+   "state": "NE",
+   "state_fips": "31",
+   "category": "housing_counseling",
+   "name": "Family Housing Advisory Services, Inc.",
+   "url": "https://fhasinc.org/about-us/mission.html",
+   "domain": "fhasinc.org",
+   "official": false,
+   "discovered_via": "federal HUD/CFPB housing-counseling directory then organization site",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "HUD housing-counselor directory search result lists Family Housing Advisory Services, Omaha, pre-purchase/rental/mortgage delinquency/financial management/homeless counseling; FHAS mission page: HUD-certified Comprehensive Housing Counseling Agency since April 1970. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "housing_counseling",
    "as_of": "2026-12-25"
   }
  ]

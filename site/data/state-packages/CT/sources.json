@@ -3,11 +3,11 @@
  "state_code": "CT",
  "state_fips": "09",
  "as_of": "2026-12-25",
- "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 18,
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only \u2014 never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "count": 22,
  "verification_counts": {
   "human_verified": 15,
-  "listed": 3
+  "listed": 7
  },
  "sources": [
   {
@@ -15,7 +15,7 @@
    "state": "CT",
    "state_fips": "09",
    "category": "grants_spoc",
-   "name": "Connecticut Office of Policy and Management — Guide to Grants Management",
+   "name": "Connecticut Office of Policy and Management \u2014 Guide to Grants Management",
    "url": "https://portal.ct.gov/opm/grants-management-initiative/general/guide-to-grants-management",
    "domain": "portal.ct.gov",
    "official": true,
@@ -26,7 +26,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Guide to Grants Management; CT Office of Policy and Management grants initiative"
    },
    "purpose": "Enterprise Grants Management System (Euna) in implementation with DAS; Phase 1 targeted Feb 2027. Not yet a mature single statewide application portal; do not claim full coverage.",
@@ -48,7 +48,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Emergency Management and Homeland Security; CT DEMHS"
    },
    "purpose": "Emergency management/hazard mitigation entry within DESPP.",
@@ -70,7 +70,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Welcome to the Connecticut Department of Housing (DOH)"
    },
    "purpose": "Administers Small Cities CDBG. Connecticut Housing Finance Authority (CHFA) is the separate housing finance agency.",
@@ -92,7 +92,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "CTDOT; Welcome to the Connecticut Department of Transportation"
    },
    "purpose": "transportation",
@@ -114,7 +114,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Connecticut Department of Energy and Environmental Protection (DEEP)"
    },
    "purpose": "Environment/water programs housed in DEEP; check DEEP for SRF-related water funding pages.",
@@ -136,7 +136,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Welcome to the Connecticut Department of Agriculture"
    },
    "purpose": "agriculture",
@@ -158,7 +158,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Connecticut State Department of Education"
    },
    "purpose": "education",
@@ -180,7 +180,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "About the Department of Social Services; DSS health/human services agency"
    },
    "purpose": "Health/human services; Department of Public Health is separate.",
@@ -202,7 +202,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Department of Economic and Community Development"
    },
    "purpose": "economic_development",
@@ -224,7 +224,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Welcome to Connecticut State Library; notice new website portal.ct.gov/csl"
    },
    "previous_url": "https://ctstatelibrary.org/",
@@ -236,7 +236,7 @@
    "state": "CT",
    "state_fips": "09",
    "category": "energy",
-   "name": "Connecticut DEEP — Energy",
+   "name": "Connecticut DEEP \u2014 Energy",
    "url": "https://portal.ct.gov/deep/energy/new-england-heat-pump-accelerator",
    "domain": "portal.ct.gov",
    "official": true,
@@ -247,7 +247,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "New England Heat Pump Accelerator; CT DEEP energy"
    },
    "purpose": "Energy policy/programs housed in DEEP Bureau of Energy and Technology Policy; linked page is an energy program page, use DEEP energy section for office entry.",
@@ -258,7 +258,7 @@
    "state": "CT",
    "state_fips": "09",
    "category": "broadband",
-   "name": "Connecticut DEEP — Broadband Deployment / BEAD Program",
+   "name": "Connecticut DEEP \u2014 Broadband Deployment / BEAD Program",
    "url": "https://portal.ct.gov/deep/energy/broadband-deployment/bead-program",
    "domain": "portal.ct.gov",
    "official": true,
@@ -269,7 +269,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "BEAD Program; DEEP broadband"
    },
    "purpose": "Broadband office function within DEEP.",
@@ -280,7 +280,7 @@
    "state": "CT",
    "state_fips": "09",
    "category": "governor_legislature",
-   "name": "Office of the Governor — Connecticut",
+   "name": "Office of the Governor \u2014 Connecticut",
    "url": "https://portal.ct.gov/governor",
    "domain": "portal.ct.gov",
    "official": true,
@@ -291,7 +291,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Connecticut Governor Ned Lamont | CT.gov"
    },
    "purpose": "Legislature: Connecticut General Assembly at cga.ct.gov.",
@@ -302,7 +302,7 @@
    "state": "CT",
    "state_fips": "09",
    "category": "open_data",
-   "name": "CT Data — Connecticut Open Data Portal",
+   "name": "CT Data \u2014 Connecticut Open Data Portal",
    "url": "https://data.ct.gov/",
    "domain": "data.ct.gov",
    "official": true,
@@ -313,7 +313,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Connecticut | Open Data | Connecticut Data (title only)"
    },
    "purpose": "open_data",
@@ -332,7 +332,7 @@
    "discovered_via": "National Council of Nonprofits state-association directory (councilofnonprofits.org/find-your-state-association), opened/read 2026-12-25",
    "verified_live_date": null,
    "verification_level": "listed",
-   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified.",
+   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified. | 2026-12-25 completion pass: browser.open returned HTTP 429 rate-limit this pass; page not opened/confirmed, so kept listed (not retried).",
    "purpose": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified.",
    "as_of": "2026-12-25"
   },
@@ -349,7 +349,7 @@
    "discovered_via": "USDA NIFA Land-grant University Website Directory (Extension filter), opened/read 2026-12-25; supplementary state extension lists in search results",
    "verified_live_date": null,
    "verification_level": "listed",
-   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass.",
+   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass. | 2026-12-25 completion pass: browser.open returned HTTP 429 rate-limit this pass; page not opened/confirmed, so kept listed (not retried).",
    "purpose": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass.",
    "as_of": "2026-12-25"
   },
@@ -366,7 +366,7 @@
    "discovered_via": "APLU Members page (aplu.org/members), opened/read 2026-12-25; land-grant institution gateway",
    "verified_live_date": null,
    "verification_level": "listed",
-   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted.",
+   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted. | 2026-12-25 completion pass: browser.open returned HTTP 429 rate-limit this pass; page not opened/confirmed, so kept listed (not retried).",
    "purpose": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted.",
    "as_of": "2026-12-25"
   },
@@ -385,6 +385,70 @@
    "sector": "nonprofit_edu",
    "verified_live_date": "2026-12-25",
    "purpose": "Statewide United Way / 211 CT identity confirmed on opened official page. Identity/category only; not eligibility or coverage proof.",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-ct-211-211-connecticut",
+   "state": "CT",
+   "state_fips": "09",
+   "category": "211",
+   "name": "211 Connecticut",
+   "url": "https://www.211ct.org/",
+   "domain": "www.211ct.org",
+   "official": false,
+   "discovered_via": "official portal.ct.gov directory pointers + United Way finder",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Snippet: free/confidential 24-hour information & referral operated by United Way of Connecticut; distinct from existing ctunitedway.org/aboutus entry. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "211",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-ct-food-bank-connecticut-foodshare",
+   "state": "CT",
+   "state_fips": "09",
+   "category": "food_bank",
+   "name": "Connecticut Foodshare",
+   "url": "https://www.ctfoodshare.org/find-food",
+   "domain": "www.ctfoodshare.org",
+   "official": false,
+   "discovered_via": "official portal.ct.gov directory pointers + United Way finder",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Snippet: statewide food bank find-food/mobile pantry network. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "food_bank",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-ct-sbdc-connecticut-small-business-development-center-uconn",
+   "state": "CT",
+   "state_fips": "09",
+   "category": "sbdc",
+   "name": "Connecticut Small Business Development Center (UConn)",
+   "url": "https://ctsbdc.uconn.edu/about-us-test/",
+   "domain": "ctsbdc.uconn.edu",
+   "official": false,
+   "discovered_via": "official portal.ct.gov directory pointers + United Way finder",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Snippet: accredited America's SBDC member hosted at UConn, no-cost advising. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "sbdc",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-ct-disability-disability-rights-connecticut",
+   "state": "CT",
+   "state_fips": "09",
+   "category": "disability",
+   "name": "Disability Rights Connecticut",
+   "url": "https://www.disrightsct.org/mission",
+   "domain": "www.disrightsct.org",
+   "official": false,
+   "discovered_via": "official portal.ct.gov directory pointers + United Way finder",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Snippet: Connecticut protection & advocacy system for people with disabilities since 2017. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "disability",
    "as_of": "2026-12-25"
   }
  ]

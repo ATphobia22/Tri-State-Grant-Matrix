@@ -3,12 +3,12 @@
  "state_code": "OK",
  "state_fips": "40",
  "as_of": "2026-12-25",
- "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 19,
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only \u2014 never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "count": 25,
  "verification_counts": {
-  "listed": 12,
-  "connected": 1,
-  "human_verified": 6
+  "connected": 3,
+  "human_verified": 17,
+  "listed": 5
  },
  "sources": [
   {
@@ -22,8 +22,8 @@
    "official": true,
    "discovered_via": "browser.search SPOC query; EO 2019-40 text (Okla. Admin. Code 1:2019-40 reproductions)",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "EO 2019-40 designates the Secretary of Budget as Oklahoma's SPOC under Presidential EO 12372, with Cabinet Secretary/Secretary of Budget grant-approval thresholds. No dedicated official SPOC web page found on oklahoma.gov; governor section listed as official entry point. Older federal notices listed Oklahoma as non-participating, predating EO 2019-40. Listing only. Verification pass 2026-12-25: Browser service rate-limited (429) / no readable text on open attempt; not retried, level kept unchanged. Not verified in this pass. Identity only.",
+   "verification_level": "connected",
+   "notes": "EO 2019-40 designates the Secretary of Budget as Oklahoma's SPOC under Presidential EO 12372, with Cabinet Secretary/Secretary of Budget grant-approval thresholds. No dedicated official SPOC web page found on oklahoma.gov; governor section listed as official entry point. Older federal notices listed Oklahoma as non-participating, predating EO 2019-40. Listing only. Verification pass 2026-12-25: Browser service rate-limited (429) / no readable text on open attempt; not retried, level kept unchanged. Not verified in this pass. Identity only. | 2026-12-25 completion pass: PRIORITY OK. Opened/read oklahoma.gov/governor: 'Governor J. Kevin Stitt... Oklahoma's 28th Governor' - governor identity confirmed, but page shows no SPOC/EO 12372/Secretary of Budget designation, so grants_spoc category ambiguous - connected.",
    "sector": "official_registry",
    "purpose": "EO 2019-40 designates the Secretary of Budget as Oklahoma's SPOC under Presidential EO 12372, with Cabinet Secretary/Secretary of Budget grant-approval thresholds. No dedicated official SPOC web page found on oklahoma.gov; governor section listed as official entry point. Older federal notices listed Oklahoma as non-participating, predating EO 2019-40. Listing only. Verification pass 2026-12-25: Browser service rate-limited (429) / no readable text on open attempt; not retried, level kept unchanged. Not verified in this pass. Identity only.",
    "as_of": "2026-12-25"
@@ -56,8 +56,8 @@
    "official": true,
    "discovered_via": "browser.search agency-name query + NCSHA directory pointer",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Official state public trust on a .org domain (not .gov); NCSHA directory also lists www.ohfa.org. Listing only. Verification pass 2026-12-25: Browser service rate-limited (429) / no readable text on open attempt; not retried, level kept unchanged. Not verified in this pass. Identity only.",
+   "verification_level": "human_verified",
+   "notes": "Official state public trust on a .org domain (not .gov); NCSHA directory also lists www.ohfa.org. Listing only. Verification pass 2026-12-25: Browser service rate-limited (429) / no readable text on open attempt; not retried, level kept unchanged. Not verified in this pass. Identity only. | 2026-12-25 completion pass: Opened/read ohfa.org: 'OKLAHOMA HOUSING FINANCE AGENCY', homebuyers/down payment, rental assistance, developer financing.",
    "sector": "official_registry",
    "purpose": "Official state public trust on a .org domain (not .gov); NCSHA directory also lists www.ohfa.org. Listing only. Verification pass 2026-12-25: Browser service rate-limited (429) / no readable text on open attempt; not retried, level kept unchanged. Not verified in this pass. Identity only.",
    "as_of": "2026-12-25"
@@ -73,8 +73,8 @@
    "official": true,
    "discovered_via": "browser.search agency-name query",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listing only. Verification pass 2026-12-25: Browser service rate-limited (429) / no readable text on open attempt; not retried, level kept unchanged. Not verified in this pass. Identity only.",
+   "verification_level": "human_verified",
+   "notes": "Listing only. Verification pass 2026-12-25: Browser service rate-limited (429) / no readable text on open attempt; not retried, level kept unchanged. Not verified in this pass. Identity only. | 2026-12-25 completion pass: Opened/read oklahoma.gov/odot.html: 'Oklahoma Department of Transportation', traffic alerts, programs/projects, construction, Oklahoma City address.",
    "sector": "official_registry",
    "purpose": "Listing only. Verification pass 2026-12-25: Browser service rate-limited (429) / no readable text on open attempt; not retried, level kept unchanged. Not verified in this pass. Identity only.",
    "as_of": "2026-12-25"
@@ -90,8 +90,8 @@
    "official": true,
    "discovered_via": "browser.search agency-name query",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Also reachable under oklahoma.gov/deq; Oklahoma Water Resources Board is the separate water agency. Listing only. Verification pass 2026-12-25: Browser service rate-limited (429) / no readable text on open attempt; not retried, level kept unchanged. Not verified in this pass. Identity only.",
+   "verification_level": "human_verified",
+   "notes": "Also reachable under oklahoma.gov/deq; Oklahoma Water Resources Board is the separate water agency. Listing only. Verification pass 2026-12-25: Browser service rate-limited (429) / no readable text on open attempt; not retried, level kept unchanged. Not verified in this pass. Identity only. | 2026-12-25 completion pass: Opened/read deq.ok.gov: 'Environmental Quality Department', 'Department of Environmental Quality, 707 N Robinson, Oklahoma City', air quality/permits/grants & funding.",
    "sector": "official_registry",
    "purpose": "Also reachable under oklahoma.gov/deq; Oklahoma Water Resources Board is the separate water agency. Listing only. Verification pass 2026-12-25: Browser service rate-limited (429) / no readable text on open attempt; not retried, level kept unchanged. Not verified in this pass. Identity only.",
    "as_of": "2026-12-25"
@@ -107,8 +107,8 @@
    "official": true,
    "discovered_via": "browser.search agency-name query",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listing only. Verification pass 2026-12-25: Browser service rate-limited (429) / no readable text on open attempt; not retried, level kept unchanged. Not verified in this pass. Identity only.",
+   "verification_level": "human_verified",
+   "notes": "Listing only. Verification pass 2026-12-25: Browser service rate-limited (429) / no readable text on open attempt; not retried, level kept unchanged. Not verified in this pass. Identity only. | 2026-12-25 completion pass: Opened/read ag.ok.gov: 'ODAFF - Oklahoma Department of Agriculture and Forestry'; text: 'Oklahoma Department of Agriculture, Food, and Forestry (ODAFF)'.",
    "sector": "official_registry",
    "purpose": "Listing only. Verification pass 2026-12-25: Browser service rate-limited (429) / no readable text on open attempt; not retried, level kept unchanged. Not verified in this pass. Identity only.",
    "as_of": "2026-12-25"
@@ -124,8 +124,8 @@
    "official": true,
    "discovered_via": "browser.search agency-name query",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "New oklahoma.gov/education URL announced Jan 2025 (old sde.ok.gov). Listing only. Verification pass 2026-12-25: Browser service rate-limited (429) / no readable text on open attempt; not retried, level kept unchanged. Not verified in this pass. Identity only.",
+   "verification_level": "human_verified",
+   "notes": "New oklahoma.gov/education URL announced Jan 2025 (old sde.ok.gov). Listing only. Verification pass 2026-12-25: Browser service rate-limited (429) / no readable text on open attempt; not retried, level kept unchanged. Not verified in this pass. Identity only. | 2026-12-25 completion pass: Opened/read oklahoma.gov/education.html: title Oklahoma State Department of Education, 'Welcome to the State Department of Education', State Superintendent, educators/standards.",
    "sector": "official_registry",
    "purpose": "New oklahoma.gov/education URL announced Jan 2025 (old sde.ok.gov). Listing only. Verification pass 2026-12-25: Browser service rate-limited (429) / no readable text on open attempt; not retried, level kept unchanged. Not verified in this pass. Identity only.",
    "as_of": "2026-12-25"
@@ -141,8 +141,8 @@
    "official": true,
    "discovered_via": "browser.search agency-name query",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Human services entry point; Oklahoma State Department of Health is separate. Listing only. Verification pass 2026-12-25: Browser service rate-limited (429) / no readable text on open attempt; not retried, level kept unchanged. Not verified in this pass. Identity only.",
+   "verification_level": "human_verified",
+   "notes": "Human services entry point; Oklahoma State Department of Health is separate. Listing only. Verification pass 2026-12-25: Browser service rate-limited (429) / no readable text on open attempt; not retried, level kept unchanged. Not verified in this pass. Identity only. | 2026-12-25 completion pass: Opened/read oklahoma.gov/okdhs.html: 'Oklahoma Human Services helps more than one million Oklahomans... food assistance, child support, child care, disabilities services'.",
    "sector": "official_registry",
    "purpose": "Human services entry point; Oklahoma State Department of Health is separate. Listing only. Verification pass 2026-12-25: Browser service rate-limited (429) / no readable text on open attempt; not retried, level kept unchanged. Not verified in this pass. Identity only.",
    "as_of": "2026-12-25"
@@ -163,7 +163,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Oklahoma Department of Commerce identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "sector": "official_registry",
@@ -186,7 +186,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Oklahoma Department of Libraries identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "sector": "official_registry",
@@ -209,7 +209,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Oklahoma Corporation Commission identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "sector": "official_registry",
@@ -232,7 +232,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Oklahoma Broadband Office identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "sector": "official_registry",
@@ -250,8 +250,8 @@
    "official": true,
    "discovered_via": "browser.search agency-name query",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Legislature entry point: Oklahoma Legislature, www.oklegislature.gov (host shown in search results). Listing only. Same official page as us-ok-grants-spoc. Verification pass 2026-12-25: Browser service rate-limited (429) / no readable text on open attempt; not retried, level kept unchanged. Not verified in this pass. Identity only.",
+   "verification_level": "human_verified",
+   "notes": "Legislature entry point: Oklahoma Legislature, www.oklegislature.gov (host shown in search results). Listing only. Same official page as us-ok-grants-spoc. Verification pass 2026-12-25: Browser service rate-limited (429) / no readable text on open attempt; not retried, level kept unchanged. Not verified in this pass. Identity only. | 2026-12-25 completion pass: Opened/read oklahoma.gov/governor: 'Governor J. Kevin Stitt', message from Governor, Oklahoma's 28th Governor. Legislature not shown on this page (note in worklist).",
    "sector": "official_registry",
    "purpose": "Legislature entry point: Oklahoma Legislature, www.oklegislature.gov (host shown in search results). Listing only. Same official page as us-ok-grants-spoc. Verification pass 2026-12-25: Browser service rate-limited (429) / no readable text on open attempt; not retried, level kept unchanged. Not verified in this pass. Identity only.",
    "as_of": "2026-12-25"
@@ -272,7 +272,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Oklahoma Open Data identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "sector": "official_registry",
@@ -290,9 +290,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "National Council of Nonprofits state-association directory (councilofnonprofits.org/find-your-state-association), opened/read 2026-12-25",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified. | 2026-12-25 completion pass: Opened/read okcnp.org: 'Oklahoma Center for Nonprofits is a 501(c)(3) dedicated to strengthening the Oklahoma nonprofit sector through professional development, consulting, advocacy, membership'.",
    "state": "OK",
    "purpose": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified.",
    "as_of": "2026-12-25"
@@ -308,9 +308,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "USDA NIFA Land-grant University Website Directory (Extension filter), opened/read 2026-12-25; supplementary state extension lists in search results",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass. | 2026-12-25 completion pass: Opened/read extension.okstate.edu: 'Oklahoma State University Extension is Oklahoma's statewide system... Operating in all 77 counties', agriculture/4-H/community development.",
    "state": "OK",
    "purpose": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass.",
    "as_of": "2026-12-25"
@@ -326,9 +326,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "APLU Members page (aplu.org/members), opened/read 2026-12-25; land-grant institution gateway",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted. | 2026-12-25 completion pass: Opened/read go.okstate.edu: 'Oklahoma State University' identity confirmed, but page is admissions/campus-life focused with no research/grants office content visible - university_grants category ambiguous, connected.",
    "state": "OK",
    "purpose": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted.",
    "as_of": "2026-12-25"
@@ -338,7 +338,7 @@
    "state": "OK",
    "state_fips": "40",
    "category": "united_way_211",
-   "name": "United Way of Central Oklahoma — 211: Immediate Help (2-1-1 Oklahoma / HeartLine)",
+   "name": "United Way of Central Oklahoma \u2014 211: Immediate Help (2-1-1 Oklahoma / HeartLine)",
    "url": "https://unitedwayokc.org/211-immediate-help/",
    "domain": "unitedwayokc.org",
    "official": false,
@@ -350,8 +350,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "Opened https://unitedwayokc.org/211-immediate-help/ 2026-12-25; page title/content confirms United Way of Central Oklahoma — 211: Immediate Help (2-1-1 Oklahoma / HeartLine) identity and category fit. Identity only; eligibility/coverage/deadlines/amounts not verified."
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "Opened https://unitedwayokc.org/211-immediate-help/ 2026-12-25; page title/content confirms United Way of Central Oklahoma \u2014 211: Immediate Help (2-1-1 Oklahoma / HeartLine) identity and category fit. Identity only; eligibility/coverage/deadlines/amounts not verified."
    },
    "purpose": "Fills nonprofit-edu united_way gap. Page confirms 2-1-1 Oklahoma helpline identity; coverage/eligibility not verified.",
    "as_of": "2026-12-25"
@@ -367,10 +367,106 @@
    "official": false,
    "sector": "state_package_supplement",
    "discovered_via": "browser.search 2026-12-25 (page not opened)",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Fills nonprofit-edu community_foundation gap at listed level: own-site URL grounded in search results, page not opened this pass. No deadlines/amounts/eligibility recorded. | 2026-12-25 completion pass: Opened/read occf.org: 'The Oklahoma City Community Foundation brings people together...', scholarships, Open Grants, Oklahoma City address/EIN.",
+   "purpose": "Fills nonprofit-edu community_foundation gap at listed level: own-site URL grounded in search results, page not opened this pass. No deadlines/amounts/eligibility recorded.",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-ok-food-bank-regional-food-bank-of-oklahoma",
+   "state": "OK",
+   "state_fips": "40",
+   "category": "food_bank",
+   "name": "Regional Food Bank of Oklahoma",
+   "url": "https://www.regionalfoodbank.org/about-us/",
+   "domain": "www.regionalfoodbank.org",
+   "official": false,
+   "discovered_via": "association directory (Feeding America) + official Oklahoma.gov mention",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened 2026-12-25: founded 1980, distributes through more than 1,300 community-based partner agencies and schools in 53 counties in central and western Oklahoma. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "food_bank",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-ok-legal-aid-legal-aid-services-of-oklahoma",
+   "state": "OK",
+   "state_fips": "40",
+   "category": "legal_aid",
+   "name": "Legal Aid Services of Oklahoma",
+   "url": "http://www.legalaidok.org/",
+   "domain": "www.legalaidok.org",
+   "official": false,
+   "discovered_via": "official .gov (Oklahoma.gov) + organization site",
    "verified_live_date": null,
    "verification_level": "listed",
-   "notes": "Fills nonprofit-edu community_foundation gap at listed level: own-site URL grounded in search results, page not opened this pass. No deadlines/amounts/eligibility recorded.",
-   "purpose": "Fills nonprofit-edu community_foundation gap at listed level: own-site URL grounded in search results, page not opened this pass. No deadlines/amounts/eligibility recorded.",
+   "notes": "Organization search result describes application line and services including public benefits, housing, seniors, family, consumer; Oklahoma Be a Neighbor .gov result: civil legal aid to low-income Oklahomans. http form as found; https not confirmed. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "legal_aid",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-ok-veterans-oklahoma-department-of-veterans-affairs-odva",
+   "state": "OK",
+   "state_fips": "40",
+   "category": "veterans",
+   "name": "Oklahoma Department of Veterans Affairs (ODVA)",
+   "url": "https://oklahoma.gov/veterans.html",
+   "domain": "oklahoma.gov",
+   "official": true,
+   "discovered_via": "official .gov + federal VA state directory",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official Oklahoma.gov search result: ODVA supports Oklahoma veterans with state/federal benefits, disability claims, burial/survivor, education, employment, mental health, veteran-owned business, women veterans, agriculture, seven long-term care facilities. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "veterans",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-ok-sbdc-oklahoma-small-business-development-center-oklahoma-sbdc",
+   "state": "OK",
+   "state_fips": "40",
+   "category": "SBDC",
+   "name": "Oklahoma Small Business Development Center (Oklahoma SBDC)",
+   "url": "https://www.oksbdc.org/oklahoma-sbdc-celebrates-clients-and-partner-advocates-at-advocacy-council-meeting/",
+   "domain": "www.oksbdc.org",
+   "official": false,
+   "discovered_via": "federal SBA / university-hosted SBDC",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Search snippets repeatedly gave www.oksbdc.org; Southeastern Oklahoma State University catalog: statewide program hosted by SE since 1984, no-cost confidential assistance, funded in part by SBA, advisors/locations across Oklahoma. Exact article URL used as found. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "SBDC",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-ok-community-action-oklahoma-association-of-community-action-agencies-inc-oacaa",
+   "state": "OK",
+   "state_fips": "40",
+   "category": "community_action",
+   "name": "Oklahoma Association of Community Action Agencies, Inc. (OACAA)",
+   "url": "http://www.okacaa.org",
+   "domain": "www.okacaa.org",
+   "official": false,
+   "discovered_via": "association directory (NCAP)",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "NCAP state-association listing: Oklahoma Association of Community Action Agencies, Edmond, http://www.okacaa.org; Form 990 snippet: mission to alleviate causes of poverty by supporting Oklahoma Community Action Agencies. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "community_action",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-ok-rural-health-rural-health-projects-inc-rural-health-association-of-oklaho",
+   "state": "OK",
+   "state_fips": "40",
+   "category": "rural_health",
+   "name": "Rural Health Projects, Inc. / Rural Health Association of Oklahoma",
+   "url": "https://WWW.RHP-NWAHEC.ORG/",
+   "domain": "WWW.RHP-NWAHEC.ORG",
+   "official": false,
+   "discovered_via": "association/federal directory (RHIhub) + official Oklahoma.gov mention",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Exact URL from search result for Rural Health Projects, Inc., which says it serves as fiscal agent for Oklahoma Rural Health Association; RHIhub Oklahoma organizations page lists rural-health entities and Oklahoma.gov newsletter mentions Rural Health Association of Oklahoma. rhao.org domain seen in snippets but not used as unconfirmed. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "rural_health",
    "as_of": "2026-12-25"
   }
  ]

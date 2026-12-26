@@ -3,16 +3,16 @@
  "state_code": "CA",
  "state_fips": "06",
  "as_of": "2026-12-25",
- "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 25,
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only \u2014 never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "count": 30,
  "verification_counts": {
   "connected": 1,
-  "human_verified": 16,
-  "listed": 8
+  "human_verified": 27,
+  "listed": 2
  },
  "sources": [
   {
-   "name": "U.S. Census Bureau TIGERweb — California counties",
+   "name": "U.S. Census Bureau TIGERweb \u2014 California counties",
    "url": "https://tigerweb.geo.census.gov/tigerwebmain/Files/bas27/tigerweb_bas27_county_ca.html",
    "purpose": "Official BAS27 GEOIDs for 58 California county-equivalents.",
    "source_type": "federal_primary",
@@ -144,7 +144,7 @@
    "id": "pkg-ca-california-energy-commission"
   },
   {
-   "name": "California Public Utilities Commission — Broadband",
+   "name": "California Public Utilities Commission \u2014 Broadband",
    "url": "https://www.cpuc.ca.gov/industries-and-topics/internet-and-phone/broadband-mapping-program",
    "purpose": "Official California source for broadband discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
    "source_type": "state_official",
@@ -182,10 +182,11 @@
    "purpose": "nonprofit association discovery for California. Source identity only; not verified facilities, coverage, or eligibility.",
    "source_type": "nonprofit_edu",
    "category": "nonprofit_association",
-   "verification_level": "listed",
+   "verification_level": "human_verified",
    "as_of": "2026-12-25",
-   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified. Reused deduped from live registry nonprofit-edu/06.json (as_of 2026-12-25).",
-   "id": "pkg-ca-california-association-of-nonprofits"
+   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified. Reused deduped from live registry nonprofit-edu/06.json (as_of 2026-12-25). | 2026-12-25 completion pass: Opened CalNonprofits homepage: 'California's nonprofits: stronger together', voice/resource/community for nonprofits throughout California.",
+   "id": "pkg-ca-california-association-of-nonprofits",
+   "verified_live_date": "2026-12-25"
   },
   {
    "name": "University of California Division of Agriculture and Natural Resources, Cooperative Extension",
@@ -193,10 +194,11 @@
    "purpose": "extension discovery for California. Source identity only; not verified facilities, coverage, or eligibility.",
    "source_type": "nonprofit_edu",
    "category": "extension",
-   "verification_level": "listed",
+   "verification_level": "human_verified",
    "as_of": "2026-12-25",
-   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass. Reused deduped from live registry nonprofit-edu/06.json (as_of 2026-12-25).",
-   "id": "pkg-ca-university-of-california-division-of-agriculture-and-natural-resources-cooperati"
+   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass. Reused deduped from live registry nonprofit-edu/06.json (as_of 2026-12-25). | 2026-12-25 completion pass: Opened ucanr.edu ('UC Agriculture and Natural Resources', UC Cooperative Extension) plus own About UC Cooperative Extension page: UCCE part of UC Division of Agriculture and Natural Resources, statewide in every California county.",
+   "id": "pkg-ca-university-of-california-division-of-agriculture-and-natural-resources-cooperati",
+   "verified_live_date": "2026-12-25"
   },
   {
    "name": "University of California, Berkeley",
@@ -206,8 +208,9 @@
    "category": "university_grants",
    "verification_level": "listed",
    "as_of": "2026-12-25",
-   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted. Reused deduped from live registry nonprofit-edu/06.json (as_of 2026-12-25).",
-   "id": "pkg-ca-university-of-california-berkeley"
+   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted. Reused deduped from live registry nonprofit-edu/06.json (as_of 2026-12-25). | 2026-12-25 completion pass: BLOCKED: browser.open rate-limited 429 on this URL; not read/confirmed this pass, keep listed. Do not retry same request per tool instruction.",
+   "id": "pkg-ca-university-of-california-berkeley",
+   "verified_live_date": null
   },
   {
    "name": "United Ways of California",
@@ -217,11 +220,12 @@
    "category": "united_way",
    "verification_level": "listed",
    "as_of": "2026-12-25",
-   "notes": "State association site grounded in search result. Reused deduped from live registry nonprofit-edu/06.json (as_of 2026-12-25).",
-   "id": "pkg-ca-united-ways-of-california"
+   "notes": "State association site grounded in search result. Reused deduped from live registry nonprofit-edu/06.json (as_of 2026-12-25). | 2026-12-25 completion pass: BLOCKED: browser.open rate-limited 429 on unitedwaysca.org/westernregional/; identity/category (state association vs western regional page) not read/confirmed, keep listed.",
+   "id": "pkg-ca-united-ways-of-california",
+   "verified_live_date": null
   },
   {
-   "name": "211 California — Find Your Local 211",
+   "name": "211 California \u2014 Find Your Local 211",
    "url": "https://211ca.org/find-your-local-211/",
    "category": "state_211",
    "purpose": "Dial 211 for community resources. Free confidential referral. Confirm local coverage; some areas may have no active service.",
@@ -243,15 +247,16 @@
    "id": "pkg-ca-california-community-foundation"
   },
   {
-   "name": "USDA Rural Development — Community Facilities",
+   "name": "USDA Rural Development \u2014 Community Facilities",
    "url": "https://www.rd.usda.gov/programs-services/community-facilities/community-facilities-direct-loan-grant-program",
    "purpose": "Federal loans/grants for essential community facilities in rural areas.",
    "source_type": "federal_primary",
    "category": "federal_grants",
-   "verification_level": "listed",
-   "notes": "Template baseline from complete HI package; not re-opened this pass.",
+   "verification_level": "human_verified",
+   "notes": "Template baseline from complete HI package; not re-opened this pass. | 2026-12-25 completion pass: Opened USDA Rural Development page: 'Community Facilities Direct Loan & Grant Program', affordable funding/grants for essential community facilities in rural areas. (Same federal/national URL opened once this pass; applies to this state package entry.)",
    "id": "pkg-ca-usda-rural-development-community-facilities",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verified_live_date": "2026-12-25"
   },
   {
    "name": "Grants.gov",
@@ -259,10 +264,11 @@
    "purpose": "Official federal opportunity search.",
    "source_type": "federal_primary",
    "category": "federal_grants",
-   "verification_level": "listed",
-   "notes": "Template baseline from complete HI package; not re-opened this pass.",
+   "verification_level": "human_verified",
+   "notes": "Template baseline from complete HI package; not re-opened this pass. | 2026-12-25 completion pass: Opened Grants.gov homepage: 'Explore federal grant opportunities', federal funding opportunities search/eligibility. (Same federal/national URL opened once this pass; applies to this state package entry.)",
    "id": "pkg-ca-grants-gov",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verified_live_date": "2026-12-25"
   },
   {
    "name": "988 Suicide & Crisis Lifeline",
@@ -270,10 +276,11 @@
    "purpose": "24/7 free confidential support.",
    "source_type": "federal_resource",
    "category": "crisis",
-   "verification_level": "listed",
-   "notes": "Template baseline from complete HI package; not re-opened this pass.",
+   "verification_level": "human_verified",
+   "notes": "Template baseline from complete HI package; not re-opened this pass. | 2026-12-25 completion pass: Opened 988lifeline.org: '988 Suicide & Crisis Lifeline', 24/7/365 free confidential call/text/chat. (Same federal/national URL opened once this pass; applies to this state package entry.)",
    "id": "pkg-ca-988-suicide-crisis-lifeline",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verified_live_date": "2026-12-25"
   },
   {
    "name": "United Way 211 National Locator",
@@ -281,9 +288,90 @@
    "purpose": "National entry to find local 211.",
    "source_type": "national_resource",
    "category": "state_211",
-   "verification_level": "listed",
-   "notes": "Template baseline from complete HI package; not re-opened this pass.",
+   "verification_level": "human_verified",
+   "notes": "Template baseline from complete HI package; not re-opened this pass. | 2026-12-25 completion pass: Opened 211.org: 'Call 211 for Essential Community Services | United Way 211', Find your local 211. (Same federal/national URL opened once this pass; applies to this state package entry.)",
    "id": "pkg-ca-united-way-211-national-locator",
+   "as_of": "2026-12-25",
+   "verified_live_date": "2026-12-25"
+  },
+  {
+   "id": "pkg-ca-aging-california-department-of-aging",
+   "state": "CA",
+   "state_fips": "06",
+   "category": "aging",
+   "name": "California Department of Aging",
+   "url": "https://aging.ca.gov/Find_Services_in_my_County/",
+   "domain": "aging.ca.gov",
+   "official": true,
+   "discovered_via": "official_.gov (ca.gov department listing)",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened aging.ca.gov: CDA contracts/leads 33 Area Agencies on Aging coordinating services to seniors and adults with disabilities; county table + 800-510-2020. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "aging",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-ca-food-bank-california-association-of-food-banks",
+   "state": "CA",
+   "state_fips": "06",
+   "category": "food_bank",
+   "name": "California Association of Food Banks",
+   "url": "https://www.cafoodbanks.org/member-services/",
+   "domain": "www.cafoodbanks.org",
+   "official": false,
+   "discovered_via": "association directory (statewide food-bank association)",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened own Member Services page: statewide membership organization of 40+ food banks, programs/services to help members end hunger; CalFresh outreach funding noted. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "food_bank",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-ca-disability-legal-aid-disability-rights-california",
+   "state": "CA",
+   "state_fips": "06",
+   "category": "disability_legal_aid",
+   "name": "Disability Rights California",
+   "url": "https://www.disabilityrightsca.org/what-we-do/programs/legal-advocacy-unit-lau",
+   "domain": "www.disabilityrightsca.org",
+   "official": false,
+   "discovered_via": "official_.gov (cdss.ca.gov advocacy listing) -> own site",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened own Legal Advocacy Unit page: core protection & advocacy legal program, ~150 attorneys/advocates statewide, rights of people with all types of disabilities. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "disability_legal_aid",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-ca-childcare-california-child-care-resource-referral-network",
+   "state": "CA",
+   "state_fips": "06",
+   "category": "childcare",
+   "name": "California Child Care Resource & Referral Network",
+   "url": "https://rrnetwork.org/",
+   "domain": "rrnetwork.org",
+   "official": false,
+   "discovered_via": "official_.gov (cde.ca.gov external resources listing) -> association site",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened own homepage: membership org of state-funded Child Care Resource and Referral agencies across California helping families find accessible/affordable quality child care; Find Child Care by ZIP, 1-800-KIDS-793. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "childcare",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-ca-voad-california-voad",
+   "state": "CA",
+   "state_fips": "06",
+   "category": "voad",
+   "name": "California VOAD",
+   "url": "https://www.cavoad.org/",
+   "domain": "www.cavoad.org",
+   "official": false,
+   "discovered_via": "association directory (VOAD)",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened cavoad.org homepage: Welcome to California VOAD; local NGOs backbone of disaster preparedness/response/recovery in California, 4Cs coordination. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "voad",
    "as_of": "2026-12-25"
   }
  ]

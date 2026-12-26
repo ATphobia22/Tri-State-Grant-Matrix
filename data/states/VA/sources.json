@@ -3,10 +3,10 @@
  "state_code": "VA",
  "state_fips": "51",
  "as_of": "2026-12-25",
- "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 19,
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only \u2014 never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "count": 23,
  "verification_counts": {
-  "human_verified": 16,
+  "human_verified": 20,
   "listed": 3
  },
  "sources": [
@@ -26,8 +26,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "Grants — Grant List; City and County Grants (governor.virginia.gov/constituent-services/grants)"
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "Grants \u2014 Grant List; City and County Grants (governor.virginia.gov/constituent-services/grants)"
    },
    "purpose": "Opened live 2026-12-25; agency grant list, not eligibility proof. SPOC/clearinghouse routing to verify separately. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -48,8 +48,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "VDEM — Virginia Department of Emergency Management"
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "VDEM \u2014 Virginia Department of Emergency Management"
    },
    "purpose": "Hazard mitigation grants pages in search. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -70,8 +70,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "DHCD | DHCD — Featured News"
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "DHCD | DHCD \u2014 Featured News"
    },
    "purpose": "CDBG admin; DHCD domain in search. Housing finance: Virginia Housing. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -92,7 +92,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Home | Virginia Department of Transportation"
    },
    "purpose": "VDOT; virginiadot.org links seen on governor grants page opened live. Listed/connected only - not proof of facilities, coverage, or eligibility.",
@@ -114,8 +114,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "Virginia DEQ | Home — Find Your Local DEQ Office (browser.open; direct fetch 403, search site:deq.virginia.gov confirms Virginia Department of Environmental Quality)"
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "Virginia DEQ | Home \u2014 Find Your Local DEQ Office (browser.open; direct fetch 403, search site:deq.virginia.gov confirms Virginia Department of Environmental Quality)"
    },
    "purpose": "SRF/water within DEQ. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -136,8 +136,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "The Virginia Department of Agriculture and Consumer Services — FEATURED SERVICES"
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "The Virginia Department of Agriculture and Consumer Services \u2014 FEATURED SERVICES"
    },
    "purpose": "Domain linked on governor grants page opened live. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -158,7 +158,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Virginia Department of Education | Home (browser.open; direct fetch 403)"
    },
    "purpose": "Domain linked on governor grants page opened live. Listed/connected only - not proof of facilities, coverage, or eligibility.",
@@ -180,7 +180,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Virginia Department of Health"
    },
    "purpose": "Social Services separate: dss.virginia.gov seen in search. Listed/connected only - not proof of facilities, coverage, or eligibility.",
@@ -202,8 +202,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "Homepage | VEDP — Expand your success in Virginia, business/economic development content (browser.open; direct fetch 403)"
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "Homepage | VEDP \u2014 Expand your success in Virginia, business/economic development content (browser.open; direct fetch 403)"
    },
    "purpose": "State economic development partnership; commerce secretariat at commerce.virginia.gov - verify. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -224,8 +224,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "Home | Library of Virginia — WHAT TO DO AT THE LIBRARY"
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "Home | Library of Virginia \u2014 WHAT TO DO AT THE LIBRARY"
    },
    "purpose": "State library/archives. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -246,8 +246,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "Virginia Energy — 2026 Virginia Energy Plan"
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "Virginia Energy \u2014 2026 Virginia Energy Plan"
    },
    "purpose": "State energy office. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -268,8 +268,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "Broadband | DHCD — Sign Up for Broadband Updates!"
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "Broadband | DHCD \u2014 Sign Up for Broadband Updates!"
    },
    "purpose": "Broadband/BEAD pages in search. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -290,8 +290,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "Governor of Virginia — Today’s Public Schedule"
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "Governor of Virginia \u2014 Today\u2019s Public Schedule"
    },
    "purpose": "Legislative domains in search snippets. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -312,7 +312,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Welcome - Virginia Open Data Portal"
    },
    "purpose": "Official portal user guide in search. Listed/connected only - not proof of facilities, coverage, or eligibility.",
@@ -328,9 +328,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "National Council of Nonprofits state-association directory (councilofnonprofits.org/find-your-state-association), opened/read 2026-12-25",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified. | 2026-12-25 completion pass: Opened Center for Nonprofit Excellence; champion/learning partner for Virginia nonprofits, Charlottesville/Richmond.",
    "state": "VA",
    "purpose": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified.",
    "as_of": "2026-12-25"
@@ -345,9 +345,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "USDA NIFA Land-grant University Website Directory (Extension filter), opened/read 2026-12-25; supplementary state extension lists in search results",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass. | 2026-12-25 completion pass: Opened Virginia Cooperative Extension, Virginia Tech; science-based information throughout Virginia.",
    "state": "VA",
    "purpose": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass.",
    "as_of": "2026-12-25"
@@ -362,9 +362,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "browser.search: research.vt.edu grants",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Research and Innovation site with grants/awards pages in search results.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Research and Innovation site with grants/awards pages in search results. | 2026-12-25 completion pass: Opened Virginia Tech Research and Innovation; recent grants/awards, research support/expenditures.",
    "state": "VA",
    "purpose": "Research and Innovation site with grants/awards pages in search results.",
    "as_of": "2026-12-25"
@@ -399,6 +399,70 @@
    "verification_level": "human_verified",
    "notes": "Program Capacity Grants page opened; footprint-limited. No deadline/amount copied into package - check page. Identity/category confirmed on opened page; not proof of eligibility, amounts, or deadlines - verify in current official NOFO/guidelines.",
    "purpose": "Program Capacity Grants page opened; footprint-limited. No deadline/amount copied into package - check page. Identity/category confirmed on opened page; not proof of eligibility, amounts, or deadlines - verify in current official NOFO/guidelines.",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-va-211-211-virginia",
+   "state": "VA",
+   "state_fips": "51",
+   "category": "211",
+   "name": "211 Virginia",
+   "url": "https://211virginia.org/about-us/",
+   "domain": "211virginia.org",
+   "official": false,
+   "discovered_via": "United Way / 211 finder + official cross-check",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official about page: free confidential statewide information/referral, contracted service of the Commonwealth administered by Virginia Department of Social Services with Council of Community Services; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "211",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-va-food-bank-federation-of-virginia-food-banks",
+   "state": "VA",
+   "state_fips": "51",
+   "category": "food bank",
+   "name": "Federation of Virginia Food Banks",
+   "url": "https://vafoodbanks.org/",
+   "domain": "vafoodbanks.org",
+   "official": false,
+   "discovered_via": "association directory (Feeding America)",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened homepage: collaborative network of seven regional food banks and over 1,100 agency partners improving food access throughout the Commonwealth. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "food bank",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-va-legal-aid-virginia-legal-aid-society",
+   "state": "VA",
+   "state_fips": "51",
+   "category": "legal aid",
+   "name": "Virginia Legal Aid Society",
+   "url": "https://www.vlas.org/services",
+   "domain": "www.vlas.org",
+   "official": false,
+   "discovered_via": "association directory (LSC)",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official services page: free civil legal assistance to low-income people in 20 counties and 6 cities served by Lynchburg, Farmville, Martinsville, Danville and Suffolk offices; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "legal aid",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-va-sbdc-virginia-small-business-development-center-network",
+   "state": "VA",
+   "state_fips": "51",
+   "category": "SBDC",
+   "name": "Virginia Small Business Development Center Network",
+   "url": "https://www.virginiasbdc.org/about-us/",
+   "domain": "www.virginiasbdc.org",
+   "official": false,
+   "discovered_via": "SBDC/SBA + university, official .gov cross-check",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Virginia government report cites virginiasbdc.org/about-us and describes 26 SBDC offices serving every city/county, George Mason University leading network under SBA funding; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "SBDC",
    "as_of": "2026-12-25"
   }
  ]

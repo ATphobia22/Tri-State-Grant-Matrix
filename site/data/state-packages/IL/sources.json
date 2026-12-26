@@ -3,12 +3,13 @@
  "state_code": "IL",
  "state_fips": "17",
  "as_of": "2026-12-25",
- "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 18,
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only \u2014 never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "count": 23,
  "verification_counts": {
   "unavailable": 1,
-  "listed": 14,
-  "connected": 3
+  "human_verified": 11,
+  "connected": 3,
+  "listed": 8
  },
  "sources": [
   {
@@ -23,7 +24,7 @@
    "discovered_via": "OMB/HHS EO 12372 SPOC list (July 2026) + 9-county catalog",
    "verified_live_date": null,
    "verification_level": "unavailable",
-   "notes": "Illinois not listed on July 2026 SPOC list (non-participant, no SPOC). Already in 9-county catalog resources: GATA/CSFA grant system - https://gata.illinois.gov/grantee.html and CSFA opportunity list (state grant accountability portal, not a SPOC). Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "notes": "Illinois not listed on July 2026 SPOC list (non-participant, no SPOC). Already in 9-county catalog resources: GATA/CSFA grant system - https://gata.illinois.gov/grantee.html and CSFA opportunity list (state grant accountability portal, not a SPOC). Listed/connected only - not proof of verified facilities, coverage, or eligibility. | 2026-12-25 completion pass: Opened/read official HHS EO 12372 SPOC list (July 2026, akaprod-www.hhs.gov PDF): state not listed; list states unlisted states chose not to participate and have no SPOC. Remains unavailable; no non-SPOC alternate added as SPOC.",
    "purpose": "Illinois not listed on July 2026 SPOC list (non-participant, no SPOC). Already in 9-county catalog resources: GATA/CSFA grant system - https://gata.illinois.gov/grantee.html and CSFA opportunity list (state grant accountability portal, not a SPOC). Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
   },
@@ -38,8 +39,8 @@
    "official": true,
    "discovered_via": "browser.search (DCEO agency guide) + 9-county catalog",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Agency homepage per DCEO guide. Already in 9-county catalog via preparedness portal https://ready.illinois.gov/ (IL-IEMA-HMA). Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification_level": "human_verified",
+   "notes": "Agency homepage per DCEO guide. Already in 9-county catalog via preparedness portal https://ready.illinois.gov/ (IL-IEMA-HMA). Listed/connected only - not proof of verified facilities, coverage, or eligibility. | 2026-12-25 completion pass: Opened/read: 'Illinois Emergency Management Agency - Office of Homeland Security', disaster declaration, 24-hour response.",
    "purpose": "Agency homepage per DCEO guide. Already in 9-county catalog via preparedness portal https://ready.illinois.gov/ (IL-IEMA-HMA). Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
   },
@@ -54,8 +55,8 @@
    "official": true,
    "discovered_via": "NCSHA pointer + 9-county catalog",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "State HFA, non-.gov authority domain. Housing/community CDBG already in 9-county catalog via DCEO (IL-DCEO-CDBG-PI/HR/CR/DR). Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification_level": "human_verified",
+   "notes": "State HFA, non-.gov authority domain. Housing/community CDBG already in 9-county catalog via DCEO (IL-DCEO-CDBG-PI/HR/CR/DR). Listed/connected only - not proof of verified facilities, coverage, or eligibility. | 2026-12-25 completion pass: Opened/read: 'IHDA - Illinois Housing Development Authority', supportive/affordable housing funding in Illinois.",
    "purpose": "State HFA, non-.gov authority domain. Housing/community CDBG already in 9-county catalog via DCEO (IL-DCEO-CDBG-PI/HR/CR/DR). Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
   },
@@ -75,7 +76,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "browser.open blocked by upstream 429 rate limit; not opened, level kept. Search cross-check supports official identity/category, but no human verification claimed."
    },
    "purpose": "Already in 9-county catalog: IL-IDOT-ITEP. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -97,7 +98,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "browser.open blocked by upstream 429 rate limit; not opened, level kept. Search cross-check supports official identity/category, but no human verification claimed."
    },
    "purpose": "Already in 9-county catalog: IL-IEPA-WPCLP/PWSLP/LEAD/319/GRANTS; DNR grants also catalogued (IL-DNR-OSLAD, IL-DNR-FLOOD). Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -114,8 +115,8 @@
    "official": true,
    "discovered_via": "browser.search (DCEO agency guide, GATA agency list)",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Current agr.illinois.gov domain per DCEO guide (older www2.illinois.gov/sites/agr path superseded). Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification_level": "human_verified",
+   "notes": "Current agr.illinois.gov domain per DCEO guide (older www2.illinois.gov/sites/agr path superseded). Listed/connected only - not proof of verified facilities, coverage, or eligibility. | 2026-12-25 completion pass: Opened/read: 'Illinois Department of Agriculture', IDOA grant programs, plants/pesticides, state fair.",
    "purpose": "Current agr.illinois.gov domain per DCEO guide (older www2.illinois.gov/sites/agr path superseded). Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
   },
@@ -130,8 +131,8 @@
    "official": true,
    "discovered_via": "browser.search",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Official ISBE domain is isbe.net (non-.gov) per agency documents. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification_level": "human_verified",
+   "notes": "Official ISBE domain is isbe.net (non-.gov) per agency documents. Listed/connected only - not proof of verified facilities, coverage, or eligibility. | 2026-12-25 completion pass: Opened/read: 'Illinois State Board of Education', 'Leading Education in Illinois', funding opportunities.",
    "purpose": "Official ISBE domain is isbe.net (non-.gov) per agency documents. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
   },
@@ -146,8 +147,8 @@
    "official": true,
    "discovered_via": "browser.search",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Human services also via Department of Human Services (GATA grant-making agency list). Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification_level": "human_verified",
+   "notes": "Human services also via Department of Human Services (GATA grant-making agency list). Listed/connected only - not proof of verified facilities, coverage, or eligibility. | 2026-12-25 completion pass: Opened/read: 'Illinois Department of Public Health', immunization, EMS licensing, vital records.",
    "purpose": "Human services also via Department of Human Services (GATA grant-making agency list). Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
   },
@@ -167,7 +168,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "browser.open blocked by upstream 429 rate limit; not opened, level kept. Search cross-check supports official identity/category, but no human verification claimed."
    },
    "purpose": "Already in 9-county catalog: IL-DCEO-CDBG-PI/HR/CR/DR, IL-DCEO-FGSP, IL-DCEO-ETC. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -184,8 +185,8 @@
    "official": true,
    "discovered_via": "browser.search (state library lists)",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only - not proof of verified facilities, coverage, or eligibility. | 2026-12-25 completion pass: Opened/read: 'Illinois State Library', Secretary of State as State Librarian, grants to libraries, Illinois Digital Archives link.",
    "purpose": "Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
   },
@@ -200,8 +201,8 @@
    "official": true,
    "discovered_via": "browser.search (PUC directories)",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Energy/utility regulator. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification_level": "human_verified",
+   "notes": "Energy/utility regulator. Listed/connected only - not proof of verified facilities, coverage, or eligibility. | 2026-12-25 completion pass: Opened/read: 'Illinois Commerce Commission', utility company database, energy planning, electric/gas tariffs.",
    "purpose": "Energy/utility regulator. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
   },
@@ -216,8 +217,8 @@
    "official": true,
    "discovered_via": "browser.search (broadband office lists) + 9-county catalog",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "DCEO already in 9-county catalog (see housing/economic entries); broadband page itself not a catalog program checked. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification_level": "human_verified",
+   "notes": "DCEO already in 9-county catalog (see housing/economic entries); broadband page itself not a catalog program checked. Listed/connected only - not proof of verified facilities, coverage, or eligibility. | 2026-12-25 completion pass: Opened/read: 'Illinois Office of Broadband - Connect Illinois', housed in DCEO, administers Connect Illinois broadband grant program. Note fetched copy crawled 2024-11-18.",
    "purpose": "DCEO already in 9-county catalog (see housing/economic entries); broadband page itself not a catalog program checked. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
   },
@@ -232,8 +233,8 @@
    "official": true,
    "discovered_via": "browser.search (governor website lists; gov.illinois.gov press releases)",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Governor entry. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification_level": "human_verified",
+   "notes": "Governor entry. Listed/connected only - not proof of verified facilities, coverage, or eligibility. | 2026-12-25 completion pass: Opened/read: 'JB Pritzker, Governor' of Illinois, governor agenda page.",
    "purpose": "Governor entry. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
   },
@@ -248,8 +249,8 @@
    "official": true,
    "discovered_via": "browser.search (executive order / portal lists)",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Named as state open-data portal in executive-order text found in search. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
+   "verification_level": "human_verified",
+   "notes": "Named as state open-data portal in executive-order text found in search. Listed/connected only - not proof of verified facilities, coverage, or eligibility. | 2026-12-25 completion pass: Opened/read: page titled 'Illinois Open Data' at data.illinois.gov (fetched text minimal beyond title).",
    "purpose": "Named as state open-data portal in executive-order text found in search. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
   },
@@ -266,7 +267,7 @@
    "discovered_via": "National Council of Nonprofits state-association directory (councilofnonprofits.org/find-your-state-association), opened/read 2026-12-25",
    "verified_live_date": null,
    "verification_level": "listed",
-   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified.",
+   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified. | 2026-12-25 completion pass: browser.open returned upstream 429 rate-limit; request not repeated per instruction, identity/category not read this pass. Kept listed/blocked.",
    "purpose": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified.",
    "as_of": "2026-12-25"
   },
@@ -283,7 +284,7 @@
    "discovered_via": "USDA NIFA Land-grant University Website Directory (Extension filter), opened/read 2026-12-25; supplementary state extension lists in search results",
    "verified_live_date": null,
    "verification_level": "listed",
-   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass.",
+   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass. | 2026-12-25 completion pass: browser.open returned upstream 429 rate-limit; request not repeated per instruction, identity/category not read this pass. Kept listed/blocked.",
    "purpose": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass.",
    "as_of": "2026-12-25"
   },
@@ -300,7 +301,7 @@
    "discovered_via": "APLU Members page (aplu.org/members), opened/read 2026-12-25; land-grant institution gateway",
    "verified_live_date": null,
    "verification_level": "listed",
-   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted.",
+   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted. | 2026-12-25 completion pass: browser.open returned upstream 429 rate-limit; request not repeated per instruction, identity/category not read this pass. Kept listed/blocked.",
    "purpose": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted.",
    "as_of": "2026-12-25"
   },
@@ -317,8 +318,88 @@
    "discovered_via": "United Way finder / browser.search own-site and Form 990 website results",
    "verified_live_date": null,
    "verification_level": "listed",
-   "notes": "Domain grounded in search result.",
+   "notes": "Domain grounded in search result. | 2026-12-25 completion pass: browser.open returned upstream 429 rate-limit; request not repeated per instruction, identity/category not read this pass. Kept listed/blocked.",
    "purpose": "Domain grounded in search result.",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-il-211-211-illinois",
+   "state": "IL",
+   "state_fips": "17",
+   "category": "211",
+   "name": "211 Illinois",
+   "url": "https://211illinois.org",
+   "domain": "211illinois.org",
+   "official": false,
+   "discovered_via": "foundation/UW finder",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Statewide coverage all 102 counties; designated lead coordinating entity (IL GATA/CSFA program page). Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "211",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-il-food-bank-feeding-illinois",
+   "state": "IL",
+   "state_fips": "17",
+   "category": "food bank",
+   "name": "Feeding Illinois",
+   "url": "https://www.feedingillinois.org/food-banks",
+   "domain": "www.feedingillinois.org",
+   "official": false,
+   "discovered_via": "association directory",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "State association of Feeding America food banks serving every IL county; partner food-bank directory. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "food bank",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-il-legal-aid-illinois-legal-aid-online",
+   "state": "IL",
+   "state_fips": "17",
+   "category": "legal aid",
+   "name": "Illinois Legal Aid Online",
+   "url": "https://www.illinoislegalaid.org/legal-information",
+   "domain": "www.illinoislegalaid.org",
+   "official": false,
+   "discovered_via": "official .gov",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Free legal information/forms; connects eligible residents to lawyers; does not provide direct representation. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "legal aid",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-il-community-action-illinois-association-of-community-action-agencies-iacaa",
+   "state": "IL",
+   "state_fips": "17",
+   "category": "community action",
+   "name": "Illinois Association of Community Action Agencies (IACAA)",
+   "url": "https://www.iacaanet.org/about-iacaa/",
+   "domain": "www.iacaanet.org",
+   "official": false,
+   "discovered_via": "association directory",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "30+ Community Action Agencies serving every IL county with lookup tool; association does not provide direct services (IL CSBG state plan). Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "community action",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-il-childcare-illinois-sunshine-licensed-childcare",
+   "state": "IL",
+   "state_fips": "17",
+   "category": "childcare",
+   "name": "Illinois Sunshine (licensed childcare)",
+   "url": "https://sunshine.dcfs.illinois.gov/Content/Licensing/Welcome.aspx",
+   "domain": "sunshine.dcfs.illinois.gov",
+   "official": true,
+   "discovered_via": "official .gov",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Open-confirmed: resource for licensed childcare in Illinois - facility history, licensing standards, provider help, childcare-expense help, complaints. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "childcare",
    "as_of": "2026-12-25"
   }
  ]

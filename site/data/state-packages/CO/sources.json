@@ -3,12 +3,11 @@
  "state_code": "CO",
  "state_fips": "08",
  "as_of": "2026-12-25",
- "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 21,
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only \u2014 never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "count": 25,
  "verification_counts": {
   "unavailable": 1,
-  "human_verified": 12,
-  "listed": 7,
+  "human_verified": 23,
   "connected": 1
  },
  "sources": [
@@ -24,7 +23,7 @@
    "discovered_via": "browser.search (association directories, USA.gov/official portals cross-check)",
    "verified_live_date": null,
    "verification_level": "unavailable",
-   "notes": "OMB EO 12372 SPOC list (July 2026) does not list Colorado; no SPOC found in search.",
+   "notes": "OMB EO 12372 SPOC list (July 2026) does not list Colorado; no SPOC found in search. | 2026-12-25 completion pass: Search found no current official Colorado EO 12372 SPOC; prior note OMB July 2026 list does not list Colorado. Kept unavailable, no substitute added.",
    "sector": "official_registry",
    "purpose": "OMB EO 12372 SPOC list (July 2026) does not list Colorado; no SPOC found in search.",
    "as_of": "2026-12-25"
@@ -45,7 +44,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened dhsem.colorado.gov: 'Division of Homeland Security and Emergency Management', OEM/grants/EOC confirms identity+emergency_management."
    },
    "sector": "official_registry",
@@ -68,7 +67,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened doh.colorado.gov: Colorado Division of Housing, affordable housing/funding directory confirms identity+housing_community."
    },
    "sector": "official_registry",
@@ -91,7 +90,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened codot.gov: 'Colorado Department of Transportation' homepage, programs/grants/transit confirms identity+transportation."
    },
    "sector": "official_registry",
@@ -114,7 +113,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened cdphe.colorado.gov: 'Colorado Department of Public Health and Environment', air quality/environmental laws confirms identity+environment_water."
    },
    "sector": "official_registry",
@@ -137,7 +136,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened ag.colorado.gov: Colorado Department of Agriculture, mission to advance Colorado agriculture confirms identity+agriculture."
    },
    "sector": "official_registry",
@@ -160,7 +159,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened cde.state.co.us: 'Colorado Department of Education', educator licensing confirms identity+education."
    },
    "sector": "official_registry",
@@ -183,7 +182,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened cdhs.colorado.gov: 'Colorado Department of Human Services', health/human services and benefits confirms identity+health_human_services."
    },
    "sector": "official_registry",
@@ -206,7 +205,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened choosecolorado.com: 'Colorado Office of Economic Development and International Trade (OEDIT)' confirms identity+economic_development."
    },
    "sector": "official_registry",
@@ -229,7 +228,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened archives.colorado.gov: 'Colorado State Archives', legal repository for state records confirms identity+library_archives."
    },
    "sector": "official_registry",
@@ -252,7 +251,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened energyoffice.colorado.gov: 'Colorado Energy Office', clean energy programs/funding confirms identity+energy."
    },
    "sector": "official_registry",
@@ -270,8 +269,8 @@
    "official": true,
    "discovered_via": "official state portal/agency directory + browser.search cross-check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility. Verification pass 2026-12-25: browser.open blocked by 429 rate limit; search cross-check confirms broadband.colorado.gov is Colorado Broadband Office leading statewide broadband expansion. Level kept, not opened.",
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility. Verification pass 2026-12-25: browser.open blocked by 429 rate limit; search cross-check confirms broadband.colorado.gov is Colorado Broadband Office leading statewide broadband expansion. Level kept, not opened. | 2026-12-25 completion pass: Opened broadband.colorado.gov: 'Colorado Broadband Office', statewide broadband mission/vision.",
    "sector": "official_registry",
    "purpose": "Listed/connected only; not proof of verified facilities, coverage, or eligibility. Verification pass 2026-12-25: browser.open blocked by 429 rate limit; search cross-check confirms broadband.colorado.gov is Colorado Broadband Office leading statewide broadband expansion. Level kept, not opened.",
    "as_of": "2026-12-25"
@@ -287,8 +286,8 @@
    "official": true,
    "discovered_via": "official state portal/agency directory + browser.search cross-check",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility. Verification pass 2026-12-25: browser.open blocked by 429 rate limit; search cross-check confirms leg.colorado.gov is Colorado General Assembly official legislature site. Level kept, not opened.",
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility. Verification pass 2026-12-25: browser.open blocked by 429 rate limit; search cross-check confirms leg.colorado.gov is Colorado General Assembly official legislature site. Level kept, not opened. | 2026-12-25 completion pass: Opened leg.colorado.gov: Colorado General Assembly, 75th/76th session pages.",
    "sector": "official_registry",
    "purpose": "Listed/connected only; not proof of verified facilities, coverage, or eligibility. Verification pass 2026-12-25: browser.open blocked by 429 rate limit; search cross-check confirms leg.colorado.gov is Colorado General Assembly official legislature site. Level kept, not opened.",
    "as_of": "2026-12-25"
@@ -321,9 +320,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "National Council of Nonprofits state-association directory (councilofnonprofits.org/find-your-state-association), opened/read 2026-12-25",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified. | 2026-12-25 completion pass: Opened coloradononprofits.org: Colorado Nonprofit Association, statewide champion for Colorado nonprofit sector.",
    "state": "CO",
    "purpose": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified.",
    "as_of": "2026-12-25"
@@ -339,9 +338,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "USDA NIFA Land-grant University Website Directory (Extension filter), opened/read 2026-12-25; supplementary state extension lists in search results",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass. | 2026-12-25 completion pass: Opened extension.colostate.edu: 'CSU Extension at Colorado State University', research-based solutions for Coloradans.",
    "state": "CO",
    "purpose": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass.",
    "as_of": "2026-12-25"
@@ -357,9 +356,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "APLU Members page (aplu.org/members), opened/read 2026-12-25; land-grant institution gateway",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted. | 2026-12-25 completion pass: Opened colostate.edu: 'Colorado State University', research/academic gateway.",
    "state": "CO",
    "purpose": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted.",
    "as_of": "2026-12-25"
@@ -375,9 +374,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "Council on Foundations Community Foundation Locator / data lists via browser.search / browser.search own-site results",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Grants program page grounded in search result.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Grants program page grounded in search result. | 2026-12-25 completion pass: Opened denverfoundation.org/our-grants-program: The Denver Foundation Community Grants Program, Metro Denver grants.",
    "state": "CO",
    "purpose": "Grants program page grounded in search result.",
    "as_of": "2026-12-25"
@@ -393,9 +392,9 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "United Way finder / browser.search own-site and Form 990 website results",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Domain grounded in search result (Denver, capital).",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Domain grounded in search result (Denver, capital). | 2026-12-25 completion pass: Opened unitedwaydenver.org: Mile High United Way, Metro Denver community priorities.",
    "state": "CO",
    "purpose": "Domain grounded in search result (Denver, capital).",
    "as_of": "2026-12-25"
@@ -405,7 +404,7 @@
    "state": "CO",
    "state_fips": "08",
    "category": "grants_portal",
-   "name": "Colorado Division of Local Government — Funding Opportunities / DLG Grants Portal",
+   "name": "Colorado Division of Local Government \u2014 Funding Opportunities / DLG Grants Portal",
    "url": "https://dlg.colorado.gov/funding-opportunities",
    "domain": "dlg.colorado.gov",
    "official": true,
@@ -417,8 +416,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
-    "evidence": "Opened https://dlg.colorado.gov/funding-opportunities 2026-12-25; page title/content confirms Colorado Division of Local Government — Funding Opportunities / DLG Grants Portal identity and category fit. Identity only; eligibility/coverage/deadlines/amounts not verified."
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "evidence": "Opened https://dlg.colorado.gov/funding-opportunities 2026-12-25; page title/content confirms Colorado Division of Local Government \u2014 Funding Opportunities / DLG Grants Portal identity and category fit. Identity only; eligibility/coverage/deadlines/amounts not verified."
    },
    "purpose": "Colorado has no EO 12372 SPOC (unavailable entry retained honestly); this is a state grants entry point, NOT a SPOC substitute. No deadlines/amounts/eligibility recorded.",
    "as_of": "2026-12-25"
@@ -440,10 +439,74 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
     "evidence": "Opened https://www.211colorado.org/ 2026-12-25; page title/content confirms 211 Colorado identity and category fit. Identity only; eligibility/coverage/deadlines/amounts not verified."
    },
    "purpose": "Statewide 211 resource database/navigation entry point (Mile High United Way and regional partners per page). Coverage/eligibility not verified beyond page identity.",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-co-legal-aid-colorado-legal-services",
+   "state": "CO",
+   "state_fips": "08",
+   "category": "legal_aid",
+   "name": "Colorado Legal Services",
+   "url": "https://www.coloradolegalservices.org/public-benefits/",
+   "domain": "www.coloradolegalservices.org",
+   "official": false,
+   "discovered_via": "official .gov directory (lawhelp.colorado.gov/oac.colorado.gov) then open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened coloradolegalservices.org/public-benefits: help if benefits terminated/denied/reduced, apply online, Denver HQ; search: statewide nonprofit legal aid for low-income Coloradans/seniors. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "legal_aid",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-co-childcare-colorado-department-of-early-childhood-find-child-care",
+   "state": "CO",
+   "state_fips": "08",
+   "category": "childcare",
+   "name": "Colorado Department of Early Childhood \u2014 Find Child Care",
+   "url": "https://cdec.colorado.gov/for-families/find-child-care",
+   "domain": "cdec.colorado.gov",
+   "official": true,
+   "discovered_via": "official .gov search",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened cdec.colorado.gov: Colorado Shines free child care search, CCR&R agencies, Universal Preschool, CCCAP low-income child care assistance. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "childcare",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-co-sbdc-colorado-small-business-development-center",
+   "state": "CO",
+   "state_fips": "08",
+   "category": "sbdc",
+   "name": "Colorado Small Business Development Center",
+   "url": "https://sbdc.colorado.gov/about-us-empowering-colorados-businesses",
+   "domain": "sbdc.colorado.gov",
+   "official": true,
+   "discovered_via": "official .gov (OEDIT/SBDC) search",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened sbdc.colorado.gov: only statewide nationally accredited SBDC, 14 centers/25+ satellites, no-cost confidential advising all 64 counties, SBA/OEDIT partnership. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "sbdc",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "pkg-co-food-bank-care-and-share-food-bank-southern-colorado",
+   "state": "CO",
+   "state_fips": "08",
+   "category": "food_bank",
+   "name": "Care and Share Food Bank (Southern Colorado)",
+   "url": "https://careandshare.org/findfood/",
+   "domain": "careandshare.org",
+   "official": false,
+   "discovered_via": "food bank network/association search",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened careandshare.org/findfood: food pantries, mobile markets, SNAP hotline, senior food boxes; Colorado Springs distribution center. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "purpose": "food_bank",
    "as_of": "2026-12-25"
   }
  ]
