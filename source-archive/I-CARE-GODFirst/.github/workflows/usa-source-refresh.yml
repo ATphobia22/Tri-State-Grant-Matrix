@@ -1,0 +1,156 @@
+name: i-CARE USA national source refresh
+
+on:
+  schedule:
+    - cron: "17 10 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "backend/app/routers/usa.py"
+      - "backend/app/main.py"
+      - "tests/test_usa.py"
+      - "tests/test_state_packages.py"
+      - "tests/test_refresh_state_packages.py"
+      - "scripts/refresh_state_packages.py"
+      - "data/states/**"
+      - "frontend/js/usa.js"
+      - "tests/test_usa_portal.py"
+      - ".github/workflows/usa-source-refresh.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: icare-usa-source-check
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: python -m pip install --upgrade pip && pip install -r requirements.txt
+      - run: ruff check .
+      - run: mypy backend
+      - run: python scripts/validate-seed.py
+      - run: python -m pytest tests/ -q
+      - name: Refresh published state county packages
+        run: python scripts/refresh_state_packages.py --write
+      - name: Commit changed official state data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -d data/states ]; then
+            git add data/states
+            if ! git diff --cached --quiet; then
+              git commit -m "data: refresh official state county packages"
+              git push
+            else
+              echo "No state package updates required."
+            fi
+          else
+            echo "No state packages are published yet."
+          fi
+      - name: Check live Census and Grants.gov APIs
+        run: |
+          python - <<'PY'
+          import json
+          import urllib.parse
+          import urllib.request
+
+          headers = {"User-Agent": "i-CARE-USA-source-monitor/1.0"}
+          county_counts = {"17": 102, "18": 92, "19": 99, "21": 120, "26": 83, "27": 87, "39": 88, "55": 72}
+          checked_counties = {}
+          for state_fips, expected_count in county_counts.items():
+              census_params = urllib.parse.urlencode({
+                  "where": "STATE = '" + state_fips + "'",
+                  "outFields": "GEOID,STATE,COUNTY,NAME",
+                  "returnGeometry": "false",
+                  "f": "json",
+              })
+              census_url = (
+                  "https://tigerweb.geo.census.gov/arcgis/rest/services/"
+                  "TIGERweb/State_County/MapServer/1/query?" + census_params
+              )
+              census_request = urllib.request.Request(census_url, headers=headers)
+              with urllib.request.urlopen(census_request, timeout=30) as response:
+                  census = json.load(response)
+              features = census.get("features", [])
+              if census.get("error") or len(features) != expected_count:
+                  raise SystemExit(
+                      f"Census TIGERweb FIPS {state_fips}: expected "
+                      f"{expected_count} counties, received {len(features)}"
+                  )
+              for feature in features:
+                  attributes = feature.get("attributes", {})
+                  if not str(attributes.get("GEOID", "")).startswith(state_fips):
+                      raise SystemExit(
+                          f"Census TIGERweb returned a county outside state FIPS {state_fips}"
+                      )
+              checked_counties[state_fips] = len(features)
+          print(json.dumps({
+              "source": "Census TIGERweb",
+              "status": "ok",
+              "curated_state_counties": checked_counties,
+          }))
+
+          state_fips = [
+              "01", "02", "04", "05", "06", "08", "09", "10", "12", "13",
+              "15", "16", "17", "18", "19", "20", "21", "22", "23", "24",
+              "25", "26", "27", "28", "29", "30", "31", "32", "33", "34",
+              "35", "36", "37", "38", "39", "40", "41", "42", "44", "45",
+              "46", "47", "48", "49", "50", "51", "53", "54", "55", "56",
+          ]
+          state_params = urllib.parse.urlencode({
+              "where": "STATE IN (" + ",".join("'" + code + "'" for code in state_fips) + ")",
+              "outFields": "GEOID,STATE,NAME",
+              "returnGeometry": "false",
+              "f": "json",
+          })
+          state_url = (
+              "https://tigerweb.geo.census.gov/arcgis/rest/services/"
+              "TIGERweb/State_County/MapServer/0/query?" + state_params
+          )
+          state_request = urllib.request.Request(state_url, headers=headers)
+          with urllib.request.urlopen(state_request, timeout=30) as response:
+              state_payload = json.load(response)
+          state_features = state_payload.get("features", [])
+          if state_payload.get("error") or len(state_features) != 50:
+              raise SystemExit(f"Census TIGERweb: expected 50 states, received {len(state_features)}")
+          if any(feature.get("attributes", {}).get("STATE") == "11" for feature in state_features):
+              raise SystemExit("Census TIGERweb state directory must exclude DC")
+          print(json.dumps({"source": "Census TIGERweb", "status": "ok", "states": len(state_features)}))
+
+          grants_body = {
+              "rows": 1,
+              "startRecordNum": 0,
+              "keyword": "community",
+              "oppStatuses": "posted|forecasted",
+              "eligibilities": "",
+              "agencies": "",
+              "fundingCategories": "",
+              "fundingInstruments": "",
+              "aln": "",
+          }
+          grants_request = urllib.request.Request(
+              "https://api.grants.gov/v1/api/search2",
+              data=json.dumps(grants_body).encode("utf-8"),
+              headers={**headers, "Content-Type": "application/json", "Accept": "application/json"},
+              method="POST",
+          )
+          with urllib.request.urlopen(grants_request, timeout=30) as response:
+              grants = json.load(response)
+          if grants.get("errorcode") not in (0, "0") or not isinstance(grants.get("data"), dict):
+              raise SystemExit("Grants.gov search2 returned an invalid response")
+          print(json.dumps({
+              "source": "Grants.gov search2",
+              "status": "ok",
+              "matching_opportunities": int(grants["data"].get("hitCount") or 0),
+          }))
+          PY

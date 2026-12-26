@@ -1,0 +1,97 @@
+# iCARE full app — CI
+# NOTE: this workflow builds and tests the backend only. It does NOT deploy
+# to GitHub Pages. The Pages site (ATphobia22/I-CARE) is static-only and
+# serves the root index.html; this backend cannot run on Pages. Any Pages
+# deploy is a separate, static-only workflow in the I-CARE repo — never
+# add a backend deploy here.
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Alembic migration smoke test
+        run: DATABASE_URL=sqlite:////tmp/icare-ci-migration.db alembic upgrade head
+
+      - name: Seed idempotence and business-jurisdiction smoke test
+        run: |
+          python scripts/seed.py --db sqlite:////tmp/icare-ci-seed.db
+          python scripts/seed.py --db sqlite:////tmp/icare-ci-seed.db
+          python - <<'PY'
+          from sqlalchemy import create_engine, text
+
+          engine = create_engine("sqlite:////tmp/icare-ci-seed.db")
+          with engine.connect() as connection:
+              rows = connection.execute(
+                  text(
+                      "SELECT name, state, assessment_as_of, verification_status "
+                      "FROM businesses ORDER BY name"
+                  )
+              ).all()
+          assert len(rows) == 12, f"expected 12 business assessments, got {len(rows)}"
+          assert {row.state for row in rows} == {"IN", "IL", "KY"}
+          assert all(row.assessment_as_of == "2026-11" for row in rows)
+          assert all(
+              row.verification_status == "historical_snapshot_unverified"
+              for row in rows
+          )
+          print("Seeded 12 historical scorecards with preserved state and provenance.")
+          PY
+
+      - name: Lint (ruff)
+        run: ruff check .
+
+      - name: Type check (mypy)
+        run: mypy backend
+
+      - name: Seed-data validation
+        run: python scripts/validate-seed.py
+
+      - name: Source ledger integrity validation
+        run: python scripts/validate_source_ledger.py
+
+      - name: Crisis Watch inbox validation
+        run: python scripts/validate_crisis_watch.py
+
+      - name: Love Grace Mercy registry integrity validation
+        run: python scripts/build_lgm_registry.py --check
+
+
+      - name: Tests (pytest)
+        run: python -m pytest tests/ -q
+
+      - name: USA portal JavaScript syntax
+        run: node --check frontend/js/usa.js
+
+      - name: Secret scan (fail on committed secrets)
+        # Catches private keys, common API-key formats, and AWS keys.
+        # .env.example holds placeholders only and must never match.
+        run: |
+          ! grep -RInE \
+            -e '-----BEGIN (RSA |OPENSSH |EC |DSA |PGP )?PRIVATE KEY-----' \
+            -e 'sk-[A-Za-z0-9]{20,}' \
+            -e 'ghp_[A-Za-z0-9]{36}' \
+            -e 'github_pat_[A-Za-z0-9_]{22,}' \
+            -e 'AKIA[0-9A-Z]{16}' \
+            -e 'xox[baprs]-[A-Za-z0-9-]{10,}' \
+            --exclude-dir=.git --exclude-dir=__pycache__ --exclude='*.pyc' \
+            . || (echo 'SECRET SCAN FAILED: possible secret in repo (see match above)' && exit 1)
+
+      - name: Docker build (no push)
+        run: docker build -t icare-app:ci .
