@@ -7,6 +7,18 @@ labelled as such rather than backdated.
 
 ## [Unreleased]
 
+### Added — I-CARE-GODFirst woven in (2026-12-25)
+- Care, Beacons & Song module (`site/care.html`): Franchise of Grace,
+  Beacons of Light coverage method, Crisis Watch 5×3, Positive News First,
+  Lighthouse Test, One Front Door, Neighbors Across Borders, Historical
+  Evidence / Generational Integrity framework, client-side Document Center,
+  How to Be a Beacon, and accessible no-autoplay player for Anthony Tucker's
+  "Oak Grove Mercy" (audio binary upload pending; source link provided).
+- Merge record `docs/enterprise/ICARE-GODFIRST-MERGE.md` reconciling every
+  source feature/data/backend/workflow area: integrated, already present,
+  or not integrated with reason. Source repo untouched.
+
+
 ### Pending (owner-gated, not yet landed)
 - Public repository flip with owner-only write (blocked at GitHub
   confirm-access, 2026-12-24).

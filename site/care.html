@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Care, Beacons &amp; Song — i-CARE GODFirst Edition</title>
+<meta name="description" content="Franchise of Grace, Beacons of Light, Crisis Watch, Positive News First, Lighthouse Test, Document Center and Anthony Tucker's Oak Grove Mercy — for every state, community and family in the United States.">
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./a11y.css">
+<style>
+:root{--navy:#0b2a4a;--teal:#0e7c86;--gold:#f2b544;--ink:#14202e;--mut:#4a5a6a;--card:#fff;--bg:#f4f7fa;--line:#d7e1ea}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+header{background:linear-gradient(135deg,var(--navy),#123f63);color:#fff;padding:18px 16px}
+header .name{font-size:22px;font-weight:800}header small{display:block;color:#cfe3f5;letter-spacing:.08em;font-size:11px}
+nav[aria-label="Modules"]{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+nav[aria-label="Modules"] a{color:#eaf4ff;text-decoration:none;font-weight:650;font-size:14px;border:1px solid #ffffff55;border-radius:999px;padding:8px 14px;min-height:44px;display:inline-flex;align-items:center}
+nav[aria-label="Modules"] a[aria-current="page"]{background:var(--gold);color:#243b12;border-color:var(--gold)}
+main{max-width:980px;margin:0 auto;padding:20px 16px 48px}
+h1{font-size:30px;line-height:1.2;margin:8px 0}h2{margin-top:36px;color:var(--navy)}h3{color:var(--navy)}
+.lead{font-size:18px}.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin:14px 0;box-shadow:0 1px 3px #0b2a4a14}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.crisis{background:#fff4e0;border:2px solid var(--gold);border-radius:14px;padding:16px;margin:18px 0}
+.pill{display:inline-block;background:#e6f2f4;color:#07545c;border-radius:999px;padding:2px 10px;font-size:13px;font-weight:700}
+label{display:block;font-weight:650;margin:12px 0 4px}input,select,textarea{width:100%;padding:12px;border:1.5px solid #7d93a8;border-radius:10px;font-size:16px;background:#fff;color:var(--ink)}
+button{background:var(--teal);color:#fff;border:0;border-radius:10px;padding:12px 18px;font-size:16px;font-weight:750;min-height:48px;cursor:pointer;margin:8px 8px 8px 0}
+button.secondary{background:var(--navy)}a{color:#075f8f}.small{color:var(--mut);font-size:14px}
+table{width:100%;border-collapse:collapse}th,td{border:1px solid var(--line);padding:9px;text-align:left;vertical-align:top}th{background:#eaf1f7}
+audio{width:100%;margin:12px 0}.result{font-size:20px;font-weight:800;color:var(--navy)}
+footer{border-top:1px solid var(--line);margin-top:40px;padding-top:18px;color:var(--mut);font-size:14px}
+.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;background:#fff;padding:10px;z-index:9}
+@media (max-width:480px){h1{font-size:25px}main{padding:16px 12px 40px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header>
+  <div class="name">i-CARE GODFirst Edition<small>GOD FIRST · LOVE · GRACE · MERCY</small></div>
+  <nav aria-label="Modules">
+    <a href="./index.html">Home</a><a href="./dashboard.html">Dashboard</a>
+    <a href="./lighthouses.html">Lighthouses</a><a href="./us-grant-matrix.html">US Grant Matrix</a>
+    <a href="./apply.html">Apply</a><a href="./care.html" aria-current="page">Care &amp; Song</a>
+    <a href="./help.html">Help &amp; Install</a>
+  </nav>
+</header>
+<main id="main">
+  <p class="pill">Franchise of Grace · Beacons of Light · Positive News First</p>
+  <h1>Care, Beacons &amp; Song — every family is home</h1>
+  <p class="lead">This platform is for the entire United States — all states, all communities, all families. Every family is home, because all are God's creations and all His children. All are welcome; faith is our charter, never a gate on who is served.</p>
+  <p>Here the heart of Anthony's I-CARE-GODFirst project is woven into the national platform: care that starts with love, grace and mercy; beacons that light the way to real help; honest watching over crisis without writing anyone off; good news first; and a song to read by. Technology informs people; it never silently governs them — human authority remains final.</p>
+
+  <div class="crisis" role="note" aria-label="Help right now">
+    <strong>One Front Door — need help right now?</strong>
+    Emergency: <a href="tel:911">call 911</a> ·
+    Suicide and crisis lifeline (24/7, free, confidential): <a href="tel:988">call or text 988</a> ·
+    Local help with food, housing, utilities and more: <a href="tel:211">call 211</a> or visit <a href="https://211.org/get-help-0">211.org</a>.
+    This platform is a research and preparation tool — not an emergency service and not a government agency.
+  </div>
+
+  <section class="card" aria-labelledby="song-h">
+    <h2 id="song-h">🎵 “Oak Grove Mercy” — Anthony Tucker</h2>
+    <p>Tap Play and “Oak Grove Mercy” keeps playing while you read. It never starts on its own — your tap, your choice. Used with his permission — it is his song. No lyrics are displayed.</p>
+    <audio id="song" controls loop preload="metadata" src="./audio/oak-grove-mercy.mp3" aria-label="Song player — Oak Grove Mercy by Anthony Tucker"></audio>
+    <p>
+      <button type="button" id="song-toggle" aria-pressed="false">▶ Play “Oak Grove Mercy”</button>
+      <a href="https://atphobia22.github.io/I-CARE-GODFirst/assets/oak-grove-mercy.mp3" download="Oak_Grove_Mercy.mp3">⬇ Download the song (MP3)</a>
+    </p>
+    <p class="small" id="song-note">If the player above does not load on this site yet, the download link plays the same recording from Anthony's original I-CARE-GODFirst page. The audio file (4,433,396 bytes) is being placed at <code>audio/oak-grove-mercy.mp3</code> on this platform.</p>
+  </section>
+
+  <h2>Franchise of Grace</h2>
+  <p>A franchise usually spreads a business. A Franchise of Grace spreads <strong>care</strong> — the same welcome, the same honest labels, the same doors to help, planted in every community until no family is far from a beacon. Its three pillars:</p>
+  <div class="grid">
+    <div class="card"><h3>❤️ Love</h3><p>See the person first. Every community, every family, every neighbor — past, present and future — is worth showing up for.</p></div>
+    <div class="card"><h3>🕊️ Grace</h3><p>Help without a belief test, a worthiness test, or a shame test. Forgiveness first: a mistake is not a person's whole story.</p></div>
+    <div class="card"><h3>🌿 Mercy</h3><p>Meet the need in front of you — food, shelter, safety, work, healing — and walk with people toward the next door, not just point at it.</p></div>
+  </div>
+  <p>The original family snapshot mapped <strong>61 beacons across 22 towns</strong> as its worked example (November 2026 snapshot — hours and services change, so always call 211 or the organization to confirm). The national platform carries that same model to all 52 states/DC/PR through the <a href="./dashboard.html">Dashboard beacons</a> and the <a href="./lighthouses.html">Lighthouses registry</a> — 808 registered source entries, 620 human-verified, every one labeled listed, connected, human-verified or UNAVAILABLE. A listing is never proof of facilities, coverage or eligibility.</p>
+
+  <section class="card" aria-labelledby="coverage-h">
+    <h3 id="coverage-h">Coverage check — Covered, Thin, or Gap?</h3>
+    <p>Use the Franchise of Grace reach standard for your own town. Enter what you can verify locally; anything you cannot verify stays UNAVAILABLE — never guessed.</p>
+    <label for="cov-count">Verified beacons within 10 miles</label>
+    <input id="cov-count" type="number" min="0" step="1" inputmode="numeric" placeholder="e.g. 3">
+    <label for="cov-nearest">Miles to the nearest verified beacon</label>
+    <input id="cov-nearest" type="number" min="0" step="0.1" inputmode="decimal" placeholder="e.g. 4.5">
+    <button type="button" id="cov-btn">Check coverage</button>
+    <p class="result" id="cov-out" aria-live="polite"></p>
+    <p class="small">Covered = 3+ beacons within 10 miles and nearest within 5. Thin = at least one beacon, but sparse or far. Gap = none verified within reach — a planting opportunity, ranked by need and distance, never by who deserves help. Verify beacons on the <a href="./dashboard.html">Dashboard</a> and through 211 before counting them.</p>
+  </section>
+
+  <h2>Crisis Watch — watch with mercy</h2>
+  <p>Crisis Watch looks at a community through <strong>five dimensions</strong> — Financial, Psychological/Emotional, Physical, Vocational, Spiritual — across <strong>three horizons</strong>: now, long-term, and the generational echo. The rule that governs all of it: <strong>forgiveness first</strong>. We watch to protect and to heal, never to condemn. A mistake is not a person's whole story.</p>
+  <section class="card" aria-labelledby="cw-h">
+    <h3 id="cw-h">5 × 3 reflection worksheet</h3>
+    <p class="small">For a family, a street, or a town you serve. Rate concern 0 (steady) to 3 (urgent) in each dimension for <em>now</em>. This is a reflection aid for human judgment — not a diagnosis, not a score of any person's worth, and never an eligibility determination.</p>
+    <div id="cw-fields"></div>
+    <button type="button" id="cw-btn">Summarize</button>
+    <p class="result" id="cw-out" aria-live="polite"></p>
+    <p class="small">Then ask the longer questions: What does this look like in five years? What echo does it leave for children and grandchildren? What would love, grace and mercy plant here first? Positive news and celebration lead — see the Dashboard Crisis Watch for your state.</p>
+  </section>
+
+  <h2>Positive News First</h2>
+  <p>We lead with what is healing. Before the gaps, before the warnings: neighbors feeding neighbors, volunteers showing up, workplaces giving, towns rebuilding. Good news is not decoration — it is evidence that beacons work, and it invites the next person to become one.</p>
+  <ul>
+    <li><strong>Notice it:</strong> name one good thing happening in your community this week, with a source you can point to.</li>
+    <li><strong>Verify it:</strong> date it, credit who did it, label what you could not confirm as UNAVAILABLE.</li>
+    <li><strong>Share it:</strong> use the Document Center below for a flyer or thank-you, and tell 211 and your local beacons so help can find people.</li>
+  </ul>
+
+  <h2>Beacons of Light</h2>
+  <p>A beacon is any verified door to help — food pantry, shelter, clinic, church, library, extension office, agency, nonprofit — that a family can actually reach. On this platform beacons live in the registry with evidence labels and timestamps, tended by per-state steward agents, and proposals for change wait for human approval.</p>
+  <p><a href="./dashboard.html">Find beacons in your state →</a> · <a href="./lighthouses.html">Search the Lighthouses registry →</a></p>
+
+  <section class="card" aria-labelledby="lh-h">
+    <h3 id="lh-h">The Lighthouse Test — for a business or organization</h3>
+    <p class="small">An editorial reflection from the original project: does this place light its community, or dim it? Rate each dimension −2 (harms) to +2 (heals). Negative-output points are shown, not hidden. This is your assessment, labeled as such — never a government rating.</p>
+    <div id="lh-fields"></div>
+    <button type="button" id="lh-btn">Run the Lighthouse Test</button>
+    <p class="result" id="lh-out" aria-live="polite"></p>
+  </section>
+
+  <h2>Grants &amp; funding — four stages, no scams</h2>
+  <ol>
+    <li><strong>Prospects</strong> — pathways that might fit, from the <a href="./us-grant-matrix.html">United States Grant Matrix</a>.</li>
+    <li><strong>Pre-Qualification</strong> — check eligibility only in the current official NOFO; a listing is never proof.</li>
+    <li><strong>Drafting &amp; Engineering</strong> — prepare with the <a href="./apply.html">Application Criteria Library</a>, calculators and draft templates.</li>
+    <li><strong>Submitted</strong> — only through the agency's own system, with your own credentials. This platform never submits for you.</li>
+  </ol>
+  <p><strong>Anti-scam warning:</strong> real government grants do not ask for gift cards, wire transfers, or payment to “unlock” an award. If it sounds like that, stop and call 211 or the agency directly.</p>
+
+  <h2>Neighbors Across Borders</h2>
+  <p>Need crosses county and state lines; help often sits on the other side of one. The referral model is accompaniment: know the doors on both sides of your border, walk with the family to the right one, and follow up. County briefs, geography for all 3,222 counties, and state dashboards are on the <a href="./dashboard.html">Dashboard</a>; official sources for every state are in <a href="./lighthouses.html">Lighthouses</a>.</p>
+
+  <h2>Historical Evidence &amp; Generational Integrity</h2>
+  <p>The original project kept a Historical Evidence Library — case files scored for Generational Integrity: did this decision protect children and grandchildren, or spend their future? That framework now guides the whole platform: date your evidence, keep provenance, score honestly, label what is UNAVAILABLE, and build what outlasts us. Six worked case files live in the source project as its family snapshot; new case work belongs in the open, with sources anyone can check.</p>
+
+  <section class="card" aria-labelledby="doc-h">
+    <h2 id="doc-h">Document Center — make it here, nothing uploaded</h2>
+    <p>Generate a letter, flyer, thank-you note or sign-up sheet entirely in your browser. Nothing you type leaves this device.</p>
+    <label for="doc-type">Document type</label>
+    <select id="doc-type">
+      <option value="letter">Letter</option><option value="flyer">Flyer</option>
+      <option value="thanks">Thank-you note</option><option value="signup">Sign-up sheet</option>
+    </select>
+    <label for="doc-title">Title</label>
+    <input id="doc-title" type="text" placeholder="e.g. Community Food Drive — Saturday">
+    <label for="doc-body">Your words</label>
+    <textarea id="doc-body" rows="6" placeholder="Write it plainly, with love. Include date, place, and a phone number people can call."></textarea>
+    <button type="button" id="doc-download">Download as text</button>
+    <button type="button" class="secondary" id="doc-print">Print</button>
+    <p class="small" id="doc-out" aria-live="polite"></p>
+  </section>
+
+  <h2>For Our Family — How to Be a Beacon This Week</h2>
+  <ol>
+    <li><strong>Notice</strong> — see one neighbor, one need, one good thing.</li>
+    <li><strong>Show up</strong> — presence before programs.</li>
+    <li><strong>Forgive</strong> — release the old story; a mistake is not a person's whole story.</li>
+    <li><strong>Connect</strong> — walk them to a beacon or dial 211 together.</li>
+    <li><strong>Share good news</strong> — positive first, verified, credited.</li>
+    <li><strong>Tell us</strong> — corrections and new beacons make the registry truer for every family.</li>
+  </ol>
+
+  <h2>GODFirst AI Guardrails on this page</h2>
+  <p>Technology informs people; it never silently governs them — human authority remains final. Evidence is labeled listed / connected / human-verified / UNAVAILABLE; missing data is UNAVAILABLE, never invented; a listing, score or worksheet here is never proof of facilities, coverage or eligibility. Scores on this page are reflection aids for human judgment. <a href="./help.html#guardrails">Read the full guardrails</a>.</p>
+
+  <footer>
+    i-CARE GODFirst Edition — God First, all are welcome. “Oak Grove Mercy” by Anthony Tucker, used with his permission — it is his song.
+    Care framework woven in from Anthony's I-CARE-GODFirst project (source repository untouched as family snapshot and reference).
+    Not a government agency, eligibility determination, submission portal or emergency service. Emergency 911 · Crisis 988 · Local help 211.
+    <nav aria-label="Help and legal"><a href="./help.html">Help &amp; Install</a> · <a href="./privacy.html">Privacy</a> · <a href="./terms.html">Terms &amp; disclaimer</a></nav>
+  </footer>
+</main>
+<script>
+(function(){
+  var song=document.getElementById("song"),toggle=document.getElementById("song-toggle");
+  toggle.addEventListener("click",function(){
+    if(song.paused){song.play().catch(function(){document.getElementById("song-note").textContent="The on-site audio file is not placed yet — use the Download the song link above to hear the same recording.";});}
+    else{song.pause();}
+  });
+  song.addEventListener("play",function(){toggle.textContent="⏸ Pause “Oak Grove Mercy”";toggle.setAttribute("aria-pressed","true");});
+  song.addEventListener("pause",function(){toggle.textContent="▶ Play “Oak Grove Mercy”";toggle.setAttribute("aria-pressed","false");});
+
+  document.getElementById("cov-btn").addEventListener("click",function(){
+    var c=parseFloat(document.getElementById("cov-count").value),n=parseFloat(document.getElementById("cov-nearest").value),out=document.getElementById("cov-out");
+    if(isNaN(c)||isNaN(n)){out.textContent="UNAVAILABLE — enter verified local numbers; we never guess coverage.";return;}
+    if(c>=3&&n<=5)out.textContent="Covered — keep the beacons tended and verified.";
+    else if(c>=1)out.textContent="Thin — beacons exist but are sparse or far; strengthen and plant.";
+    else out.textContent="Gap — no verified beacon within reach; a Franchise of Grace planting opportunity.";
+  });
+
+  function buildFields(id,names,min,max,labels){
+    var host=document.getElementById(id);
+    names.forEach(function(name,i){
+      var lab=document.createElement("label");lab.htmlFor=id+"-"+i;lab.textContent=name;host.appendChild(lab);
+      var sel=document.createElement("select");sel.id=id+"-"+i;
+      for(var v=min;v<=max;v++){var o=document.createElement("option");o.value=v;o.textContent=labels[v-min];sel.appendChild(o);}
+      sel.value="0";host.appendChild(sel);
+    });
+  }
+  var dims=["Financial","Psychological / Emotional","Physical","Vocational","Spiritual"];
+  buildFields("cw-fields",dims,0,3,["0 — steady","1 — watch","2 — concern","3 — urgent"]);
+  document.getElementById("cw-btn").addEventListener("click",function(){
+    var total=0,worst=0,worstName="";
+    dims.forEach(function(name,i){var v=parseInt(document.getElementById("cw-fields-"+i).value,10);total+=v;if(v>worst){worst=v;worstName=name;}});
+    var msg="Concern total "+total+" of 15. ";
+    msg+=worst===0?"Steady across dimensions — lead with positive news and keep watch with mercy.":
+      "Highest concern: "+worstName+" ("+worst+"/3). Start there, with forgiveness first, and connect to a beacon or 211.";
+    document.getElementById("cw-out").textContent=msg;
+  });
+
+  buildFields("lh-fields",dims,-2,2,["−2 — harms","−1 — dims","0 — neutral","+1 — helps","+2 — heals"]);
+  document.getElementById("lh-btn").addEventListener("click",function(){
+    var total=0,neg=0;
+    dims.forEach(function(name,i){var v=parseInt(document.getElementById("lh-fields-"+i).value,10);total+=v;if(v<0)neg+=v;});
+    var verdict=total>=6?"A lighthouse — it lights its community.":
+      total>=1?"A light with shadows — strengthen the dim dimensions.":
+      total===0?"Neutral — neither lighting nor dimming; an invitation to serve.":
+      "Dimming its community — honest repair needed, with mercy for the people inside it.";
+    document.getElementById("lh-out").textContent="Lighthouse score "+total+" of +10 (negative-output points: "+neg+"). "+verdict+" Editorial reflection only.";
+  });
+
+  function docText(){
+    var type=document.getElementById("doc-type").value,title=document.getElementById("doc-title").value.trim(),
+        body=document.getElementById("doc-body").value.trim();
+    var head={letter:"LETTER",flyer:"FLYER",thanks:"THANK-YOU NOTE",signup:"SIGN-UP SHEET"}[type];
+    var text=head+"\n"+(title||"Untitled")+"\n\n"+body+"\n";
+    if(type==="signup")text+="\nName ______________________  Phone ______________________\nName ______________________  Phone ______________________\nName ______________________  Phone ______________________\nName ______________________  Phone ______________________\nName ______________________  Phone ______________________\n";
+    text+="\n— Made with i-CARE GODFirst Edition · God First · Love · Grace · Mercy · Help: 911 / 988 / 211\n";
+    return text;
+  }
+  document.getElementById("doc-download").addEventListener("click",function(){
+    var blob=new Blob([docText()],{type:"text/plain;charset=utf-8"});
+    var a=document.createElement("a");a.href=URL.createObjectURL(blob);
+    a.download=(document.getElementById("doc-title").value.trim()||"icare-document").replace(/[^\w\- ]+/g,"").trim().replace(/\s+/g,"-").toLowerCase()+".txt";
+    document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(a.href);},1000);
+    document.getElementById("doc-out").textContent="Downloaded. Nothing was uploaded — it was made entirely in your browser.";
+  });
+  document.getElementById("doc-print").addEventListener("click",function(){
+    var w=window.open("","_blank");
+    if(!w){document.getElementById("doc-out").textContent="Print window blocked — download the text file instead.";return;}
+    var pre=w.document.createElement("pre");pre.textContent=docText();
+    pre.style.fontFamily="Georgia,serif";pre.style.fontSize="16px";pre.style.whiteSpace="pre-wrap";pre.style.padding="32px";
+    w.document.body.appendChild(pre);w.document.title=document.getElementById("doc-title").value||"i-CARE document";w.focus();w.print();
+  });
+  if("serviceWorker" in navigator&&location.protocol==="https:")navigator.serviceWorker.register("./service-worker.js").catch(function(){});
+})();
+</script>
+</body>
+</html>

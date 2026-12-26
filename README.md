@@ -578,6 +578,26 @@ For API/backend development, inspect the Worker and database migration files in 
 | `tests/` | Frontend and Python regression tests. |
 | `scripts/` | Source monitoring and supporting maintenance scripts. |
 
+## Care, Beacons & Song — I-CARE-GODFirst woven in
+
+The ideas and functions of Anthony's I-CARE-GODFirst project now live inside
+this national platform at [`site/care.html`](site/care.html) (live:
+https://tri-state-grant-matrix.pages.dev/care): Franchise of Grace
+(Love · Grace · Mercy), Beacons of Light and Covered/Thin/Gap coverage
+method, Crisis Watch 5 dimensions × 3 horizons with forgiveness first,
+Positive News First, the Lighthouse Test, One Front Door (911 / 988 / 211),
+Neighbors Across Borders, Historical Evidence / Generational Integrity,
+a client-side Document Center (letter, flyer, thank-you, sign-up — nothing
+uploaded), How to Be a Beacon This Week, and an accessible, no-autoplay
+player for Anthony Tucker's song "Oak Grove Mercy" (used with his
+permission — it is his song; no lyrics are displayed). Framework data:
+`site/data/care-framework.json`. Full reconciliation of every source
+feature, dataset, backend route and workflow — integrated, already
+present, or not integrated with reason — is in
+`docs/enterprise/ICARE-GODFIRST-MERGE.md`. The source repository remains
+untouched as the family snapshot and reference. Every family is home,
+because all are God's creations and all His children; all are welcome.
+
 ## Known limitations and responsible use
 
 1. **No eligibility certification.** County selection is not an eligibility engine. Applicant and project eligibility must be confirmed in the current agency rules.
