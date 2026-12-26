@@ -148,6 +148,17 @@ with the selected state's emergency-management and health beacons in the Beacons
 <p class="small">Full map and every lighthouse: <a href="./lighthouses.html">Lighthouses page</a>.</p>
 </section>
 
+<section class="panel" id="agents" aria-labelledby="agH">
+<h2 id="agH">State Steward Agent</h2>
+<p class="mut small">Every state has a steward agent that auto-checks its registry sources — liveness, canonical redirects, content changes, deadline signals — with time/date stamps. It proposes fixes; human authority remains final. Listed/connected is never proof of eligibility.</p>
+<div id="agentCard" aria-live="polite"><p class="small mut">Loading agent registry…</p></div>
+<h3>Semantic Source Search</h3>
+<p class="small mut">Search this jurisdiction's registered sources by meaning (TF-IDF baseline index today; embeddings upgrade path documented in STATE-AGENTS.md).</p>
+<label class="small" for="semQ">Search sources</label>
+<input id="semQ" type="search" placeholder="e.g. water infrastructure loans" style="width:100%;padding:.6rem;margin:.4rem 0">
+<button type="button" id="semBtn">Search</button>
+<div id="semResults" aria-live="polite"></div>
+</section>
 <section class="panel" id="sources" aria-labelledby="srH">
 <h2 id="srH">Data &amp; Sources — National Data Schema</h2>
 <p class="mut small">Entity-relationship model behind the registry and connectors. PK = primary key, FK = foreign key, 1—∞ = one-to-many.</p>
@@ -292,7 +303,7 @@ async function loadNational(){
   renderDeadlines("US");
   $("crisisState").innerHTML="Nationwide: 911 emergency · 988 crisis (call/text) · 211 local help. Select a state for its emergency-management and health beacons.";
   $("pipeStats").innerHTML=[[t.registered,"Beacon pathways open"],[CATALOG?CATALOG.programs.length:"UNAVAILABLE","Catalog programs (IN/KY/IL + federal)"],["52","State dashboards ready"]].map(([n,l])=>`<div class="stat"><b>${esc(n)}</b>${esc(l)}</div>`).join("");
-  renderCoverage(null);
+  renderCoverage(null);renderAgent("FEDERAL");
   history.replaceState(null,"","#US");}
 function renderCoverage(rec){
   if(!INDEX)return;
@@ -347,7 +358,7 @@ async function loadState(rec){
     const openPaths=shard.entries.filter(e=>e.url).length;
     $("pipeStats").innerHTML=[[openPaths,"Open pathways in "+rec.name],[reg+"/14","Beacon categories covered"],[shard.entries.filter(e=>e.verification_level==="connected").length,"Connected beacons"]].map(([n,l])=>`<div class="stat"><b>${esc(n)}</b>${esc(l)}</div>`).join("");
     // Connector route when live; snapshot above is the honest fallback.
-    fetch(`https://tri-state-grants-api.atphobia22.workers.dev/v1/usa/${rec.usps}/overview`).then(r=>{if(r.ok)$("provNote").textContent+=` Connector route /v1/usa/${rec.usps}/overview connected.`;}).catch(()=>{});
+    renderAgent(rec.usps);fetch(`https://tri-state-grants-api.atphobia22.workers.dev/v1/usa/${rec.usps}/overview`).then(r=>{if(r.ok)$("provNote").textContent+=` Connector route /v1/usa/${rec.usps}/overview connected.`;}).catch(()=>{});
   }catch(err){$("beaconGrid").innerHTML=`<div class="card">UNAVAILABLE — state shard failed to load (${esc(err.message)}).</div>`;renderPathways([]);renderProvenance([],"UNAVAILABLE");}
   renderDeadlines(rec.usps);
   renderCoverage(rec);
@@ -372,4 +383,40 @@ async function init(){
     $("liveBadge").textContent="Registry UNAVAILABLE — "+err.message;
     $("beaconGrid").innerHTML=`<div class="card">UNAVAILABLE — dashboard data failed to load. 911 / 988 / 211 above still work.</div>`;}}
 init();
-</script></body></html>
+</script><script>
+let AGENTS=null;
+async function renderAgent(code){
+  try{
+    if(!AGENTS) AGENTS=await jget("data/agents/index.json");
+    const a=AGENTS.agents_summary.find(x=>x.jurisdiction_code===code)||AGENTS.agents_summary.find(x=>x.jurisdiction_code==="FEDERAL");
+    if(!a) return;
+    const c=a.counts;
+    $("agentCard").innerHTML=`<div class="card"><h3>${esc(a.agent_id)} — ${esc(a.jurisdiction_name)}</h3>
+    <p class="small">Status: <strong>${esc(a.status)}</strong> · Last run: ${esc(a.last_run||"not yet run")} · Last verified: ${esc(a.last_verified||"UNAVAILABLE")} · Next rotation slot (UTC): ${esc(a.next_run_slot_utc)}</p>
+    <p class="small">Sources owned: ${c.owned} · registered ${c.registered} · connected ${c.connected} · human-verified ${c.human_verified} · listed ${c.listed} · broken ${c.broken} · stale/changed ${c.stale} · UNAVAILABLE ${c.unavailable}</p></div>`;
+  }catch(e){ $("agentCard").innerHTML=`<p class="small mut">Agent registry UNAVAILABLE (${esc(e.message)}).</p>`; }
+}
+async function semSearch(){
+  const code=(current&&current.usps)||"FEDERAL";
+  const q=$("semQ").value.trim(); if(!q) return;
+  try{
+    const shard=await jget(`data/search/${code}.json`);
+    const stop=new Set("the and for of to in a an or with on by from at is are be this that".split(" "));
+    const toks=[...new Set(q.toLowerCase().match(/[a-z0-9]+/g)||[])].filter(w=>!stop.has(w)&&w.length>2);
+    const qv={}; let norm=0;
+    for(const t of toks){ const i=shard.vocab?shard.vocab[t]:undefined; if(i!==undefined){qv[i]=1;norm+=1;} }
+    norm=Math.sqrt(norm)||1; for(const k in qv) qv[k]/=norm;
+    const scored=shard.docs.map((d,i)=>{let s=0;const v=shard.vectors[i];
+      if(Array.isArray(v)){ s=0; } else { for(const k in qv) s+=qv[k]*(v[k]||0); }
+      return {d,s};}).filter(x=>x.s>0).sort((a,b)=>b.s-a.s).slice(0,8);
+    $("semResults").innerHTML=scored.length?scored.map(({d,s})=>`<div class="card"><h3><a href="${esc(d.url)}">${esc(d.name||d.id)}</a></h3><p class="small mut">${esc(d.category)} · ${esc(d.level||"listed")} · score ${s.toFixed(3)} · model ${esc(shard.model)}</p></div>`).join("")
+      :`<p class="small mut">No matches in ${esc(code)} registry for that search. Try broader terms.</p>`;
+  }catch(e){ $("semResults").innerHTML=`<p class="small mut">Search index UNAVAILABLE (${esc(e.message)}).</p>`; }
+}
+document.addEventListener("DOMContentLoaded",()=>{
+  const b=$("semBtn"); if(b) b.addEventListener("click",semSearch);
+  const inp=$("semQ"); if(inp) inp.addEventListener("keydown",e=>{if(e.key==="Enter")semSearch();});
+  renderAgent("FEDERAL");
+});
+</script>
+</body></html>

@@ -1,0 +1,55 @@
+{
+ "schema": "icare.state-agent.v1",
+ "agent_id": "agent-wi",
+ "jurisdiction_code": "WI",
+ "jurisdiction_name": "WI",
+ "state_fips": "55",
+ "role": "state steward: auto-update, verify, propose fixes; human approves",
+ "registry": "site/data/national/sources/55.json",
+ "sources_owned": [
+  "us-wi-grants-spoc",
+  "us-wi-emergency-management",
+  "us-wi-housing-community",
+  "us-wi-transportation",
+  "us-wi-environment-water",
+  "us-wi-agriculture",
+  "us-wi-education",
+  "us-wi-health-human-services",
+  "us-wi-economic-development",
+  "us-wi-library-archives",
+  "us-wi-energy",
+  "us-wi-broadband",
+  "us-wi-governor-legislature",
+  "us-wi-open-data"
+ ],
+ "schedule": {
+  "cadence_hours": 24,
+  "rotation_slot_utc": 1,
+  "slot_anchor": "slot = (utc_hour // 6) matches rotation_slot_utc",
+  "runtime": "github-actions steward.py (zero-dollar); worker cron dispatcher prepared"
+ },
+ "checks": [
+  "liveness",
+  "redirect_canonical",
+  "content_hash_change",
+  "deadline_scan"
+ ],
+ "auto_fix_policy": "safe canonical redirect only, with evidence; all else human review queue",
+ "counts": {
+  "owned": 14,
+  "registered": 13,
+  "unavailable": 1,
+  "connected": 1,
+  "human_verified": 0,
+  "listed": 12,
+  "broken": 0,
+  "stale": 0
+ },
+ "status": "registered",
+ "last_run": null,
+ "last_verified": null,
+ "next_run_slot_utc": 1,
+ "evidence_log": "site/data/agents/evidence/WI.json",
+ "review_queue": [],
+ "honesty": "Listed/connected is source identity only; never proof of facilities, coverage, or eligibility."
+}
