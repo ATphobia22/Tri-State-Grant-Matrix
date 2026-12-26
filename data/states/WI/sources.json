@@ -4,10 +4,12 @@
  "state_fips": "55",
  "as_of": "2026-12-25",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 22,
+ "count": 30,
  "verification_counts": {
   "unavailable": 1,
-  "human_verified": 21
+  "human_verified": 22,
+  "connected": 6,
+  "listed": 1
  },
  "sources": [
   {
@@ -472,6 +474,190 @@
     "verifier": "agent-review",
     "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Wisconsin SBDC"
+   }
+  },
+  {
+   "id": "beacon-wi-wisconsin-council-of-churches",
+   "state": "WI",
+   "state_fips": "55",
+   "category": "faith_community",
+   "name": "Wisconsin Council of Churches",
+   "url": "https://www.wichurches.org/membership",
+   "domain": "www.wichurches.org",
+   "official": false,
+   "discovered_via": "browser.search state council of churches query; official page opened",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official membership page read 2026-12-26: 32 members/23 traditions, observer judicatories incl. Catholic dioceses | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Wisconsin Council of Churches",
+   "address": "203 Wisconsin Ave, Madison, WI 53703",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official membership page read 2026-12-26: 32 members/23 traditions, observer judicatories incl. Catholic dioceses"
+   }
+  },
+  {
+   "id": "beacon-wi-archdiocese-of-milwaukee",
+   "state": "WI",
+   "state_fips": "55",
+   "category": "church",
+   "name": "Archdiocese of Milwaukee",
+   "url": "https://www.archmil.org",
+   "domain": "www.archmil.org",
+   "official": false,
+   "discovered_via": "browser.search Catholic archdiocese query",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Official domain in search results; also listed as council observer Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Home - Archdiocese of Milwaukee'). | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (church) — Archdiocese of Milwaukee",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official domain in search results; also listed as council observer Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Home - Archdiocese of Milwaukee')."
+   }
+  },
+  {
+   "id": "beacon-wi-milwaukee-jewish-federation",
+   "state": "WI",
+   "state_fips": "55",
+   "category": "faith_community",
+   "name": "Milwaukee Jewish Federation",
+   "url": "https://milwaukeejewish.org/about",
+   "domain": "milwaukeejewish.org",
+   "official": false,
+   "discovered_via": "browser.search Jewish federation query",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official about page snippet with address | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Milwaukee Jewish Federation",
+   "address": "1360 N. Prospect Avenue, Milwaukee, WI 53202-3094",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official about page snippet with address"
+   }
+  },
+  {
+   "id": "beacon-wi-islamic-society-of-milwaukee",
+   "state": "WI",
+   "state_fips": "55",
+   "category": "faith_community",
+   "name": "Islamic Society of Milwaukee",
+   "url": "https://www.ismonline.org/",
+   "domain": "www.ismonline.org",
+   "official": false,
+   "discovered_via": "browser.search mosque/Islamic society query",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Official homepage snippet: mosque vision/services and address Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Home | Islamic Society of Milwaukee'). | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Islamic Society of Milwaukee",
+   "address": "4707 South 13th Street, Milwaukee, WI 53221",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official homepage snippet: mosque vision/services and address Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Home | Islamic Society of Milwaukee')."
+   }
+  },
+  {
+   "id": "beacon-wi-ymca-of-metropolitan-milwaukee",
+   "state": "WI",
+   "state_fips": "55",
+   "category": "ymca_ywca",
+   "name": "YMCA of Metropolitan Milwaukee",
+   "url": "https://ymcamke.org",
+   "domain": "ymcamke.org",
+   "official": false,
+   "discovered_via": "browser.search YMCA query; Form 990 website field",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Website field on Form 990 (ymcamke.org) Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('- YMCA of Metropolitan Milwaukee'). | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (ymca ywca) — YMCA of Metropolitan Milwaukee",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Website field on Form 990 (ymcamke.org) Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('- YMCA of Metropolitan Milwaukee')."
+   }
+  },
+  {
+   "id": "beacon-wi-feeding-america-eastern-wisconsin",
+   "state": "WI",
+   "state_fips": "55",
+   "category": "food_bank",
+   "name": "Feeding America Eastern Wisconsin",
+   "url": "https://feedingamericawi.org",
+   "domain": "feedingamericawi.org",
+   "official": false,
+   "discovered_via": "browser.search food bank query",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Official domain in search results Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Feeding America Eastern Wisconsin - Fighting Hunger Feeding Hope'). | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (food bank) — Feeding America Eastern Wisconsin",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official domain in search results Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Feeding America Eastern Wisconsin - Fighting Hunger Feeding Hope')."
+   }
+  },
+  {
+   "id": "beacon-wi-milwaukee-rescue-mission",
+   "state": "WI",
+   "state_fips": "55",
+   "category": "shelter",
+   "name": "Milwaukee Rescue Mission",
+   "url": "https://milmission.org",
+   "domain": "milmission.org",
+   "official": false,
+   "discovered_via": "browser.search shelter/rescue mission query",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "GuideStar/directory listings: emergency shelter programs Safe Harbor and Joy House; official domain milmission.org Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Home - Milwaukee Rescue Mission'). | Also recovery programming per directory evidence. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (shelter) — Milwaukee Rescue Mission",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "GuideStar/directory listings: emergency shelter programs Safe Harbor and Joy House; official domain milmission.org Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Home - Milwaukee Rescue Mission')."
+   }
+  },
+  {
+   "id": "beacon-wi-milwaukee-public-library",
+   "state": "WI",
+   "state_fips": "55",
+   "category": "library",
+   "name": "Milwaukee Public Library",
+   "url": "https://mpl.org/for_youth/americorps/contact_us.php",
+   "domain": "mpl.org",
+   "official": false,
+   "discovered_via": "browser.search library/youth query; Serve Wisconsin listing",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Official mpl.org page in AmeriCorps newsletter; library identity in Serve Wisconsin listing Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Contact Us · MPL'). | Confirm preferred landing URL before ingest. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (library) — Milwaukee Public Library",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official mpl.org page in AmeriCorps newsletter; library identity in Serve Wisconsin listing Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Contact Us · MPL')."
    }
   }
  ]

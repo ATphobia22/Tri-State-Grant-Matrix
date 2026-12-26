@@ -4,11 +4,11 @@
  "state_fips": "21",
  "as_of": "2026-12-25",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 23,
+ "count": 35,
  "verification_counts": {
-  "human_verified": 21,
+  "human_verified": 29,
   "connected": 1,
-  "listed": 1
+  "listed": 5
  },
  "sources": [
   {
@@ -477,6 +477,282 @@
     "verifier": "agent-review",
     "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "AppalReD Legal Aid"
+   }
+  },
+  {
+   "id": "beacon-ky-ymca-of-greater-louisville",
+   "state": "KY",
+   "state_fips": "21",
+   "category": "ymca_ywca",
+   "name": "YMCA of Greater Louisville",
+   "url": "https://www.ymcalouisville.org/",
+   "domain": "www.ymcalouisville.org",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official page loaded (HTTP 200); page title: 'Home Page | YMCA of Greater Louisville' confirms identity/category. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (ymca ywca) — YMCA of Greater Louisville",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official page loaded (HTTP 200); page title: 'Home Page | YMCA of Greater Louisville' confirms identity/category."
+   }
+  },
+  {
+   "id": "beacon-ky-boys-girls-clubs-of-kentuckiana",
+   "state": "KY",
+   "state_fips": "21",
+   "category": "youth",
+   "name": "Boys & Girls Clubs of Kentuckiana",
+   "url": "https://www.bgcky.org/",
+   "domain": "www.bgcky.org",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official page loaded (HTTP 200); page title: 'Nonprofit | Boys & Girls Clubs of Kentuckiana | Louisville' confirms identity/category. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (youth) — Boys & Girls Clubs of Kentuckiana",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official page loaded (HTTP 200); page title: 'Nonprofit | Boys & Girls Clubs of Kentuckiana | Louisville' confirms identity/category."
+   }
+  },
+  {
+   "id": "beacon-ky-catholic-archdiocese-of-louisville",
+   "state": "KY",
+   "state_fips": "21",
+   "category": "faith_community",
+   "name": "Catholic Archdiocese of Louisville",
+   "url": "https://www.archlou.org/",
+   "domain": "www.archlou.org",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official domain evidenced in browser.search results/directories for this organization; direct fetch returned HTTP 403 (bot/Cloudflare block), so not upgraded. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Catholic Archdiocese of Louisville",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official domain evidenced in browser.search results/directories for this organization; direct fetch returned HTTP 403 (bot/Cloudflare block), so not upgraded."
+   }
+  },
+  {
+   "id": "beacon-ky-kentucky-baptist-convention",
+   "state": "KY",
+   "state_fips": "21",
+   "category": "faith_community",
+   "name": "Kentucky Baptist Convention",
+   "url": "https://www.kybaptist.org/",
+   "domain": "www.kybaptist.org",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official domain evidenced in browser.search results/directories for this organization; direct fetch returned HTTP 403 (bot/Cloudflare block), so not upgraded. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Kentucky Baptist Convention",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official domain evidenced in browser.search results/directories for this organization; direct fetch returned HTTP 403 (bot/Cloudflare block), so not upgraded."
+   }
+  },
+  {
+   "id": "beacon-ky-kentucky-annual-conference-united-methodist-church",
+   "state": "KY",
+   "state_fips": "21",
+   "category": "faith_community",
+   "name": "Kentucky Annual Conference United Methodist Church",
+   "url": "https://www.kyumc.org/",
+   "domain": "www.kyumc.org",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official page loaded (HTTP 200); page title: 'Kentucky Conference: Homepage' confirms identity/category. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Kentucky Annual Conference United Methodist Church",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official page loaded (HTTP 200); page title: 'Kentucky Conference: Homepage' confirms identity/category."
+   }
+  },
+  {
+   "id": "beacon-ky-dare-to-care-food-bank",
+   "state": "KY",
+   "state_fips": "21",
+   "category": "food_bank",
+   "name": "Dare to Care Food Bank",
+   "url": "https://daretocare.org/",
+   "domain": "daretocare.org",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official page loaded (HTTP 200); page title: 'Dare to Care | Together, We Can End Hunger | Home' confirms identity/category. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (food bank) — Dare to Care Food Bank",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official page loaded (HTTP 200); page title: 'Dare to Care | Together, We Can End Hunger | Home' confirms identity/category."
+   }
+  },
+  {
+   "id": "beacon-ky-wayside-christian-mission",
+   "state": "KY",
+   "state_fips": "21",
+   "category": "shelter",
+   "name": "Wayside Christian Mission",
+   "url": "https://www.waysidechristianmission.org/",
+   "domain": "www.waysidechristianmission.org",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official page loaded (HTTP 200); page title: 'Home | Wayside Christian Mission - Serving the Homeless and Vulnerable in Louisville, KY' confirms identity/category. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (shelter) — Wayside Christian Mission",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official page loaded (HTTP 200); page title: 'Home | Wayside Christian Mission - Serving the Homeless and Vulnerable in Louisville, KY' confirms identity/category."
+   }
+  },
+  {
+   "id": "beacon-ky-st-vincent-de-paul-louisville",
+   "state": "KY",
+   "state_fips": "21",
+   "category": "nonprofit",
+   "name": "St. Vincent de Paul Louisville",
+   "url": "https://www.svdplou.org/",
+   "domain": "www.svdplou.org",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official page loaded (HTTP 200); page title: 'Home - St. Vincent de Paul Louisville' confirms identity/category. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (nonprofit) — St. Vincent de Paul Louisville",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official page loaded (HTTP 200); page title: 'Home - St. Vincent de Paul Louisville' confirms identity/category."
+   }
+  },
+  {
+   "id": "beacon-ky-habitat-for-humanity-of-metro-louisville",
+   "state": "KY",
+   "state_fips": "21",
+   "category": "nonprofit",
+   "name": "Habitat for Humanity of Metro Louisville",
+   "url": "https://louisvillehabitat.org/",
+   "domain": "louisvillehabitat.org",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official page loaded (HTTP 200); page title: 'Habitat for Humanity of Metro Louisville' confirms identity/category. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (nonprofit) — Habitat for Humanity of Metro Louisville",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official page loaded (HTTP 200); page title: 'Habitat for Humanity of Metro Louisville' confirms identity/category."
+   }
+  },
+  {
+   "id": "beacon-ky-louisville-free-public-library",
+   "state": "KY",
+   "state_fips": "21",
+   "category": "library",
+   "name": "Louisville Free Public Library",
+   "url": "https://www.lfpl.org/",
+   "domain": "www.lfpl.org",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official domain evidenced in browser.search results/directories for this organization; direct fetch returned HTTP 403 (bot/Cloudflare block), so not upgraded. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (library) — Louisville Free Public Library",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official domain evidenced in browser.search results/directories for this organization; direct fetch returned HTTP 403 (bot/Cloudflare block), so not upgraded."
+   }
+  },
+  {
+   "id": "beacon-ky-kentucky-council-of-churches",
+   "state": "KY",
+   "state_fips": "21",
+   "category": "faith_community",
+   "name": "Kentucky Council of Churches",
+   "url": "https://www.kycouncilofchurches.org/",
+   "domain": "www.kycouncilofchurches.org",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official page loaded (HTTP 200); page title: 'The Kentucky Council of Churches' confirms identity/category. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Kentucky Council of Churches",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official page loaded (HTTP 200); page title: 'The Kentucky Council of Churches' confirms identity/category."
+   }
+  },
+  {
+   "id": "beacon-ky-the-healing-place-louisville",
+   "state": "KY",
+   "state_fips": "21",
+   "category": "recovery",
+   "name": "The Healing Place Louisville",
+   "url": "https://thehealingplace.org/",
+   "domain": "thehealingplace.org",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official domain evidenced in browser.search results/directories for this organization; direct fetch returned HTTP no response (bot/Cloudflare block), so not upgraded. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (recovery) — The Healing Place Louisville",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official domain evidenced in browser.search results/directories for this organization; direct fetch returned HTTP no response (bot/Cloudflare block), so not upgraded."
    }
   }
  ]

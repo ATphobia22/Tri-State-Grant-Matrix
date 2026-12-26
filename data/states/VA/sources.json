@@ -4,10 +4,11 @@
  "state_fips": "51",
  "as_of": "2026-12-25",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 23,
+ "count": 35,
  "verification_counts": {
-  "human_verified": 22,
-  "listed": 1
+  "human_verified": 31,
+  "listed": 3,
+  "connected": 1
  },
  "sources": [
   {
@@ -476,6 +477,282 @@
    "notes": "Virginia government report cites virginiasbdc.org/about-us and describes 26 SBDC offices serving every city/county, George Mason University leading network under SBA funding; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open attempted: robot/bot challenge screen; identity/category not confirmed from opened page. Kept listed; not retried.",
    "purpose": "SBDC",
    "as_of": "2026-12-25"
+  },
+  {
+   "id": "beacon-va-ymca-of-greater-richmond",
+   "state": "VA",
+   "state_fips": "51",
+   "category": "ymca_ywca",
+   "name": "YMCA of Greater Richmond",
+   "url": "https://www.ymcarichmond.org/",
+   "domain": "www.ymcarichmond.org",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official page loaded (HTTP 200); page title: 'Join Now & Get Started - YMCA of Greater Richmond' confirms identity/category. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (ymca ywca) — YMCA of Greater Richmond",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official page loaded (HTTP 200); page title: 'Join Now & Get Started - YMCA of Greater Richmond' confirms identity/category."
+   }
+  },
+  {
+   "id": "beacon-va-boys-girls-clubs-of-metro-richmond",
+   "state": "VA",
+   "state_fips": "51",
+   "category": "youth",
+   "name": "Boys & Girls Clubs of Metro Richmond",
+   "url": "https://www.bgcmr.org/",
+   "domain": "www.bgcmr.org",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official page loaded (HTTP 200); page title: 'Boys & Girls Clubs of Metro Richmond' confirms identity/category. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (youth) — Boys & Girls Clubs of Metro Richmond",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official page loaded (HTTP 200); page title: 'Boys & Girls Clubs of Metro Richmond' confirms identity/category."
+   }
+  },
+  {
+   "id": "beacon-va-catholic-diocese-of-richmond",
+   "state": "VA",
+   "state_fips": "51",
+   "category": "faith_community",
+   "name": "Catholic Diocese of Richmond",
+   "url": "https://richmonddiocese.org/",
+   "domain": "richmonddiocese.org",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official page loaded (HTTP 200); page title: 'Catholic Diocese of Richmond' confirms identity/category. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Catholic Diocese of Richmond",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official page loaded (HTTP 200); page title: 'Catholic Diocese of Richmond' confirms identity/category."
+   }
+  },
+  {
+   "id": "beacon-va-baptist-general-association-of-virginia",
+   "state": "VA",
+   "state_fips": "51",
+   "category": "faith_community",
+   "name": "Baptist General Association of Virginia",
+   "url": "https://www.bgav.org/",
+   "domain": "www.bgav.org",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official page loaded (HTTP 200); page title: 'BGAV | A network of churches for missions & ministry' confirms identity/category. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Baptist General Association of Virginia",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official page loaded (HTTP 200); page title: 'BGAV | A network of churches for missions & ministry' confirms identity/category."
+   }
+  },
+  {
+   "id": "beacon-va-virginia-conference-united-methodist-church",
+   "state": "VA",
+   "state_fips": "51",
+   "category": "faith_community",
+   "name": "Virginia Conference United Methodist Church",
+   "url": "https://vaumc.org/",
+   "domain": "vaumc.org",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official page loaded (HTTP 200); page title: 'Home | VAUMC' confirms identity/category. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Virginia Conference United Methodist Church",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official page loaded (HTTP 200); page title: 'Home | VAUMC' confirms identity/category."
+   }
+  },
+  {
+   "id": "beacon-va-feed-more",
+   "state": "VA",
+   "state_fips": "51",
+   "category": "food_bank",
+   "name": "Feed More",
+   "url": "https://feedmore.org/",
+   "domain": "feedmore.org",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official domain evidenced in browser.search results/directories for this organization; direct fetch returned HTTP no response (bot/Cloudflare block), so not upgraded. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (food bank) — Feed More",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official domain evidenced in browser.search results/directories for this organization; direct fetch returned HTTP no response (bot/Cloudflare block), so not upgraded."
+   }
+  },
+  {
+   "id": "beacon-va-caritas-richmond",
+   "state": "VA",
+   "state_fips": "51",
+   "category": "shelter",
+   "name": "CARITAS Richmond",
+   "url": "https://www.caritasva.org/",
+   "domain": "www.caritasva.org",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official domain evidenced in browser.search results/directories for this organization; direct fetch returned HTTP 403 (bot/Cloudflare block), so not upgraded. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (shelter) — CARITAS Richmond",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official domain evidenced in browser.search results/directories for this organization; direct fetch returned HTTP 403 (bot/Cloudflare block), so not upgraded."
+   }
+  },
+  {
+   "id": "beacon-va-habitat-for-humanity-richmond",
+   "state": "VA",
+   "state_fips": "51",
+   "category": "nonprofit",
+   "name": "Habitat for Humanity Richmond",
+   "url": "https://www.richmondhabitat.org/",
+   "domain": "www.richmondhabitat.org",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official page loaded (HTTP 200); page title: 'Home - Richmond Metropolitan Habitat for Humanity' confirms identity/category. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (nonprofit) — Habitat for Humanity Richmond",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official page loaded (HTTP 200); page title: 'Home - Richmond Metropolitan Habitat for Humanity' confirms identity/category."
+   }
+  },
+  {
+   "id": "beacon-va-richmond-public-library",
+   "state": "VA",
+   "state_fips": "51",
+   "category": "library",
+   "name": "Richmond Public Library",
+   "url": "https://rvalibrary.org/",
+   "domain": "rvalibrary.org",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official page loaded (HTTP 200); page title: 'Home - Richmond Public Library' confirms identity/category. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (library) — Richmond Public Library",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official page loaded (HTTP 200); page title: 'Home - Richmond Public Library' confirms identity/category."
+   }
+  },
+  {
+   "id": "beacon-va-ywca-richmond",
+   "state": "VA",
+   "state_fips": "51",
+   "category": "ymca_ywca",
+   "name": "YWCA Richmond",
+   "url": "https://ywcarichmond.org/",
+   "domain": "ywcarichmond.org",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official page loaded (HTTP 200); page title: 'Home - YWCA Richmond' confirms identity/category. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (ymca ywca) — YWCA Richmond",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official page loaded (HTTP 200); page title: 'Home - YWCA Richmond' confirms identity/category."
+   }
+  },
+  {
+   "id": "beacon-va-virginia-council-of-churches",
+   "state": "VA",
+   "state_fips": "51",
+   "category": "faith_community",
+   "name": "Virginia Council of Churches",
+   "url": "https://vacouncilofchurches.org/",
+   "domain": "vacouncilofchurches.org",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Official page loaded (HTTP 200) at https://vacouncilofchurches.org/; title '—' generic, identity matches domain. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Virginia Council of Churches",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official page loaded (HTTP 200) at https://vacouncilofchurches.org/; title '—' generic, identity matches domain."
+   }
+  },
+  {
+   "id": "beacon-va-mcshin-foundation",
+   "state": "VA",
+   "state_fips": "51",
+   "category": "recovery",
+   "name": "McShin Foundation",
+   "url": "https://mcshin.org/",
+   "domain": "mcshin.org",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official page loaded (HTTP 200); page title: 'The McShin Foundation | Richmond Addiction Recovery Support' confirms identity/category. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (recovery) — McShin Foundation",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official page loaded (HTTP 200); page title: 'The McShin Foundation | Richmond Addiction Recovery Support' confirms identity/category."
+   }
   }
  ]
 }

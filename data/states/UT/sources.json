@@ -4,10 +4,10 @@
  "state_fips": "49",
  "as_of": "2026-12-25",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 24,
+ "count": 36,
  "verification_counts": {
-  "human_verified": 22,
-  "connected": 2
+  "human_verified": 31,
+  "connected": 5
  },
  "sources": [
   {
@@ -518,6 +518,282 @@
     "verifier": "agent-review",
     "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Community Development Corporation of Utah — housing counseling"
+   }
+  },
+  {
+   "id": "beacon-ut-catholic-diocese-of-salt-lake-city",
+   "state": "UT",
+   "state_fips": "49",
+   "category": "church",
+   "name": "Catholic Diocese of Salt Lake City",
+   "url": "https://www.dioslc.org/",
+   "domain": "www.dioslc.org",
+   "official": false,
+   "discovered_via": "browser.search + browser.open official site",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site: 'Diocese of Salt Lake City - Salt Lake City, UT' | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (church) — Catholic Diocese of Salt Lake City",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site: 'Diocese of Salt Lake City - Salt Lake City, UT'"
+   }
+  },
+  {
+   "id": "beacon-ut-episcopal-diocese-of-utah",
+   "state": "UT",
+   "state_fips": "49",
+   "category": "church",
+   "name": "Episcopal Diocese of Utah",
+   "url": "https://www.episcopal-ut.org/",
+   "domain": "www.episcopal-ut.org",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site https://www.episcopal-ut.org/ (HTTP 200); page title: 'Home - Episcopal Diocese of Utah' | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (church) — Episcopal Diocese of Utah",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site https://www.episcopal-ut.org/ (HTTP 200); page title: 'Home - Episcopal Diocese of Utah'"
+   }
+  },
+  {
+   "id": "beacon-ut-the-church-of-jesus-christ-of-latter-day-saints",
+   "state": "UT",
+   "state_fips": "49",
+   "category": "church",
+   "name": "The Church of Jesus Christ of Latter-day Saints",
+   "url": "https://www.churchofjesuschrist.org/",
+   "domain": "www.churchofjesuschrist.org",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site https://www.churchofjesuschrist.org/?lang=eng (HTTP 200); page title: 'The Church of Jesus Christ of Latter-day Saints' | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (church) — The Church of Jesus Christ of Latter-day Saints",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site https://www.churchofjesuschrist.org/?lang=eng (HTTP 200); page title: 'The Church of Jesus Christ of Latter-day Saints'"
+   }
+  },
+  {
+   "id": "beacon-ut-salt-lake-interfaith-roundtable",
+   "state": "UT",
+   "state_fips": "49",
+   "category": "faith_community",
+   "name": "Salt Lake Interfaith Roundtable",
+   "url": "https://interfaithroundtable.org/",
+   "domain": "interfaithroundtable.org",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site https://interfaithroundtable.org/ (HTTP 200); page title: 'Salt Lake Interfaith Roundtable|Interfaith Community' | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Salt Lake Interfaith Roundtable",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site https://interfaithroundtable.org/ (HTTP 200); page title: 'Salt Lake Interfaith Roundtable|Interfaith Community'"
+   }
+  },
+  {
+   "id": "beacon-ut-united-jewish-federation-of-utah",
+   "state": "UT",
+   "state_fips": "49",
+   "category": "faith_community",
+   "name": "United Jewish Federation of Utah",
+   "url": "https://www.jewishutah.org/",
+   "domain": "www.jewishutah.org",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Official site https://www.jewishutah.org/ loaded (HTTP 200); no readable title extracted | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — United Jewish Federation of Utah",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official site https://www.jewishutah.org/ loaded (HTTP 200); no readable title extracted"
+   }
+  },
+  {
+   "id": "beacon-ut-salt-lake-city-public-library",
+   "state": "UT",
+   "state_fips": "49",
+   "category": "library",
+   "name": "Salt Lake City Public Library",
+   "url": "https://services.slcpl.org/",
+   "domain": "services.slcpl.org",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Opened official site https://services.slcpl.org/ (HTTP 200); page title: 'Home' | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (library) — Salt Lake City Public Library",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site https://services.slcpl.org/ (HTTP 200); page title: 'Home'"
+   }
+  },
+  {
+   "id": "beacon-ut-salt-lake-county-library",
+   "state": "UT",
+   "state_fips": "49",
+   "category": "library",
+   "name": "Salt Lake County Library",
+   "url": "https://www.slcolibrary.org/",
+   "domain": "www.slcolibrary.org",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site https://www.slcolibrary.org/ (HTTP 200); page title: 'The County Library|The County Library' | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (library) — Salt Lake County Library",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site https://www.slcolibrary.org/ (HTTP 200); page title: 'The County Library|The County Library'"
+   }
+  },
+  {
+   "id": "beacon-ut-catholic-community-services-of-utah",
+   "state": "UT",
+   "state_fips": "49",
+   "category": "nonprofit",
+   "name": "Catholic Community Services of Utah",
+   "url": "https://www.ccsutah.org/about-us",
+   "domain": "www.ccsutah.org",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site https://www.ccsutah.org/about-us (HTTP 200); page title: 'Catholic Community Services - About Catholic Community Services of Utah' | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (nonprofit) — Catholic Community Services of Utah",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site https://www.ccsutah.org/about-us (HTTP 200); page title: 'Catholic Community Services - About Catholic Community Services of Utah'"
+   }
+  },
+  {
+   "id": "beacon-ut-odyssey-house-utah",
+   "state": "UT",
+   "state_fips": "49",
+   "category": "recovery",
+   "name": "Odyssey House Utah",
+   "url": "https://www.odysseyhouse.org/",
+   "domain": "www.odysseyhouse.org",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site https://www.odysseyhouse.org/ (HTTP 200); page title: 'Odyssey House of Utah' | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (recovery) — Odyssey House Utah",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site https://www.odysseyhouse.org/ (HTTP 200); page title: 'Odyssey House of Utah'"
+   }
+  },
+  {
+   "id": "beacon-ut-ymca-of-northern-utah",
+   "state": "UT",
+   "state_fips": "49",
+   "category": "ymca_ywca",
+   "name": "YMCA of Northern Utah",
+   "url": "https://www.ymcautah.org/",
+   "domain": "www.ymcautah.org",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Official site https://www.ymcautah.org/ loaded (HTTP 202); no readable title extracted | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (ymca ywca) — YMCA of Northern Utah",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official site https://www.ymcautah.org/ loaded (HTTP 202); no readable title extracted"
+   }
+  },
+  {
+   "id": "beacon-ut-ywca-utah",
+   "state": "UT",
+   "state_fips": "49",
+   "category": "ymca_ywca",
+   "name": "YWCA Utah",
+   "url": "https://www.ywcautah.org/",
+   "domain": "www.ywcautah.org",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site https://www.ywcautah.org/ (HTTP 200); page title: 'YWCA Utah|Child Care|Case Management|Food Services' | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (ymca ywca) — YWCA Utah",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site https://www.ywcautah.org/ (HTTP 200); page title: 'YWCA Utah|Child Care|Case Management|Food Services'"
+   }
+  },
+  {
+   "id": "beacon-ut-boys-girls-clubs-of-greater-salt-lake",
+   "state": "UT",
+   "state_fips": "49",
+   "category": "youth",
+   "name": "Boys & Girls Clubs of Greater Salt Lake",
+   "url": "https://www.gslclubs.org/",
+   "domain": "www.gslclubs.org",
+   "official": false,
+   "discovered_via": "browser.search (diocese/council/YMCA/food-bank/shelter/library/tribal routes) + direct official-site open",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Opened official site https://www.gslclubs.org/ (HTTP 200); page title: 'Boys & Girls Clubs of Greater Salt Lake - Boys & Girls Clubs of Greater Salt Lake - Boys & Girls Clubs of Greater Salt Lake' | Identity/category only; no services/hours/eligibility asserted. Confirm current details on official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (youth) — Boys & Girls Clubs of Greater Salt Lake",
+   "address": "",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Opened official site https://www.gslclubs.org/ (HTTP 200); page title: 'Boys & Girls Clubs of Greater Salt Lake - Boys & Girls Clubs of Greater Salt Lake - Boys & Girls Clubs of Greater Salt Lake'"
    }
   }
  ]

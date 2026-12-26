@@ -4,10 +4,12 @@
  "state_fips": "54",
  "as_of": "2026-12-25",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 24,
+ "count": 36,
  "verification_counts": {
-  "human_verified": 23,
-  "unavailable": 1
+  "human_verified": 30,
+  "unavailable": 1,
+  "listed": 4,
+  "connected": 1
  },
  "sources": [
   {
@@ -489,6 +491,282 @@
     "verifier": "agent-review",
     "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "West Virginia Bureau of Senior Services"
+   }
+  },
+  {
+   "id": "beacon-wv-ymca-of-kanawha-valley",
+   "state": "WV",
+   "state_fips": "54",
+   "category": "ymca_ywca",
+   "name": "YMCA of Kanawha Valley",
+   "url": "https://www.ymcaofkv.org/",
+   "domain": "www.ymcaofkv.org",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official page loaded (HTTP 200); page title: 'YMCA of Kanawha Valley' confirms identity/category. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (ymca ywca) — YMCA of Kanawha Valley",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official page loaded (HTTP 200); page title: 'YMCA of Kanawha Valley' confirms identity/category."
+   }
+  },
+  {
+   "id": "beacon-wv-boys-girls-club-of-parkersburg",
+   "state": "WV",
+   "state_fips": "54",
+   "category": "youth",
+   "name": "Boys & Girls Club of Parkersburg",
+   "url": "https://www.bgcparkersburg.org/",
+   "domain": "www.bgcparkersburg.org",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official domain evidenced in browser.search results/directories for this organization; direct fetch returned HTTP no response (bot/Cloudflare block), so not upgraded. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (youth) — Boys & Girls Club of Parkersburg",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official domain evidenced in browser.search results/directories for this organization; direct fetch returned HTTP no response (bot/Cloudflare block), so not upgraded."
+   }
+  },
+  {
+   "id": "beacon-wv-catholic-diocese-of-wheeling-charleston",
+   "state": "WV",
+   "state_fips": "54",
+   "category": "faith_community",
+   "name": "Catholic Diocese of Wheeling-Charleston",
+   "url": "https://dwc.org/",
+   "domain": "dwc.org",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official domain evidenced in browser.search results/directories for this organization; direct fetch returned HTTP 406 (bot/Cloudflare block), so not upgraded. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Catholic Diocese of Wheeling-Charleston",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official domain evidenced in browser.search results/directories for this organization; direct fetch returned HTTP 406 (bot/Cloudflare block), so not upgraded."
+   }
+  },
+  {
+   "id": "beacon-wv-west-virginia-baptist-convention",
+   "state": "WV",
+   "state_fips": "54",
+   "category": "faith_community",
+   "name": "West Virginia Baptist Convention",
+   "url": "https://www.wvbc.org/",
+   "domain": "www.wvbc.org",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official domain evidenced in browser.search results/directories for this organization; direct fetch returned HTTP 406 (bot/Cloudflare block), so not upgraded. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — West Virginia Baptist Convention",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official domain evidenced in browser.search results/directories for this organization; direct fetch returned HTTP 406 (bot/Cloudflare block), so not upgraded."
+   }
+  },
+  {
+   "id": "beacon-wv-west-virginia-conference-united-methodist-church",
+   "state": "WV",
+   "state_fips": "54",
+   "category": "faith_community",
+   "name": "West Virginia Conference United Methodist Church",
+   "url": "https://www.wvumc.org/",
+   "domain": "www.wvumc.org",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Official page loaded (HTTP 200) at https://www.wvumc.org/; title 'Homepage' generic, identity matches domain. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — West Virginia Conference United Methodist Church",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official page loaded (HTTP 200) at https://www.wvumc.org/; title 'Homepage' generic, identity matches domain."
+   }
+  },
+  {
+   "id": "beacon-wv-facing-hunger-foodbank",
+   "state": "WV",
+   "state_fips": "54",
+   "category": "food_bank",
+   "name": "Facing Hunger Foodbank",
+   "url": "https://facinghunger.org/",
+   "domain": "facinghunger.org",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official page loaded (HTTP 200); page title: 'Facing Hunger Foodbank' confirms identity/category. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (food bank) — Facing Hunger Foodbank",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official page loaded (HTTP 200); page title: 'Facing Hunger Foodbank' confirms identity/category."
+   }
+  },
+  {
+   "id": "beacon-wv-union-mission-charleston",
+   "state": "WV",
+   "state_fips": "54",
+   "category": "shelter",
+   "name": "Union Mission Charleston",
+   "url": "https://unionmission.com/",
+   "domain": "unionmission.com",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official domain evidenced in browser.search results/directories for this organization; direct fetch returned HTTP 406 (bot/Cloudflare block), so not upgraded. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (shelter) — Union Mission Charleston",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official domain evidenced in browser.search results/directories for this organization; direct fetch returned HTTP 406 (bot/Cloudflare block), so not upgraded."
+   }
+  },
+  {
+   "id": "beacon-wv-habitat-for-humanity-of-kanawha-putnam",
+   "state": "WV",
+   "state_fips": "54",
+   "category": "nonprofit",
+   "name": "Habitat for Humanity of Kanawha & Putnam",
+   "url": "https://hfhkp.org/",
+   "domain": "hfhkp.org",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official page loaded (HTTP 200); page title: 'Habitat for Humanity of Kanawha & Putnam' confirms identity/category. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (nonprofit) — Habitat for Humanity of Kanawha & Putnam",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official page loaded (HTTP 200); page title: 'Habitat for Humanity of Kanawha & Putnam' confirms identity/category."
+   }
+  },
+  {
+   "id": "beacon-wv-kanawha-county-public-library",
+   "state": "WV",
+   "state_fips": "54",
+   "category": "library",
+   "name": "Kanawha County Public Library",
+   "url": "https://www.kcpls.org/",
+   "domain": "www.kcpls.org",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official page loaded (HTTP 200); page title: 'Home | Kanawha County Public Library' confirms identity/category. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (library) — Kanawha County Public Library",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official page loaded (HTTP 200); page title: 'Home | Kanawha County Public Library' confirms identity/category."
+   }
+  },
+  {
+   "id": "beacon-wv-ywca-charleston",
+   "state": "WV",
+   "state_fips": "54",
+   "category": "ymca_ywca",
+   "name": "YWCA Charleston",
+   "url": "https://www.ywcacharleston.org/",
+   "domain": "www.ywcacharleston.org",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official page loaded (HTTP 200); page title: 'Nonprofit Organization | YWCA Charleston | Charleston, WV' confirms identity/category. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (ymca ywca) — YWCA Charleston",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official page loaded (HTTP 200); page title: 'Nonprofit Organization | YWCA Charleston | Charleston, WV' confirms identity/category."
+   }
+  },
+  {
+   "id": "beacon-wv-west-virginia-council-of-churches",
+   "state": "WV",
+   "state_fips": "54",
+   "category": "faith_community",
+   "name": "West Virginia Council of Churches",
+   "url": "https://wvcc.org/",
+   "domain": "wvcc.org",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official page loaded (HTTP 200); page title: 'West Virginia Council of Churches – Anchored in Faith, Together on the Voyage' confirms identity/category. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — West Virginia Council of Churches",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official page loaded (HTTP 200); page title: 'West Virginia Council of Churches – Anchored in Faith, Together on the Voyage' confirms identity/category."
+   }
+  },
+  {
+   "id": "beacon-wv-recovery-point-west-virginia",
+   "state": "WV",
+   "state_fips": "54",
+   "category": "recovery",
+   "name": "Recovery Point West Virginia",
+   "url": "https://recoverypointwv.org/",
+   "domain": "recoverypointwv.org",
+   "official": false,
+   "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official page loaded (HTTP 200); page title: 'Addiction Recovery | Recovery Point, WV | We Can Help' confirms identity/category. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (recovery) — Recovery Point West Virginia",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official page loaded (HTTP 200); page title: 'Addiction Recovery | Recovery Point, WV | We Can Help' confirms identity/category."
    }
   }
  ]

@@ -4,10 +4,11 @@
  "state_fips": "18",
  "as_of": "2026-12-25",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 24,
+ "count": 32,
  "verification_counts": {
-  "human_verified": 23,
-  "connected": 1
+  "human_verified": 24,
+  "connected": 6,
+  "listed": 2
  },
  "sources": [
   {
@@ -499,6 +500,190 @@
     "verifier": "agent-review",
     "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "About Us | INCAA-Indiana Community Action Association"
+   }
+  },
+  {
+   "id": "beacon-in-islamic-society-of-north-america",
+   "state": "IN",
+   "state_fips": "18",
+   "category": "faith_community",
+   "name": "Islamic Society of North America",
+   "url": "https://hq.isna.net/",
+   "domain": "hq.isna.net",
+   "official": false,
+   "discovered_via": "browser.search Islamic organization query",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Official HQ domain in search results; Plainfield, IN Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Islamic Society of North America - ISNA'). | National HQ located in Indiana. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Islamic Society of North America",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official HQ domain in search results; Plainfield, IN Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Islamic Society of North America - ISNA')."
+   }
+  },
+  {
+   "id": "beacon-in-archdiocese-of-indianapolis",
+   "state": "IN",
+   "state_fips": "18",
+   "category": "church",
+   "name": "Archdiocese of Indianapolis",
+   "url": "https://archindy.org",
+   "domain": "archindy.org",
+   "official": false,
+   "discovered_via": "browser.search Catholic archdiocese query",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official domain archindy.org in search results; exact landing not opened | Domain-source only; confirm canonical URL. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (church) — Archdiocese of Indianapolis",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official domain archindy.org in search results; exact landing not opened"
+   }
+  },
+  {
+   "id": "beacon-in-jewish-federation-of-greater-indianapolis",
+   "state": "IN",
+   "state_fips": "18",
+   "category": "faith_community",
+   "name": "Jewish Federation of Greater Indianapolis",
+   "url": "http://www.jewishindianapolis.org",
+   "domain": "www.jewishindianapolis.org",
+   "official": false,
+   "discovered_via": "browser.search Jewish federation query",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Website field in GuideStar/LinkedIn/Form 990-derived listings; mission text matches Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Homepage | Jewish Federation of Greater Indianapolis, Inc.'). | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Jewish Federation of Greater Indianapolis",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Website field in GuideStar/LinkedIn/Form 990-derived listings; mission text matches Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Homepage | Jewish Federation of Greater Indianapolis, Inc.')."
+   }
+  },
+  {
+   "id": "beacon-in-ymca-of-greater-indianapolis",
+   "state": "IN",
+   "state_fips": "18",
+   "category": "ymca_ywca",
+   "name": "YMCA of Greater Indianapolis",
+   "url": "https://indymca.org/about-us/",
+   "domain": "indymca.org",
+   "official": false,
+   "discovered_via": "browser.search YMCA query",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Official about page in search results Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('About Us | YMCA Of Greater Indianapolis'). | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (ymca ywca) — YMCA of Greater Indianapolis",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official about page in search results Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('About Us | YMCA Of Greater Indianapolis')."
+   }
+  },
+  {
+   "id": "beacon-in-boys-girls-clubs-of-indianapolis",
+   "state": "IN",
+   "state_fips": "18",
+   "category": "youth",
+   "name": "Boys & Girls Clubs of Indianapolis",
+   "url": "https://www.bgcindy.org/",
+   "domain": "www.bgcindy.org",
+   "official": false,
+   "discovered_via": "browser.search Boys & Girls Clubs query",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official domain in search results | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (youth) — Boys & Girls Clubs of Indianapolis",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official domain in search results"
+   }
+  },
+  {
+   "id": "beacon-in-gleaners-food-bank-of-indiana",
+   "state": "IN",
+   "state_fips": "18",
+   "category": "food_bank",
+   "name": "Gleaners Food Bank of Indiana",
+   "url": "https://www.gleaners.org/",
+   "domain": "www.gleaners.org",
+   "official": false,
+   "discovered_via": "browser.search food bank query",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Official domain in search results Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Home - Gleaners Food Bank of Indiana'). | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (food bank) — Gleaners Food Bank of Indiana",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official domain in search results Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Home - Gleaners Food Bank of Indiana')."
+   }
+  },
+  {
+   "id": "beacon-in-wheeler-mission",
+   "state": "IN",
+   "state_fips": "18",
+   "category": "shelter",
+   "name": "Wheeler Mission",
+   "url": "https://wheelermission.org/",
+   "domain": "wheelermission.org",
+   "official": false,
+   "discovered_via": "browser.search shelter query; official page opened",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official homepage read 2026-12-26: homeless services, residential programs, addiction recovery, Central/South Central Indiana | Admin office address from official page footer. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (shelter) — Wheeler Mission",
+   "address": "205 East New York Street, Indianapolis, IN 46204",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official homepage read 2026-12-26: homeless services, residential programs, addiction recovery, Central/South Central Indiana"
+   }
+  },
+  {
+   "id": "beacon-in-american-legion-department-of-indiana",
+   "state": "IN",
+   "state_fips": "18",
+   "category": "veterans",
+   "name": "American Legion Department of Indiana",
+   "url": "https://www.indianalegion.org",
+   "domain": "www.indianalegion.org",
+   "official": false,
+   "discovered_via": "browser.search veterans organization query",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Website field in Form 990-derived listing Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Veterans Service Organization | The American Legion Department of Indiana'). | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (veterans) — American Legion Department of Indiana",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Website field in Form 990-derived listing Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Veterans Service Organization | The American Legion Department of Indiana')."
    }
   }
  ]

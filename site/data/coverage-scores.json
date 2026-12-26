@@ -1,7 +1,7 @@
 {
  "schema": "icare.coverage_scores.v1",
  "as_of": "2026-12-25",
- "generated_from": "state packages after 2026-12-25 verification completion pass (1,260 sources, 1,158 human-verified)",
+ "generated_from": "state packages after 2026-12-25 beacon deep search (1,921 sources, 1,633 human-verified); core-category formula unchanged",
  "formula": {
   "basis": "14 core categories per state/DC/PR, best verification level per category in state package",
   "credit": {
@@ -824,5 +824,11 @@
     "human_verified": 21
    }
   }
- ]
+ ],
+ "beacon_layer": {
+  "total_sources": 1921,
+  "human_verified": 1633,
+  "added_2026_12_25": 661,
+  "note": "Community beacons (churches/faith, nonprofits, community centers, YMCA/YWCA, youth, senior, library, food bank, shelter, recovery, veterans, mutual aid) added every state; identity/category evidence only."
+ }
 }

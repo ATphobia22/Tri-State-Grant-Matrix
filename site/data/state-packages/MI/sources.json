@@ -4,11 +4,12 @@
  "state_fips": "26",
  "as_of": "2026-12-25",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 23,
+ "count": 31,
  "verification_counts": {
   "unavailable": 1,
-  "human_verified": 21,
-  "connected": 1
+  "human_verified": 22,
+  "connected": 7,
+  "listed": 1
  },
  "sources": [
   {
@@ -448,6 +449,190 @@
    "notes": "Open-confirmed: Michigan Veteran Resource Service Center 1-800-MICH-VET (1-800-642-4838), Veteran Service Officer locator at Michigan.gov/VSO. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
    "purpose": "veterans",
    "as_of": "2026-12-25"
+  },
+  {
+   "id": "beacon-mi-archdiocese-of-detroit",
+   "state": "MI",
+   "state_fips": "26",
+   "category": "church",
+   "name": "Archdiocese of Detroit",
+   "url": "http://www.aod.org",
+   "domain": "www.aod.org",
+   "official": false,
+   "discovered_via": "browser.search Catholic archdiocese query",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Official domain in search results Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Archdiocese of Detroit'). | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (church) — Archdiocese of Detroit",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official domain in search results Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Archdiocese of Detroit')."
+   }
+  },
+  {
+   "id": "beacon-mi-islamic-center-of-america",
+   "state": "MI",
+   "state_fips": "26",
+   "category": "faith_community",
+   "name": "Islamic Center of America",
+   "url": "http://www.icofa.com",
+   "domain": "www.icofa.com",
+   "official": false,
+   "discovered_via": "browser.search mosque/Islamic center query",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Official domain in search results; Dearborn Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Islamic Center of America'). | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Islamic Center of America",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official domain in search results; Dearborn Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Islamic Center of America')."
+   }
+  },
+  {
+   "id": "beacon-mi-jewish-federation-of-detroit",
+   "state": "MI",
+   "state_fips": "26",
+   "category": "faith_community",
+   "name": "Jewish Federation of Detroit",
+   "url": "https://jewishdetroit.org/about/",
+   "domain": "jewishdetroit.org",
+   "official": false,
+   "discovered_via": "browser.search Jewish federation query; official page opened",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official About page read 2026-12-26: central hub of Jewish philanthropy/planning in Metro Detroit | Formerly Jewish Federation of Metropolitan Detroit. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Jewish Federation of Detroit",
+   "address": "6735 Telegraph Road, Bloomfield Hills, MI 48301",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official About page read 2026-12-26: central hub of Jewish philanthropy/planning in Metro Detroit"
+   }
+  },
+  {
+   "id": "beacon-mi-ymca-of-metropolitan-detroit",
+   "state": "MI",
+   "state_fips": "26",
+   "category": "ymca_ywca",
+   "name": "YMCA of Metropolitan Detroit",
+   "url": "https://ymcadetroit.org/",
+   "domain": "ymcadetroit.org",
+   "official": false,
+   "discovered_via": "browser.search YMCA query",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Official domain in search results Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('YMCA Detroit | YMCA Membership &amp; Community Impact'). | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (ymca ywca) — YMCA of Metropolitan Detroit",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official domain in search results Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('YMCA Detroit | YMCA Membership &amp; Community Impact')."
+   }
+  },
+  {
+   "id": "beacon-mi-boys-girls-clubs-of-southeastern-michigan",
+   "state": "MI",
+   "state_fips": "26",
+   "category": "youth",
+   "name": "Boys & Girls Clubs of Southeastern Michigan",
+   "url": "https://www.bgcsm.org/ways-to-give",
+   "domain": "www.bgcsm.org",
+   "official": false,
+   "discovered_via": "browser.search Boys & Girls Clubs query",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Official page in search results | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (youth) — Boys & Girls Clubs of Southeastern Michigan",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official page in search results"
+   }
+  },
+  {
+   "id": "beacon-mi-gleaners-community-food-bank-of-southeastern-michigan",
+   "state": "MI",
+   "state_fips": "26",
+   "category": "food_bank",
+   "name": "Gleaners Community Food Bank of Southeastern Michigan",
+   "url": "https://www.gcfb.org/give-time/",
+   "domain": "www.gcfb.org",
+   "official": false,
+   "discovered_via": "browser.search food bank query",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Official page in search results Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Give Time | Gleaners Community Food Bank'). | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (food bank) — Gleaners Community Food Bank of Southeastern Michigan",
+   "address": null,
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official page in search results Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Give Time | Gleaners Community Food Bank')."
+   }
+  },
+  {
+   "id": "beacon-mi-detroit-rescue-mission-ministries",
+   "state": "MI",
+   "state_fips": "26",
+   "category": "shelter",
+   "name": "Detroit Rescue Mission Ministries",
+   "url": "https://drmm.org/",
+   "domain": "drmm.org",
+   "official": false,
+   "discovered_via": "browser.search shelter/rescue mission query",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Official domain in search results; address in official-page snippet Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Home Page - Detroit Rescue Mission Ministries'). | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (shelter) — Detroit Rescue Mission Ministries",
+   "address": "150 Stimson Street, Detroit, MI 48201",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official domain in search results; address in official-page snippet Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Home Page - Detroit Rescue Mission Ministries')."
+   }
+  },
+  {
+   "id": "beacon-mi-american-legion-department-of-michigan",
+   "state": "MI",
+   "state_fips": "26",
+   "category": "veterans",
+   "name": "American Legion Department of Michigan",
+   "url": "https://michiganlegion.org/",
+   "domain": "michiganlegion.org",
+   "official": false,
+   "discovered_via": "browser.search veterans organization query",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "connected",
+   "notes": "Official homepage snippet: serving veterans/military families statewide; address in footer snippet Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('American Legion Department of Michigan — Serving Michigan&#x27;s Veterans'). | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (veterans) — American Legion Department of Michigan",
+   "address": "212 N Verlinden Ave, Lansing, MI 48915",
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official homepage snippet: serving veterans/military families statewide; address in footer snippet Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('American Legion Department of Michigan — Serving Michigan&#x27;s Veterans')."
+   }
   }
  ]
 }
