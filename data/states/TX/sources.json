@@ -2,14 +2,14 @@
  "schema": "icare.state_package.sources.v1",
  "state_code": "TX",
  "state_fips": "48",
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 46,
+ "count": 50,
  "verification_counts": {
   "unavailable": 1,
-  "human_verified": 40,
+  "human_verified": 41,
   "connected": 3,
-  "listed": 2
+  "listed": 5
  },
  "sources": [
   {
@@ -1024,6 +1024,77 @@
     "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
     "evidence": "Official homepage: mission to collect, purchase, distribute food to feed hungry in 19 West Texas counties incl. Brewster and Pecos; Odessa/Midland facilities named."
    }
+  },
+  {
+   "id": "beacon2-tx-nami-texas",
+   "state": "TX",
+   "state_fips": "48",
+   "category": "recovery",
+   "name": "NAMI Texas",
+   "url": "https://namitexas.org/",
+   "domain": "namitexas.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; NAMI affiliate directory",
+   "verification_level": "human_verified",
+   "notes": "Official homepage opened 2026-12-26 (fetched copy crawled 2026-03-01): Welcome to NAMI Texas | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (recovery) — NAMI Texas",
+   "address": null,
+   "as_of": "2026-12-26",
+   "verified_live_date": "2026-12-26",
+   "verification": {
+    "verified_at": "2026-12-26",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official homepage opened 2026-12-26 (fetched copy crawled 2026-03-01): Welcome to NAMI Texas"
+   }
+  },
+  {
+   "id": "beacon2-tx-the-arc-of-texas",
+   "state": "TX",
+   "state_fips": "48",
+   "category": "disability",
+   "name": "The Arc of Texas",
+   "url": "https://www.thearcoftexas.org/",
+   "domain": "www.thearcoftexas.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; official site",
+   "verification_level": "listed",
+   "notes": "official site | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (disability) — The Arc of Texas",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-tx-texas-head-start-association",
+   "state": "TX",
+   "state_fips": "48",
+   "category": "childcare",
+   "name": "Texas Head Start Association",
+   "url": "https://www.txhsa.org",
+   "domain": "www.txhsa.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; STN directory",
+   "verification_level": "listed",
+   "notes": "STN directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (childcare) — Texas Head Start Association",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-tx-jewish-federation-of-greater-dallas",
+   "state": "TX",
+   "state_fips": "48",
+   "category": "faith_community",
+   "name": "Jewish Federation of Greater Dallas",
+   "url": "https://www.jewishdallas.org",
+   "domain": "www.jewishdallas.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; JFNA directory",
+   "verification_level": "listed",
+   "notes": "JFNA directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Jewish Federation of Greater Dallas",
+   "address": null,
+   "as_of": "2026-12-26"
   }
  ]
 }

@@ -1,0 +1,259 @@
+{
+  "schema": "icare.care.love-grace-mercy-tags/v1",
+  "as_of": "2026-12-26",
+  "meaning": "Functional door type on this platform only; never organization theology, services, hours, coverage, or eligibility. Faith is charter, never a gate.",
+  "pillars": {
+    "love": {
+      "label": "\u2764\ufe0f Love",
+      "gloss": "Provision \u2014 food, shelter, housing, meals, mutual aid"
+    },
+    "grace": {
+      "label": "\ud83d\udd4a\ufe0f Grace",
+      "gloss": "Welcome & wayfinding \u2014 211/referral, library, community/faith doors, youth, learning"
+    },
+    "mercy": {
+      "label": "\ud83c\udf3f Mercy",
+      "gloss": "Restoration \u2014 crisis, recovery, counseling, family support, forgiveness first"
+    }
+  },
+  "category_map": {
+    "food_bank": {
+      "primary": "love",
+      "secondary": null
+    },
+    "Food & Provision": {
+      "primary": "love",
+      "secondary": null
+    },
+    "shelter": {
+      "primary": "love",
+      "secondary": "mercy"
+    },
+    "Housing & Aid": {
+      "primary": "love",
+      "secondary": "mercy"
+    },
+    "housing_community": {
+      "primary": "love",
+      "secondary": "mercy"
+    },
+    "mutual_aid": {
+      "primary": "love",
+      "secondary": "grace"
+    },
+    "senior_center": {
+      "primary": "love",
+      "secondary": "grace"
+    },
+    "nonprofit": {
+      "primary": "love",
+      "secondary": "mercy"
+    },
+    "community_foundation": {
+      "primary": "grace",
+      "secondary": "love"
+    },
+    "united_way": {
+      "primary": "grace",
+      "secondary": "love"
+    },
+    "state_211": {
+      "primary": "grace",
+      "secondary": null
+    },
+    "united_way_211": {
+      "primary": "grace",
+      "secondary": null
+    },
+    "referral_211": {
+      "primary": "grace",
+      "secondary": null
+    },
+    "library": {
+      "primary": "grace",
+      "secondary": null
+    },
+    "library_archives": {
+      "primary": "grace",
+      "secondary": null
+    },
+    "community_center": {
+      "primary": "grace",
+      "secondary": "love"
+    },
+    "Community": {
+      "primary": "grace",
+      "secondary": "love"
+    },
+    "Community Center": {
+      "primary": "grace",
+      "secondary": "love"
+    },
+    "church": {
+      "primary": "grace",
+      "secondary": "love"
+    },
+    "Churches": {
+      "primary": "grace",
+      "secondary": "love"
+    },
+    "faith_community": {
+      "primary": "grace",
+      "secondary": "love"
+    },
+    "Faith Anchor": {
+      "primary": "grace",
+      "secondary": "love"
+    },
+    "youth": {
+      "primary": "grace",
+      "secondary": "love"
+    },
+    "Youth & Purpose": {
+      "primary": "grace",
+      "secondary": "love"
+    },
+    "ymca_ywca": {
+      "primary": "grace",
+      "secondary": "love"
+    },
+    "education": {
+      "primary": "grace",
+      "secondary": null
+    },
+    "Learning": {
+      "primary": "grace",
+      "secondary": null
+    },
+    "extension": {
+      "primary": "grace",
+      "secondary": null
+    },
+    "university_grants": {
+      "primary": "grace",
+      "secondary": null
+    },
+    "recovery": {
+      "primary": "mercy",
+      "secondary": "grace"
+    },
+    "crisis": {
+      "primary": "mercy",
+      "secondary": "grace"
+    },
+    "Care & Counseling": {
+      "primary": "mercy",
+      "secondary": "grace"
+    },
+    "Family Support": {
+      "primary": "mercy",
+      "secondary": "love"
+    },
+    "veterans": {
+      "primary": "mercy",
+      "secondary": "love"
+    },
+    "Seniors & Veterans": {
+      "primary": "mercy",
+      "secondary": "love"
+    },
+    "health_human_services": {
+      "primary": "mercy",
+      "secondary": "grace"
+    },
+    "emergency_management": {
+      "primary": "mercy",
+      "secondary": "grace"
+    },
+    "emergency_management_hazard_mitigation": {
+      "primary": "mercy",
+      "secondary": "grace"
+    },
+    "housing_community_cdbg": {
+      "primary": "grace",
+      "secondary": "love"
+    },
+    "Nonprofits & Help": {
+      "primary": "mercy",
+      "secondary": "love"
+    },
+    "Government": {
+      "primary": "mercy",
+      "secondary": "grace"
+    },
+    "Community-Serving Businesses": {
+      "primary": "mercy",
+      "secondary": "love"
+    },
+    "Other Organizations": {
+      "primary": "grace",
+      "secondary": null
+    },
+    "governor_legislature": {
+      "primary": "grace",
+      "secondary": null
+    },
+    "grants_spoc": {
+      "primary": "grace",
+      "secondary": null
+    },
+    "grants_spoc_note": {
+      "primary": "grace",
+      "secondary": null
+    },
+    "grants_portal": {
+      "primary": "grace",
+      "secondary": null
+    },
+    "federal_grants": {
+      "primary": "grace",
+      "secondary": null
+    },
+    "open_data": {
+      "primary": "grace",
+      "secondary": null
+    },
+    "open_data_agency": {
+      "primary": "grace",
+      "secondary": null
+    },
+    "geography": {
+      "primary": "grace",
+      "secondary": null
+    },
+    "broadband": {
+      "primary": "grace",
+      "secondary": null
+    },
+    "transportation": {
+      "primary": "grace",
+      "secondary": null
+    },
+    "environment_water": {
+      "primary": "grace",
+      "secondary": null
+    },
+    "agriculture": {
+      "primary": "grace",
+      "secondary": null
+    },
+    "energy": {
+      "primary": "grace",
+      "secondary": null
+    },
+    "energy_state_energy_program": {
+      "primary": "grace",
+      "secondary": null
+    },
+    "economic_development": {
+      "primary": "grace",
+      "secondary": null
+    },
+    "nonprofit_association": {
+      "primary": "grace",
+      "secondary": null
+    }
+  },
+  "unmapped": "UNAVAILABLE \u2014 no pillar guessed; shows under All only until human-tagged",
+  "evidence": "Legacy registry love-grace-mercy.json (2026-11, 259 entities) majority + Anthony 2026-12-26 brief (food/shelter=Love, referral/211=Grace, recovery/forgiveness=Mercy). See TAGGING-SCHEME.md."
+}

@@ -2,13 +2,13 @@
  "schema": "icare.state_package.sources.v1",
  "state_code": "NM",
  "state_fips": "35",
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 33,
+ "count": 36,
  "verification_counts": {
   "connected": 3,
   "human_verified": 29,
-  "listed": 1
+  "listed": 4
  },
  "sources": [
   {
@@ -709,6 +709,54 @@
     "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
     "evidence": "Opened official site https://www.bgcsantafe.org/ (HTTP 200); page title: 'Home|Boys & Girls Club|Santa Fe, NM'"
    }
+  },
+  {
+   "id": "beacon2-nm-nami-new-mexico",
+   "state": "NM",
+   "state_fips": "35",
+   "category": "recovery",
+   "name": "NAMI New Mexico",
+   "url": "http://www.naminm.org",
+   "domain": "www.naminm.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; NAMI state list",
+   "verification_level": "listed",
+   "notes": "NAMI state list | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (recovery) — NAMI New Mexico",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-nm-the-arc-of-new-mexico",
+   "state": "NM",
+   "state_fips": "35",
+   "category": "disability",
+   "name": "The Arc of New Mexico",
+   "url": "https://www.arcnm.org",
+   "domain": "www.arcnm.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; website field",
+   "verification_level": "listed",
+   "notes": "website field | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (disability) — The Arc of New Mexico",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-nm-new-mexico-head-start-association",
+   "state": "NM",
+   "state_fips": "35",
+   "category": "childcare",
+   "name": "New Mexico Head Start Association",
+   "url": "https://www.nmhsa.info",
+   "domain": "www.nmhsa.info",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; STN directory",
+   "verification_level": "listed",
+   "notes": "STN directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (childcare) — New Mexico Head Start Association",
+   "address": null,
+   "as_of": "2026-12-26"
   }
  ]
 }

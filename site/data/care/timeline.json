@@ -1,0 +1,77 @@
+{
+ "schema": "icare.care.timeline/v1",
+ "as_of": "2026-12-26",
+ "rule": "Only facts from task brief + ~/memory/topics/grant-system.md (+ staged care.html/legacy registry cited per item). No invented milestones.",
+ "items": [
+  {
+   "date": "2026-11",
+   "precision": "month",
+   "title": "Family snapshot — 61 beacons, 22 towns",
+   "detail": "Original I-CARE-GODFirst family snapshot (November 2026) mapped 61 beacons across 22 towns as the worked example; legacy Love/Grace/Mercy registry: 277 source records, 259 entities, pillar candidates Love 45 / Grace 112 / Mercy 96.",
+   "source": "care.html (staged dashboard-home copy); source-archive love-grace-mercy.json as_of 2026-11"
+  },
+  {
+   "date": "2026-12-08",
+   "precision": "day",
+   "title": "Posey County Historical Society grant calendar built",
+   "detail": "Grant calendar built for the Posey County Historical Society; handoff unconfirmed after their 2026-12-15 space deadline.",
+   "source": "grant-system.md"
+  },
+  {
+   "date": "2026-12-19",
+   "precision": "day",
+   "title": "Curated catalog as of this date — 101 programs",
+   "detail": "101 curated Tri-State programs (verified-depth subset) in what became the United States Grant Matrix module; federated-bindings-only rule in SECURITY.md dated 2026-12-19.",
+   "source": "grant-system.md"
+  },
+  {
+   "date": "2026-12-24",
+   "precision": "day",
+   "title": "Mount Vernon enrichment live",
+   "detail": "Mount Vernon CivicPlus enrichment (official website, City Hall, 12 grant-routing rows) live since 2026-12-24; 120 jurisdiction units across 9 counties as worked example.",
+   "source": "grant-system.md"
+  },
+  {
+   "date": "2026-12-25",
+   "precision": "day",
+   "title": "i-CARE GODFirst Edition — national platform",
+   "detail": "Anthony named it i-CARE GODFirst Edition (17:11 CST) for the entire United States (correction 21:19 CST): all states, communities and families are home; faith never a service gate. Repo renamed ATphobia22/i-CARE-GODFirst-USA, public owner-only. Site tri-state-grant-matrix.pages.dev; Worker v2.3.0.",
+   "source": "grant-system.md"
+  },
+  {
+   "date": "2026-12-25",
+   "precision": "day",
+   "title": "52 state packages + national layers live",
+   "detail": "All 52 four-file state packages live (1,254 sources, 946 human-verified); Census 2024 geography 52 / 3,222 counties / 32,333 places / 36,421 subdivisions; 808 lighthouse sources; Grant Matrix 944 records; care.html (Franchise of Grace, Crisis Watch, Positive News First) and Oak Grove Mercy by Anthony Tucker woven in (MP3 binary upload pending, source link live).",
+   "source": "grant-system.md"
+  },
+  {
+   "date": "2026-12-25",
+   "precision": "day",
+   "title": "Beacon deep search — +661 community beacons",
+   "detail": "661 community beacons added across every state (churches/faith all traditions, nonprofits, community centers, YMCA/YWCA, youth, senior, library, food bank, shelter, recovery, veterans, mutual aid, tribal/Native); totals 1,921 sources / 1,633 human-verified.",
+   "source": "grant-system.md beacon deep search entry"
+  },
+  {
+   "date": "2026-12-26",
+   "precision": "day",
+   "title": "Point Township Church beacon + dedication",
+   "detail": "Point Township Church of the Nazarene added as human-verified Indiana church beacon (1,922 / 1,634). Anthony's dedication to his parents Bill and Beverly Tucker, Point Township Community and Church Family added as footer on every public page + README, attributed Anthony John Tucker.",
+   "source": "grant-system.md 2026-12-26 entry; task brief"
+  },
+  {
+   "date": "2026-12-26",
+   "precision": "day",
+   "title": "Dashboard becomes the homepage",
+   "detail": "Full-map dashboard is now home (site/index.html == dashboard.html, canonical /); old homepage tools preserved at /catalog; service worker v17. Worker v2.4.0 national APIs landed same day, warnings [].",
+   "source": "grant-system.md 2026-12-26 entries"
+  },
+  {
+   "date": "2026-12-26",
+   "precision": "day",
+   "title": "Beacon round 2 + care layer — 2,112 sources",
+   "detail": "190 beacons added across all 52 packages (14 human-verified, 176 listed) and 13 listed beacons upgraded on re-open evidence; totals 2,112 sources / 1,661 human-verified. Love/Grace/Mercy tagging, positive beacons, timeline and public-domain Amazing Grace (verse 1) added to care.html; dashboard pillar filter added.",
+   "source": "docs/enterprise/FINISH-ALL-2026-12-26.md"
+  }
+ ]
+}

@@ -2,13 +2,14 @@
  "schema": "icare.state_package.sources.v1",
  "state_code": "NH",
  "state_fips": "33",
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 37,
+ "count": 39,
  "verification_counts": {
   "human_verified": 35,
   "unavailable": 1,
-  "connected": 1
+  "connected": 1,
+  "listed": 2
  },
  "sources": [
   {
@@ -801,6 +802,38 @@
     "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
     "evidence": "Fetched official homepage 2026-12-25; page title 'Boys & Girls Clubs of Greater Manchester | Home' confirms identity and category."
    }
+  },
+  {
+   "id": "beacon2-nh-nami-new-hampshire",
+   "state": "NH",
+   "state_fips": "33",
+   "category": "recovery",
+   "name": "NAMI New Hampshire",
+   "url": "https://www.naminh.org/",
+   "domain": "www.naminh.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; NAMI affiliate directory",
+   "verification_level": "listed",
+   "notes": "NAMI affiliate directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (recovery) — NAMI New Hampshire",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-nh-new-hampshire-head-start-association",
+   "state": "NH",
+   "state_fips": "33",
+   "category": "childcare",
+   "name": "New Hampshire Head Start Association",
+   "url": "https://www.snhs.org",
+   "domain": "www.snhs.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; STN directory lists snhs.org",
+   "verification_level": "listed",
+   "notes": "STN directory lists snhs.org | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (childcare) — New Hampshire Head Start Association",
+   "address": null,
+   "as_of": "2026-12-26"
   }
  ]
 }

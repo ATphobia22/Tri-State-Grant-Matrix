@@ -4,17 +4,17 @@
  "state_fips": "37",
  "name": "North Carolina",
  "vintage": "BAS27/Gazetteer-2024",
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "county_count": 100,
  "source_url": "https://tigerweb.geo.census.gov/tigerwebmain/Files/bas27/tigerweb_bas27_county_nc.html",
  "data_status": "complete",
  "scope": "Four-file state package: README.md, state.json, counties.json, sources.json",
  "package_status": "complete",
- "source_count": 36,
+ "source_count": 40,
  "verification_counts": {
-  "human_verified": 29,
+  "human_verified": 31,
   "connected": 1,
-  "listed": 6
+  "listed": 8
  },
  "files": [
   "README.md",

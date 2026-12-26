@@ -4,17 +4,18 @@
  "state_fips": "33",
  "name": "New Hampshire",
  "vintage": "BAS27/Gazetteer-2024",
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "county_count": 10,
  "source_url": "https://tigerweb.geo.census.gov/tigerwebmain/Files/bas27/tigerweb_bas27_county_nh.html",
  "data_status": "complete",
  "scope": "Four-file state package: README.md, state.json, counties.json, sources.json",
  "package_status": "complete",
- "source_count": 37,
+ "source_count": 39,
  "verification_counts": {
   "human_verified": 35,
   "unavailable": 1,
-  "connected": 1
+  "connected": 1,
+  "listed": 2
  },
  "files": [
   "README.md",

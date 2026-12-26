@@ -2,12 +2,13 @@
  "schema": "icare.state_package.sources.v1",
  "state_code": "UT",
  "state_fips": "49",
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 36,
+ "count": 39,
  "verification_counts": {
   "human_verified": 31,
-  "connected": 5
+  "connected": 5,
+  "listed": 3
  },
  "sources": [
   {
@@ -795,6 +796,54 @@
     "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
     "evidence": "Opened official site https://www.gslclubs.org/ (HTTP 200); page title: 'Boys & Girls Clubs of Greater Salt Lake - Boys & Girls Clubs of Greater Salt Lake - Boys & Girls Clubs of Greater Salt Lake'"
    }
+  },
+  {
+   "id": "beacon2-ut-nami-utah",
+   "state": "UT",
+   "state_fips": "49",
+   "category": "recovery",
+   "name": "NAMI Utah",
+   "url": "https://www.namiut.org/",
+   "domain": "www.namiut.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; NAMI state list",
+   "verification_level": "listed",
+   "notes": "NAMI state list | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (recovery) — NAMI Utah",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-ut-utah-head-start-association",
+   "state": "UT",
+   "state_fips": "49",
+   "category": "childcare",
+   "name": "Utah Head Start Association",
+   "url": "https://uhsa.org",
+   "domain": "uhsa.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; info@uhsa.org in STN; domain from email",
+   "verification_level": "listed",
+   "notes": "info@uhsa.org in STN; domain from email | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (childcare) — Utah Head Start Association",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-ut-cache-county-senior-center",
+   "state": "UT",
+   "state_fips": "49",
+   "category": "senior_center",
+   "name": "Cache County Senior Center",
+   "url": "https://www.cachecounty.gov/senior/",
+   "domain": "www.cachecounty.gov",
+   "official": true,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; official county page",
+   "verification_level": "listed",
+   "notes": "official county page | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (senior center) — Cache County Senior Center",
+   "address": null,
+   "as_of": "2026-12-26"
   }
  ]
 }

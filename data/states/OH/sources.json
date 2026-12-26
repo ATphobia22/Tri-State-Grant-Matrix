@@ -2,14 +2,14 @@
  "schema": "icare.state_package.sources.v1",
  "state_code": "OH",
  "state_fips": "39",
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 32,
+ "count": 35,
  "verification_counts": {
   "unavailable": 1,
-  "human_verified": 24,
+  "human_verified": 25,
   "connected": 3,
-  "listed": 4
+  "listed": 6
  },
  "sources": [
   {
@@ -582,12 +582,12 @@
    "domain": "www.bgccentralohio.org",
    "official": false,
    "discovered_via": "browser.search Boys & Girls Clubs query",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Official domain in search results (bgccolumbus.org also appeared) | Confirm current canonical domain; two domains appeared. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "verified_live_date": "2026-12-26",
+   "verification_level": "human_verified",
+   "notes": "Official domain in search results (bgccolumbus.org also appeared) | Confirm current canonical domain; two domains appeared. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate. | 2026-12-26 listed re-open sample: Opened 2026-12-26: Boys & Girls Clubs of Central Ohio; youth safe spaces/mentors, Columbus address on page. Canonical domain confirmed as bgccentralohio.org. Identity/category evidence only — never proof of facilities, coverage, or eligibility.",
    "purpose": "Community beacon (youth) — Boys & Girls Clubs of Central Ohio",
    "address": null,
-   "as_of": "2026-12-25",
+   "as_of": "2026-12-26",
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
@@ -686,6 +686,54 @@
     "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
     "evidence": "Official homepage read 2026-12-26: patriotic veterans organization, Ohio department programs"
    }
+  },
+  {
+   "id": "beacon2-oh-nami-ohio",
+   "state": "OH",
+   "state_fips": "39",
+   "category": "recovery",
+   "name": "NAMI Ohio",
+   "url": "https://namiohio.org/",
+   "domain": "namiohio.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; NAMI affiliate directory",
+   "verification_level": "listed",
+   "notes": "NAMI affiliate directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (recovery) — NAMI Ohio",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-oh-the-arc-of-ohio",
+   "state": "OH",
+   "state_fips": "39",
+   "category": "disability",
+   "name": "The Arc of Ohio",
+   "url": "http://www.TheArcofOhio.org",
+   "domain": "www.TheArcofOhio.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; website field",
+   "verification_level": "listed",
+   "notes": "website field | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (disability) — The Arc of Ohio",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-oh-ohio-head-start-association",
+   "state": "OH",
+   "state_fips": "39",
+   "category": "childcare",
+   "name": "Ohio Head Start Association",
+   "url": "https://www.ohsai.org",
+   "domain": "www.ohsai.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; STN directory",
+   "verification_level": "listed",
+   "notes": "STN directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (childcare) — Ohio Head Start Association",
+   "address": null,
+   "as_of": "2026-12-26"
   }
  ]
 }

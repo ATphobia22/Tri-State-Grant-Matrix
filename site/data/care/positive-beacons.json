@@ -1,0 +1,137 @@
+{
+  "schema": "icare.care.positive-beacons/v1",
+  "as_of": "2026-12-26",
+  "rule": "Registered sources only. Descriptor from name/category/state/verification only. No invented stories, quotes, outcomes, services, hours, or eligibility.",
+  "items": [
+    {
+      "name": "Point Township Church of the Nazarene (\"The Point of Grace\")",
+      "state": "IN",
+      "category": "church",
+      "pillar": "grace",
+      "url": "https://point-township-church.atphobia22.workers.dev/",
+      "descriptor": "Human-verified church beacon in the Indiana package, added 2026-12-26 (general location: Point Township, Posey County). Identity/category only \u2014 confirm current details on the official site.",
+      "verification": "human_verified",
+      "source": "grant-system.md 2026-12-26 entry; totals then 1,922 sources / 1,634 human-verified"
+    },
+    {
+      "name": "Second Harvest Food Bank of Greater New Orleans and Acadiana",
+      "state": "LA",
+      "category": "food_bank",
+      "pillar": "love",
+      "url": "https://no-hunger.org/",
+      "descriptor": "Registered human-verified food bank beacon (LA) in the 2026-12-25 beacon deep search. Identity/category only \u2014 no services, hours, or eligibility asserted; confirm on the official site.",
+      "verification": "human_verified",
+      "source": "beacon-deepsearch-2026-12-25 region files (661 added; registry totals 1,921 / 1,633 human-verified that day)"
+    },
+    {
+      "name": "Montana Rescue Mission",
+      "state": "MT",
+      "category": "shelter",
+      "pillar": "love",
+      "url": "https://montanarescuemission.org/",
+      "descriptor": "Registered human-verified shelter beacon (MT) in the 2026-12-25 beacon deep search. Identity/category only \u2014 no services, hours, or eligibility asserted; confirm on the official site.",
+      "verification": "human_verified",
+      "source": "beacon-deepsearch-2026-12-25 region files (661 added; registry totals 1,921 / 1,633 human-verified that day)"
+    },
+    {
+      "name": "New Jersey Prevention Network",
+      "state": "NJ",
+      "category": "recovery",
+      "pillar": "mercy",
+      "url": "https://www.njpn.org/",
+      "descriptor": "Registered human-verified recovery / prevention beacon (NJ) in the 2026-12-25 beacon deep search. Identity/category only \u2014 no services, hours, or eligibility asserted; confirm on the official site.",
+      "verification": "human_verified",
+      "source": "beacon-deepsearch-2026-12-25 region files (661 added; registry totals 1,921 / 1,633 human-verified that day)"
+    },
+    {
+      "name": "Portland Public Library",
+      "state": "ME",
+      "category": "library",
+      "pillar": "grace",
+      "url": "https://www.portlandlibrary.org/",
+      "descriptor": "Registered human-verified public library beacon (ME) in the 2026-12-25 beacon deep search. Identity/category only \u2014 no services, hours, or eligibility asserted; confirm on the official site.",
+      "verification": "human_verified",
+      "source": "beacon-deepsearch-2026-12-25 region files (661 added; registry totals 1,921 / 1,633 human-verified that day)"
+    },
+    {
+      "name": "YWCA Cass Clay",
+      "state": "ND",
+      "category": "ymca_ywca",
+      "pillar": "grace",
+      "url": "https://www.ywcacassclay.org/",
+      "descriptor": "Registered human-verified ywca beacon (ND) in the 2026-12-25 beacon deep search. Identity/category only \u2014 no services, hours, or eligibility asserted; confirm on the official site.",
+      "verification": "human_verified",
+      "source": "beacon-deepsearch-2026-12-25 region files (661 added; registry totals 1,921 / 1,633 human-verified that day)"
+    },
+    {
+      "name": "Black Veterans for Social Justice",
+      "state": "NY",
+      "category": "veterans",
+      "pillar": "mercy",
+      "url": "https://bvsj.org/",
+      "descriptor": "Registered human-verified veterans organization beacon (NY) in the 2026-12-25 beacon deep search. Identity/category only \u2014 no services, hours, or eligibility asserted; confirm on the official site.",
+      "verification": "human_verified",
+      "source": "beacon-deepsearch-2026-12-25 region files (661 added; registry totals 1,921 / 1,633 human-verified that day)"
+    },
+    {
+      "name": "Meals on Wheels People",
+      "state": "OR",
+      "category": "senior_center",
+      "pillar": "love",
+      "url": "https://www.mowp.org/",
+      "descriptor": "Registered human-verified senior / meals organization beacon (OR) in the 2026-12-25 beacon deep search. Identity/category only \u2014 no services, hours, or eligibility asserted; confirm on the official site.",
+      "verification": "human_verified",
+      "source": "beacon-deepsearch-2026-12-25 region files (661 added; registry totals 1,921 / 1,633 human-verified that day)"
+    },
+    {
+      "name": "Boys & Girls Clubs of Greater Manchester",
+      "state": "NH",
+      "category": "youth",
+      "pillar": "grace",
+      "url": "https://bgcgm.org/",
+      "descriptor": "Registered human-verified youth organization beacon (NH) in the 2026-12-25 beacon deep search. Identity/category only \u2014 no services, hours, or eligibility asserted; confirm on the official site.",
+      "verification": "human_verified",
+      "source": "beacon-deepsearch-2026-12-25 region files (661 added; registry totals 1,921 / 1,633 human-verified that day)"
+    },
+    {
+      "name": "Byrd Barr Place",
+      "state": "WA",
+      "category": "mutual_aid",
+      "pillar": "love",
+      "url": "https://byrdbarrplace.org/",
+      "descriptor": "Registered human-verified mutual aid / community support beacon (WA) in the 2026-12-25 beacon deep search. Identity/category only \u2014 no services, hours, or eligibility asserted; confirm on the official site.",
+      "verification": "human_verified",
+      "source": "beacon-deepsearch-2026-12-25 region files (661 added; registry totals 1,921 / 1,633 human-verified that day)"
+    },
+    {
+      "name": "Watts Labor Community Action Committee",
+      "state": "CA",
+      "category": "community_center",
+      "pillar": "grace",
+      "url": "https://wlcac.org/",
+      "descriptor": "Registered human-verified community center beacon (CA) in the 2026-12-25 beacon deep search. Identity/category only \u2014 no services, hours, or eligibility asserted; confirm on the official site.",
+      "verification": "human_verified",
+      "source": "beacon-deepsearch-2026-12-25 region files (661 added; registry totals 1,921 / 1,633 human-verified that day)"
+    },
+    {
+      "name": "Habitat for Humanity of Metro Louisville",
+      "state": "KY",
+      "category": "nonprofit",
+      "pillar": "love",
+      "url": "https://louisvillehabitat.org/",
+      "descriptor": "Registered human-verified nonprofit beacon (KY) in the 2026-12-25 beacon deep search. Identity/category only \u2014 no services, hours, or eligibility asserted; confirm on the official site.",
+      "verification": "human_verified",
+      "source": "beacon-deepsearch-2026-12-25 region files (661 added; registry totals 1,921 / 1,633 human-verified that day)"
+    },
+    {
+      "name": "Catholic Charities Jackson",
+      "state": "MS",
+      "category": "faith_community",
+      "pillar": "grace",
+      "url": "https://www.catholiccharitiesjackson.org/",
+      "descriptor": "Registered human-verified faith-community organization beacon (MS) in the 2026-12-25 beacon deep search. Identity/category only \u2014 no services, hours, or eligibility asserted; confirm on the official site.",
+      "verification": "human_verified",
+      "source": "beacon-deepsearch-2026-12-25 region files (661 added; registry totals 1,921 / 1,633 human-verified that day)"
+    }
+  ]
+}

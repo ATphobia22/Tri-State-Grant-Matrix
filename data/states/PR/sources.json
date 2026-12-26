@@ -2,13 +2,13 @@
  "schema": "icare.state_package.sources.v1",
  "state_code": "PR",
  "state_fips": "72",
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 35,
+ "count": 39,
  "verification_counts": {
-  "human_verified": 33,
+  "human_verified": 34,
   "connected": 1,
-  "listed": 1
+  "listed": 4
  },
  "sources": [
   {
@@ -767,6 +767,77 @@
     "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
     "evidence": "Official page loaded (HTTP 200); page title: 'Casa Protegida Julia de Burgos | Albergue y apoyo ante la violencia doméstica en PR' confirms identity/category."
    }
+  },
+  {
+   "id": "beacon2-pr-puerto-rico-head-start-association",
+   "state": "PR",
+   "state_fips": "72",
+   "category": "childcare",
+   "name": "Puerto Rico Head Start Association",
+   "url": "https://www.region2headstart.org/contact-us",
+   "domain": "www.region2headstart.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; STN directory lists region2 contact",
+   "verification_level": "listed",
+   "notes": "STN directory lists region2 contact | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (childcare) — Puerto Rico Head Start Association",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-pr-movimiento-para-el-alcance-de-vida-independiente-mavi",
+   "state": "PR",
+   "state_fips": "72",
+   "category": "disability",
+   "name": "Movimiento para el Alcance de Vida Independiente (MAVI)",
+   "url": "https://mavi-pr.org",
+   "domain": "mavi-pr.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; BIA directory website",
+   "verification_level": "human_verified",
+   "notes": "Official homepage opened 2026-12-26: independent living center promoting equality/inclusion of people with disabilities (Spanish) | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (disability) — Movimiento para el Alcance de Vida Independiente (MAVI)",
+   "address": null,
+   "as_of": "2026-12-26",
+   "verified_live_date": "2026-12-26",
+   "verification": {
+    "verified_at": "2026-12-26",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official homepage opened 2026-12-26: independent living center promoting equality/inclusion of people with disabilities (Spanish)"
+   }
+  },
+  {
+   "id": "beacon2-pr-taller-comunidad-la-goyco",
+   "state": "PR",
+   "state_fips": "72",
+   "category": "community_center",
+   "name": "Taller Comunidad La Goyco",
+   "url": "http://www.lagoyco.org/",
+   "domain": "www.lagoyco.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; community center listing website",
+   "verification_level": "listed",
+   "notes": "community center listing website | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (community center) — Taller Comunidad La Goyco",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-pr-caribbean-12-step",
+   "state": "PR",
+   "state_fips": "72",
+   "category": "recovery",
+   "name": "Caribbean 12 Step",
+   "url": "http://www.caribbean12step.org/",
+   "domain": "www.caribbean12step.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; community center listing website",
+   "verification_level": "listed",
+   "notes": "community center listing website | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (recovery) — Caribbean 12 Step",
+   "address": null,
+   "as_of": "2026-12-26"
   }
  ]
 }

@@ -2,12 +2,12 @@
  "schema": "icare.state_package.sources.v1",
  "state_code": "VA",
  "state_fips": "51",
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 35,
+ "count": 39,
  "verification_counts": {
   "human_verified": 31,
-  "listed": 3,
+  "listed": 7,
   "connected": 1
  },
  "sources": [
@@ -474,7 +474,7 @@
    "discovered_via": "SBDC/SBA + university, official .gov cross-check",
    "verified_live_date": null,
    "verification_level": "listed",
-   "notes": "Virginia government report cites virginiasbdc.org/about-us and describes 26 SBDC offices serving every city/county, George Mason University leading network under SBA funding; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open attempted: robot/bot challenge screen; identity/category not confirmed from opened page. Kept listed; not retried.",
+   "notes": "Virginia government report cites virginiasbdc.org/about-us and describes 26 SBDC offices serving every city/county, George Mason University leading network under SBA funding; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open attempted: robot/bot challenge screen; identity/category not confirmed from opened page. Kept listed; not retried. | 2026-12-26 listed re-open sample: Opened 2026-12-26 only to a robot-challenge screen for virginiasbdc.org; identity/category not confirmed from page content. Keep listed. Identity/category evidence only — never proof of facilities, coverage, or eligibility.",
    "purpose": "SBDC",
    "as_of": "2026-12-25"
   },
@@ -753,6 +753,70 @@
     "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
     "evidence": "Official page loaded (HTTP 200); page title: 'The McShin Foundation | Richmond Addiction Recovery Support' confirms identity/category."
    }
+  },
+  {
+   "id": "beacon2-va-nami-virginia",
+   "state": "VA",
+   "state_fips": "51",
+   "category": "recovery",
+   "name": "NAMI Virginia",
+   "url": "https://namivirginia.org/",
+   "domain": "namivirginia.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; NAMI affiliate directory",
+   "verification_level": "listed",
+   "notes": "NAMI affiliate directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (recovery) — NAMI Virginia",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-va-the-arc-of-virginia",
+   "state": "VA",
+   "state_fips": "51",
+   "category": "disability",
+   "name": "The Arc of Virginia",
+   "url": "https://www.thearcofva.org/about",
+   "domain": "www.thearcofva.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; official about, state chapter",
+   "verification_level": "listed",
+   "notes": "official about, state chapter | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (disability) — The Arc of Virginia",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-va-virginia-head-start-association",
+   "state": "VA",
+   "state_fips": "51",
+   "category": "childcare",
+   "name": "Virginia Head Start Association",
+   "url": "https://www.headstartva.org",
+   "domain": "www.headstartva.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; STN directory",
+   "verification_level": "listed",
+   "notes": "STN directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (childcare) — Virginia Head Start Association",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-va-jewish-community-federation-of-richmond",
+   "state": "VA",
+   "state_fips": "51",
+   "category": "faith_community",
+   "name": "Jewish Community Federation of Richmond",
+   "url": "https://www.jewishrichmond.org",
+   "domain": "www.jewishrichmond.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; JFNA directory",
+   "verification_level": "listed",
+   "notes": "JFNA directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Jewish Community Federation of Richmond",
+   "address": null,
+   "as_of": "2026-12-26"
   }
  ]
 }

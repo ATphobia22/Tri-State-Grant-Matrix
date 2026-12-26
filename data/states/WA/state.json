@@ -4,18 +4,18 @@
  "state_fips": "53",
  "name": "Washington",
  "vintage": "BAS27/Gazetteer-2024",
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "county_count": 39,
  "source_url": "https://tigerweb.geo.census.gov/tigerwebmain/Files/bas27/tigerweb_bas27_county_wa.html",
  "data_status": "complete",
  "scope": "Four-file state package: README.md, state.json, counties.json, sources.json",
  "package_status": "complete",
- "source_count": 50,
+ "source_count": 54,
  "verification_counts": {
   "connected": 1,
   "unavailable": 1,
   "human_verified": 47,
-  "listed": 1
+  "listed": 5
  },
  "files": [
   "README.md",

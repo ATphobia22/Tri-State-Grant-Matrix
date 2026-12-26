@@ -4,18 +4,18 @@
  "state_fips": "41",
  "name": "Oregon",
  "vintage": "BAS27/Gazetteer-2024",
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "county_count": 36,
  "source_url": "https://tigerweb.geo.census.gov/tigerwebmain/Files/bas27/tigerweb_bas27_county_or.html",
  "data_status": "complete",
  "scope": "Four-file state package: README.md, state.json, counties.json, sources.json",
  "package_status": "complete",
- "source_count": 48,
+ "source_count": 51,
  "verification_counts": {
   "connected": 5,
   "unavailable": 1,
-  "human_verified": 37,
-  "listed": 5
+  "human_verified": 38,
+  "listed": 7
  },
  "files": [
   "README.md",

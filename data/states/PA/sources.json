@@ -2,11 +2,12 @@
  "schema": "icare.state_package.sources.v1",
  "state_code": "PA",
  "state_fips": "42",
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 36,
+ "count": 39,
  "verification_counts": {
-  "human_verified": 36
+  "human_verified": 36,
+  "listed": 3
  },
  "sources": [
   {
@@ -788,6 +789,54 @@
     "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
     "evidence": "Fetched official homepage 2026-12-25; page title 'Home - Kids Cafe - Boys & Girls Clubs of Philadelphia' confirms identity and category."
    }
+  },
+  {
+   "id": "beacon2-pa-nami-keystone-pennsylvania",
+   "state": "PA",
+   "state_fips": "42",
+   "category": "recovery",
+   "name": "NAMI Keystone Pennsylvania",
+   "url": "http://www.namikeystonepa.org",
+   "domain": "www.namikeystonepa.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; NAMI state list as NAMI Pennsylvania",
+   "verification_level": "listed",
+   "notes": "NAMI state list as NAMI Pennsylvania | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (recovery) — NAMI Keystone Pennsylvania",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-pa-the-arc-of-pennsylvania",
+   "state": "PA",
+   "state_fips": "42",
+   "category": "disability",
+   "name": "The Arc of Pennsylvania",
+   "url": "http://www.thearcpa.org",
+   "domain": "www.thearcpa.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; GuideStar website",
+   "verification_level": "listed",
+   "notes": "GuideStar website | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (disability) — The Arc of Pennsylvania",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-pa-pennsylvania-head-start-association",
+   "state": "PA",
+   "state_fips": "42",
+   "category": "childcare",
+   "name": "Pennsylvania Head Start Association",
+   "url": "https://www.paheadstart.org",
+   "domain": "www.paheadstart.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; STN directory",
+   "verification_level": "listed",
+   "notes": "STN directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (childcare) — Pennsylvania Head Start Association",
+   "address": null,
+   "as_of": "2026-12-26"
   }
  ]
 }

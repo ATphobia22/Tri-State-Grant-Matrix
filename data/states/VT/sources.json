@@ -2,12 +2,13 @@
  "schema": "icare.state_package.sources.v1",
  "state_code": "VT",
  "state_fips": "50",
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 35,
+ "count": 37,
  "verification_counts": {
   "connected": 4,
-  "human_verified": 31
+  "human_verified": 31,
+  "listed": 2
  },
  "sources": [
   {
@@ -772,6 +773,38 @@
     "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
     "evidence": "Official homepage loads (HTTP 200) at the organization's domain; title/body not machine-readable in fetch, so identity rests on domain plus directory/search evidence."
    }
+  },
+  {
+   "id": "beacon2-vt-nami-vermont",
+   "state": "VT",
+   "state_fips": "50",
+   "category": "recovery",
+   "name": "NAMI Vermont",
+   "url": "http://www.namivt.org",
+   "domain": "www.namivt.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; NAMI state list as NAMI Of Vermont",
+   "verification_level": "listed",
+   "notes": "NAMI state list as NAMI Of Vermont | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (recovery) — NAMI Vermont",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-vt-vermont-head-start-association",
+   "state": "VT",
+   "state_fips": "50",
+   "category": "childcare",
+   "name": "Vermont Head Start Association",
+   "url": "https://www.vermontheadstart.org",
+   "domain": "www.vermontheadstart.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; STN directory",
+   "verification_level": "listed",
+   "notes": "STN directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (childcare) — Vermont Head Start Association",
+   "address": null,
+   "as_of": "2026-12-26"
   }
  ]
 }

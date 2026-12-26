@@ -2,14 +2,14 @@
  "schema": "icare.state_package.sources.v1",
  "state_code": "AK",
  "state_fips": "02",
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 46,
+ "count": 51,
  "verification_counts": {
   "connected": 1,
   "unavailable": 1,
-  "human_verified": 39,
-  "listed": 5
+  "human_verified": 40,
+  "listed": 9
  },
  "sources": [
   {
@@ -485,12 +485,12 @@
    "domain": "ymcaalaska.org",
    "official": false,
    "discovered_via": "browser.search (YMCA/YWCA association route) + official site fetch 2026-12-25",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Official domain identified via browser.search/directory route; direct fetch 2026-12-25 returned HTTP 403 (bot check) — directory/search evidence only, not read in full. | Public/official beacon only; no services, hours, or eligibility asserted — verify at official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "verified_live_date": "2026-12-26",
+   "verification_level": "human_verified",
+   "notes": "Official domain identified via browser.search/directory route; direct fetch 2026-12-25 returned HTTP 403 (bot check) — directory/search evidence only, not read in full. | Public/official beacon only; no services, hours, or eligibility asserted — verify at official site. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate. | 2026-12-26 listed re-open sample: Opened 2026-12-26: title 'About - YMCA of Alaska'; page states community nonprofit, youth development/healthy living/social responsibility, Anchorage/Mat-Su/Kodiak. Identity/category evidence only — never proof of facilities, coverage, or eligibility.",
    "purpose": "Community beacon (ymca ywca) — YMCA of Alaska",
    "address": null,
-   "as_of": "2026-12-25",
+   "as_of": "2026-12-26",
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
@@ -750,6 +750,86 @@
     "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
     "evidence": "Official domain identified via browser.search/directory route; direct fetch 2026-12-25 returned HTTP 403 (bot check) — directory/search evidence only, not read in full."
    }
+  },
+  {
+   "id": "beacon2-ak-nami-alaska",
+   "state": "AK",
+   "state_fips": "02",
+   "category": "recovery",
+   "name": "NAMI Alaska",
+   "url": "https://namialaska.org/",
+   "domain": "namialaska.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; search official site title mental health support",
+   "verification_level": "listed",
+   "notes": "search official site title mental health support | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (recovery) — NAMI Alaska",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-ak-the-arc-of-anchorage",
+   "state": "AK",
+   "state_fips": "02",
+   "category": "disability",
+   "name": "The Arc of Anchorage",
+   "url": "https://thearcofanchorage.org",
+   "domain": "thearcofanchorage.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; Arc chapter directory + family directory domain thearcofanchorage.org",
+   "verification_level": "listed",
+   "notes": "Arc chapter directory + family directory domain thearcofanchorage.org | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (disability) — The Arc of Anchorage",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-ak-alaska-head-start-association",
+   "state": "AK",
+   "state_fips": "02",
+   "category": "childcare",
+   "name": "Alaska Head Start Association",
+   "url": "https://www.akheadstart.org",
+   "domain": "www.akheadstart.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; STN 2026 directory www.akheadstart.org",
+   "verification_level": "listed",
+   "notes": "STN 2026 directory www.akheadstart.org | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (childcare) — Alaska Head Start Association",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-ak-sitka-mutual-aid-network",
+   "state": "AK",
+   "state_fips": "02",
+   "category": "mutual_aid",
+   "name": "Sitka Mutual Aid Network",
+   "url": "https://www.sitkawild.org/sitka_mutual_aid",
+   "domain": "www.sitkawild.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; Sitka Conservation Society page",
+   "verification_level": "listed",
+   "notes": "Sitka Conservation Society page | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (mutual aid) — Sitka Mutual Aid Network",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-ak-sri-ganesha-temple-of-alaska",
+   "state": "AK",
+   "state_fips": "02",
+   "category": "faith_community",
+   "name": "Sri Ganesha Temple of Alaska",
+   "url": "https://sriganeshamandir.com",
+   "domain": "sriganeshamandir.com",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; website in temple post snippet",
+   "verification_level": "listed",
+   "notes": "website in temple post snippet | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Sri Ganesha Temple of Alaska",
+   "address": null,
+   "as_of": "2026-12-26"
   }
  ]
 }

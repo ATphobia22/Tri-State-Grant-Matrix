@@ -2,14 +2,14 @@
  "schema": "icare.state_package.sources.v1",
  "state_code": "WI",
  "state_fips": "55",
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 30,
+ "count": 33,
  "verification_counts": {
   "unavailable": 1,
   "human_verified": 22,
   "connected": 6,
-  "listed": 1
+  "listed": 4
  },
  "sources": [
   {
@@ -659,6 +659,54 @@
     "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
     "evidence": "Official mpl.org page in AmeriCorps newsletter; library identity in Serve Wisconsin listing Coordinator re-open 2026-12-25: HTTP 200, page title/content matches identity ('Contact Us · MPL')."
    }
+  },
+  {
+   "id": "beacon2-wi-nami-wisconsin",
+   "state": "WI",
+   "state_fips": "55",
+   "category": "recovery",
+   "name": "NAMI Wisconsin",
+   "url": "https://namiwisconsin.org/",
+   "domain": "namiwisconsin.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; official site snippet website field",
+   "verification_level": "listed",
+   "notes": "official site snippet website field | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (recovery) — NAMI Wisconsin",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-wi-wisconsin-head-start-association",
+   "state": "WI",
+   "state_fips": "55",
+   "category": "childcare",
+   "name": "Wisconsin Head Start Association",
+   "url": "https://www.whsaonline.org",
+   "domain": "www.whsaonline.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; STN directory",
+   "verification_level": "listed",
+   "notes": "STN directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (childcare) — Wisconsin Head Start Association",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-wi-habitat-for-humanity-of-dane-county",
+   "state": "WI",
+   "state_fips": "55",
+   "category": "housing_community",
+   "name": "Habitat for Humanity of Dane County",
+   "url": "https://www.habitatdane.org",
+   "domain": "www.habitatdane.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; Habitat affiliate finder",
+   "verification_level": "listed",
+   "notes": "Habitat affiliate finder | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (housing) — Habitat for Humanity of Dane County",
+   "address": null,
+   "as_of": "2026-12-26"
   }
  ]
 }

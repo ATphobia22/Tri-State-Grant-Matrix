@@ -2,13 +2,14 @@
  "schema": "icare.state_package.sources.v1",
  "state_code": "WY",
  "state_fips": "56",
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 35,
+ "count": 38,
  "verification_counts": {
   "unavailable": 3,
-  "human_verified": 30,
-  "connected": 2
+  "human_verified": 31,
+  "connected": 2,
+  "listed": 2
  },
  "sources": [
   {
@@ -771,6 +772,61 @@
     "verifier": "agent-review",
     "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
     "evidence": "Opened official site https://bgccw.org/ (HTTP 200); page title: 'Home - Boys & Girls Club'"
+   }
+  },
+  {
+   "id": "beacon2-wy-nami-wyoming",
+   "state": "WY",
+   "state_fips": "56",
+   "category": "recovery",
+   "name": "NAMI Wyoming",
+   "url": "http://www.namiwyoming.org",
+   "domain": "www.namiwyoming.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; NAMI state list",
+   "verification_level": "listed",
+   "notes": "NAMI state list | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (recovery) — NAMI Wyoming",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-wy-wyoming-senior-citizens-inc",
+   "state": "WY",
+   "state_fips": "56",
+   "category": "senior_center",
+   "name": "Wyoming Senior Citizens, Inc.",
+   "url": "https://www.wyomingseniors.com/",
+   "domain": "www.wyomingseniors.com",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; Wyoming 211 listing",
+   "verification_level": "listed",
+   "notes": "Wyoming 211 listing | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (senior center) — Wyoming Senior Citizens, Inc.",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-wy-recover-wyoming",
+   "state": "WY",
+   "state_fips": "56",
+   "category": "recovery",
+   "name": "Recover Wyoming",
+   "url": "https://www.recoverwyoming.org",
+   "domain": "www.recoverwyoming.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; Wyoming 211 listing",
+   "verification_level": "human_verified",
+   "notes": "Official homepage opened 2026-12-26: Recover Wyoming peer-based recovery support, Recovery Community Organization | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (recovery) — Recover Wyoming",
+   "address": null,
+   "as_of": "2026-12-26",
+   "verified_live_date": "2026-12-26",
+   "verification": {
+    "verified_at": "2026-12-26",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
+    "evidence": "Official homepage opened 2026-12-26: Recover Wyoming peer-based recovery support, Recovery Community Organization"
    }
   }
  ]

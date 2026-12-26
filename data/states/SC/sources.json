@@ -2,13 +2,13 @@
  "schema": "icare.state_package.sources.v1",
  "state_code": "SC",
  "state_fips": "45",
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 34,
+ "count": 38,
  "verification_counts": {
   "connected": 3,
-  "human_verified": 26,
-  "listed": 5
+  "human_verified": 27,
+  "listed": 8
  },
  "sources": [
   {
@@ -478,12 +478,12 @@
    "domain": "columbiaymca.org",
    "official": false,
    "discovered_via": "browser.search varied queries (YMCA/YWCA, Boys & Girls Clubs, diocese/denominational, food bank, shelter, library, recovery) + official homepage fetch via curl; deduped against tri-state-grant-matrix.pages.dev state-packages sources.json",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Official domain evidenced in browser.search results/directories for this organization; direct fetch returned HTTP 403 (bot/Cloudflare block), so not upgraded. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "verified_live_date": "2026-12-26",
+   "verification_level": "human_verified",
+   "notes": "Official domain evidenced in browser.search results/directories for this organization; direct fetch returned HTTP 403 (bot/Cloudflare block), so not upgraded. | Identity/category only; no services, hours, eligibility, or address claimed. Verify current details on official page. | Beacon deep search 2026-12-25: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate. | 2026-12-26 listed re-open sample: Opened 2026-12-26: 'WELCOME TO THE YMCA of Columbia'; youth development/healthy living/social responsibility. Identity/category evidence only — never proof of facilities, coverage, or eligibility.",
    "purpose": "Community beacon (ymca ywca) — YMCA of Columbia",
    "address": null,
-   "as_of": "2026-12-25",
+   "as_of": "2026-12-26",
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
@@ -743,6 +743,70 @@
     "scope": "source identity and category only — not facilities, coverage, services, hours, or eligibility",
     "evidence": "Official page loaded (HTTP 200); page title: 'Home - Senior Resources' confirms identity/category."
    }
+  },
+  {
+   "id": "beacon2-sc-nami-south-carolina",
+   "state": "SC",
+   "state_fips": "45",
+   "category": "recovery",
+   "name": "NAMI South Carolina",
+   "url": "http://www.namisc.org",
+   "domain": "www.namisc.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; NAMI state list",
+   "verification_level": "listed",
+   "notes": "NAMI state list | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (recovery) — NAMI South Carolina",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-sc-the-arc-of-south-carolina",
+   "state": "SC",
+   "state_fips": "45",
+   "category": "disability",
+   "name": "The Arc of South Carolina",
+   "url": "https://arcsc.org",
+   "domain": "arcsc.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; learn more arcsc.org in post snippet",
+   "verification_level": "listed",
+   "notes": "learn more arcsc.org in post snippet | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (disability) — The Arc of South Carolina",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-sc-south-carolina-head-start-association",
+   "state": "SC",
+   "state_fips": "45",
+   "category": "childcare",
+   "name": "South Carolina Head Start Association",
+   "url": "https://www.sc-headstart.org",
+   "domain": "www.sc-headstart.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; STN directory",
+   "verification_level": "listed",
+   "notes": "STN directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (childcare) — South Carolina Head Start Association",
+   "address": null,
+   "as_of": "2026-12-26"
+  },
+  {
+   "id": "beacon2-sc-charleston-jewish-federation",
+   "state": "SC",
+   "state_fips": "45",
+   "category": "faith_community",
+   "name": "Charleston Jewish Federation",
+   "url": "https://www.jewishcharleston.org",
+   "domain": "www.jewishcharleston.org",
+   "official": false,
+   "discovered_via": "Beacon round 2 deep search 2026-12-26 association/directory route; JFNA directory",
+   "verification_level": "listed",
+   "notes": "JFNA directory | Beacon deep search round 2 2026-12-26: identity/category evidence only — not proof of facilities, coverage, services, hours, or eligibility. All traditions/communities welcome; faith never a service gate.",
+   "purpose": "Community beacon (faith community) — Charleston Jewish Federation",
+   "address": null,
+   "as_of": "2026-12-26"
   }
  ]
 }
