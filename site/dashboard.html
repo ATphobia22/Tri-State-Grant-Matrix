@@ -171,6 +171,11 @@ with the selected state's emergency-management and health beacons in the Beacons
 <button type="button" id="semBtn">Search</button>
 <div id="semResults" aria-live="polite"></div>
 </section>
+<section class="panel" id="state-package" aria-labelledby="spH">
+<h2 id="spH">State Package — Complete Four-File Package</h2>
+<p class="mut small">Every state, DC, and Puerto Rico has a complete four-file package (README, state, counties, sources) routed into this dashboard. Research-ledger rows are not published packages. Listed/connected/human-verified = source identity/category only, never eligibility.</p>
+<div id="packageCard" aria-live="polite"><p class="small mut">Loading state package index…</p></div>
+</section>
 <section class="panel" id="sources" aria-labelledby="srH">
 <h2 id="srH">Data &amp; Sources — National Data Schema</h2>
 <p class="mut small">Entity-relationship model behind the registry and connectors. PK = primary key, FK = foreign key, 1—∞ = one-to-many.</p>
@@ -315,7 +320,7 @@ async function loadNational(){
   renderDeadlines("US");
   $("crisisState").innerHTML="Nationwide: 911 emergency · 988 crisis (call/text) · 211 local help. Select a state for its emergency-management and health beacons.";
   $("pipeStats").innerHTML=[[t.registered,"Beacon pathways open"],[CATALOG?CATALOG.programs.length:"UNAVAILABLE","Catalog programs (IN/KY/IL + federal)"],["52","State dashboards ready"]].map(([n,l])=>`<div class="stat"><b>${esc(n)}</b>${esc(l)}</div>`).join("");
-  renderCoverage(null);renderAgent("FEDERAL");
+  renderCoverage(null);renderAgent("FEDERAL");renderPackage("US");
   history.replaceState(null,"","#US");}
 function renderCoverage(rec){
   if(!INDEX)return;
@@ -370,7 +375,7 @@ async function loadState(rec){
     const openPaths=shard.entries.filter(e=>e.url).length;
     $("pipeStats").innerHTML=[[openPaths,"Open pathways in "+rec.name],[reg+"/14","Beacon categories covered"],[shard.entries.filter(e=>e.verification_level==="connected").length,"Connected beacons"]].map(([n,l])=>`<div class="stat"><b>${esc(n)}</b>${esc(l)}</div>`).join("");
     // Connector route when live; snapshot above is the honest fallback.
-    renderAgent(rec.usps);fetch(`https://tri-state-grants-api.atphobia22.workers.dev/v1/usa/${rec.usps}/overview`).then(r=>{$("provNote").textContent+=r.ok?` Connector route /v1/usa/${rec.usps}/overview connected.`:` Connector route /v1/usa/${rec.usps}/overview UNAVAILABLE (${r.status}) — showing the dated snapshot above.`;}).catch(()=>{$("provNote").textContent+=` Connector route /v1/usa/${rec.usps}/overview UNAVAILABLE — showing the dated snapshot above.`;});
+    renderAgent(rec.usps);renderPackage(rec.usps);fetch(`https://tri-state-grants-api.atphobia22.workers.dev/v1/usa/${rec.usps}/overview`).then(r=>{$("provNote").textContent+=r.ok?` Connector route /v1/usa/${rec.usps}/overview connected.`:` Connector route /v1/usa/${rec.usps}/overview UNAVAILABLE (${r.status}) — showing the dated snapshot above.`;}).catch(()=>{$("provNote").textContent+=` Connector route /v1/usa/${rec.usps}/overview UNAVAILABLE — showing the dated snapshot above.`;});
   }catch(err){$("beaconGrid").innerHTML=`<div class="card">UNAVAILABLE — state shard failed to load (${esc(err.message)}).</div>`;renderPathways([]);renderProvenance([],"UNAVAILABLE");}
   renderDeadlines(rec.usps);
   renderCoverage(rec);
@@ -407,6 +412,23 @@ async function renderAgent(code){
     <p class="small">Status: <strong>${esc(a.status)}</strong> · Last run: ${esc(a.last_run||"not yet run")} · Last verified: ${esc(a.last_verified||"UNAVAILABLE")} · Next rotation slot (UTC): ${esc(a.next_run_slot_utc)}</p>
     <p class="small">Sources owned: ${c.owned} · registered ${c.registered} · connected ${c.connected} · human-verified ${c.human_verified} · listed ${c.listed} · broken ${c.broken} · stale/changed ${c.stale} · UNAVAILABLE ${c.unavailable}</p></div>`;
   }catch(e){ $("agentCard").innerHTML=`<p class="small mut">Agent registry UNAVAILABLE (${esc(e.message)}).</p>`; }
+}
+
+let PKG_INDEX=null;
+async function renderPackage(code){
+  const el=$("packageCard"); if(!el) return;
+  try{
+    if(!PKG_INDEX) PKG_INDEX=await jget("data/state-packages/index.json");
+    if(!code||code==="FEDERAL"||code==="US"){
+      el.innerHTML=`<div class="card"><h3>All 52 state packages complete</h3><p class="small">${PKG_INDEX.count} jurisdictions · as of ${esc(PKG_INDEX.as_of)} · pick any state above to open its package.</p><p class="small mut">${esc(PKG_INDEX.baseline_correction)}</p></div>`; return;
+    }
+    const p=PKG_INDEX.packages.find(x=>x.code===code);
+    if(!p){ el.innerHTML=`<p class="small mut">State package UNAVAILABLE for ${esc(code)}.</p>`; return; }
+    const vc=Object.entries(p.verification_counts).map(([k,v])=>`${esc(k)} ${v}`).join(" · ");
+    el.innerHTML=`<div class="card"><h3>${esc(p.name)} (${esc(p.code)}) — ${esc(p.status)}</h3>
+    <p class="small">Counties/county-equivalents: ${p.county_count} · Sources: ${p.source_count} · ${vc}</p>
+    <p class="small"><a href="data/state-packages/${esc(p.code)}/state.json">state.json</a> · <a href="data/state-packages/${esc(p.code)}/counties.json">counties.json</a> · <a href="data/state-packages/${esc(p.code)}/sources.json">sources.json</a> · <a href="data/state-packages/index.json">all 52 packages index</a></p></div>`;
+  }catch(e){ el.innerHTML=`<p class="small mut">State package index UNAVAILABLE (${esc(e.message)}).</p>`; }
 }
 async function semSearch(){
   const code=(current&&current.usps)||"FEDERAL";
