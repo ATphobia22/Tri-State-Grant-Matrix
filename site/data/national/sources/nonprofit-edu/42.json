@@ -1,0 +1,83 @@
+{
+ "as_of": "2026-12-25",
+ "schema": "icare.nonprofit_edu.v1",
+ "state_fips": "42",
+ "honesty": "Listed/connected/human-verified = source identity only; not verified facilities, coverage, or eligibility.",
+ "entries": [
+  {
+   "id": "np-pa-pennsylvania-association-of-nonprofit-organizations",
+   "state_fips": "42",
+   "state_code": "PA",
+   "category": "nonprofit_association",
+   "name": "Pennsylvania Association of Nonprofit Organizations",
+   "url": "https://pano.org/",
+   "domain": "pano.org",
+   "official": false,
+   "sector": "nonprofit_edu",
+   "discovered_via": "National Council of Nonprofits state-association directory (councilofnonprofits.org/find-your-state-association), opened/read 2026-12-25",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified."
+  },
+  {
+   "id": "np-pa-pennsylvania-state-university-extension",
+   "state_fips": "42",
+   "state_code": "PA",
+   "category": "extension",
+   "name": "Pennsylvania State University Extension",
+   "url": "https://extension.psu.edu/",
+   "domain": "extension.psu.edu",
+   "official": false,
+   "sector": "nonprofit_edu",
+   "discovered_via": "USDA NIFA Land-grant University Website Directory (Extension filter), opened/read 2026-12-25; supplementary state extension lists in search results",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass."
+  },
+  {
+   "id": "np-pa-the-pennsylvania-state-university",
+   "state_fips": "42",
+   "state_code": "PA",
+   "category": "university_grants",
+   "name": "The Pennsylvania State University",
+   "url": "https://www.psu.edu/",
+   "domain": "www.psu.edu",
+   "official": false,
+   "sector": "nonprofit_edu",
+   "discovered_via": "APLU Members page (aplu.org/members), opened/read 2026-12-25; land-grant institution gateway",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted."
+  },
+  {
+   "id": "np-pa-the-pittsburgh-foundation",
+   "state_fips": "42",
+   "state_code": "PA",
+   "category": "community_foundation",
+   "name": "The Pittsburgh Foundation",
+   "url": "https://pittsburghfoundation.org/grantfaqs",
+   "domain": "pittsburghfoundation.org",
+   "official": false,
+   "sector": "nonprofit_edu",
+   "discovered_via": "Council on Foundations Community Foundation Locator / data lists via browser.search / browser.search own-site results",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Grant FAQs page grounded in search result."
+  },
+  {
+   "id": "np-pa-united-way-of-southwestern-pennsylvania",
+   "state_fips": "42",
+   "state_code": "PA",
+   "category": "united_way",
+   "name": "United Way of Southwestern Pennsylvania",
+   "url": "https://unitedwayswpa.org/",
+   "domain": "unitedwayswpa.org",
+   "official": false,
+   "sector": "nonprofit_edu",
+   "discovered_via": "United Way finder / browser.search own-site and Form 990 website results",
+   "verified_live_date": null,
+   "verification_level": "listed",
+   "notes": "Domain grounded in search result."
+  }
+ ]
+}
