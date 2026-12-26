@@ -460,7 +460,7 @@ init();
     var sel = $("#ast-county"), keep = sel.value;
     sel.innerHTML = "<option value=\"\">County / county-equivalent (optional)</option>" +
       state.counties.map(function (c) {
-        return "<option>" + esc(c.name) + "</option>";
+        return "<option value=\"" + esc(c.name) + "\">" + esc(c.name) + (c.jurisdiction_type ? " · " + esc(c.jurisdiction_type.replace(/_/g," ")) : "") + (c.land_area_sqmi != null ? " · " + esc(c.land_area_sqmi) + " sq mi land" : "") + "</option>";
       }).join("");
     if (keep) sel.value = keep;
   }
@@ -667,13 +667,13 @@ init();
       var fips = (state.pkg && state.pkg.fips) || (meta && meta.state_fips) || "";
       var jobs = [
         fips ? getJSONOrNull("data/us-grant-matrix/states/" + fips + ".json") : Promise.resolve(null),
-        fips ? getJSONOrNull("data/national/" + fips + "/counties.json") : Promise.resolve(null),
+        fips ? getJSONOrNull("data/state-packages/" + code + "/counties.json") : Promise.resolve(null),
         fips ? getCount("data/national/" + fips + "/places.json") : Promise.resolve(null),
         fips ? getCount("data/national/" + fips + "/subdivisions.json") : Promise.resolve(null)
       ];
       return Promise.all(jobs).then(function (g) {
         state.pathways = g[0] && g[0].records || [];
-        state.counties = g[1] && g[1].records || [];
+        state.counties = g[1] && (g[1].counties || g[1].records) || [];
         state.geo = {
           counties: g[1] ? (g[1].count != null ? g[1].count : state.counties.length) : null,
           places: g[2], subdivisions: g[3]

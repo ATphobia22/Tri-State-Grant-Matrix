@@ -18,3 +18,9 @@ state coverage, duplicate-prevention, candidates, append-only audit events);
 served copy site/data/registry/source-ledger.json; API GET /api/usa/research/ledger.
 Auto-refresh: .github/workflows/usa-source-refresh.yml (6-hourly; never [skip ci]).
 Workflow files land via GitHub web editor, not the Muse GitHub App.
+
+## Census county expansion (2026-12-26)
+All 52 county packages expanded to `icare.state_package.counties.v2`
+(3,222 counties/county-equivalents, full Census 2024 Gazetteer fields;
+county seat UNAVAILABLE). Current platform counts: 2,112 sources,
+1,661 human-verified. Builder `scripts/national/expand_county_packages.py`.
