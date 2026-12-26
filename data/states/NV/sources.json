@@ -1,0 +1,290 @@
+{
+ "schema": "icare.state_package.sources.v1",
+ "state_code": "NV",
+ "state_fips": "32",
+ "as_of": "2026-12-25",
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "count": 25,
+ "verification_counts": {
+  "connected": 1,
+  "listed": 10,
+  "human_verified": 14
+ },
+ "sources": [
+  {
+   "name": "U.S. Census Bureau TIGERweb — Nevada counties",
+   "url": "https://tigerweb.geo.census.gov/tigerwebmain/Files/bas27/tigerweb_bas27_county_nv.html",
+   "purpose": "Official BAS27 GEOIDs for 17 Nevada county-equivalents.",
+   "source_type": "federal_primary",
+   "category": "geography",
+   "verification_level": "connected",
+   "as_of": "2026-11-30",
+   "notes": "BAS27 snapshot as in source-repo state packages; county list cross-checked against live geography registry (2024 Gazetteer) GEOIDs, deduped.",
+   "id": "pkg-nv-u-s-census-bureau-tigerweb-nevada-counties"
+  },
+  {
+   "name": "Nevada 211",
+   "url": "https://www.nevada211.org/",
+   "purpose": "Dial 211 for community resources. Free confidential referral. Confirm local coverage.",
+   "source_type": "state_resource",
+   "category": "state_211",
+   "verification_level": "listed",
+   "notes": "Carried from source-repo state package; not re-opened this pass, so listed not human_verified.",
+   "id": "pkg-nv-nevada-211",
+   "as_of": "2026-12-25"
+  },
+  {
+   "name": "Nevada Governor's Office of Federal Assistance",
+   "url": "https://grant.nv.gov/",
+   "purpose": "Official Nevada source for grants spoc discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "grants_spoc",
+   "verification_level": "human_verified",
+   "as_of": "2026-12-25",
+   "notes": "Opened live; page states SPOC role. Listed/connected only; not proof of verified facilities, coverage, or eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/32.json (as_of 2026-12-25).",
+   "id": "pkg-nv-nevada-governor-s-office-of-federal-assistance"
+  },
+  {
+   "name": "Nevada Division of Emergency Management",
+   "url": "https://oem.nv.gov/",
+   "purpose": "Official Nevada source for emergency management discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "emergency_management",
+   "verification_level": "human_verified",
+   "as_of": "2026-12-25",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/32.json (as_of 2026-12-25).",
+   "id": "pkg-nv-nevada-division-of-emergency-management"
+  },
+  {
+   "name": "Nevada Housing Division",
+   "url": "https://housing.nv.gov/",
+   "purpose": "Official Nevada source for housing community discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "housing_community",
+   "verification_level": "human_verified",
+   "as_of": "2026-12-25",
+   "notes": "Dept. of Business and Industry. Listed/connected only; not proof of verified facilities, coverage, or eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/32.json (as_of 2026-12-25).",
+   "id": "pkg-nv-nevada-housing-division"
+  },
+  {
+   "name": "Nevada Department of Transportation",
+   "url": "https://www.dot.nv.gov/",
+   "purpose": "Official Nevada source for transportation discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "transportation",
+   "verification_level": "human_verified",
+   "as_of": "2026-12-25",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/32.json (as_of 2026-12-25).",
+   "id": "pkg-nv-nevada-department-of-transportation"
+  },
+  {
+   "name": "Nevada Dept. of Conservation and Natural Resources",
+   "url": "https://dcnr.nv.gov/",
+   "purpose": "Official Nevada source for environment water discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "environment_water",
+   "verification_level": "human_verified",
+   "as_of": "2026-12-25",
+   "notes": "Includes Division of Environmental Protection. Listed/connected only; not proof of verified facilities, coverage, or eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/32.json (as_of 2026-12-25).",
+   "id": "pkg-nv-nevada-dept-of-conservation-and-natural-resources"
+  },
+  {
+   "name": "Nevada Department of Agriculture",
+   "url": "https://agri.nv.gov/",
+   "purpose": "Official Nevada source for agriculture discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "agriculture",
+   "verification_level": "listed",
+   "as_of": "2026-12-25",
+   "notes": "NASDA member. Listed/connected only; not proof of verified facilities, coverage, or eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/32.json (as_of 2026-12-25).",
+   "id": "pkg-nv-nevada-department-of-agriculture"
+  },
+  {
+   "name": "Nevada Department of Education",
+   "url": "https://doe.nv.gov/",
+   "purpose": "Official Nevada source for education discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "education",
+   "verification_level": "human_verified",
+   "as_of": "2026-12-25",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/32.json (as_of 2026-12-25).",
+   "id": "pkg-nv-nevada-department-of-education"
+  },
+  {
+   "name": "Nevada Department of Health and Human Services",
+   "url": "https://dhhs.nv.gov/",
+   "purpose": "Official Nevada source for health human services discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "health_human_services",
+   "verification_level": "listed",
+   "as_of": "2026-12-25",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/32.json (as_of 2026-12-25).",
+   "id": "pkg-nv-nevada-department-of-health-and-human-services"
+  },
+  {
+   "name": "Nevada Governor's Office of Economic Development",
+   "url": "https://goed.nv.gov/",
+   "purpose": "Official Nevada source for economic development discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "economic_development",
+   "verification_level": "human_verified",
+   "as_of": "2026-12-25",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/32.json (as_of 2026-12-25).",
+   "id": "pkg-nv-nevada-governor-s-office-of-economic-development"
+  },
+  {
+   "name": "Nevada State Library, Archives and Public Records",
+   "url": "https://nsla.nv.gov/",
+   "purpose": "Official Nevada source for library archives discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "library_archives",
+   "verification_level": "human_verified",
+   "as_of": "2026-12-25",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/32.json (as_of 2026-12-25).",
+   "id": "pkg-nv-nevada-state-library-archives-and-public-records"
+  },
+  {
+   "name": "Nevada Governor's Office of Energy",
+   "url": "https://www.energy.nv.gov/",
+   "purpose": "Official Nevada source for energy discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "energy",
+   "verification_level": "human_verified",
+   "as_of": "2026-12-25",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/32.json (as_of 2026-12-25).",
+   "id": "pkg-nv-nevada-governor-s-office-of-energy"
+  },
+  {
+   "name": "Nevada Office of Science, Innovation and Technology",
+   "url": "https://osit.nv.gov/",
+   "purpose": "Official Nevada source for broadband discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "broadband",
+   "verification_level": "human_verified",
+   "as_of": "2026-12-25",
+   "notes": "State broadband office. Listed/connected only; not proof of verified facilities, coverage, or eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/32.json (as_of 2026-12-25).",
+   "id": "pkg-nv-nevada-office-of-science-innovation-and-technology"
+  },
+  {
+   "name": "Office of the Governor of Nevada",
+   "url": "https://gov.nv.gov/",
+   "purpose": "Official Nevada source for governor legislature discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "governor_legislature",
+   "verification_level": "human_verified",
+   "as_of": "2026-12-25",
+   "notes": "Tribal: State departments/tribal liaisons list on leg.state.nv.us; Nevada Indian Commission. Listed/connected only; not proof of verified facilities, coverage, or eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/32.json (as_of 2026-12-25).",
+   "id": "pkg-nv-office-of-the-governor-of-nevada"
+  },
+  {
+   "name": "Open Nevada (transparent government)",
+   "url": "https://open.nv.gov/",
+   "purpose": "Official Nevada source for open data discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "open_data",
+   "verification_level": "human_verified",
+   "as_of": "2026-12-25",
+   "notes": "Transparency hub, not a general dataset catalog. Listed/connected only; not proof of verified facilities, coverage, or eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/32.json (as_of 2026-12-25).",
+   "id": "pkg-nv-open-nevada-transparent-government"
+  },
+  {
+   "name": "The Center for Nonprofit Business",
+   "url": "https://www.thecnb.org/",
+   "purpose": "nonprofit association discovery for Nevada. Source identity only; not verified facilities, coverage, or eligibility.",
+   "source_type": "nonprofit_edu",
+   "category": "nonprofit_association",
+   "verification_level": "listed",
+   "as_of": "2026-12-25",
+   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified. Reused deduped from live registry nonprofit-edu/32.json (as_of 2026-12-25).",
+   "id": "pkg-nv-the-center-for-nonprofit-business"
+  },
+  {
+   "name": "University of Nevada, Reno Extension",
+   "url": "https://extension.unr.edu/",
+   "purpose": "extension discovery for Nevada. Source identity only; not verified facilities, coverage, or eligibility.",
+   "source_type": "nonprofit_edu",
+   "category": "extension",
+   "verification_level": "listed",
+   "as_of": "2026-12-25",
+   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass. Reused deduped from live registry nonprofit-edu/32.json (as_of 2026-12-25).",
+   "id": "pkg-nv-university-of-nevada-reno-extension"
+  },
+  {
+   "name": "University of Nevada, Reno",
+   "url": "https://www.unr.edu/",
+   "purpose": "university grants discovery for Nevada. Source identity only; not verified facilities, coverage, or eligibility.",
+   "source_type": "nonprofit_edu",
+   "category": "university_grants",
+   "verification_level": "listed",
+   "as_of": "2026-12-25",
+   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted. Reused deduped from live registry nonprofit-edu/32.json (as_of 2026-12-25).",
+   "id": "pkg-nv-university-of-nevada-reno"
+  },
+  {
+   "name": "Community Foundation of Northern Nevada — Request for Proposals",
+   "url": "https://nevadafund.org/nonprofits/request-proposals",
+   "category": "community_foundation",
+   "purpose": "Community foundation grant proposal discovery (northern Nevada); confirm current opportunities on official page.",
+   "source_type": "nonprofit_edu",
+   "verification_level": "human_verified",
+   "notes": "Opened official nevadafund.org page 2026-12-25; identity/category only. No deadlines/amounts copied.",
+   "as_of": "2026-12-25",
+   "id": "pkg-nv-community-foundation-of-northern-nevada-request-for-proposals"
+  },
+  {
+   "name": "United Way of Southern Nevada — Community Impact Grants",
+   "url": "https://uwsn.org/uwsn-community-impact-grants/",
+   "category": "united_way",
+   "purpose": "United Way grant discovery for Southern Nevada; confirm scope and cycles on official page.",
+   "source_type": "nonprofit_edu",
+   "verification_level": "human_verified",
+   "notes": "Opened official uwsn.org page 2026-12-25; identity/category only.",
+   "as_of": "2026-12-25",
+   "id": "pkg-nv-united-way-of-southern-nevada-community-impact-grants"
+  },
+  {
+   "name": "USDA Rural Development — Community Facilities",
+   "url": "https://www.rd.usda.gov/programs-services/community-facilities/community-facilities-direct-loan-grant-program",
+   "purpose": "Federal loans/grants for essential community facilities in rural areas.",
+   "source_type": "federal_primary",
+   "category": "federal_grants",
+   "verification_level": "listed",
+   "notes": "Template baseline from complete HI package; not re-opened this pass.",
+   "id": "pkg-nv-usda-rural-development-community-facilities",
+   "as_of": "2026-12-25"
+  },
+  {
+   "name": "Grants.gov",
+   "url": "https://www.grants.gov/",
+   "purpose": "Official federal opportunity search.",
+   "source_type": "federal_primary",
+   "category": "federal_grants",
+   "verification_level": "listed",
+   "notes": "Template baseline from complete HI package; not re-opened this pass.",
+   "id": "pkg-nv-grants-gov",
+   "as_of": "2026-12-25"
+  },
+  {
+   "name": "988 Suicide & Crisis Lifeline",
+   "url": "https://988lifeline.org/",
+   "purpose": "24/7 free confidential support.",
+   "source_type": "federal_resource",
+   "category": "crisis",
+   "verification_level": "listed",
+   "notes": "Template baseline from complete HI package; not re-opened this pass.",
+   "id": "pkg-nv-988-suicide-crisis-lifeline",
+   "as_of": "2026-12-25"
+  },
+  {
+   "name": "United Way 211 National Locator",
+   "url": "https://www.211.org/",
+   "purpose": "National entry to find local 211.",
+   "source_type": "national_resource",
+   "category": "state_211",
+   "verification_level": "listed",
+   "notes": "Template baseline from complete HI package; not re-opened this pass.",
+   "id": "pkg-nv-united-way-211-national-locator",
+   "as_of": "2026-12-25"
+  }
+ ]
+}

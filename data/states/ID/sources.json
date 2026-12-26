@@ -1,0 +1,279 @@
+{
+ "schema": "icare.state_package.sources.v1",
+ "state_code": "ID",
+ "state_fips": "16",
+ "as_of": "2026-12-25",
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "count": 24,
+ "verification_counts": {
+  "connected": 1,
+  "human_verified": 14,
+  "listed": 9
+ },
+ "sources": [
+  {
+   "name": "U.S. Census Bureau TIGERweb — Idaho counties",
+   "url": "https://tigerweb.geo.census.gov/tigerwebmain/Files/bas27/tigerweb_bas27_county_id.html",
+   "purpose": "Official BAS27 GEOIDs for 44 Idaho county-equivalents.",
+   "source_type": "federal_primary",
+   "category": "geography",
+   "verification_level": "connected",
+   "as_of": "2026-11-30",
+   "notes": "BAS27 snapshot as in source-repo state packages; county list cross-checked against live geography registry (2024 Gazetteer) GEOIDs, deduped.",
+   "id": "pkg-id-u-s-census-bureau-tigerweb-idaho-counties"
+  },
+  {
+   "name": "Idaho Office of Emergency Management",
+   "url": "https://ioem.idaho.gov/",
+   "purpose": "Official Idaho source for emergency management discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "emergency_management",
+   "verification_level": "human_verified",
+   "as_of": "2026-12-25",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/16.json (as_of 2026-12-25).",
+   "id": "pkg-id-idaho-office-of-emergency-management"
+  },
+  {
+   "name": "Idaho Housing and Finance Association",
+   "url": "https://www.idahohousing.com/",
+   "purpose": "Official Idaho source for housing community discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "housing_community",
+   "verification_level": "human_verified",
+   "as_of": "2026-12-25",
+   "notes": "NCSHA HFA. Listed/connected only; not proof of verified facilities, coverage, or eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/16.json (as_of 2026-12-25).",
+   "id": "pkg-id-idaho-housing-and-finance-association"
+  },
+  {
+   "name": "Idaho Transportation Department",
+   "url": "https://itd.idaho.gov/",
+   "purpose": "Official Idaho source for transportation discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "transportation",
+   "verification_level": "human_verified",
+   "as_of": "2026-12-25",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/16.json (as_of 2026-12-25).",
+   "id": "pkg-id-idaho-transportation-department"
+  },
+  {
+   "name": "Idaho Department of Environmental Quality",
+   "url": "https://www.deq.idaho.gov/",
+   "purpose": "Official Idaho source for environment water discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "environment_water",
+   "verification_level": "human_verified",
+   "as_of": "2026-12-25",
+   "notes": "ECOS member agency. Listed/connected only; not proof of verified facilities, coverage, or eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/16.json (as_of 2026-12-25).",
+   "id": "pkg-id-idaho-department-of-environmental-quality"
+  },
+  {
+   "name": "Idaho State Department of Agriculture",
+   "url": "https://agri.idaho.gov/",
+   "purpose": "Official Idaho source for agriculture discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "agriculture",
+   "verification_level": "human_verified",
+   "as_of": "2026-12-25",
+   "notes": "NASDA member. Listed/connected only; not proof of verified facilities, coverage, or eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/16.json (as_of 2026-12-25).",
+   "id": "pkg-id-idaho-state-department-of-agriculture"
+  },
+  {
+   "name": "Idaho State Department of Education",
+   "url": "https://www.sde.idaho.gov/",
+   "purpose": "Official Idaho source for education discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "education",
+   "verification_level": "human_verified",
+   "as_of": "2026-12-25",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/16.json (as_of 2026-12-25).",
+   "id": "pkg-id-idaho-state-department-of-education"
+  },
+  {
+   "name": "Idaho Department of Health and Welfare",
+   "url": "https://healthandwelfare.idaho.gov/",
+   "purpose": "Official Idaho source for health human services discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "health_human_services",
+   "verification_level": "human_verified",
+   "as_of": "2026-12-25",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/16.json (as_of 2026-12-25).",
+   "id": "pkg-id-idaho-department-of-health-and-welfare"
+  },
+  {
+   "name": "Idaho Department of Commerce",
+   "url": "https://commerce.idaho.gov/",
+   "purpose": "Official Idaho source for economic development discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "economic_development",
+   "verification_level": "human_verified",
+   "as_of": "2026-12-25",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/16.json (as_of 2026-12-25).",
+   "id": "pkg-id-idaho-department-of-commerce"
+  },
+  {
+   "name": "Idaho Commission for Libraries",
+   "url": "https://libraries.idaho.gov/",
+   "purpose": "Official Idaho source for library archives discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "library_archives",
+   "verification_level": "human_verified",
+   "as_of": "2026-12-25",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/16.json (as_of 2026-12-25).",
+   "id": "pkg-id-idaho-commission-for-libraries"
+  },
+  {
+   "name": "Idaho Governor's Office of Energy and Mineral Resources",
+   "url": "https://oemr.idaho.gov/",
+   "purpose": "Official Idaho source for energy discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "energy",
+   "verification_level": "human_verified",
+   "as_of": "2026-12-25",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/16.json (as_of 2026-12-25).",
+   "id": "pkg-id-idaho-governor-s-office-of-energy-and-mineral-resources"
+  },
+  {
+   "name": "Idaho Office of Broadband",
+   "url": "https://commerce.idaho.gov/broadband/",
+   "purpose": "Official Idaho source for broadband discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "broadband",
+   "verification_level": "human_verified",
+   "as_of": "2026-12-25",
+   "notes": "Dept. of Commerce. Listed/connected only; not proof of verified facilities, coverage, or eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/16.json (as_of 2026-12-25).",
+   "id": "pkg-id-idaho-office-of-broadband"
+  },
+  {
+   "name": "Office of the Governor of Idaho",
+   "url": "https://gov.idaho.gov/",
+   "purpose": "Official Idaho source for governor legislature discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "governor_legislature",
+   "verification_level": "human_verified",
+   "as_of": "2026-12-25",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/16.json (as_of 2026-12-25).",
+   "id": "pkg-id-office-of-the-governor-of-idaho"
+  },
+  {
+   "name": "Idaho Geospatial Office Open Data Hub",
+   "url": "https://gis-idaho.hub.arcgis.com/",
+   "purpose": "Official Idaho source for open data discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "open_data",
+   "verification_level": "listed",
+   "as_of": "2026-12-25",
+   "notes": "Geospatial hub; catalog only. Listed/connected only; not proof of verified facilities, coverage, or eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/16.json (as_of 2026-12-25).",
+   "id": "pkg-id-idaho-geospatial-office-open-data-hub"
+  },
+  {
+   "name": "Idaho Nonprofit Center",
+   "url": "https://www.idahononprofits.org/",
+   "purpose": "nonprofit association discovery for Idaho. Source identity only; not verified facilities, coverage, or eligibility.",
+   "source_type": "nonprofit_edu",
+   "category": "nonprofit_association",
+   "verification_level": "listed",
+   "as_of": "2026-12-25",
+   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified. Reused deduped from live registry nonprofit-edu/16.json (as_of 2026-12-25).",
+   "id": "pkg-id-idaho-nonprofit-center"
+  },
+  {
+   "name": "University of Idaho Extension",
+   "url": "https://www.uidaho.edu/extension",
+   "purpose": "extension discovery for Idaho. Source identity only; not verified facilities, coverage, or eligibility.",
+   "source_type": "nonprofit_edu",
+   "category": "extension",
+   "verification_level": "listed",
+   "as_of": "2026-12-25",
+   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass. Reused deduped from live registry nonprofit-edu/16.json (as_of 2026-12-25).",
+   "id": "pkg-id-university-of-idaho-extension"
+  },
+  {
+   "name": "University of Idaho",
+   "url": "https://www.uidaho.edu/",
+   "purpose": "university grants discovery for Idaho. Source identity only; not verified facilities, coverage, or eligibility.",
+   "source_type": "nonprofit_edu",
+   "category": "university_grants",
+   "verification_level": "listed",
+   "as_of": "2026-12-25",
+   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted. Reused deduped from live registry nonprofit-edu/16.json (as_of 2026-12-25).",
+   "id": "pkg-id-university-of-idaho"
+  },
+  {
+   "name": "United Way of Treasure Valley",
+   "url": "https://unitedwaytv.org/",
+   "purpose": "united way discovery for Idaho. Source identity only; not verified facilities, coverage, or eligibility.",
+   "source_type": "nonprofit_edu",
+   "category": "united_way",
+   "verification_level": "listed",
+   "as_of": "2026-12-25",
+   "notes": "Domain grounded in search result (Boise, capital region). Reused deduped from live registry nonprofit-edu/16.json (as_of 2026-12-25).",
+   "id": "pkg-id-united-way-of-treasure-valley"
+  },
+  {
+   "name": "211 Idaho CareLine (Idaho Department of Health and Welfare)",
+   "url": "https://healthandwelfare.idaho.gov/services-programs/211",
+   "category": "state_211",
+   "purpose": "Dial 211 for free statewide community information and referral. Confirm hours and local coverage on official page.",
+   "source_type": "state_resource",
+   "verification_level": "human_verified",
+   "notes": "Opened official healthandwelfare.idaho.gov page 2026-12-25; identity/category only.",
+   "as_of": "2026-12-25",
+   "id": "pkg-id-211-idaho-careline-idaho-department-of-health-and-welfare"
+  },
+  {
+   "name": "Idaho Community Foundation — Forever Idaho Funds",
+   "url": "https://www.idahocf.org/forever-idaho-funds",
+   "category": "community_foundation",
+   "purpose": "Statewide community foundation grant discovery; confirm current cycles and eligibility on official page.",
+   "source_type": "nonprofit_edu",
+   "verification_level": "human_verified",
+   "notes": "Opened official idahocf.org page 2026-12-25; identity/category only. No deadlines/amounts copied.",
+   "as_of": "2026-12-25",
+   "id": "pkg-id-idaho-community-foundation-forever-idaho-funds"
+  },
+  {
+   "name": "USDA Rural Development — Community Facilities",
+   "url": "https://www.rd.usda.gov/programs-services/community-facilities/community-facilities-direct-loan-grant-program",
+   "purpose": "Federal loans/grants for essential community facilities in rural areas.",
+   "source_type": "federal_primary",
+   "category": "federal_grants",
+   "verification_level": "listed",
+   "notes": "Template baseline from complete HI package; not re-opened this pass.",
+   "id": "pkg-id-usda-rural-development-community-facilities",
+   "as_of": "2026-12-25"
+  },
+  {
+   "name": "Grants.gov",
+   "url": "https://www.grants.gov/",
+   "purpose": "Official federal opportunity search.",
+   "source_type": "federal_primary",
+   "category": "federal_grants",
+   "verification_level": "listed",
+   "notes": "Template baseline from complete HI package; not re-opened this pass.",
+   "id": "pkg-id-grants-gov",
+   "as_of": "2026-12-25"
+  },
+  {
+   "name": "988 Suicide & Crisis Lifeline",
+   "url": "https://988lifeline.org/",
+   "purpose": "24/7 free confidential support.",
+   "source_type": "federal_resource",
+   "category": "crisis",
+   "verification_level": "listed",
+   "notes": "Template baseline from complete HI package; not re-opened this pass.",
+   "id": "pkg-id-988-suicide-crisis-lifeline",
+   "as_of": "2026-12-25"
+  },
+  {
+   "name": "United Way 211 National Locator",
+   "url": "https://www.211.org/",
+   "purpose": "National entry to find local 211.",
+   "source_type": "national_resource",
+   "category": "state_211",
+   "verification_level": "listed",
+   "notes": "Template baseline from complete HI package; not re-opened this pass.",
+   "id": "pkg-id-united-way-211-national-locator",
+   "as_of": "2026-12-25"
+  }
+ ]
+}

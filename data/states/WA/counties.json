@@ -1,0 +1,245 @@
+{
+ "schema": "icare.state_package.counties.v1",
+ "state_code": "WA",
+ "state_fips": "53",
+ "as_of": "2026-12-25",
+ "source": "U.S. Census Bureau BAS27 / 2024 Gazetteer cross-checked",
+ "count": 39,
+ "disclaimer": "Geography/routing only; county type match is never grant eligibility.",
+ "counties": [
+  {
+   "geoid": "53001",
+   "state_fips": "53",
+   "county_fips": "001",
+   "name": "Adams County"
+  },
+  {
+   "geoid": "53003",
+   "state_fips": "53",
+   "county_fips": "003",
+   "name": "Asotin County"
+  },
+  {
+   "geoid": "53005",
+   "state_fips": "53",
+   "county_fips": "005",
+   "name": "Benton County"
+  },
+  {
+   "geoid": "53007",
+   "state_fips": "53",
+   "county_fips": "007",
+   "name": "Chelan County"
+  },
+  {
+   "geoid": "53009",
+   "state_fips": "53",
+   "county_fips": "009",
+   "name": "Clallam County"
+  },
+  {
+   "geoid": "53011",
+   "state_fips": "53",
+   "county_fips": "011",
+   "name": "Clark County"
+  },
+  {
+   "geoid": "53013",
+   "state_fips": "53",
+   "county_fips": "013",
+   "name": "Columbia County"
+  },
+  {
+   "geoid": "53015",
+   "state_fips": "53",
+   "county_fips": "015",
+   "name": "Cowlitz County"
+  },
+  {
+   "geoid": "53017",
+   "state_fips": "53",
+   "county_fips": "017",
+   "name": "Douglas County"
+  },
+  {
+   "geoid": "53019",
+   "state_fips": "53",
+   "county_fips": "019",
+   "name": "Ferry County"
+  },
+  {
+   "geoid": "53021",
+   "state_fips": "53",
+   "county_fips": "021",
+   "name": "Franklin County"
+  },
+  {
+   "geoid": "53023",
+   "state_fips": "53",
+   "county_fips": "023",
+   "name": "Garfield County"
+  },
+  {
+   "geoid": "53025",
+   "state_fips": "53",
+   "county_fips": "025",
+   "name": "Grant County"
+  },
+  {
+   "geoid": "53027",
+   "state_fips": "53",
+   "county_fips": "027",
+   "name": "Grays Harbor County"
+  },
+  {
+   "geoid": "53029",
+   "state_fips": "53",
+   "county_fips": "029",
+   "name": "Island County"
+  },
+  {
+   "geoid": "53031",
+   "state_fips": "53",
+   "county_fips": "031",
+   "name": "Jefferson County"
+  },
+  {
+   "geoid": "53033",
+   "state_fips": "53",
+   "county_fips": "033",
+   "name": "King County"
+  },
+  {
+   "geoid": "53035",
+   "state_fips": "53",
+   "county_fips": "035",
+   "name": "Kitsap County"
+  },
+  {
+   "geoid": "53037",
+   "state_fips": "53",
+   "county_fips": "037",
+   "name": "Kittitas County"
+  },
+  {
+   "geoid": "53039",
+   "state_fips": "53",
+   "county_fips": "039",
+   "name": "Klickitat County"
+  },
+  {
+   "geoid": "53041",
+   "state_fips": "53",
+   "county_fips": "041",
+   "name": "Lewis County"
+  },
+  {
+   "geoid": "53043",
+   "state_fips": "53",
+   "county_fips": "043",
+   "name": "Lincoln County"
+  },
+  {
+   "geoid": "53045",
+   "state_fips": "53",
+   "county_fips": "045",
+   "name": "Mason County"
+  },
+  {
+   "geoid": "53047",
+   "state_fips": "53",
+   "county_fips": "047",
+   "name": "Okanogan County"
+  },
+  {
+   "geoid": "53049",
+   "state_fips": "53",
+   "county_fips": "049",
+   "name": "Pacific County"
+  },
+  {
+   "geoid": "53051",
+   "state_fips": "53",
+   "county_fips": "051",
+   "name": "Pend Oreille County"
+  },
+  {
+   "geoid": "53053",
+   "state_fips": "53",
+   "county_fips": "053",
+   "name": "Pierce County"
+  },
+  {
+   "geoid": "53055",
+   "state_fips": "53",
+   "county_fips": "055",
+   "name": "San Juan County"
+  },
+  {
+   "geoid": "53057",
+   "state_fips": "53",
+   "county_fips": "057",
+   "name": "Skagit County"
+  },
+  {
+   "geoid": "53059",
+   "state_fips": "53",
+   "county_fips": "059",
+   "name": "Skamania County"
+  },
+  {
+   "geoid": "53061",
+   "state_fips": "53",
+   "county_fips": "061",
+   "name": "Snohomish County"
+  },
+  {
+   "geoid": "53063",
+   "state_fips": "53",
+   "county_fips": "063",
+   "name": "Spokane County"
+  },
+  {
+   "geoid": "53065",
+   "state_fips": "53",
+   "county_fips": "065",
+   "name": "Stevens County"
+  },
+  {
+   "geoid": "53067",
+   "state_fips": "53",
+   "county_fips": "067",
+   "name": "Thurston County"
+  },
+  {
+   "geoid": "53069",
+   "state_fips": "53",
+   "county_fips": "069",
+   "name": "Wahkiakum County"
+  },
+  {
+   "geoid": "53071",
+   "state_fips": "53",
+   "county_fips": "071",
+   "name": "Walla Walla County"
+  },
+  {
+   "geoid": "53073",
+   "state_fips": "53",
+   "county_fips": "073",
+   "name": "Whatcom County"
+  },
+  {
+   "geoid": "53075",
+   "state_fips": "53",
+   "county_fips": "075",
+   "name": "Whitman County"
+  },
+  {
+   "geoid": "53077",
+   "state_fips": "53",
+   "county_fips": "077",
+   "name": "Yakima County"
+  }
+ ]
+}

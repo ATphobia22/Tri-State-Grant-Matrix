@@ -1,0 +1,275 @@
+{
+ "schema": "icare.state_package.counties.v1",
+ "state_code": "ID",
+ "state_fips": "16",
+ "as_of": "2026-12-25",
+ "source": "U.S. Census Bureau BAS27 / 2024 Gazetteer cross-checked",
+ "count": 44,
+ "disclaimer": "Geography/routing only; county type match is never grant eligibility.",
+ "counties": [
+  {
+   "geoid": "16001",
+   "state_fips": "16",
+   "county_fips": "001",
+   "name": "Ada County"
+  },
+  {
+   "geoid": "16003",
+   "state_fips": "16",
+   "county_fips": "003",
+   "name": "Adams County"
+  },
+  {
+   "geoid": "16005",
+   "state_fips": "16",
+   "county_fips": "005",
+   "name": "Bannock County"
+  },
+  {
+   "geoid": "16007",
+   "state_fips": "16",
+   "county_fips": "007",
+   "name": "Bear Lake County"
+  },
+  {
+   "geoid": "16009",
+   "state_fips": "16",
+   "county_fips": "009",
+   "name": "Benewah County"
+  },
+  {
+   "geoid": "16011",
+   "state_fips": "16",
+   "county_fips": "011",
+   "name": "Bingham County"
+  },
+  {
+   "geoid": "16013",
+   "state_fips": "16",
+   "county_fips": "013",
+   "name": "Blaine County"
+  },
+  {
+   "geoid": "16015",
+   "state_fips": "16",
+   "county_fips": "015",
+   "name": "Boise County"
+  },
+  {
+   "geoid": "16017",
+   "state_fips": "16",
+   "county_fips": "017",
+   "name": "Bonner County"
+  },
+  {
+   "geoid": "16019",
+   "state_fips": "16",
+   "county_fips": "019",
+   "name": "Bonneville County"
+  },
+  {
+   "geoid": "16021",
+   "state_fips": "16",
+   "county_fips": "021",
+   "name": "Boundary County"
+  },
+  {
+   "geoid": "16023",
+   "state_fips": "16",
+   "county_fips": "023",
+   "name": "Butte County"
+  },
+  {
+   "geoid": "16025",
+   "state_fips": "16",
+   "county_fips": "025",
+   "name": "Camas County"
+  },
+  {
+   "geoid": "16027",
+   "state_fips": "16",
+   "county_fips": "027",
+   "name": "Canyon County"
+  },
+  {
+   "geoid": "16029",
+   "state_fips": "16",
+   "county_fips": "029",
+   "name": "Caribou County"
+  },
+  {
+   "geoid": "16031",
+   "state_fips": "16",
+   "county_fips": "031",
+   "name": "Cassia County"
+  },
+  {
+   "geoid": "16033",
+   "state_fips": "16",
+   "county_fips": "033",
+   "name": "Clark County"
+  },
+  {
+   "geoid": "16035",
+   "state_fips": "16",
+   "county_fips": "035",
+   "name": "Clearwater County"
+  },
+  {
+   "geoid": "16037",
+   "state_fips": "16",
+   "county_fips": "037",
+   "name": "Custer County"
+  },
+  {
+   "geoid": "16039",
+   "state_fips": "16",
+   "county_fips": "039",
+   "name": "Elmore County"
+  },
+  {
+   "geoid": "16041",
+   "state_fips": "16",
+   "county_fips": "041",
+   "name": "Franklin County"
+  },
+  {
+   "geoid": "16043",
+   "state_fips": "16",
+   "county_fips": "043",
+   "name": "Fremont County"
+  },
+  {
+   "geoid": "16045",
+   "state_fips": "16",
+   "county_fips": "045",
+   "name": "Gem County"
+  },
+  {
+   "geoid": "16047",
+   "state_fips": "16",
+   "county_fips": "047",
+   "name": "Gooding County"
+  },
+  {
+   "geoid": "16049",
+   "state_fips": "16",
+   "county_fips": "049",
+   "name": "Idaho County"
+  },
+  {
+   "geoid": "16051",
+   "state_fips": "16",
+   "county_fips": "051",
+   "name": "Jefferson County"
+  },
+  {
+   "geoid": "16053",
+   "state_fips": "16",
+   "county_fips": "053",
+   "name": "Jerome County"
+  },
+  {
+   "geoid": "16055",
+   "state_fips": "16",
+   "county_fips": "055",
+   "name": "Kootenai County"
+  },
+  {
+   "geoid": "16057",
+   "state_fips": "16",
+   "county_fips": "057",
+   "name": "Latah County"
+  },
+  {
+   "geoid": "16059",
+   "state_fips": "16",
+   "county_fips": "059",
+   "name": "Lemhi County"
+  },
+  {
+   "geoid": "16061",
+   "state_fips": "16",
+   "county_fips": "061",
+   "name": "Lewis County"
+  },
+  {
+   "geoid": "16063",
+   "state_fips": "16",
+   "county_fips": "063",
+   "name": "Lincoln County"
+  },
+  {
+   "geoid": "16065",
+   "state_fips": "16",
+   "county_fips": "065",
+   "name": "Madison County"
+  },
+  {
+   "geoid": "16067",
+   "state_fips": "16",
+   "county_fips": "067",
+   "name": "Minidoka County"
+  },
+  {
+   "geoid": "16069",
+   "state_fips": "16",
+   "county_fips": "069",
+   "name": "Nez Perce County"
+  },
+  {
+   "geoid": "16071",
+   "state_fips": "16",
+   "county_fips": "071",
+   "name": "Oneida County"
+  },
+  {
+   "geoid": "16073",
+   "state_fips": "16",
+   "county_fips": "073",
+   "name": "Owyhee County"
+  },
+  {
+   "geoid": "16075",
+   "state_fips": "16",
+   "county_fips": "075",
+   "name": "Payette County"
+  },
+  {
+   "geoid": "16077",
+   "state_fips": "16",
+   "county_fips": "077",
+   "name": "Power County"
+  },
+  {
+   "geoid": "16079",
+   "state_fips": "16",
+   "county_fips": "079",
+   "name": "Shoshone County"
+  },
+  {
+   "geoid": "16081",
+   "state_fips": "16",
+   "county_fips": "081",
+   "name": "Teton County"
+  },
+  {
+   "geoid": "16083",
+   "state_fips": "16",
+   "county_fips": "083",
+   "name": "Twin Falls County"
+  },
+  {
+   "geoid": "16085",
+   "state_fips": "16",
+   "county_fips": "085",
+   "name": "Valley County"
+  },
+  {
+   "geoid": "16087",
+   "state_fips": "16",
+   "county_fips": "087",
+   "name": "Washington County"
+  }
+ ]
+}

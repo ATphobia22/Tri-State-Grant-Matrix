@@ -1,0 +1,35 @@
+{
+ "schema": "icare.state_package.counties.v1",
+ "state_code": "DC",
+ "state_fips": "11",
+ "as_of": "2026-12-25",
+ "source": {
+  "name": "U.S. Census Bureau 2024 Gazetteer Files",
+  "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/2024_Gaz_counties_national.zip",
+  "vintage": 2024,
+  "provenance": "OBSERVED",
+  "derived_fields": "parent_geoid / state_geoid / county_geoid are DERIVED by parsing the GEOID; all other fields are copied from the source file."
+ },
+ "count": 1,
+ "disclaimer": "Geography/routing only; county type match is never grant eligibility.",
+ "counties": [
+  {
+   "id": "county:11001",
+   "geoid": "11001",
+   "fips": "001",
+   "type": "county_equivalent",
+   "state_geoid": "11",
+   "county_geoid": "11001",
+   "parent_geoid": "11",
+   "name": "District of Columbia",
+   "usps": "DC",
+   "ansi_code": "01702382",
+   "land_area_sqmi": 61.126,
+   "water_area_sqmi": 7.224,
+   "lat": 38.904247,
+   "lon": -77.016517,
+   "provenance": "OBSERVED",
+   "review_state": "unreviewed"
+  }
+ ]
+}

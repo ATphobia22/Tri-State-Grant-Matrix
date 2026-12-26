@@ -1,0 +1,290 @@
+{
+ "schema": "icare.state_package.sources.v1",
+ "state_code": "AZ",
+ "state_fips": "04",
+ "as_of": "2026-12-25",
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "count": 25,
+ "verification_counts": {
+  "connected": 1,
+  "listed": 12,
+  "human_verified": 12
+ },
+ "sources": [
+  {
+   "name": "U.S. Census Bureau TIGERweb — Arizona counties",
+   "url": "https://tigerweb.geo.census.gov/tigerwebmain/Files/bas27/tigerweb_bas27_county_az.html",
+   "purpose": "Official BAS27 GEOIDs for 15 Arizona county-equivalents.",
+   "source_type": "federal_primary",
+   "category": "geography",
+   "verification_level": "connected",
+   "as_of": "2026-11-30",
+   "notes": "BAS27 snapshot as in source-repo state packages; county list cross-checked against live geography registry (2024 Gazetteer) GEOIDs, deduped.",
+   "id": "pkg-az-u-s-census-bureau-tigerweb-arizona-counties"
+  },
+  {
+   "name": "Arizona 211",
+   "url": "https://211arizona.org/",
+   "purpose": "Dial 211 for community resources. Free confidential referral. Confirm local coverage.",
+   "source_type": "state_resource",
+   "category": "state_211",
+   "verification_level": "listed",
+   "notes": "Carried from source-repo state package; not re-opened this pass, so listed not human_verified.",
+   "id": "pkg-az-arizona-211",
+   "as_of": "2026-12-25"
+  },
+  {
+   "name": "Arizona Governor's OSPB Grants and Federal Resources",
+   "url": "https://ospb.az.gov/grants-reporting",
+   "purpose": "Official Arizona source for grants spoc discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "grants_spoc",
+   "verification_level": "human_verified",
+   "as_of": "2026-12-25",
+   "notes": "OMB July 2026 SPOC list: OSPB, Office of the Governor. Listed/connected only; not proof of verified facilities, coverage, or eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/04.json (as_of 2026-12-25).",
+   "id": "pkg-az-arizona-governor-s-ospb-grants-and-federal-resources"
+  },
+  {
+   "name": "Arizona Dept. of Emergency and Military Affairs",
+   "url": "https://dema.az.gov/",
+   "purpose": "Official Arizona source for emergency management discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "emergency_management",
+   "verification_level": "listed",
+   "as_of": "2026-12-25",
+   "notes": "Tribal relations page on dema.az.gov. Listed/connected only; not proof of verified facilities, coverage, or eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/04.json (as_of 2026-12-25).",
+   "id": "pkg-az-arizona-dept-of-emergency-and-military-affairs"
+  },
+  {
+   "name": "Arizona Department of Housing",
+   "url": "https://housing.az.gov/",
+   "purpose": "Official Arizona source for housing community discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "housing_community",
+   "verification_level": "listed",
+   "as_of": "2026-12-25",
+   "notes": "NCSHA lists ADOH as HFA. Listed/connected only; not proof of verified facilities, coverage, or eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/04.json (as_of 2026-12-25).",
+   "id": "pkg-az-arizona-department-of-housing"
+  },
+  {
+   "name": "Arizona Department of Transportation",
+   "url": "https://azdot.gov/",
+   "purpose": "Official Arizona source for transportation discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "transportation",
+   "verification_level": "listed",
+   "as_of": "2026-12-25",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/04.json (as_of 2026-12-25).",
+   "id": "pkg-az-arizona-department-of-transportation"
+  },
+  {
+   "name": "Arizona Department of Environmental Quality",
+   "url": "https://www.azdeq.gov/",
+   "purpose": "Official Arizona source for environment water discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "environment_water",
+   "verification_level": "listed",
+   "as_of": "2026-12-25",
+   "notes": "ECOS member agency. Listed/connected only; not proof of verified facilities, coverage, or eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/04.json (as_of 2026-12-25).",
+   "id": "pkg-az-arizona-department-of-environmental-quality"
+  },
+  {
+   "name": "Arizona Department of Agriculture",
+   "url": "https://agriculture.az.gov/",
+   "purpose": "Official Arizona source for agriculture discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "agriculture",
+   "verification_level": "human_verified",
+   "as_of": "2026-12-25",
+   "notes": "NASDA member. Listed/connected only; not proof of verified facilities, coverage, or eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/04.json (as_of 2026-12-25).",
+   "id": "pkg-az-arizona-department-of-agriculture"
+  },
+  {
+   "name": "Arizona Department of Education",
+   "url": "https://www.azed.gov/",
+   "purpose": "Official Arizona source for education discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "education",
+   "verification_level": "human_verified",
+   "as_of": "2026-12-25",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/04.json (as_of 2026-12-25).",
+   "id": "pkg-az-arizona-department-of-education"
+  },
+  {
+   "name": "Arizona Department of Health Services",
+   "url": "https://www.azdhs.gov/",
+   "purpose": "Official Arizona source for health human services discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "health_human_services",
+   "verification_level": "human_verified",
+   "as_of": "2026-12-25",
+   "notes": "DES administers many human-services programs. Listed/connected only; not proof of verified facilities, coverage, or eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/04.json (as_of 2026-12-25).",
+   "id": "pkg-az-arizona-department-of-health-services"
+  },
+  {
+   "name": "Arizona Commerce Authority",
+   "url": "https://www.azcommerce.com/",
+   "purpose": "Official Arizona source for economic development discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "economic_development",
+   "verification_level": "human_verified",
+   "as_of": "2026-12-25",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/04.json (as_of 2026-12-25).",
+   "id": "pkg-az-arizona-commerce-authority"
+  },
+  {
+   "name": "Arizona State Library, Archives and Public Records",
+   "url": "https://azlibrary.gov/",
+   "purpose": "Official Arizona source for library archives discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "library_archives",
+   "verification_level": "human_verified",
+   "as_of": "2026-12-25",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/04.json (as_of 2026-12-25).",
+   "id": "pkg-az-arizona-state-library-archives-and-public-records"
+  },
+  {
+   "name": "Arizona State Broadband Office (ConnectAllAZ)",
+   "url": "https://www.azcommerce.com/broadband/about/",
+   "purpose": "Official Arizona source for broadband discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "broadband",
+   "verification_level": "human_verified",
+   "as_of": "2026-12-25",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/04.json (as_of 2026-12-25).",
+   "id": "pkg-az-arizona-state-broadband-office-connectallaz"
+  },
+  {
+   "name": "Office of the Arizona Governor",
+   "url": "https://azgovernor.gov/",
+   "purpose": "Official Arizona source for governor legislature discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "governor_legislature",
+   "verification_level": "human_verified",
+   "as_of": "2026-12-25",
+   "notes": "Tribal: Governor's Office on Tribal Relations (gotr.azgovernor.gov) found in search. Listed/connected only; not proof of verified facilities, coverage, or eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/04.json (as_of 2026-12-25).",
+   "id": "pkg-az-office-of-the-arizona-governor"
+  },
+  {
+   "name": "AZ Impact for Good",
+   "url": "https://www.azimpactforgood.org/",
+   "purpose": "nonprofit association discovery for Arizona. Source identity only; not verified facilities, coverage, or eligibility.",
+   "source_type": "nonprofit_edu",
+   "category": "nonprofit_association",
+   "verification_level": "listed",
+   "as_of": "2026-12-25",
+   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified. Reused deduped from live registry nonprofit-edu/04.json (as_of 2026-12-25).",
+   "id": "pkg-az-az-impact-for-good"
+  },
+  {
+   "name": "University of Arizona Cooperative Extension",
+   "url": "https://extension.arizona.edu/",
+   "purpose": "extension discovery for Arizona. Source identity only; not verified facilities, coverage, or eligibility.",
+   "source_type": "nonprofit_edu",
+   "category": "extension",
+   "verification_level": "listed",
+   "as_of": "2026-12-25",
+   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass. Reused deduped from live registry nonprofit-edu/04.json (as_of 2026-12-25).",
+   "id": "pkg-az-university-of-arizona-cooperative-extension"
+  },
+  {
+   "name": "University of Arizona",
+   "url": "https://www.arizona.edu/",
+   "purpose": "university grants discovery for Arizona. Source identity only; not verified facilities, coverage, or eligibility.",
+   "source_type": "nonprofit_edu",
+   "category": "university_grants",
+   "verification_level": "listed",
+   "as_of": "2026-12-25",
+   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted. Reused deduped from live registry nonprofit-edu/04.json (as_of 2026-12-25).",
+   "id": "pkg-az-university-of-arizona"
+  },
+  {
+   "name": "Arizona Governor's Office of Resiliency — Efficiency Arizona",
+   "url": "https://resilient.az.gov/resiliency-programs/energy-programs/energy-affordability/efficiency-arizona",
+   "category": "energy",
+   "purpose": "Official state energy-affordability / home energy rebate program discovery.",
+   "source_type": "state_official",
+   "verification_level": "human_verified",
+   "notes": "Opened official resilient.az.gov page 2026-12-25; identity/category only. Registry had energy UNAVAILABLE (no standalone energy office); this is the Governor's Office of Resiliency energy program, not a standalone energy office.",
+   "as_of": "2026-12-25",
+   "id": "pkg-az-arizona-governor-s-office-of-resiliency-efficiency-arizona"
+  },
+  {
+   "name": "Arizona Geographic Information Council — Data & Application Resources (AZGEO Clearinghouse)",
+   "url": "https://agic.az.gov/resources/data-application-resources",
+   "category": "open_data",
+   "purpose": "Official Arizona geospatial data resources, including AZGEO Clearinghouse catalog of GIS data from state and local agencies.",
+   "source_type": "state_official",
+   "verification_level": "human_verified",
+   "notes": "Opened official agic.az.gov page 2026-12-25; identity/category only. Geospatial/open-data resources; no single general-purpose statewide open-data portal was verified.",
+   "as_of": "2026-12-25",
+   "id": "pkg-az-arizona-geographic-information-council-data-application-resources-azgeo-clearing"
+  },
+  {
+   "name": "Arizona Community Foundation — Grant Opportunities",
+   "url": "https://www.azfoundation.org/nonprofits/grant-opportunities/",
+   "category": "community_foundation",
+   "purpose": "Statewide community foundation competitive grant opportunities discovery.",
+   "source_type": "nonprofit_edu",
+   "verification_level": "human_verified",
+   "notes": "Opened official page 2026-12-25; identity/category only. Replaces registry Council on Foundations locator URL with the foundation's own page.",
+   "as_of": "2026-12-25",
+   "id": "pkg-az-arizona-community-foundation-grant-opportunities"
+  },
+  {
+   "name": "Valley of the Sun United Way — Apply for Grant Funding",
+   "url": "https://vsuw.org/about-us/working-with-united-way/apply-for-grant-funding/",
+   "category": "united_way",
+   "purpose": "United Way grant funding discovery for Maricopa County-serving nonprofits and schools; confirm scope on official page.",
+   "source_type": "nonprofit_edu",
+   "verification_level": "human_verified",
+   "notes": "Opened official page 2026-12-25; identity/category only.",
+   "as_of": "2026-12-25",
+   "id": "pkg-az-valley-of-the-sun-united-way-apply-for-grant-funding"
+  },
+  {
+   "name": "USDA Rural Development — Community Facilities",
+   "url": "https://www.rd.usda.gov/programs-services/community-facilities/community-facilities-direct-loan-grant-program",
+   "purpose": "Federal loans/grants for essential community facilities in rural areas.",
+   "source_type": "federal_primary",
+   "category": "federal_grants",
+   "verification_level": "listed",
+   "notes": "Template baseline from complete HI package; not re-opened this pass.",
+   "id": "pkg-az-usda-rural-development-community-facilities",
+   "as_of": "2026-12-25"
+  },
+  {
+   "name": "Grants.gov",
+   "url": "https://www.grants.gov/",
+   "purpose": "Official federal opportunity search.",
+   "source_type": "federal_primary",
+   "category": "federal_grants",
+   "verification_level": "listed",
+   "notes": "Template baseline from complete HI package; not re-opened this pass.",
+   "id": "pkg-az-grants-gov",
+   "as_of": "2026-12-25"
+  },
+  {
+   "name": "988 Suicide & Crisis Lifeline",
+   "url": "https://988lifeline.org/",
+   "purpose": "24/7 free confidential support.",
+   "source_type": "federal_resource",
+   "category": "crisis",
+   "verification_level": "listed",
+   "notes": "Template baseline from complete HI package; not re-opened this pass.",
+   "id": "pkg-az-988-suicide-crisis-lifeline",
+   "as_of": "2026-12-25"
+  },
+  {
+   "name": "United Way 211 National Locator",
+   "url": "https://www.211.org/",
+   "purpose": "National entry to find local 211.",
+   "source_type": "national_resource",
+   "category": "state_211",
+   "verification_level": "listed",
+   "notes": "Template baseline from complete HI package; not re-opened this pass.",
+   "id": "pkg-az-united-way-211-national-locator",
+   "as_of": "2026-12-25"
+  }
+ ]
+}

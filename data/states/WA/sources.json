@@ -1,0 +1,279 @@
+{
+ "schema": "icare.state_package.sources.v1",
+ "state_code": "WA",
+ "state_fips": "53",
+ "as_of": "2026-12-25",
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "count": 24,
+ "verification_counts": {
+  "connected": 1,
+  "human_verified": 16,
+  "listed": 7
+ },
+ "sources": [
+  {
+   "name": "U.S. Census Bureau TIGERweb — Washington counties",
+   "url": "https://tigerweb.geo.census.gov/tigerwebmain/Files/bas27/tigerweb_bas27_county_wa.html",
+   "purpose": "Official BAS27 GEOIDs for 39 Washington county-equivalents.",
+   "source_type": "federal_primary",
+   "category": "geography",
+   "verification_level": "connected",
+   "as_of": "2026-11-30",
+   "notes": "BAS27 snapshot as in source-repo state packages; county list cross-checked against live geography registry (2024 Gazetteer) GEOIDs, deduped.",
+   "id": "pkg-wa-u-s-census-bureau-tigerweb-washington-counties"
+  },
+  {
+   "name": "Washington Emergency Management Division",
+   "url": "https://mil.wa.gov/",
+   "purpose": "Official Washington source for emergency management discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "emergency_management",
+   "verification_level": "human_verified",
+   "as_of": "2026-12-25",
+   "notes": "State emergency management division under Military Department. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/53.json (as_of 2026-12-25).",
+   "id": "pkg-wa-washington-emergency-management-division"
+  },
+  {
+   "name": "Washington Department of Commerce — Housing Programs",
+   "url": "https://www.commerce.wa.gov/programs/",
+   "purpose": "Official Washington source for housing community discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "housing_community",
+   "verification_level": "human_verified",
+   "as_of": "2026-12-25",
+   "notes": "Commerce programs page covers housing among other programs. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/53.json (as_of 2026-12-25).",
+   "id": "pkg-wa-washington-department-of-commerce-housing-programs"
+  },
+  {
+   "name": "Washington State Department of Transportation (WSDOT)",
+   "url": "https://www.wsdot.wa.gov/",
+   "purpose": "Official Washington source for transportation discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "transportation",
+   "verification_level": "human_verified",
+   "as_of": "2026-12-25",
+   "notes": "Listed/connected source only; not proof of verified facilities, coverage, or program eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/53.json (as_of 2026-12-25).",
+   "id": "pkg-wa-washington-state-department-of-transportation-wsdot"
+  },
+  {
+   "name": "Washington Department of Ecology",
+   "url": "https://ecology.wa.gov/",
+   "purpose": "Official Washington source for environment water discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "environment_water",
+   "verification_level": "human_verified",
+   "as_of": "2026-12-25",
+   "notes": "Environment and water quality. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/53.json (as_of 2026-12-25).",
+   "id": "pkg-wa-washington-department-of-ecology"
+  },
+  {
+   "name": "Washington State Department of Agriculture",
+   "url": "https://agr.wa.gov/",
+   "purpose": "Official Washington source for agriculture discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "agriculture",
+   "verification_level": "human_verified",
+   "as_of": "2026-12-25",
+   "notes": "Listed/connected source only; not proof of verified facilities, coverage, or program eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/53.json (as_of 2026-12-25).",
+   "id": "pkg-wa-washington-state-department-of-agriculture"
+  },
+  {
+   "name": "Office of Superintendent of Public Instruction (OSPI)",
+   "url": "https://ospi.k12.wa.us/",
+   "purpose": "Official Washington source for education discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "education",
+   "verification_level": "human_verified",
+   "as_of": "2026-12-25",
+   "notes": "Domain changed from k12.wa.us per official WA material. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/53.json (as_of 2026-12-25).",
+   "id": "pkg-wa-office-of-superintendent-of-public-instruction-ospi"
+  },
+  {
+   "name": "Washington Department of Social and Health Services (DSHS)",
+   "url": "https://www.dshs.wa.gov/",
+   "purpose": "Official Washington source for health human services discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "health_human_services",
+   "verification_level": "human_verified",
+   "as_of": "2026-12-25",
+   "notes": "Listed/connected source only; not proof of verified facilities, coverage, or program eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/53.json (as_of 2026-12-25).",
+   "id": "pkg-wa-washington-department-of-social-and-health-services-dshs"
+  },
+  {
+   "name": "Washington Department of Commerce",
+   "url": "https://www.commerce.wa.gov/",
+   "purpose": "Official Washington source for economic development discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "economic_development",
+   "verification_level": "human_verified",
+   "as_of": "2026-12-25",
+   "notes": "Economic development, planning, infrastructure, energy, housing, business services. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/53.json (as_of 2026-12-25).",
+   "id": "pkg-wa-washington-department-of-commerce"
+  },
+  {
+   "name": "Washington State Library (Secretary of State)",
+   "url": "https://www.sos.wa.gov/library/",
+   "purpose": "Official Washington source for library archives discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "library_archives",
+   "verification_level": "human_verified",
+   "as_of": "2026-12-25",
+   "notes": "State Library under Secretary of State; archives also under SOS. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/53.json (as_of 2026-12-25).",
+   "id": "pkg-wa-washington-state-library-secretary-of-state"
+  },
+  {
+   "name": "Washington Department of Commerce — Energy Division / State Energy Office",
+   "url": "https://www.commerce.wa.gov/divisions/",
+   "purpose": "Official Washington source for energy discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "energy",
+   "verification_level": "human_verified",
+   "as_of": "2026-12-25",
+   "notes": "Commerce divisions page; Energy Division provides energy grants per search result. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/53.json (as_of 2026-12-25).",
+   "id": "pkg-wa-washington-department-of-commerce-energy-division-state-energy-office"
+  },
+  {
+   "name": "Washington State Broadband Office",
+   "url": "https://broadband.wa.gov/",
+   "purpose": "Official Washington source for broadband discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "broadband",
+   "verification_level": "human_verified",
+   "as_of": "2026-12-25",
+   "notes": "Also Commerce WSBO pages. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/53.json (as_of 2026-12-25).",
+   "id": "pkg-wa-washington-state-broadband-office"
+  },
+  {
+   "name": "Office of the Governor of Washington",
+   "url": "https://governor.wa.gov/",
+   "purpose": "Official Washington source for governor legislature discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "governor_legislature",
+   "verification_level": "human_verified",
+   "as_of": "2026-12-25",
+   "notes": "Legislature at leg.wa.gov. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/53.json (as_of 2026-12-25).",
+   "id": "pkg-wa-office-of-the-governor-of-washington"
+  },
+  {
+   "name": "Data.WA — Washington Open Data Portal",
+   "url": "https://data.wa.gov/",
+   "purpose": "Official Washington source for open data discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
+   "source_type": "state_official",
+   "category": "open_data",
+   "verification_level": "human_verified",
+   "as_of": "2026-12-25",
+   "notes": "WaTech identifies data.wa.gov as general-purpose open data portal. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/53.json (as_of 2026-12-25).",
+   "id": "pkg-wa-data-wa-washington-open-data-portal"
+  },
+  {
+   "name": "Nonprofit Association of Washington",
+   "url": "https://nonprofitwa.org/",
+   "purpose": "nonprofit association discovery for Washington. Source identity only; not verified facilities, coverage, or eligibility.",
+   "source_type": "nonprofit_edu",
+   "category": "nonprofit_association",
+   "verification_level": "listed",
+   "as_of": "2026-12-25",
+   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified. Reused deduped from live registry nonprofit-edu/53.json (as_of 2026-12-25).",
+   "id": "pkg-wa-nonprofit-association-of-washington"
+  },
+  {
+   "name": "Washington State University Extension",
+   "url": "https://extension.wsu.edu/",
+   "purpose": "extension discovery for Washington. Source identity only; not verified facilities, coverage, or eligibility.",
+   "source_type": "nonprofit_edu",
+   "category": "extension",
+   "verification_level": "listed",
+   "as_of": "2026-12-25",
+   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass. Reused deduped from live registry nonprofit-edu/53.json (as_of 2026-12-25).",
+   "id": "pkg-wa-washington-state-university-extension"
+  },
+  {
+   "name": "Washington State University",
+   "url": "https://wsu.edu/",
+   "purpose": "university grants discovery for Washington. Source identity only; not verified facilities, coverage, or eligibility.",
+   "source_type": "nonprofit_edu",
+   "category": "university_grants",
+   "verification_level": "listed",
+   "as_of": "2026-12-25",
+   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted. Reused deduped from live registry nonprofit-edu/53.json (as_of 2026-12-25).",
+   "id": "pkg-wa-washington-state-university"
+  },
+  {
+   "name": "Washington 211",
+   "url": "https://wa211.org/about/",
+   "category": "state_211",
+   "purpose": "Dial 211 for free confidential Washington community resource referral. Confirm coverage on official page.",
+   "source_type": "state_resource",
+   "verification_level": "human_verified",
+   "notes": "Opened official wa211.org page 2026-12-25; identity/category only.",
+   "as_of": "2026-12-25",
+   "id": "pkg-wa-washington-211"
+  },
+  {
+   "name": "Seattle Foundation",
+   "url": "https://www.seattlefoundation.org/blueprint-for-impact/civic-leadership/round-one-grants/",
+   "category": "community_foundation",
+   "purpose": "Community foundation grantmaking discovery (Seattle/King County region); confirm current opportunities on official page.",
+   "source_type": "nonprofit_edu",
+   "verification_level": "human_verified",
+   "notes": "Opened official seattlefoundation.org page 2026-12-25; identity/category only.",
+   "as_of": "2026-12-25",
+   "id": "pkg-wa-seattle-foundation"
+  },
+  {
+   "name": "United Way of King County",
+   "url": "https://www.uwkc.org/get-involved/connect/",
+   "category": "united_way",
+   "purpose": "Regional United Way community investment discovery; confirm service area on official page.",
+   "source_type": "nonprofit_edu",
+   "verification_level": "human_verified",
+   "notes": "Opened official uwkc.org page 2026-12-25; identity/category only.",
+   "as_of": "2026-12-25",
+   "id": "pkg-wa-united-way-of-king-county"
+  },
+  {
+   "name": "USDA Rural Development — Community Facilities",
+   "url": "https://www.rd.usda.gov/programs-services/community-facilities/community-facilities-direct-loan-grant-program",
+   "purpose": "Federal loans/grants for essential community facilities in rural areas.",
+   "source_type": "federal_primary",
+   "category": "federal_grants",
+   "verification_level": "listed",
+   "notes": "Template baseline from complete HI package; not re-opened this pass.",
+   "id": "pkg-wa-usda-rural-development-community-facilities",
+   "as_of": "2026-12-25"
+  },
+  {
+   "name": "Grants.gov",
+   "url": "https://www.grants.gov/",
+   "purpose": "Official federal opportunity search.",
+   "source_type": "federal_primary",
+   "category": "federal_grants",
+   "verification_level": "listed",
+   "notes": "Template baseline from complete HI package; not re-opened this pass.",
+   "id": "pkg-wa-grants-gov",
+   "as_of": "2026-12-25"
+  },
+  {
+   "name": "988 Suicide & Crisis Lifeline",
+   "url": "https://988lifeline.org/",
+   "purpose": "24/7 free confidential support.",
+   "source_type": "federal_resource",
+   "category": "crisis",
+   "verification_level": "listed",
+   "notes": "Template baseline from complete HI package; not re-opened this pass.",
+   "id": "pkg-wa-988-suicide-crisis-lifeline",
+   "as_of": "2026-12-25"
+  },
+  {
+   "name": "United Way 211 National Locator",
+   "url": "https://www.211.org/",
+   "purpose": "National entry to find local 211.",
+   "source_type": "national_resource",
+   "category": "state_211",
+   "verification_level": "listed",
+   "notes": "Template baseline from complete HI package; not re-opened this pass.",
+   "id": "pkg-wa-united-way-211-national-locator",
+   "as_of": "2026-12-25"
+  }
+ ]
+}
