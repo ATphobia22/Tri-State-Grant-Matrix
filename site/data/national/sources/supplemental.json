@@ -1,0 +1,1226 @@
+{
+ "schema": "tristate.sources.supplemental.v1",
+ "as_of": "2026-12-25",
+ "name": "i-CARE GODFirst Edition supplemental portal/service registry",
+ "note": "Portals/services found in repo but not in the 52x14 state grid or federal registry. Listed/connected only; not verified facilities, coverage, or eligibility.",
+ "totals": {
+  "entries": 46,
+  "connected": 31,
+  "listed": 15
+ },
+ "entries": [
+  {
+   "id": "supp-us-bja-ojp-gov",
+   "state": "US",
+   "category": "grants_spoc",
+   "url": "https://bja.ojp.gov/program/jag/overview",
+   "domain": "bja.ojp.gov",
+   "official": true,
+   "verification_level": "connected",
+   "liveness_status": 200,
+   "final_url": "https://bja.ojp.gov/program/jag/overview",
+   "connector": "manual_review",
+   "auth_type": "none",
+   "env_key_name": null,
+   "refresh_hours": 168,
+   "target_tables": [
+    "Beacon",
+    "SourceEvidence"
+   ],
+   "found_in": [
+    "site/data/audit.json",
+    "site/data/catalog.json",
+    "site/data/us-grant-matrix/federal.json"
+   ],
+   "notes": "DOJ BJA JAG program page in curated catalog; no BJA/OJP federal registry entry [state/category: labeled guess from repo context; eligibility/deadlines not assessed]",
+   "discovered_via": "repo inventory 2026-12-25 (all branches/files URL reconcile)",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "supp-us-cops-usdoj-gov",
+   "state": "US",
+   "category": "grants_spoc",
+   "url": "https://cops.usdoj.gov/chp",
+   "domain": "cops.usdoj.gov",
+   "official": true,
+   "verification_level": "listed",
+   "liveness_status": 403,
+   "final_url": "https://cops.usdoj.gov/chp",
+   "connector": "manual_review",
+   "auth_type": "none",
+   "env_key_name": null,
+   "refresh_hours": 168,
+   "target_tables": [
+    "Beacon",
+    "SourceEvidence"
+   ],
+   "found_in": [
+    "site/data/audit.json",
+    "site/data/catalog.json",
+    "site/data/us-grant-matrix/federal.json"
+   ],
+   "notes": "DOJ COPS program page in curated catalog; no COPS registry entry [state/category: labeled guess from repo context; eligibility/deadlines not assessed]",
+   "discovered_via": "repo inventory 2026-12-25 (all branches/files URL reconcile)",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "supp-us-fisheries-noaa-gov",
+   "state": "US",
+   "category": "environment_water",
+   "url": "https://fisheries.noaa.gov/grant/coastal-habitat-restoration-and-resilience-grants",
+   "domain": "fisheries.noaa.gov",
+   "official": true,
+   "verification_level": "connected",
+   "liveness_status": 200,
+   "final_url": "https://www.fisheries.noaa.gov/grant/transformational-habitat-restoration-and-coastal-resilience-grants",
+   "connector": "manual_review",
+   "auth_type": "none",
+   "env_key_name": null,
+   "refresh_hours": 168,
+   "target_tables": [
+    "Beacon",
+    "SourceEvidence"
+   ],
+   "found_in": [
+    "site/data/audit.json",
+    "site/data/catalog.json",
+    "site/data/us-grant-matrix/federal.json"
+   ],
+   "notes": "NOAA Fisheries grants; no NOAA registry entry [state/category: labeled guess from repo context; eligibility/deadlines not assessed]",
+   "discovered_via": "repo inventory 2026-12-25 (all branches/files URL reconcile)",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "supp-us-maritime-dot-gov",
+   "state": "US",
+   "category": "transportation",
+   "url": "https://maritime.dot.gov/PIDPgrants",
+   "domain": "maritime.dot.gov",
+   "official": true,
+   "verification_level": "listed",
+   "liveness_status": 403,
+   "final_url": "https://maritime.dot.gov/PIDPgrants",
+   "connector": "manual_review",
+   "auth_type": "none",
+   "env_key_name": null,
+   "refresh_hours": 168,
+   "target_tables": [
+    "Beacon",
+    "SourceEvidence"
+   ],
+   "found_in": [
+    "site/data/audit.json",
+    "site/data/catalog.json",
+    "site/data/us-grant-matrix/federal.json"
+   ],
+   "notes": "MARAD PIDP; DOT registry entry is department-level, this is distinct modal service [state/category: labeled guess from repo context; eligibility/deadlines not assessed]",
+   "discovered_via": "repo inventory 2026-12-25 (all branches/files URL reconcile)",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "supp-us-railroads-dot-gov",
+   "state": "US",
+   "category": "transportation",
+   "url": "https://railroads.dot.gov/grants-loans/consolidated-rail-infrastructure-and-safety-improvements-crisi-program",
+   "domain": "railroads.dot.gov",
+   "official": true,
+   "verification_level": "listed",
+   "liveness_status": 403,
+   "final_url": "https://railroads.dot.gov/grants-loans/consolidated-rail-infrastructure-and-safety-improvements-crisi-program",
+   "connector": "manual_review",
+   "auth_type": "none",
+   "env_key_name": null,
+   "refresh_hours": 168,
+   "target_tables": [
+    "Beacon",
+    "SourceEvidence"
+   ],
+   "found_in": [
+    "site/data/audit.json",
+    "site/data/catalog.json",
+    "site/data/us-grant-matrix/federal.json"
+   ],
+   "notes": "FRA CRISI; distinct modal service [state/category: labeled guess from repo context; eligibility/deadlines not assessed]",
+   "discovered_via": "repo inventory 2026-12-25 (all branches/files URL reconcile)",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "supp-us-transit-dot-gov",
+   "state": "US",
+   "category": "transportation",
+   "url": "https://transit.dot.gov/funding/grants/enhanced-mobility-seniors-individuals-disabilities-section-5310",
+   "domain": "transit.dot.gov",
+   "official": true,
+   "verification_level": "listed",
+   "liveness_status": 403,
+   "final_url": "https://transit.dot.gov/funding/grants/enhanced-mobility-seniors-individuals-disabilities-section-5310",
+   "connector": "manual_review",
+   "auth_type": "none",
+   "env_key_name": null,
+   "refresh_hours": 168,
+   "target_tables": [
+    "Beacon",
+    "SourceEvidence"
+   ],
+   "found_in": [
+    "site/data/audit.json",
+    "site/data/catalog.json",
+    "site/data/us-grant-matrix/federal.json"
+   ],
+   "notes": "FTA 5310; distinct modal service [state/category: labeled guess from repo context; eligibility/deadlines not assessed]",
+   "discovered_via": "repo inventory 2026-12-25 (all branches/files URL reconcile)",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "supp-us-www-usace-army-mil",
+   "state": "US",
+   "category": "environment_water",
+   "url": "https://www.usace.army.mil/Missions/Civil-Works/Project-Planning/Continuing-Authorities-Program",
+   "domain": "www.usace.army.mil",
+   "official": false,
+   "verification_level": "listed",
+   "liveness_status": 403,
+   "final_url": "https://www.usace.army.mil/Missions/Civil-Works/Project-Planning/Continuing-Authorities-Program",
+   "connector": "manual_review",
+   "auth_type": "none",
+   "env_key_name": null,
+   "refresh_hours": 168,
+   "target_tables": [
+    "Beacon",
+    "SourceEvidence"
+   ],
+   "found_in": [
+    "site/data/audit.json",
+    "site/data/catalog.json",
+    "site/data/us-grant-matrix/federal.json"
+   ],
+   "notes": "USACE Civil Works; no USACE registry entry (audit also holds older URL variant) [state/category: labeled guess from repo context; eligibility/deadlines not assessed]",
+   "discovered_via": "repo inventory 2026-12-25 (all branches/files URL reconcile)",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "supp-us-www-nrcs-usda-gov",
+   "state": "US",
+   "category": "agriculture",
+   "url": "https://www.nrcs.usda.gov/programs-initiatives/eqip-environmental-quality-incentives",
+   "domain": "www.nrcs.usda.gov",
+   "official": true,
+   "verification_level": "listed",
+   "liveness_status": 403,
+   "final_url": "https://www.nrcs.usda.gov/programs-initiatives/eqip-environmental-quality-incentives",
+   "connector": "manual_review",
+   "auth_type": "none",
+   "env_key_name": null,
+   "refresh_hours": 168,
+   "target_tables": [
+    "Beacon",
+    "SourceEvidence"
+   ],
+   "found_in": [
+    "site/data/audit.json",
+    "site/data/catalog.json",
+    "site/data/us-grant-matrix/federal.json"
+   ],
+   "notes": "NRCS EQIP; USDA Rural Development entry does not cover NRCS [state/category: labeled guess from repo context; eligibility/deadlines not assessed]",
+   "discovered_via": "repo inventory 2026-12-25 (all branches/files URL reconcile)",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "supp-us-echo-epa-gov",
+   "state": "US",
+   "category": "environment_water",
+   "url": "https://echo.epa.gov/",
+   "domain": "echo.epa.gov",
+   "official": true,
+   "verification_level": "connected",
+   "liveness_status": 200,
+   "final_url": "https://echo.epa.gov/",
+   "connector": "manual_review",
+   "auth_type": "none",
+   "env_key_name": null,
+   "refresh_hours": 168,
+   "target_tables": [
+    "Beacon",
+    "SourceEvidence"
+   ],
+   "found_in": [
+    "site/data/audit.json",
+    "site/data/catalog.json"
+   ],
+   "notes": "EPA ECHO compliance/data service, distinct from EPA grants entry [state/category: labeled guess from repo context; eligibility/deadlines not assessed]",
+   "discovered_via": "repo inventory 2026-12-25 (all branches/files URL reconcile)",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "supp-us-msc-fema-gov",
+   "state": "US",
+   "category": "emergency_management",
+   "url": "https://msc.fema.gov/portal/home",
+   "domain": "msc.fema.gov",
+   "official": true,
+   "verification_level": "listed",
+   "liveness_status": null,
+   "final_url": null,
+   "connector": "manual_review",
+   "auth_type": "none",
+   "env_key_name": null,
+   "refresh_hours": 168,
+   "target_tables": [
+    "Beacon",
+    "SourceEvidence"
+   ],
+   "found_in": [
+    "site/data/audit.json",
+    "site/data/catalog.json"
+   ],
+   "notes": "FEMA Map Service Center portal, distinct from OpenFEMA/FEMA grants [state/category: labeled guess from repo context; eligibility/deadlines not assessed]",
+   "discovered_via": "repo inventory 2026-12-25 (all branches/files URL reconcile)",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "supp-us-waterdata-usgs-gov",
+   "state": "US",
+   "category": "environment_water",
+   "url": "https://waterdata.usgs.gov/",
+   "domain": "waterdata.usgs.gov",
+   "official": true,
+   "verification_level": "listed",
+   "liveness_status": 403,
+   "final_url": "https://waterdata.usgs.gov/",
+   "connector": "manual_review",
+   "auth_type": "none",
+   "env_key_name": null,
+   "refresh_hours": 168,
+   "target_tables": [
+    "Beacon",
+    "SourceEvidence"
+   ],
+   "found_in": [
+    "site/data/audit.json",
+    "site/data/catalog.json"
+   ],
+   "notes": "USGS water data service; no USGS registry entry [state/category: labeled guess from repo context; eligibility/deadlines not assessed]",
+   "discovered_via": "repo inventory 2026-12-25 (all branches/files URL reconcile)",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "supp-us-eligibility-sc-egov-usda-gov",
+   "state": "US",
+   "category": "agriculture",
+   "url": "https://eligibility.sc.egov.usda.gov/eligibility",
+   "domain": "eligibility.sc.egov.usda.gov",
+   "official": true,
+   "verification_level": "connected",
+   "liveness_status": 200,
+   "final_url": "https://eligibility.sc.egov.usda.gov/eligibility/",
+   "connector": "manual_review",
+   "auth_type": "none",
+   "env_key_name": null,
+   "refresh_hours": 168,
+   "target_tables": [
+    "Beacon",
+    "SourceEvidence"
+   ],
+   "found_in": [
+    "site/data/audit.json",
+    "site/data/catalog.json"
+   ],
+   "notes": "USDA eligibility tool (egov subdomain) [state/category: labeled guess from repo context; eligibility/deadlines not assessed]",
+   "discovered_via": "repo inventory 2026-12-25 (all branches/files URL reconcile)",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "supp-us-simpler-grants-gov",
+   "state": "US",
+   "category": "grants_spoc",
+   "url": "https://simpler.grants.gov/search",
+   "domain": "simpler.grants.gov",
+   "official": true,
+   "verification_level": "connected",
+   "liveness_status": 200,
+   "final_url": "https://simpler.grants.gov/search",
+   "connector": "manual_review",
+   "auth_type": "none",
+   "env_key_name": null,
+   "refresh_hours": 168,
+   "target_tables": [
+    "Beacon",
+    "SourceEvidence"
+   ],
+   "found_in": [
+    "README.md",
+    "site/command-center.js",
+    "site/data/audit.json",
+    "site/data/catalog.json"
+   ],
+   "notes": "Simpler.Grants.gov search service, distinct host from grants.gov entry [state/category: labeled guess from repo context; eligibility/deadlines not assessed]",
+   "discovered_via": "repo inventory 2026-12-25 (all branches/files URL reconcile)",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "supp-us-open-gsa-gov",
+   "state": "US",
+   "category": "open_data",
+   "url": "https://open.gsa.gov/api/opportunities-api",
+   "domain": "open.gsa.gov",
+   "official": true,
+   "verification_level": "connected",
+   "liveness_status": 200,
+   "final_url": "https://open.gsa.gov/api/opportunities-api/",
+   "connector": "generic_rest",
+   "auth_type": "none",
+   "env_key_name": null,
+   "refresh_hours": 168,
+   "target_tables": [
+    "Beacon",
+    "SourceEvidence"
+   ],
+   "found_in": [
+    "docs/enterprise/RESEARCH-SOURCES.md"
+   ],
+   "notes": "SAM.gov Opportunities API docs (open.gsa.gov); SAM entry exists, API service not separately registered [state/category: labeled guess from repo context; eligibility/deadlines not assessed]",
+   "discovered_via": "repo inventory 2026-12-25 (all branches/files URL reconcile)",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "supp-us-www-census-gov",
+   "state": "US",
+   "category": "open_data",
+   "url": "https://www.census.gov/data/developers/guidance/api-user-guide.html",
+   "domain": "www.census.gov",
+   "official": true,
+   "verification_level": "connected",
+   "liveness_status": 200,
+   "final_url": "https://www.census.gov/data/developers/guidance/api-user-guide.html",
+   "connector": "generic_rest",
+   "auth_type": "none",
+   "env_key_name": null,
+   "refresh_hours": 168,
+   "target_tables": [
+    "Beacon",
+    "SourceEvidence"
+   ],
+   "found_in": [
+    "docs/enterprise/RESEARCH-SOURCES.md"
+   ],
+   "notes": "Census API guide; census_tigerweb entry exists, general Census API/www2 gazetteer not separately registered [state/category: labeled guess from repo context; eligibility/deadlines not assessed]",
+   "discovered_via": "repo inventory 2026-12-25 (all branches/files URL reconcile)",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "supp-us-www2-census-gov",
+   "state": "US",
+   "category": "open_data",
+   "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/",
+   "domain": "www2.census.gov",
+   "official": true,
+   "verification_level": "connected",
+   "liveness_status": 200,
+   "final_url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/",
+   "connector": "manual_review",
+   "auth_type": "none",
+   "env_key_name": null,
+   "refresh_hours": 168,
+   "target_tables": [
+    "Beacon",
+    "SourceEvidence"
+   ],
+   "found_in": [
+    "docs/enterprise/RESEARCH-SOURCES.md",
+    "scripts/national/README.md",
+    "site/data/national/manifest.json",
+    "site/data/national/states.json"
+   ],
+   "notes": "Census Gazetteer file service used by national registry builder [state/category: labeled guess from repo context; eligibility/deadlines not assessed]",
+   "discovered_via": "repo inventory 2026-12-25 (all branches/files URL reconcile)",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "supp-us-211-org",
+   "state": "US",
+   "category": "health_human_services",
+   "url": "https://211.org/get-help-0",
+   "domain": "211.org",
+   "official": true,
+   "verification_level": "connected",
+   "liveness_status": 200,
+   "final_url": "https://211.org/get-help-0",
+   "connector": "manual_review",
+   "auth_type": "none",
+   "env_key_name": null,
+   "refresh_hours": 168,
+   "target_tables": [
+    "Beacon",
+    "SourceEvidence"
+   ],
+   "found_in": [
+    "site/dashboard.html"
+   ],
+   "notes": "211 referral service hard-coded in dashboard (non-.gov, human_verified in code) [state/category: labeled guess from repo context; eligibility/deadlines not assessed]",
+   "discovered_via": "repo inventory 2026-12-25 (all branches/files URL reconcile)",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "supp-ga-www-acfb-org",
+   "state": "GA",
+   "category": "health_human_services",
+   "url": "https://www.acfb.org/contact-us/",
+   "domain": "www.acfb.org",
+   "official": true,
+   "verification_level": "connected",
+   "liveness_status": 200,
+   "final_url": "https://www.acfb.org/contact-us/",
+   "connector": "manual_review",
+   "auth_type": "none",
+   "env_key_name": null,
+   "refresh_hours": 168,
+   "target_tables": [
+    "Beacon",
+    "SourceEvidence"
+   ],
+   "found_in": [
+    "site/dashboard.html"
+   ],
+   "notes": "Atlanta Community Food Bank hard-coded in dashboard; nonprofit supplemental, not state portal [state/category: labeled guess from repo context; eligibility/deadlines not assessed]",
+   "discovered_via": "repo inventory 2026-12-25 (all branches/files URL reconcile)",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "supp-il-dnr-illinois-gov",
+   "state": "IL",
+   "category": "environment_water",
+   "url": "https://dnr.illinois.gov/grants.html",
+   "domain": "dnr.illinois.gov",
+   "official": true,
+   "verification_level": "connected",
+   "liveness_status": 200,
+   "final_url": "https://dnr.illinois.gov/grants.html",
+   "connector": "manual_review",
+   "auth_type": "none",
+   "env_key_name": null,
+   "refresh_hours": 168,
+   "target_tables": [
+    "Beacon",
+    "SourceEvidence"
+   ],
+   "found_in": [
+    "site/data/audit.json",
+    "site/data/catalog.json",
+    "site/data/us-grant-matrix/states/17.json"
+   ],
+   "notes": "IL DNR grants; no dnr.illinois.gov registry domain [state/category: labeled guess from repo context; eligibility/deadlines not assessed]",
+   "discovered_via": "repo inventory 2026-12-25 (all branches/files URL reconcile)",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "supp-il-gata-illinois-gov",
+   "state": "IL",
+   "category": "grants_spoc",
+   "url": "https://gata.illinois.gov/grants/csfa.html",
+   "domain": "gata.illinois.gov",
+   "official": true,
+   "verification_level": "connected",
+   "liveness_status": 200,
+   "final_url": "https://gata.illinois.gov/grants/csfa.html",
+   "connector": "manual_review",
+   "auth_type": "none",
+   "env_key_name": null,
+   "refresh_hours": 168,
+   "target_tables": [
+    "Beacon",
+    "SourceEvidence"
+   ],
+   "found_in": [
+    "README.md",
+    "site/data/audit.json",
+    "site/data/catalog.json"
+   ],
+   "notes": "IL GATA/CSFA grant catalog; likely IL grants_spoc service not registered [state/category: labeled guess from repo context; eligibility/deadlines not assessed]",
+   "discovered_via": "repo inventory 2026-12-25 (all branches/files URL reconcile)",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "supp-il-omb-illinois-gov",
+   "state": "IL",
+   "category": "grants_spoc",
+   "url": "https://omb.illinois.gov/public/gata/csfa/OpportunityList.aspx",
+   "domain": "omb.illinois.gov",
+   "official": true,
+   "verification_level": "connected",
+   "liveness_status": 200,
+   "final_url": "https://omb.illinois.gov/public/gata/csfa/OpportunityList.aspx",
+   "connector": "manual_review",
+   "auth_type": "none",
+   "env_key_name": null,
+   "refresh_hours": 168,
+   "target_tables": [
+    "Beacon",
+    "SourceEvidence"
+   ],
+   "found_in": [
+    "site/data/audit.json",
+    "site/data/catalog.json",
+    "site/data/us-grant-matrix/states/17.json"
+   ],
+   "notes": "IL GOMB CSFA opportunity list (REST-like listing page) [state/category: labeled guess from repo context; eligibility/deadlines not assessed]",
+   "discovered_via": "repo inventory 2026-12-25 (all branches/files URL reconcile)",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "supp-il-ready-illinois-gov",
+   "state": "IL",
+   "category": "emergency_management",
+   "url": "https://ready.illinois.gov/",
+   "domain": "ready.illinois.gov",
+   "official": true,
+   "verification_level": "connected",
+   "liveness_status": 200,
+   "final_url": "https://ready.illinois.gov/",
+   "connector": "manual_review",
+   "auth_type": "none",
+   "env_key_name": null,
+   "refresh_hours": 168,
+   "target_tables": [
+    "Beacon",
+    "SourceEvidence"
+   ],
+   "found_in": [
+    "site/data/audit.json",
+    "site/data/catalog.json",
+    "site/data/us-grant-matrix/states/17.json"
+   ],
+   "notes": "IL Ready emergency portal [state/category: labeled guess from repo context; eligibility/deadlines not assessed]",
+   "discovered_via": "repo inventory 2026-12-25 (all branches/files URL reconcile)",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "supp-il-sfm-illinois-gov",
+   "state": "IL",
+   "category": "emergency_management",
+   "url": "https://sfm.illinois.gov/iam/firedepartment/grants-and-loans.html",
+   "domain": "sfm.illinois.gov",
+   "official": true,
+   "verification_level": "connected",
+   "liveness_status": 200,
+   "final_url": "https://sfm.illinois.gov/iam/firedepartment/grants-and-loans.html",
+   "connector": "manual_review",
+   "auth_type": "none",
+   "env_key_name": null,
+   "refresh_hours": 168,
+   "target_tables": [
+    "Beacon",
+    "SourceEvidence"
+   ],
+   "found_in": [
+    "site/data/audit.json",
+    "site/data/catalog.json",
+    "site/data/us-grant-matrix/states/17.json"
+   ],
+   "notes": "IL State Fire Marshal grants/loans [state/category: labeled guess from repo context; eligibility/deadlines not assessed]",
+   "discovered_via": "repo inventory 2026-12-25 (all branches/files URL reconcile)",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "supp-il-apps-ilsos-gov",
+   "state": "IL",
+   "category": "open_data",
+   "url": "https://apps.ilsos.gov/isa/localGovNameIndexSearch.do",
+   "domain": "apps.ilsos.gov",
+   "official": true,
+   "verification_level": "listed",
+   "liveness_status": null,
+   "final_url": null,
+   "connector": "manual_review",
+   "auth_type": "none",
+   "env_key_name": null,
+   "refresh_hours": 168,
+   "target_tables": [
+    "Beacon",
+    "SourceEvidence"
+   ],
+   "found_in": [
+    "site/data/jurisdictions.json"
+   ],
+   "notes": "IL SOS local government index search service (jurisdictions source) [state/category: labeled guess from repo context; eligibility/deadlines not assessed]",
+   "discovered_via": "repo inventory 2026-12-25 (all branches/files URL reconcile)",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "supp-ky-kia-ky-gov",
+   "state": "KY",
+   "category": "environment_water",
+   "url": "https://kia.ky.gov/FinancialAssistance/Pages/Call-For-Projects.aspx",
+   "domain": "kia.ky.gov",
+   "official": true,
+   "verification_level": "connected",
+   "liveness_status": 200,
+   "final_url": "https://kia.ky.gov/FinancialAssistance/Pages/Call-For-Projects.aspx",
+   "connector": "manual_review",
+   "auth_type": "none",
+   "env_key_name": null,
+   "refresh_hours": 168,
+   "target_tables": [
+    "Beacon",
+    "SourceEvidence"
+   ],
+   "found_in": [
+    "site/data/audit.json",
+    "site/data/catalog.json",
+    "site/data/us-grant-matrix/states/21.json"
+   ],
+   "notes": "KY Infrastructure Authority SRF call for projects; kia.ky.gov not in registry domains [state/category: labeled guess from repo context; eligibility/deadlines not assessed]",
+   "discovered_via": "repo inventory 2026-12-25 (all branches/files URL reconcile)",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "supp-ky-homelandsecurity-ky-gov",
+   "state": "KY",
+   "category": "emergency_management",
+   "url": "https://homelandsecurity.ky.gov/Pages/Grants.aspx",
+   "domain": "homelandsecurity.ky.gov",
+   "official": true,
+   "verification_level": "connected",
+   "liveness_status": 200,
+   "final_url": "https://homelandsecurity.ky.gov/Pages/Grants.aspx",
+   "connector": "manual_review",
+   "auth_type": "none",
+   "env_key_name": null,
+   "refresh_hours": 168,
+   "target_tables": [
+    "Beacon",
+    "SourceEvidence"
+   ],
+   "found_in": [
+    "site/data/audit.json",
+    "site/data/catalog.json",
+    "site/data/us-grant-matrix/states/21.json"
+   ],
+   "notes": "KY Homeland Security grants page [state/category: labeled guess from repo context; eligibility/deadlines not assessed]",
+   "discovered_via": "repo inventory 2026-12-25 (all branches/files URL reconcile)",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "supp-ky-sos-ky-gov",
+   "state": "KY",
+   "category": "governor_legislature",
+   "url": "https://sos.ky.gov/land/cities/pages/faqs.aspx",
+   "domain": "sos.ky.gov",
+   "official": true,
+   "verification_level": "listed",
+   "liveness_status": 404,
+   "final_url": "https://sos.ky.gov/land/cities/pages/faqs.aspx",
+   "connector": "manual_review",
+   "auth_type": "none",
+   "env_key_name": null,
+   "refresh_hours": 168,
+   "target_tables": [
+    "Beacon",
+    "SourceEvidence"
+   ],
+   "found_in": [
+    "site/data/jurisdictions.json"
+   ],
+   "notes": "KY SOS cities reference (jurisdictions source) [state/category: labeled guess from repo context; eligibility/deadlines not assessed]",
+   "discovered_via": "repo inventory 2026-12-25 (all branches/files URL reconcile)",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "supp-in-secure-in-gov",
+   "state": "IN",
+   "category": "environment_water",
+   "url": "https://secure.in.gov/ifa/srf/applications-guidance-and-documents",
+   "domain": "secure.in.gov",
+   "official": true,
+   "verification_level": "connected",
+   "liveness_status": 200,
+   "final_url": "https://secure.in.gov/ifa/srf/applications-guidance-and-documents/",
+   "connector": "manual_review",
+   "auth_type": "none",
+   "env_key_name": null,
+   "refresh_hours": 168,
+   "target_tables": [
+    "Beacon",
+    "SourceEvidence"
+   ],
+   "found_in": [
+    "site/data/audit.json",
+    "site/data/catalog.json"
+   ],
+   "notes": "IN Finance Authority SRF on secure.in.gov host [state/category: labeled guess from repo context; eligibility/deadlines not assessed]",
+   "discovered_via": "repo inventory 2026-12-25 (all branches/files URL reconcile)",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "supp-in-hoosierdata-in-gov",
+   "state": "IN",
+   "category": "open_data",
+   "url": "https://hoosierdata.in.gov/",
+   "domain": "hoosierdata.in.gov",
+   "official": true,
+   "verification_level": "connected",
+   "liveness_status": 200,
+   "final_url": "https://hoosierdata.in.gov/",
+   "connector": "manual_review",
+   "auth_type": "none",
+   "env_key_name": null,
+   "refresh_hours": 168,
+   "target_tables": [
+    "Beacon",
+    "SourceEvidence"
+   ],
+   "found_in": [
+    "site/data/jurisdictions.json"
+   ],
+   "notes": "IN HoosierData profiles service (jurisdictions source) [state/category: labeled guess from repo context; eligibility/deadlines not assessed]",
+   "discovered_via": "repo inventory 2026-12-25 (all branches/files URL reconcile)",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "supp-in-stats-indiana-edu",
+   "state": "IN",
+   "category": "open_data",
+   "url": "https://stats.indiana.edu/profiles/",
+   "domain": "stats.indiana.edu",
+   "official": true,
+   "verification_level": "listed",
+   "liveness_status": 403,
+   "final_url": "https://stats.indiana.edu/profiles/",
+   "connector": "manual_review",
+   "auth_type": "none",
+   "env_key_name": null,
+   "refresh_hours": 168,
+   "target_tables": [
+    "Beacon",
+    "SourceEvidence"
+   ],
+   "found_in": [
+    "site/data/jurisdictions.json"
+   ],
+   "notes": "IN STATS profiles service (jurisdictions source) [state/category: labeled guess from repo context; eligibility/deadlines not assessed]",
+   "discovered_via": "repo inventory 2026-12-25 (all branches/files URL reconcile)",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "supp-ar-arkleg-state-ar-us",
+   "state": "AR",
+   "category": "governor_legislature",
+   "url": "https://arkleg.state.ar.us/",
+   "domain": "arkleg.state.ar.us",
+   "official": false,
+   "verification_level": "connected",
+   "liveness_status": 200,
+   "final_url": "https://arkleg.state.ar.us/",
+   "connector": "manual_review",
+   "auth_type": "none",
+   "env_key_name": null,
+   "refresh_hours": 168,
+   "target_tables": [
+    "Beacon",
+    "SourceEvidence"
+   ],
+   "found_in": [
+    "site/data/us-grant-matrix/states/05.json"
+   ],
+   "notes": "AR legislature URL only in us-grant-matrix pathway notes, not registry_url [state/category: labeled guess from repo context; eligibility/deadlines not assessed]",
+   "discovered_via": "repo inventory 2026-12-25 (all branches/files URL reconcile)",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "supp-tx-capitol-texas-gov",
+   "state": "TX",
+   "category": "governor_legislature",
+   "url": "https://capitol.texas.gov/",
+   "domain": "capitol.texas.gov",
+   "official": true,
+   "verification_level": "connected",
+   "liveness_status": 200,
+   "final_url": "https://capitol.texas.gov/",
+   "connector": "generic_rest",
+   "auth_type": "none",
+   "env_key_name": null,
+   "refresh_hours": 168,
+   "target_tables": [
+    "Beacon",
+    "SourceEvidence"
+   ],
+   "found_in": [
+    "site/data/us-grant-matrix/states/48.json"
+   ],
+   "notes": "TX Capitol URL only in pathway notes [state/category: labeled guess from repo context; eligibility/deadlines not assessed]",
+   "discovered_via": "repo inventory 2026-12-25 (all branches/files URL reconcile)",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "supp-ks-kwo-ks-gov",
+   "state": "KS",
+   "category": "environment_water",
+   "url": "https://kwo.ks.gov/",
+   "domain": "kwo.ks.gov",
+   "official": true,
+   "verification_level": "listed",
+   "liveness_status": 404,
+   "final_url": "https://kwo.ks.gov/",
+   "connector": "manual_review",
+   "auth_type": "none",
+   "env_key_name": null,
+   "refresh_hours": 168,
+   "target_tables": [
+    "Beacon",
+    "SourceEvidence"
+   ],
+   "found_in": [
+    "site/data/us-grant-matrix/states/20.json"
+   ],
+   "notes": "KS Water Office URL only in pathway notes [state/category: labeled guess from repo context; eligibility/deadlines not assessed]",
+   "discovered_via": "repo inventory 2026-12-25 (all branches/files URL reconcile)",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "supp-ks-kansashistory-gov",
+   "state": "KS",
+   "category": "library_archives",
+   "url": "https://kansashistory.gov/",
+   "domain": "kansashistory.gov",
+   "official": true,
+   "verification_level": "connected",
+   "liveness_status": 200,
+   "final_url": "https://www.kansashistory.gov/",
+   "connector": "manual_review",
+   "auth_type": "none",
+   "env_key_name": null,
+   "refresh_hours": 168,
+   "target_tables": [
+    "Beacon",
+    "SourceEvidence"
+   ],
+   "found_in": [
+    "site/data/us-grant-matrix/states/20.json"
+   ],
+   "notes": "KS History URL only in pathway notes [state/category: labeled guess from repo context; eligibility/deadlines not assessed]",
+   "discovered_via": "repo inventory 2026-12-25 (all branches/files URL reconcile)",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "supp-ks-kslegislature-gov",
+   "state": "KS",
+   "category": "governor_legislature",
+   "url": "https://kslegislature.gov/li",
+   "domain": "kslegislature.gov",
+   "official": true,
+   "verification_level": "connected",
+   "liveness_status": 200,
+   "final_url": "https://kslegislature.gov/b2025_26/",
+   "connector": "manual_review",
+   "auth_type": "none",
+   "env_key_name": null,
+   "refresh_hours": 168,
+   "target_tables": [
+    "Beacon",
+    "SourceEvidence"
+   ],
+   "found_in": [
+    "site/data/us-grant-matrix/states/20.json"
+   ],
+   "notes": "KS Legislature URL only in pathway notes [state/category: labeled guess from repo context; eligibility/deadlines not assessed]",
+   "discovered_via": "repo inventory 2026-12-25 (all branches/files URL reconcile)",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "supp-in-www-poseycountyin-gov",
+   "state": "IN",
+   "category": "county_public_records",
+   "url": "https://www.poseycountyin.gov/meetings/",
+   "domain": "www.poseycountyin.gov",
+   "official": true,
+   "verification_level": "connected",
+   "liveness_status": 200,
+   "final_url": "https://www.poseycountyin.gov/meetings/",
+   "connector": "manual_review",
+   "auth_type": "none",
+   "env_key_name": null,
+   "refresh_hours": 168,
+   "target_tables": [
+    "Beacon",
+    "SourceEvidence"
+   ],
+   "found_in": [
+    "cloudflare/tests/api.test.mjs",
+    "docs/public-records.md",
+    "site/data/public-record-sources.json",
+    "site/data/public-records-audit.json",
+    "tests/test_public_records.py"
+   ],
+   "notes": "Posey County meetings portal (public-record-sources id posey-meetings); county tier not in state registry [state/category: labeled guess from repo context; eligibility/deadlines not assessed]",
+   "discovered_via": "repo inventory 2026-12-25 (all branches/files URL reconcile)",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "supp-in-evansville-granicus-com",
+   "state": "IN",
+   "category": "county_public_records",
+   "url": "https://evansville.granicus.com/ViewPublisher.php?view_id=1",
+   "domain": "evansville.granicus.com",
+   "official": true,
+   "verification_level": "connected",
+   "liveness_status": 200,
+   "final_url": "https://evansville.granicus.com/ViewPublisher.php?view_id=1",
+   "connector": "manual_review",
+   "auth_type": "none",
+   "env_key_name": null,
+   "refresh_hours": 168,
+   "target_tables": [
+    "Beacon",
+    "SourceEvidence"
+   ],
+   "found_in": [
+    "docs/public-records.md",
+    "site/data/public-record-sources.json",
+    "site/data/public-records-audit.json",
+    "tests/test_public_records.py"
+   ],
+   "notes": "Evansville/Vanderburgh Granicus portal (vanderburgh-granicus) [state/category: labeled guess from repo context; eligibility/deadlines not assessed]",
+   "discovered_via": "repo inventory 2026-12-25 (all branches/files URL reconcile)",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "supp-in-gibsoncounty-in-gov",
+   "state": "IN",
+   "category": "county_public_records",
+   "url": "https://gibsoncounty-in.gov/public-meetings/",
+   "domain": "gibsoncounty-in.gov",
+   "official": true,
+   "verification_level": "connected",
+   "liveness_status": 200,
+   "final_url": "https://gibsoncounty-in.gov/public-meetings/",
+   "connector": "manual_review",
+   "auth_type": "none",
+   "env_key_name": null,
+   "refresh_hours": 168,
+   "target_tables": [
+    "Beacon",
+    "SourceEvidence"
+   ],
+   "found_in": [
+    "docs/public-records.md",
+    "site/data/public-record-sources.json",
+    "site/data/public-records-audit.json"
+   ],
+   "notes": "Gibson County meetings (gibson-public) [state/category: labeled guess from repo context; eligibility/deadlines not assessed]",
+   "discovered_via": "repo inventory 2026-12-25 (all branches/files URL reconcile)",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "supp-in-www-warrickcounty-gov",
+   "state": "IN",
+   "category": "county_public_records",
+   "url": "https://www.warrickcounty.gov/commissioners",
+   "domain": "www.warrickcounty.gov",
+   "official": true,
+   "verification_level": "connected",
+   "liveness_status": 200,
+   "final_url": "https://www.warrickcounty.gov/commissioners",
+   "connector": "manual_review",
+   "auth_type": "none",
+   "env_key_name": null,
+   "refresh_hours": 168,
+   "target_tables": [
+    "Beacon",
+    "SourceEvidence"
+   ],
+   "found_in": [
+    "docs/public-records.md",
+    "site/data/public-record-sources.json",
+    "site/data/public-records-audit.json"
+   ],
+   "notes": "Warrick County commissioners (warrick-commissioners) [state/category: labeled guess from repo context; eligibility/deadlines not assessed]",
+   "discovered_via": "repo inventory 2026-12-25 (all branches/files URL reconcile)",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "supp-in-warrickcountymeetings-vivabove-com",
+   "state": "IN",
+   "category": "county_public_records",
+   "url": "https://warrickcountymeetings.vivabove.com/commissioner.html",
+   "domain": "warrickcountymeetings.vivabove.com",
+   "official": true,
+   "verification_level": "connected",
+   "liveness_status": 200,
+   "final_url": "https://warrickcountymeetings.vivabove.com/commissioner.html",
+   "connector": "manual_review",
+   "auth_type": "none",
+   "env_key_name": null,
+   "refresh_hours": 168,
+   "target_tables": [
+    "Beacon",
+    "SourceEvidence"
+   ],
+   "found_in": [
+    "site/data/public-record-sources.json",
+    "site/data/public-records-audit.json"
+   ],
+   "notes": "Warrick meetings records host (warrick-records) [state/category: labeled guess from repo context; eligibility/deadlines not assessed]",
+   "discovered_via": "repo inventory 2026-12-25 (all branches/files URL reconcile)",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "supp-il-www-whitecounty-il-gov",
+   "state": "IL",
+   "category": "county_public_records",
+   "url": "https://www.whitecounty-il.gov/minutes",
+   "domain": "www.whitecounty-il.gov",
+   "official": true,
+   "verification_level": "connected",
+   "liveness_status": 200,
+   "final_url": "https://www.whitecounty-il.gov/minutes",
+   "connector": "manual_review",
+   "auth_type": "none",
+   "env_key_name": null,
+   "refresh_hours": 168,
+   "target_tables": [
+    "Beacon",
+    "SourceEvidence"
+   ],
+   "found_in": [
+    "docs/public-records.md",
+    "site/data/public-record-sources.json",
+    "site/data/public-records-audit.json"
+   ],
+   "notes": "White County IL minutes (white-minutes) [state/category: labeled guess from repo context; eligibility/deadlines not assessed]",
+   "discovered_via": "repo inventory 2026-12-25 (all branches/files URL reconcile)",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "supp-il-gallatinco-illinois-gov",
+   "state": "IL",
+   "category": "county_public_records",
+   "url": "https://gallatinco.illinois.gov/departments/board/",
+   "domain": "gallatinco.illinois.gov",
+   "official": true,
+   "verification_level": "listed",
+   "liveness_status": null,
+   "final_url": null,
+   "connector": "manual_review",
+   "auth_type": "none",
+   "env_key_name": null,
+   "refresh_hours": 168,
+   "target_tables": [
+    "Beacon",
+    "SourceEvidence"
+   ],
+   "found_in": [
+    "docs/public-records.md",
+    "site/data/public-record-sources.json",
+    "site/data/public-records-audit.json"
+   ],
+   "notes": "Gallatin County IL board (gallatin-board) [state/category: labeled guess from repo context; eligibility/deadlines not assessed]",
+   "discovered_via": "repo inventory 2026-12-25 (all branches/files URL reconcile)",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "supp-ky-www-hendersoncountyky-gov",
+   "state": "KY",
+   "category": "county_public_records",
+   "url": "https://www.hendersoncountyky.gov/AgendaCenter/Fiscal-Court-2",
+   "domain": "www.hendersoncountyky.gov",
+   "official": true,
+   "verification_level": "connected",
+   "liveness_status": 200,
+   "final_url": "https://www.hendersoncountyky.gov/AgendaCenter/Fiscal-Court-2",
+   "connector": "manual_review",
+   "auth_type": "none",
+   "env_key_name": null,
+   "refresh_hours": 168,
+   "target_tables": [
+    "Beacon",
+    "SourceEvidence"
+   ],
+   "found_in": [
+    "docs/public-records.md",
+    "site/data/public-record-sources.json",
+    "site/data/public-records-audit.json"
+   ],
+   "notes": "Henderson County KY fiscal court (henderson-fiscal) [state/category: labeled guess from repo context; eligibility/deadlines not assessed]",
+   "discovered_via": "repo inventory 2026-12-25 (all branches/files URL reconcile)",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "supp-ky-www-unioncountyky-org",
+   "state": "KY",
+   "category": "county_public_records",
+   "url": "https://www.unioncountyky.org/local-government/fiscal-court/meeting-minutes",
+   "domain": "www.unioncountyky.org",
+   "official": true,
+   "verification_level": "listed",
+   "liveness_status": 403,
+   "final_url": "https://www.unioncountyky.org/local-government/fiscal-court/meeting-minutes",
+   "connector": "manual_review",
+   "auth_type": "none",
+   "env_key_name": null,
+   "refresh_hours": 168,
+   "target_tables": [
+    "Beacon",
+    "SourceEvidence"
+   ],
+   "found_in": [
+    "docs/public-records.md",
+    "site/data/public-record-sources.json",
+    "site/data/public-records-audit.json"
+   ],
+   "notes": "Union County KY fiscal court minutes (union-fiscal) [state/category: labeled guess from repo context; eligibility/deadlines not assessed]",
+   "discovered_via": "repo inventory 2026-12-25 (all branches/files URL reconcile)",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "supp-in-in-mountvernon-civicplus-com",
+   "state": "IN",
+   "category": "city_portal",
+   "url": "https://in-mountvernon.civicplus.com/",
+   "domain": "in-mountvernon.civicplus.com",
+   "official": true,
+   "verification_level": "connected",
+   "liveness_status": 200,
+   "final_url": "https://in-mountvernon.civicplus.com/",
+   "connector": "manual_review",
+   "auth_type": "none",
+   "env_key_name": null,
+   "refresh_hours": 168,
+   "target_tables": [
+    "Beacon",
+    "SourceEvidence"
+   ],
+   "found_in": [
+    "docs/mount-vernon-civicplus.md",
+    "site/data/jurisdictions.json",
+    "tests/test_jurisdictions.py"
+   ],
+   "notes": "Mount Vernon IN CivicPlus city portal incl. AgendaCenter/Bids [state/category: labeled guess from repo context; eligibility/deadlines not assessed]",
+   "discovered_via": "repo inventory 2026-12-25 (all branches/files URL reconcile)",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "supp-il-www-cityofmtcarmel-com",
+   "state": "IL",
+   "category": "county_public_records",
+   "url": "https://www.cityofmtcarmel.com/media/14251",
+   "domain": "www.cityofmtcarmel.com",
+   "official": true,
+   "verification_level": "listed",
+   "liveness_status": 403,
+   "final_url": "https://www.cityofmtcarmel.com/media/14251",
+   "connector": "manual_review",
+   "auth_type": "none",
+   "env_key_name": null,
+   "refresh_hours": 168,
+   "target_tables": [
+    "Beacon",
+    "SourceEvidence"
+   ],
+   "found_in": [
+    "site/data/public-record-sources.json"
+   ],
+   "notes": "Mt. Carmel IL media link (wabash-il-mtcarmel); verify current portal root before registering [state/category: labeled guess from repo context; eligibility/deadlines not assessed]",
+   "discovered_via": "repo inventory 2026-12-25 (all branches/files URL reconcile)",
+   "as_of": "2026-12-25"
+  }
+ ]
+}

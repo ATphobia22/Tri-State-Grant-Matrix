@@ -26,7 +26,9 @@
   "connected": 39,
   "listed": 663,
   "duplicates_removed": 0,
-  "federal_entries": 34
+  "federal_entries": 34,
+  "supplemental_entries": 46,
+  "all_registered_sources": 808
  },
  "coverage": {
   "AL": {
@@ -898,5 +900,12 @@
   "unavailable": [
    "us-fed-great-lakes-authority"
   ]
+ },
+ "supplemental": {
+  "file": "supplemental.json",
+  "entries": 46,
+  "connected": 31,
+  "listed": 15,
+  "note": "Repo-inventory portals/services outside 52x14 grid + federal registry; coordinator-owned supp-* IDs; listed/connected only."
  }
 }
