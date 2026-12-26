@@ -37,8 +37,8 @@ corrected baseline, recorded in `site/data/state-packages/index.json`
 | Layer | Count | Evidence |
 | --- | --- | --- |
 | State packages (52 states/DC/PR) | **52 / 52 complete** | `data/state-packages/index.json` `count: 52`, as_of 2026-12-26 |
-| Registered sources | **1,922** | Sum of per-package `source_count` = 1,922 (recomputed) |
-| Human-verified beacons | **1,634** | Sum of `verification_counts.human_verified` = 1,634 (recomputed) |
+| Registered sources | **2,112** | Sum of per-package `source_count` = 2,112 (recomputed 2026-12-26) |
+| Human-verified beacons | **1,661** | Sum of `verification_counts.human_verified` = 1,661 (recomputed 2026-12-26) |
 | Counties & county-equivalents | 3,222 | Census 2024 Gazetteer registry (`data/national/`) |
 | Places | 32,333 | Census 2024 Gazetteer registry |
 | Townships & subdivisions | 36,421 | Census 2024 Gazetteer registry |
@@ -173,3 +173,14 @@ verify-live checklist, free limits, secret names only, troubleshooting
 
 *Dedicated to my Parents Bill and Beverly Tucker, my Point Township
 Community and Church Family. — Anthony John Tucker*
+
+
+## Census county-package expansion (2026-12-26)
+All 52 published county packages expanded to
+`icare.state_package.counties.v2`: 3,222 counties/county-equivalents, every
+row with GEOID/FIPS, ANSI code, land/water area, center lat/lon, derived
+jurisdiction_type, provenance, source and as_of from the Census 2024
+Gazetteer registry. Before: only 1,072/3,222 rows carried the full field set
+(239 minimal GEOID/FIPS/name rows). County seat remains UNAVAILABLE (not a
+Gazetteer field). Builder: `scripts/national/expand_county_packages.py`;
+tests: `tests/test_county_packages.py`.
