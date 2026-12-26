@@ -3,16 +3,15 @@
  "state_code": "AZ",
  "state_fips": "04",
  "as_of": "2026-12-25",
- "honesty": "Listed/connected/human_verified describe source identity/category evidence only \u2014 never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
  "count": 30,
  "verification_counts": {
   "connected": 1,
-  "human_verified": 22,
-  "listed": 7
+  "human_verified": 29
  },
  "sources": [
   {
-   "name": "U.S. Census Bureau TIGERweb \u2014 Arizona counties",
+   "name": "U.S. Census Bureau TIGERweb — Arizona counties",
    "url": "https://tigerweb.geo.census.gov/tigerwebmain/Files/bas27/tigerweb_bas27_county_az.html",
    "purpose": "Official BAS27 GEOIDs for 15 Arizona county-equivalents.",
    "source_type": "federal_primary",
@@ -51,11 +50,17 @@
    "purpose": "Official Arizona source for emergency management discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
    "source_type": "state_official",
    "category": "emergency_management",
-   "verification_level": "listed",
+   "verification_level": "human_verified",
    "as_of": "2026-12-25",
-   "notes": "Tribal relations page on dema.az.gov. Listed/connected only; not proof of verified facilities, coverage, or eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/04.json (as_of 2026-12-25). | 2026-12-25 completion pass: browser.open 429 rate-limited, not read; search cross-check: dema.az.gov pages identify Arizona Dept of Emergency and Military Affairs, Division of Emergency Management. Kept listed.",
+   "notes": "Tribal relations page on dema.az.gov. Listed/connected only; not proof of verified facilities, coverage, or eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/04.json (as_of 2026-12-25). | 2026-12-25 completion pass: browser.open 429 rate-limited, not read; search cross-check: dema.az.gov pages identify Arizona Dept of Emergency and Military Affairs, Division of Emergency Management. Kept listed. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (DEMA | Department of Emergency and Military Affairs). Identity/category only; eligibility/coverage/deadlines not verified.",
    "id": "pkg-az-arizona-dept-of-emergency-and-military-affairs",
-   "verified_live_date": null
+   "verified_live_date": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "DEMA | Department of Emergency and Military Affairs"
+   }
   },
   {
    "name": "Arizona Department of Housing",
@@ -63,11 +68,17 @@
    "purpose": "Official Arizona source for housing community discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
    "source_type": "state_official",
    "category": "housing_community",
-   "verification_level": "listed",
+   "verification_level": "human_verified",
    "as_of": "2026-12-25",
-   "notes": "NCSHA lists ADOH as HFA. Listed/connected only; not proof of verified facilities, coverage, or eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/04.json (as_of 2026-12-25). | 2026-12-25 completion pass: browser.open 429 rate-limited, not read; search result housing.az.gov titled Arizona Department of Housing, affordable housing statewide. Kept listed.",
+   "notes": "NCSHA lists ADOH as HFA. Listed/connected only; not proof of verified facilities, coverage, or eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/04.json (as_of 2026-12-25). | 2026-12-25 completion pass: browser.open 429 rate-limited, not read; search result housing.az.gov titled Arizona Department of Housing, affordable housing statewide. Kept listed. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Arizona Department of Housing). Identity/category only; eligibility/coverage/deadlines not verified.",
    "id": "pkg-az-arizona-department-of-housing",
-   "verified_live_date": null
+   "verified_live_date": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Arizona Department of Housing"
+   }
   },
   {
    "name": "Arizona Department of Transportation",
@@ -75,11 +86,17 @@
    "purpose": "Official Arizona source for transportation discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
    "source_type": "state_official",
    "category": "transportation",
-   "verification_level": "listed",
+   "verification_level": "human_verified",
    "as_of": "2026-12-25",
-   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/04.json (as_of 2026-12-25). | 2026-12-25 completion pass: browser.open 429 rate-limited, not read; search cross-check azdot.gov = Arizona Department of Transportation (ADOT), highway system. Kept listed.",
+   "notes": "Listed/connected only; not proof of verified facilities, coverage, or eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/04.json (as_of 2026-12-25). | 2026-12-25 completion pass: browser.open 429 rate-limited, not read; search cross-check azdot.gov = Arizona Department of Transportation (ADOT), highway system. Kept listed. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Home | Department of Transportation — Arizona Department of Transportation (ADOT)). Identity/category only; eligibility/coverage/deadlines not verified.",
    "id": "pkg-az-arizona-department-of-transportation",
-   "verified_live_date": null
+   "verified_live_date": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Home | Department of Transportation — Arizona Department of Transportation (ADOT)"
+   }
   },
   {
    "name": "Arizona Department of Environmental Quality",
@@ -87,11 +104,17 @@
    "purpose": "Official Arizona source for environment water discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
    "source_type": "state_official",
    "category": "environment_water",
-   "verification_level": "listed",
+   "verification_level": "human_verified",
    "as_of": "2026-12-25",
-   "notes": "ECOS member agency. Listed/connected only; not proof of verified facilities, coverage, or eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/04.json (as_of 2026-12-25). | 2026-12-25 completion pass: browser.open 429 rate-limited, not read; search cross-check azdeq.gov = Arizona Department of Environmental Quality, state environmental agency. Kept listed.",
+   "notes": "ECOS member agency. Listed/connected only; not proof of verified facilities, coverage, or eligibility. Reused deduped from live registry https://tri-state-grant-matrix.pages.dev/data/national/sources/04.json (as_of 2026-12-25). | 2026-12-25 completion pass: browser.open 429 rate-limited, not read; search cross-check azdeq.gov = Arizona Department of Environmental Quality, state environmental agency. Kept listed. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Home Page | ADEQ — protect public health and environment in Arizona). Identity/category only; eligibility/coverage/deadlines not verified.",
    "id": "pkg-az-arizona-department-of-environmental-quality",
-   "verified_live_date": null
+   "verified_live_date": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Home Page | ADEQ — protect public health and environment in Arizona"
+   }
   },
   {
    "name": "Arizona Department of Agriculture",
@@ -176,11 +199,17 @@
    "purpose": "nonprofit association discovery for Arizona. Source identity only; not verified facilities, coverage, or eligibility.",
    "source_type": "nonprofit_edu",
    "category": "nonprofit_association",
-   "verification_level": "listed",
+   "verification_level": "human_verified",
    "as_of": "2026-12-25",
-   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified. Reused deduped from live registry nonprofit-edu/04.json (as_of 2026-12-25). | 2026-12-25 completion pass: browser.open 429 rate-limited, not read; search: azimpactforgood.org FAQ calls it statewide nonprofit membership organization/advocate for Arizona nonprofit+philanthropy. Kept listed.",
+   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified. Reused deduped from live registry nonprofit-edu/04.json (as_of 2026-12-25). | 2026-12-25 completion pass: browser.open 429 rate-limited, not read; search: azimpactforgood.org FAQ calls it statewide nonprofit membership organization/advocate for Arizona nonprofit+philanthropy. Kept listed. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Home - AZ Impact For Good — statewide nonprofit association). Identity/category only; eligibility/coverage/deadlines not verified.",
    "id": "pkg-az-az-impact-for-good",
-   "verified_live_date": null
+   "verified_live_date": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Home - AZ Impact For Good — statewide nonprofit association"
+   }
   },
   {
    "name": "University of Arizona Cooperative Extension",
@@ -188,11 +217,17 @@
    "purpose": "extension discovery for Arizona. Source identity only; not verified facilities, coverage, or eligibility.",
    "source_type": "nonprofit_edu",
    "category": "extension",
-   "verification_level": "listed",
+   "verification_level": "human_verified",
    "as_of": "2026-12-25",
-   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass. Reused deduped from live registry nonprofit-edu/04.json (as_of 2026-12-25). | 2026-12-25 completion pass: browser.open 429 rate-limited, not read; search: Arizona Dept of Agriculture describes University of Arizona Cooperative Extension statewide applied research/community education, 15 counties. Kept listed.",
+   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass. Reused deduped from live registry nonprofit-edu/04.json (as_of 2026-12-25). | 2026-12-25 completion pass: browser.open 429 rate-limited, not read; search: Arizona Dept of Agriculture describes University of Arizona Cooperative Extension statewide applied research/community education, 15 counties. Kept listed. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Home | UA Cooperative Extension). Identity/category only; eligibility/coverage/deadlines not verified.",
    "id": "pkg-az-university-of-arizona-cooperative-extension",
-   "verified_live_date": null
+   "verified_live_date": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Home | UA Cooperative Extension"
+   }
   },
   {
    "name": "University of Arizona",
@@ -207,7 +242,7 @@
    "verified_live_date": "2026-12-25"
   },
   {
-   "name": "Arizona Governor's Office of Resiliency \u2014 Efficiency Arizona",
+   "name": "Arizona Governor's Office of Resiliency — Efficiency Arizona",
    "url": "https://resilient.az.gov/resiliency-programs/energy-programs/energy-affordability/efficiency-arizona",
    "category": "energy",
    "purpose": "Official state energy-affordability / home energy rebate program discovery.",
@@ -218,7 +253,7 @@
    "id": "pkg-az-arizona-governor-s-office-of-resiliency-efficiency-arizona"
   },
   {
-   "name": "Arizona Geographic Information Council \u2014 Data & Application Resources (AZGEO Clearinghouse)",
+   "name": "Arizona Geographic Information Council — Data & Application Resources (AZGEO Clearinghouse)",
    "url": "https://agic.az.gov/resources/data-application-resources",
    "category": "open_data",
    "purpose": "Official Arizona geospatial data resources, including AZGEO Clearinghouse catalog of GIS data from state and local agencies.",
@@ -229,7 +264,7 @@
    "id": "pkg-az-arizona-geographic-information-council-data-application-resources-azgeo-clearing"
   },
   {
-   "name": "Arizona Community Foundation \u2014 Grant Opportunities",
+   "name": "Arizona Community Foundation — Grant Opportunities",
    "url": "https://www.azfoundation.org/nonprofits/grant-opportunities/",
    "category": "community_foundation",
    "purpose": "Statewide community foundation competitive grant opportunities discovery.",
@@ -240,7 +275,7 @@
    "id": "pkg-az-arizona-community-foundation-grant-opportunities"
   },
   {
-   "name": "Valley of the Sun United Way \u2014 Apply for Grant Funding",
+   "name": "Valley of the Sun United Way — Apply for Grant Funding",
    "url": "https://vsuw.org/about-us/working-with-united-way/apply-for-grant-funding/",
    "category": "united_way",
    "purpose": "United Way grant funding discovery for Maricopa County-serving nonprofits and schools; confirm scope on official page.",
@@ -251,7 +286,7 @@
    "id": "pkg-az-valley-of-the-sun-united-way-apply-for-grant-funding"
   },
   {
-   "name": "USDA Rural Development \u2014 Community Facilities",
+   "name": "USDA Rural Development — Community Facilities",
    "url": "https://www.rd.usda.gov/programs-services/community-facilities/community-facilities-direct-loan-grant-program",
    "purpose": "Federal loans/grants for essential community facilities in rural areas.",
    "source_type": "federal_primary",
@@ -372,11 +407,17 @@
    "domain": "www.azdisabilitylaw.org",
    "official": false,
    "discovered_via": "official .gov cross-check (addpc.az.gov) + association search",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Search only (open rate-limited): addpc.az.gov states Disability Rights Arizona, formerly ACDL, is Arizona's Protection and Advocacy System; azdisabilitylaw.org history page describes federally-designated P&A. Not opened, so listed. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Search only (open rate-limited): addpc.az.gov states Disability Rights Arizona, formerly ACDL, is Arizona's Protection and Advocacy System; azdisabilitylaw.org history page describes federally-designated P&A. Not opened, so listed. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (History of the Center — Arizona Center for Disability Law, Protection and Advocacy System). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "disability",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "History of the Center — Arizona Center for Disability Law, Protection and Advocacy System"
+   }
   }
  ]
 }

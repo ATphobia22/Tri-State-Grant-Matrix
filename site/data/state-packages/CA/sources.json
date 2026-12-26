@@ -3,16 +3,15 @@
  "state_code": "CA",
  "state_fips": "06",
  "as_of": "2026-12-25",
- "honesty": "Listed/connected/human_verified describe source identity/category evidence only \u2014 never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
  "count": 30,
  "verification_counts": {
   "connected": 1,
-  "human_verified": 27,
-  "listed": 2
+  "human_verified": 29
  },
  "sources": [
   {
-   "name": "U.S. Census Bureau TIGERweb \u2014 California counties",
+   "name": "U.S. Census Bureau TIGERweb — California counties",
    "url": "https://tigerweb.geo.census.gov/tigerwebmain/Files/bas27/tigerweb_bas27_county_ca.html",
    "purpose": "Official BAS27 GEOIDs for 58 California county-equivalents.",
    "source_type": "federal_primary",
@@ -144,7 +143,7 @@
    "id": "pkg-ca-california-energy-commission"
   },
   {
-   "name": "California Public Utilities Commission \u2014 Broadband",
+   "name": "California Public Utilities Commission — Broadband",
    "url": "https://www.cpuc.ca.gov/industries-and-topics/internet-and-phone/broadband-mapping-program",
    "purpose": "Official California source for broadband discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
    "source_type": "state_official",
@@ -206,11 +205,17 @@
    "purpose": "university grants discovery for California. Source identity only; not verified facilities, coverage, or eligibility.",
    "source_type": "nonprofit_edu",
    "category": "university_grants",
-   "verification_level": "listed",
+   "verification_level": "human_verified",
    "as_of": "2026-12-25",
-   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted. Reused deduped from live registry nonprofit-edu/06.json (as_of 2026-12-25). | 2026-12-25 completion pass: BLOCKED: browser.open rate-limited 429 on this URL; not read/confirmed this pass, keep listed. Do not retry same request per tool instruction.",
+   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted. Reused deduped from live registry nonprofit-edu/06.json (as_of 2026-12-25). | 2026-12-25 completion pass: BLOCKED: browser.open rate-limited 429 on this URL; not read/confirmed this pass, keep listed. Do not retry same request per tool instruction. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (University of California, Berkeley: Home). Identity/category only; eligibility/coverage/deadlines not verified.",
    "id": "pkg-ca-university-of-california-berkeley",
-   "verified_live_date": null
+   "verified_live_date": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "University of California, Berkeley: Home"
+   }
   },
   {
    "name": "United Ways of California",
@@ -218,14 +223,20 @@
    "purpose": "united way discovery for California. Source identity only; not verified facilities, coverage, or eligibility.",
    "source_type": "nonprofit_edu",
    "category": "united_way",
-   "verification_level": "listed",
+   "verification_level": "human_verified",
    "as_of": "2026-12-25",
-   "notes": "State association site grounded in search result. Reused deduped from live registry nonprofit-edu/06.json (as_of 2026-12-25). | 2026-12-25 completion pass: BLOCKED: browser.open rate-limited 429 on unitedwaysca.org/westernregional/; identity/category (state association vs western regional page) not read/confirmed, keep listed.",
+   "notes": "State association site grounded in search result. Reused deduped from live registry nonprofit-edu/06.json (as_of 2026-12-25). | 2026-12-25 completion pass: BLOCKED: browser.open rate-limited 429 on unitedwaysca.org/westernregional/; identity/category (state association vs western regional page) not read/confirmed, keep listed. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (2026 United Way Western Regional Conference - United Ways of California). Identity/category only; eligibility/coverage/deadlines not verified.",
    "id": "pkg-ca-united-ways-of-california",
-   "verified_live_date": null
+   "verified_live_date": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "2026 United Way Western Regional Conference - United Ways of California"
+   }
   },
   {
-   "name": "211 California \u2014 Find Your Local 211",
+   "name": "211 California — Find Your Local 211",
    "url": "https://211ca.org/find-your-local-211/",
    "category": "state_211",
    "purpose": "Dial 211 for community resources. Free confidential referral. Confirm local coverage; some areas may have no active service.",
@@ -247,7 +258,7 @@
    "id": "pkg-ca-california-community-foundation"
   },
   {
-   "name": "USDA Rural Development \u2014 Community Facilities",
+   "name": "USDA Rural Development — Community Facilities",
    "url": "https://www.rd.usda.gov/programs-services/community-facilities/community-facilities-direct-loan-grant-program",
    "purpose": "Federal loans/grants for essential community facilities in rural areas.",
    "source_type": "federal_primary",

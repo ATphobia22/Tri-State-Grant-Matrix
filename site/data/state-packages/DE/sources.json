@@ -3,12 +3,11 @@
  "state_code": "DE",
  "state_fips": "10",
  "as_of": "2026-12-25",
- "honesty": "Listed/connected/human_verified describe source identity/category evidence only \u2014 never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
  "count": 21,
  "verification_counts": {
-  "human_verified": 15,
-  "connected": 2,
-  "listed": 4
+  "human_verified": 19,
+  "connected": 2
  },
  "sources": [
   {
@@ -27,8 +26,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
-    "evidence": "Agency Grants \u2014 \"sampling of grants for each agency\" (budget.delaware.gov/clearinghouse)"
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Agency Grants — \"sampling of grants for each agency\" (budget.delaware.gov/clearinghouse)"
    },
    "purpose": "Opened live 2026-12-25; sampling of agency grants, not proof of eligibility/coverage. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -49,8 +48,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
-    "evidence": "Delaware Emergency Management Agency \u2014 emergency preparedness/response/recovery/mitigation"
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Delaware Emergency Management Agency — emergency preparedness/response/recovery/mitigation"
    },
    "purpose": "Hazard mitigation/preparedness grants listed via DEMA grants pages in search. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -71,8 +70,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
-    "evidence": "Housing Delaware \u2014 footer: Delaware State Housing Authority, affordable housing programs"
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Housing Delaware — footer: Delaware State Housing Authority, affordable housing programs"
    },
    "purpose": "Linked from Delaware budget clearinghouse page opened live; CDBG/housing entry point. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -93,7 +92,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Home - Delaware Department of Transportation - State of Delaware"
    },
    "purpose": "Linked from state clearinghouse page opened live. Listed/connected only - not proof of facilities, coverage, or eligibility.",
@@ -115,8 +114,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
-    "evidence": "DNREC - State of Delaware \u2014 Delaware Natural Resources and Environmental Control, environmental topics"
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "DNREC - State of Delaware — Delaware Natural Resources and Environmental Control, environmental topics"
    },
    "purpose": "SRF/water programs within DNREC; verify program page before use. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -217,7 +216,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "DNREC - State of Delaware (parent agency root; Division of Climate, Coastal and Energy not named in page content read)"
    },
    "purpose": "Energy office functions within DNREC; root URL listed, deep path not verified. Listed/connected only - not proof of facilities, coverage, or eligibility. Same official page as us-de-environment-water.",
@@ -239,7 +238,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Blocked: browser.open 429 rate-limit; not retried, identity not read in this pass"
    },
    "purpose": "Opened live 2026-12-25; BEAD challenge process noted on page. Listed/connected only - not proof of facilities, coverage, or eligibility.",
@@ -338,11 +337,17 @@
    "domain": "delaware211.org",
    "official": false,
    "discovered_via": "United Way / Feeding America member / university-hosted SBDC search",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Snippet: free/confidential Delaware 211 FAQ; hours shown limited (Mon-Fri) in sources, 24/7 not asserted. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Snippet: free/confidential Delaware 211 FAQ; hours shown limited (Mon-Fri) in sources, 24/7 not asserted. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Frequently Asked Questions | Delaware 211). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "211",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Frequently Asked Questions | Delaware 211"
+   }
   },
   {
    "id": "pkg-de-food-bank-food-bank-of-delaware",
@@ -354,11 +359,17 @@
    "domain": "www.fbd.org",
    "official": false,
    "discovered_via": "United Way / Feeding America member / university-hosted SBDC search",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Snippet: Feeding America member food bank, Newark + Milford, partner network. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Snippet: Feeding America member food bank, Newark + Milford, partner network. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (FAQ : Food Bank of Delaware). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "food_bank",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "FAQ : Food Bank of Delaware"
+   }
   },
   {
    "id": "pkg-de-legal-aid-community-legal-aid-society-inc-clasi",
@@ -370,11 +381,17 @@
    "domain": "www.declasi.org",
    "official": false,
    "discovered_via": "United Way / Feeding America member / university-hosted SBDC search",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Snippet: Delaware civil legal aid organization; also Delaware Protection & Advocacy system. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Snippet: Delaware civil legal aid organization; also Delaware Protection & Advocacy system. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (About CLASI - Community Legal Aid Society, Inc.). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "legal_aid",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "About CLASI - Community Legal Aid Society, Inc."
+   }
   },
   {
    "id": "pkg-de-sbdc-delaware-small-business-development-center",
@@ -386,11 +403,17 @@
    "domain": "delawaresbdc.org",
    "official": false,
    "discovered_via": "United Way / Feeding America member / university-hosted SBDC search",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Own homepage snippet: only statewide nationally accredited program providing training and one-on-one consulting at no cost; hosted via University of Delaware. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Own homepage snippet: only statewide nationally accredited program providing training and one-on-one consulting at no cost; hosted via University of Delaware. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Home | Delaware SBDC). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "sbdc",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Home | Delaware SBDC"
+   }
   }
  ]
 }

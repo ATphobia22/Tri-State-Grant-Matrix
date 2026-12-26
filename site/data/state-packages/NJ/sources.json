@@ -3,12 +3,11 @@
  "state_code": "NJ",
  "state_fips": "34",
  "as_of": "2026-12-25",
- "honesty": "Listed/connected/human_verified describe source identity/category evidence only \u2014 never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
  "count": 22,
  "verification_counts": {
-  "human_verified": 17,
-  "connected": 1,
-  "listed": 4
+  "human_verified": 21,
+  "connected": 1
  },
  "sources": [
   {
@@ -16,7 +15,7 @@
    "state": "NJ",
    "state_fips": "34",
    "category": "grants_spoc",
-   "name": "New Jersey Treasury Grants Management \u2014 State Grants",
+   "name": "New Jersey Treasury Grants Management — State Grants",
    "url": "https://www.nj.gov/treasury/grants-management/opportunities/state",
    "domain": "nj.gov",
    "official": true,
@@ -27,7 +26,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "State Grants; NJ Treasury Grants Management page content"
    },
    "purpose": "Statewide listing; source states it is not comprehensive and Grants Office does not award grants. SAGE is the grant management system.",
@@ -49,7 +48,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "About Us | NJOEM; New Jersey Office of Emergency Management"
    },
    "purpose": "emergency_management",
@@ -71,7 +70,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "New Jersey Department of Community Affairs | Home Page"
    },
    "purpose": "Housing/community affairs incl. CDBG-relevant programs; NJ Housing and Mortgage Finance Agency is affiliated/separate.",
@@ -93,7 +92,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Page fetched no extractable text; search cross-check nj.gov/transportation is NJDOT"
    },
    "purpose": "transportation",
@@ -115,7 +114,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "NJDEP | New Jersey Department of Environmental Protection"
    },
    "purpose": "Environment/water; check NJDEP/NJ Infrastructure Bank for SRF.",
@@ -137,7 +136,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Department of Agriculture (New Jersey)"
    },
    "purpose": "agriculture",
@@ -159,7 +158,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "New Jersey Department of Education - Home Page"
    },
    "purpose": "education",
@@ -181,7 +180,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "New Jersey Department of Human Services"
    },
    "purpose": "Department of Health (nj.gov/health) is separate.",
@@ -203,7 +202,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Welcome to NJEDA; New Jersey Economic Development Authority"
    },
    "purpose": "State economic development authority.",
@@ -225,7 +224,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Your NJ State Library | NJ State Library"
    },
    "purpose": "library_archives",
@@ -247,7 +246,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Board of Public Utilities; New Jersey Board of Public Utilities energy mission"
    },
    "purpose": "Energy/utility regulation incl. Clean Energy Program.",
@@ -258,7 +257,7 @@
    "state": "NJ",
    "state_fips": "34",
    "category": "broadband",
-   "name": "New Jersey Office of Broadband Connectivity (NJBPU) \u2014 BEAD",
+   "name": "New Jersey Office of Broadband Connectivity (NJBPU) — BEAD",
    "url": "https://www.nj.gov/connect/grants/bead",
    "domain": "nj.gov",
    "official": true,
@@ -269,7 +268,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Broadband Equity, Access and Deployment (BEAD) NJ Connect"
    },
    "purpose": "Office of Broadband Connectivity within NJBPU administers BEAD.",
@@ -291,7 +290,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "NJ Legislature"
    },
    "purpose": "Governor's office via nj.gov.",
@@ -313,7 +312,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Open Data Portal | NJOIT Open Data Center (title)"
    },
    "purpose": "Statewide open data site (NJ OIT).",
@@ -397,11 +396,17 @@
    "domain": "nj211.org",
    "official": false,
    "discovered_via": "nj.gov basic-needs legal-aid directory + SBDC network search",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Snippet: NJ 2-1-1 Partnership, subsidiary of United Ways of New Jersey, sole 211 administrator. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Snippet: NJ 2-1-1 Partnership, subsidiary of United Ways of New Jersey, sole 211 administrator. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (United Ways of New Jersey | NJ 2-1-1 Partnership). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "211",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "United Ways of New Jersey | NJ 2-1-1 Partnership"
+   }
   },
   {
    "id": "pkg-nj-food-bank-community-foodbank-of-new-jersey",
@@ -413,11 +418,17 @@
    "domain": "cfbnj.org",
    "official": false,
    "discovered_via": "nj.gov basic-needs legal-aid directory + SBDC network search",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Snippet: 800+ partners across 11 counties (regional scope; other NJ food banks exist). Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Snippet: 800+ partners across 11 counties (regional scope; other NJ food banks exist). Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Community FoodBank of New Jersey). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "food_bank",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Community FoodBank of New Jersey"
+   }
   },
   {
    "id": "pkg-nj-legal-aid-legal-services-of-new-jersey-via-nj-gov-find-legal-aid-direc",
@@ -429,11 +440,17 @@
    "domain": "www.nj.gov",
    "official": true,
    "discovered_via": "nj.gov basic-needs legal-aid directory + SBDC network search",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. nj.gov snippet: LSNJ coordinates statewide Legal Services system, free legal assistance to low-income people in civil matters, hotline + online apply. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. nj.gov snippet: LSNJ coordinates statewide Legal Services system, free legal assistance to low-income people in civil matters, hotline + online apply. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Find Legal Aid Near You — Legal Services of New Jersey coordinates statewide system). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "legal_aid",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Find Legal Aid Near You — Legal Services of New Jersey coordinates statewide system"
+   }
   },
   {
    "id": "pkg-nj-sbdc-new-jersey-small-business-development-centers",
@@ -445,11 +462,17 @@
    "domain": "njsbdc.com",
    "official": false,
    "discovered_via": "nj.gov basic-needs legal-aid directory + SBDC network search",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Snippet: SBA-funded, hosted at Rutgers Business School, 7 regional centers. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Snippet: SBA-funded, hosted at Rutgers Business School, 7 regional centers. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (About - New Jersey Small Business Development Center (NJSBDC)). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "sbdc",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "About - New Jersey Small Business Development Center (NJSBDC)"
+   }
   }
  ]
 }

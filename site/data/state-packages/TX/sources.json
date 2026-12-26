@@ -3,13 +3,13 @@
  "state_code": "TX",
  "state_fips": "48",
  "as_of": "2026-12-25",
- "honesty": "Listed/connected/human_verified describe source identity/category evidence only \u2014 never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
  "count": 26,
  "verification_counts": {
   "unavailable": 1,
-  "human_verified": 18,
+  "human_verified": 22,
   "connected": 1,
-  "listed": 6
+  "listed": 2
  },
  "sources": [
   {
@@ -17,7 +17,7 @@
    "state": "TX",
    "state_fips": "48",
    "category": "grants_spoc",
-   "name": "No Texas SPOC \u2014 EO 12372 non-participating",
+   "name": "No Texas SPOC — EO 12372 non-participating",
    "url": null,
    "domain": null,
    "official": false,
@@ -45,7 +45,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Texas Division of Emergency Management identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "sector": "official_registry",
@@ -68,7 +68,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Texas Dept of Housing and Community Affairs identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "sector": "official_registry",
@@ -91,7 +91,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Texas Department of Transportation identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "sector": "official_registry",
@@ -114,7 +114,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Texas Commission on Environmental Quality identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "sector": "official_registry",
@@ -137,7 +137,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Texas Department of Agriculture identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "sector": "official_registry",
@@ -160,7 +160,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Texas Education Agency identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "sector": "official_registry",
@@ -183,7 +183,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Texas Health and Human Services Commission identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "sector": "official_registry",
@@ -206,7 +206,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Texas Economic Development & Tourism Office identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "sector": "official_registry",
@@ -229,7 +229,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Texas State Library and Archives Commission identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "sector": "official_registry",
@@ -252,7 +252,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms State Energy Conservation Office identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "sector": "official_registry",
@@ -275,7 +275,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Texas Broadband Development Office identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "sector": "official_registry",
@@ -298,7 +298,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Office of the Governor of Texas identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "sector": "official_registry",
@@ -321,7 +321,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Texas Open Data Portal identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "sector": "official_registry",
@@ -399,7 +399,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened https://www.cftexas.org/about-cft/ 2026-12-25; page title/content confirms Communities Foundation of Texas identity and category fit. Identity only; eligibility/coverage/deadlines/amounts not verified."
    },
    "purpose": "Fills nonprofit-edu community_foundation gap. North Texas community foundation identity confirmed on its own About page; not claimed statewide. No deadlines/amounts/eligibility recorded.",
@@ -410,7 +410,7 @@
    "state": "TX",
    "state_fips": "48",
    "category": "grants_portal",
-   "name": "Texas Governor's Public Safety Office \u2014 eGrants",
+   "name": "Texas Governor's Public Safety Office — eGrants",
    "url": "https://gov.texas.gov/organization/cjd",
    "domain": "gov.texas.gov",
    "official": true,
@@ -422,8 +422,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
-    "evidence": "Opened https://gov.texas.gov/organization/cjd 2026-12-25; page title/content confirms Texas Governor's Public Safety Office \u2014 eGrants identity and category fit. Identity only; eligibility/coverage/deadlines/amounts not verified."
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened https://gov.texas.gov/organization/cjd 2026-12-25; page title/content confirms Texas Governor's Public Safety Office — eGrants identity and category fit. Identity only; eligibility/coverage/deadlines/amounts not verified."
    },
    "purpose": "Texas is EO 12372 non-participating / no SPOC (unavailable entry retained); eGrants is a Public Safety Office grant system, NOT a SPOC substitute. Amounts on page deliberately not recorded.",
    "as_of": "2026-12-25"
@@ -441,7 +441,7 @@
    "discovered_via": "browser.search 2026-12-25 (page not opened)",
    "verified_live_date": null,
    "verification_level": "listed",
-   "notes": "Fills nonprofit-edu united_way gap at listed level: 211Texas.org grounded in search results, page not opened this pass. Coverage/eligibility not verified. | 2026-12-25 completion pass: Opened 211texas.org but only Robot Challenge/captcha screen read, no identity/category content. Kept listed blocked.",
+   "notes": "Fills nonprofit-edu united_way gap at listed level: 211Texas.org grounded in search results, page not opened this pass. Coverage/eligibility not verified. | 2026-12-25 completion pass: Opened 211texas.org but only Robot Challenge/captcha screen read, no identity/category content. Kept listed blocked. | 2026-12-25 rollout re-open attempted: robot/bot challenge screen; identity/category not confirmed from opened page. Kept listed; not retried.",
    "purpose": "Fills nonprofit-edu united_way gap at listed level: 211Texas.org grounded in search results, page not opened this pass. Coverage/eligibility not verified.",
    "as_of": "2026-12-25"
   },
@@ -471,11 +471,17 @@
    "domain": "www.lonestarlegal.org",
    "official": false,
    "discovered_via": "official .gov referral directory (Texas Veterans Commission) + LSC route",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Texas Veterans Commission referral directory search result: LSC funds three Texas legal services programs serving every county (Legal Aid of NorthWest Texas, Lone Star Legal Aid, Texas RioGrande Legal Aid); Lone Star provides free civil legal assistance to eligible low-income Texans in its regions \u2014 not claimed statewide alone. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Texas Veterans Commission referral directory search result: LSC funds three Texas legal services programs serving every county (Legal Aid of NorthWest Texas, Lone Star Legal Aid, Texas RioGrande Legal Aid); Lone Star provides free civil legal assistance to eligible low-income Texans in its regions — not claimed statewide alone. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Lone Star Legal Aid). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "legal_aid",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Lone Star Legal Aid"
+   }
   },
   {
    "id": "pkg-tx-veterans-texas-veterans-commission",
@@ -489,7 +495,7 @@
    "discovered_via": "official .gov + federal VA state directory",
    "verified_live_date": null,
    "verification_level": "listed",
-   "notes": "VA.gov guide listed TX https://www.tvc.texas.gov; TVC referral directory: serves veterans statewide through claims, education, employment, entrepreneur, Fund for Veterans' Assistance, health care advocacy, mental health, women veterans programs. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "notes": "VA.gov guide listed TX https://www.tvc.texas.gov; TVC referral directory: serves veterans statewide through claims, education, employment, entrepreneur, Fund for Veterans' Assistance, health care advocacy, mental health, women veterans programs. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open attempted: access denied error page; identity/category not confirmed from opened page. Kept listed; not retried.",
    "purpose": "veterans",
    "as_of": "2026-12-25"
   },
@@ -503,27 +509,39 @@
    "domain": "www.txvoad.org",
    "official": false,
    "discovered_via": "association directory (National VOAD) + official .gov (TDEM)",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Texas VOAD about search result: 501(c)(3) membership association of more than 50 voluntary disaster-response organizations, Texas affiliate of National VOAD, member of Texas Emergency Management Council; TDEM .gov resources page directs to www.txvoad.org. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Texas VOAD about search result: 501(c)(3) membership association of more than 50 voluntary disaster-response organizations, Texas affiliate of National VOAD, member of Texas Emergency Management Council; TDEM .gov resources page directs to www.txvoad.org. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (About Us | Texas VOAD). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "VOAD",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "About Us | Texas VOAD"
+   }
   },
   {
    "id": "pkg-tx-childcare-texas-workforce-commission-child-care-early-learning-program",
    "state": "TX",
    "state_fips": "48",
    "category": "childcare",
-   "name": "Texas Workforce Commission \u2014 Child Care & Early Learning Program",
+   "name": "Texas Workforce Commission — Child Care & Early Learning Program",
    "url": "https://twc.texas.gov/programs/childcare",
    "domain": "twc.texas.gov",
    "official": true,
    "discovered_via": "official .gov",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "TWC search result: manages Child Care Services program with federal Child Care and Development Fund funding, helping low-income Texas families pay for child care through scholarships; apply via Texas Child Care Connection. Workforce+childcare category. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "TWC search result: manages Child Care Services program with federal Child Care and Development Fund funding, helping low-income Texas families pay for child care through scholarships; apply via Texas Child Care Connection. Workforce+childcare category. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Child Care & Early Learning Program - Texas Workforce Commission). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "childcare",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Child Care & Early Learning Program - Texas Workforce Commission"
+   }
   },
   {
    "id": "pkg-tx-rural-health-texas-rural-health-association-trha",
@@ -535,11 +553,17 @@
    "domain": "www.trha.org",
    "official": false,
    "discovered_via": "association/federal directory (RHIhub / National Rural Health Association)",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "RHIhub Texas organizations search result lists TRHA as membership organization improving health of rural Texans through advocacy/communication/education; TRHA advocacy page: Texas state arm/affiliate of National Rural Health Association, partners with TORCH. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "RHIhub Texas organizations search result lists TRHA as membership organization improving health of rural Texans through advocacy/communication/education; TRHA advocacy page: Texas state arm/affiliate of National Rural Health Association, partners with TORCH. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Texas Rural Health Association advocacy). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "rural_health",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Texas Rural Health Association advocacy"
+   }
   }
  ]
 }

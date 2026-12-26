@@ -3,12 +3,11 @@
  "state_code": "RI",
  "state_fips": "44",
  "as_of": "2026-12-25",
- "honesty": "Listed/connected/human_verified describe source identity/category evidence only \u2014 never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
  "count": 22,
  "verification_counts": {
-  "human_verified": 15,
-  "connected": 3,
-  "listed": 4
+  "human_verified": 19,
+  "connected": 3
  },
  "sources": [
   {
@@ -16,7 +15,7 @@
    "state": "RI",
    "state_fips": "44",
    "category": "grants_spoc",
-   "name": "Rhode Island Grants Management Office \u2014 State Grant Funding Opportunities",
+   "name": "Rhode Island Grants Management Office — State Grant Funding Opportunities",
    "url": "https://controller.admin.ri.gov/grants-management/state-rhode-island-grant-funding-opportunities",
    "domain": "controller.admin.ri.gov",
    "official": true,
@@ -27,7 +26,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "State of Rhode Island Grant Funding Opportunities; Grants Management Office"
    },
    "purpose": "Statewide listing of current agency funding opportunities; applications through eCivis GMS. Opened live 2026-12-25.",
@@ -49,7 +48,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Welcome | Emergency Management Agency (RIEMA, Rhode Island)"
    },
    "purpose": "emergency_management",
@@ -71,7 +70,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Welcome | Executive Office of Housing (Rhode Island)"
    },
    "purpose": "Housing/community development incl. CDBG consolidated planning with RIHousing, the housing finance agency.",
@@ -93,7 +92,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Home - Rhode Island Department of Transportation (RIDOT)"
    },
    "purpose": "transportation",
@@ -115,7 +114,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Welcome | Rhode Island Department of Environmental Management"
    },
    "purpose": "Environment/water; check DEM/Rhode Island Infrastructure Bank for SRF.",
@@ -126,7 +125,7 @@
    "state": "RI",
    "state_fips": "44",
    "category": "agriculture",
-   "name": "Rhode Island DEM \u2014 Division of Agriculture",
+   "name": "Rhode Island DEM — Division of Agriculture",
    "url": "https://dem.ri.gov/",
    "domain": "dem.ri.gov",
    "official": true,
@@ -137,7 +136,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Same DEM homepage as environment entry; Division of Agriculture not shown in page text read"
    },
    "purpose": "Agriculture division housed within DEM; same domain as environment entry. Same official page as us-ri-environment-water.",
@@ -159,7 +158,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Home | RI Department of Education"
    },
    "purpose": "education",
@@ -181,7 +180,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Welcome | RI Department of Human Services"
    },
    "purpose": "Executive Office of Health and Human Services is the umbrella; Department of Health (health.ri.gov) is separate.",
@@ -203,7 +202,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Rhode Island Commerce; state economic development agency"
    },
    "purpose": "Quasi-public economic development agency on non-.gov domain.",
@@ -225,7 +224,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Home: Office of Library and Information Services (Rhode Island OLIS)"
    },
    "purpose": "State library agency.",
@@ -247,7 +246,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Welcome | Rhode Island Office of Energy Resources (http url as registered)"
    },
    "purpose": "URL as printed in RI.gov directory results; verify current homepage before operational use.",
@@ -258,7 +257,7 @@
    "state": "RI",
    "state_fips": "44",
    "category": "broadband",
-   "name": "ConnectRI \u2014 Rhode Island Commerce Broadband",
+   "name": "ConnectRI — Rhode Island Commerce Broadband",
    "url": "https://commerceri.com/broadband",
    "domain": "commerceri.com",
    "official": true,
@@ -269,7 +268,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Page fetched but no extractable text; search cross-check: CommerceRI.com/broadband is ConnectRI broadband info"
    },
    "purpose": "Commerce Corporation is BEAD administering agency; ConnectRI is its broadband effort.",
@@ -280,7 +279,7 @@
    "state": "RI",
    "state_fips": "44",
    "category": "governor_legislature",
-   "name": "Office of the Governor \u2014 Rhode Island",
+   "name": "Office of the Governor — Rhode Island",
    "url": "https://governor.ri.gov/",
    "domain": "governor.ri.gov",
    "official": true,
@@ -291,7 +290,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Welcome to the Office of Governor Dan McKee, State of Rhode Island"
    },
    "purpose": "Legislature: Rhode Island General Assembly at rilegislature.gov.",
@@ -313,7 +312,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Open returned JS-enable wall; search cross-check State of Rhode Island Transparency Portal"
    },
    "purpose": "Financial transparency portal. No current general statewide dataset open-data portal confirmed; older ri.gov/data references not used.",
@@ -397,11 +396,17 @@
    "domain": "unitedwayri.org",
    "official": false,
    "discovered_via": "United Way of RI 211 finder + oha.ri.gov official ADRC pages",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Snippets: 211 is free/confidential, run by United Way of Rhode Island, statewide front door incl. state ADRC; get-help URL distinct from existing unitedwayri.org/ Alliance entry. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Snippets: 211 is free/confidential, run by United Way of Rhode Island, statewide front door incl. state ADRC; get-help URL distinct from existing unitedwayri.org/ Alliance entry. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (211 Rhode Island | United Way of Rhode Island). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "211",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "211 Rhode Island | United Way of Rhode Island"
+   }
   },
   {
    "id": "pkg-ri-food-bank-rhode-island-community-food-bank",
@@ -413,11 +418,17 @@
    "domain": "rifoodbank.org",
    "official": false,
    "discovered_via": "United Way of RI 211 finder + oha.ri.gov official ADRC pages",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Own about snippet: distributes through statewide network of 137 member agencies since 1982, affiliated with Feeding America. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Own about snippet: distributes through statewide network of 137 member agencies since 1982, affiliated with Feeding America. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Rhode Island Community Food Bank). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "food_bank",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Rhode Island Community Food Bank"
+   }
   },
   {
    "id": "pkg-ri-legal-aid-rhode-island-legal-services",
@@ -429,11 +440,17 @@
    "domain": "rils.org",
    "official": false,
    "discovered_via": "United Way of RI 211 finder + oha.ri.gov official ADRC pages",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. RISD/vets.ri.gov snippets: high-quality legal assistance to low-income individuals, Providence + Newport offices; website rils.org. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. RISD/vets.ri.gov snippets: high-quality legal assistance to low-income individuals, Providence + Newport offices; website rils.org. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Rhode Island Legal Services). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "legal_aid",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Rhode Island Legal Services"
+   }
   },
   {
    "id": "pkg-ri-aging-adrc-rhode-island-aging-and-disability-resource-center-office-of-",
@@ -445,11 +462,17 @@
    "domain": "oha.ri.gov:443",
    "official": false,
    "discovered_via": "United Way of RI 211 finder + oha.ri.gov official ADRC pages",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. oha.ri.gov snippet: ADRC specialists connect residents to resources free, 24/7 contact, interpreters available. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. oha.ri.gov snippet: ADRC specialists connect residents to resources free, 24/7 contact, interpreters available. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Rhode Island Aging and Disability Resource Center). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "aging_adrc",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Rhode Island Aging and Disability Resource Center"
+   }
   }
  ]
 }

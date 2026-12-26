@@ -3,13 +3,13 @@
  "state_code": "HI",
  "state_fips": "15",
  "as_of": "2026-12-25",
- "honesty": "Listed/connected/human_verified describe source identity/category evidence only \u2014 never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
  "count": 25,
  "verification_counts": {
   "unavailable": 1,
-  "human_verified": 16,
+  "human_verified": 19,
   "connected": 4,
-  "listed": 4
+  "listed": 1
  },
  "sources": [
   {
@@ -44,7 +44,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened dod.hawaii.gov/hiema/about-the-agency/: Hawai'i Emergency Management Agency mission/EOC confirms identity+emergency_management."
    },
    "purpose": "Division of Dept. of Defense. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
@@ -66,7 +66,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened dbedt.hawaii.gov/hhfdc/: Hawai'i Housing Finance & Development Corporation, housing mission confirms identity+housing_community."
    },
    "purpose": "Attached to DBEDT; Hawaii Public Housing Authority is separate. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
@@ -88,7 +88,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened hidot.hawaii.gov: Hawaii Department of Transportation mission confirms identity+transportation."
    },
    "purpose": "Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
@@ -110,7 +110,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened dlnr.hawaii.gov: Dept. of Land and Natural Resources mission to protect natural resources confirms identity+environment_water."
    },
    "purpose": "Water: Commission on Water Resource Management under DLNR; environmental health under Dept. of Health. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
@@ -132,7 +132,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened hdoa.hawaii.gov: loads as 'Department of Agriculture & Biosecurity - State of Hawai'i' but extracted body is language-access notices only; identity read, category content thin."
    },
    "purpose": "Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
@@ -154,7 +154,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened hawaiipublicschools.org: Hawai'i State Department of Education confirms identity+education."
    },
    "purpose": "Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
@@ -176,7 +176,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened health.hawaii.gov: loads as 'Hawaii State Department of Health' but extracted body is language-access notices only; identity read, category content thin."
    },
    "purpose": "Human services counterpart: humanservices.hawaii.gov. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
@@ -198,7 +198,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened dbedt.hawaii.gov: loads as 'Department of Business, Economic Development & Tourism' but extracted body is language-access notices only; identity read, category content thin."
    },
    "purpose": "Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
@@ -220,7 +220,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened librarieshawaii.org structure/funding page: Hawai'i State Public Library System governance/LSTA confirms identity+library_archives."
    },
    "purpose": "Statewide public library system, independent state agency; non-.gov domain. State Archives is separate. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
@@ -242,7 +242,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened energy.hawaii.gov/energy-policy/: Hawai'i State Energy Office statutory duties confirms identity+energy."
    },
    "purpose": "Attached to DBEDT. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
@@ -280,7 +280,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened governor.hawaii.gov: 'Governor Josh Green - Office of the Governor' confirms identity+governor_legislature."
    },
    "purpose": "Legislature at capitol.hawaii.gov. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
@@ -302,7 +302,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened opendata.hawaii.gov/about: Hawaii Open Data portal, 150+ datasets confirms identity+open_data."
    },
    "purpose": "Formerly data.hawaii.gov, renamed Hawaii Open Data Website. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
@@ -319,11 +319,17 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "National Council of Nonprofits state-association directory (councilofnonprofits.org/find-your-state-association), opened/read 2026-12-25",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified. | 2026-12-25 completion pass: BLOCKED: browser.open rate-limited 429; not read/confirmed this pass, keep listed.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified. | 2026-12-25 completion pass: BLOCKED: browser.open rate-limited 429; not read/confirmed this pass, keep listed. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Home - Hawaii Alliance of Nonprofit Organizations). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified.",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Home - Hawaii Alliance of Nonprofit Organizations"
+   }
   },
   {
    "id": "np-hi-university-of-hawaii-cooperative-extension",
@@ -338,7 +344,7 @@
    "discovered_via": "USDA NIFA Land-grant University Website Directory (Extension filter), opened/read 2026-12-25; supplementary state extension lists in search results",
    "verified_live_date": null,
    "verification_level": "listed",
-   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass. | 2026-12-25 completion pass: BLOCKED: browser.open rate-limited 429; not read/confirmed this pass, keep listed.",
+   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass. | 2026-12-25 completion pass: BLOCKED: browser.open rate-limited 429; not read/confirmed this pass, keep listed. | 2026-12-25 rollout re-open attempted: network/DNS/timeout fetch failure. Kept listed; not retried.",
    "purpose": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass.",
    "as_of": "2026-12-25"
   },
@@ -353,11 +359,17 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "APLU Members page (aplu.org/members), opened/read 2026-12-25; land-grant institution gateway",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted. | 2026-12-25 completion pass: BLOCKED: browser.open rate-limited 429; not read/confirmed this pass, keep listed.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted. | 2026-12-25 completion pass: BLOCKED: browser.open rate-limited 429; not read/confirmed this pass, keep listed. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (University of Hawaii at Manoa). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted.",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "University of Hawaii at Manoa"
+   }
   },
   {
    "id": "np-hi-hawaii-community-foundation",
@@ -370,11 +382,17 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "Council on Foundations Community Foundation Locator / data lists via browser.search / browser.search own-site results",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Open Applications grants page grounded in search result; state community foundation. | 2026-12-25 completion pass: BLOCKED: browser.open rate-limited 429; grants/open-applications page not read/confirmed this pass, keep listed.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Open Applications grants page grounded in search result; state community foundation. | 2026-12-25 completion pass: BLOCKED: browser.open rate-limited 429; grants/open-applications page not read/confirmed this pass, keep listed. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Open Applications - Hawaii Community Foundation). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "Open Applications grants page grounded in search result; state community foundation.",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Open Applications - Hawaii Community Foundation"
+   }
   },
   {
    "id": "np-hi-aloha-united-way",

@@ -3,12 +3,11 @@
  "state_code": "NH",
  "state_fips": "33",
  "as_of": "2026-12-25",
- "honesty": "Listed/connected/human_verified describe source identity/category evidence only \u2014 never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
  "count": 23,
  "verification_counts": {
-  "human_verified": 18,
-  "unavailable": 1,
-  "listed": 4
+  "human_verified": 22,
+  "unavailable": 1
  },
  "sources": [
   {
@@ -16,7 +15,7 @@
    "state": "NH",
    "state_fips": "33",
    "category": "grants_spoc",
-   "name": "New Hampshire Department of Energy \u2014 Intergovernmental Review Process (SPOC)",
+   "name": "New Hampshire Department of Energy — Intergovernmental Review Process (SPOC)",
    "url": "https://www.energy.nh.gov/rules-and-regulatory/intergovernmental-review-process",
    "domain": "energy.nh.gov",
    "official": true,
@@ -27,7 +26,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Intergovernmental Review Process | NH Department of Energy; SPOC stated"
    },
    "purpose": "Department of Energy serves as Single Point of Contact for Intergovernmental Review under EO 12372. Clearinghouse/SPOC entry, not a general grant-application portal.",
@@ -54,7 +53,7 @@
    "state": "NH",
    "state_fips": "33",
    "category": "housing_community",
-   "name": "New Hampshire Community Development Finance Authority (CDFA) \u2014 CDBG",
+   "name": "New Hampshire Community Development Finance Authority (CDFA) — CDBG",
    "url": "https://resources.nhcdfa.org/programs/community-development-block-grant/",
    "domain": "resources.nhcdfa.org",
    "official": true,
@@ -65,7 +64,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Community Development Block Grant; CDFA administers NH CDBG"
    },
    "purpose": "Statewide nonprofit public authority administering NH CDBG since 2003; applications via nhcdfagrants.org. NH Housing is the separate housing finance agency.",
@@ -87,7 +86,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Welcome | Department of Transportation (dot.nh.gov)"
    },
    "purpose": "transportation",
@@ -98,7 +97,7 @@
    "state": "NH",
    "state_fips": "33",
    "category": "environment_water",
-   "name": "New Hampshire Department of Environmental Services \u2014 Loans and Grants",
+   "name": "New Hampshire Department of Environmental Services — Loans and Grants",
    "url": "https://www.des.nh.gov/business-and-community/loans-and-grants",
    "domain": "des.nh.gov",
    "official": true,
@@ -109,7 +108,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Loans and Grants | NH Department of Environmental Services"
    },
    "purpose": "Environment/water loans and grants entry (SRF-relevant).",
@@ -131,7 +130,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Welcome | New Hampshire Department of Agriculture, Markets, and Food"
    },
    "purpose": "agriculture",
@@ -153,7 +152,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "The Department of Education; New Hampshire Department of Education"
    },
    "purpose": "education",
@@ -175,7 +174,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Welcome | New Hampshire Department of Health and Human Services"
    },
    "purpose": "health_human_services",
@@ -197,7 +196,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Homepage - NH Economy; Department of Business and Economic Affairs"
    },
    "purpose": "State department on non-.gov domain.",
@@ -219,7 +218,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Welcome to the New Hampshire State Library"
    },
    "purpose": "library_archives",
@@ -241,7 +240,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "New Hampshire Department of Energy"
    },
    "purpose": "energy",
@@ -252,7 +251,7 @@
    "state": "NH",
    "state_fips": "33",
    "category": "broadband",
-   "name": "New Hampshire Office of Broadband Initiatives \u2014 BEAD",
+   "name": "New Hampshire Office of Broadband Initiatives — BEAD",
    "url": "https://www.nheconomy.com/office-of-broadband-initiatives/iija/bead",
    "domain": "nheconomy.com",
    "official": true,
@@ -263,7 +262,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Broadband Equity Access and Deployment - NH Economy; Office of Broadband Initiatives"
    },
    "purpose": "Within Department of Business and Economic Affairs.",
@@ -274,7 +273,7 @@
    "state": "NH",
    "state_fips": "33",
    "category": "governor_legislature",
-   "name": "Office of the Governor \u2014 New Hampshire",
+   "name": "Office of the Governor — New Hampshire",
    "url": "https://www.governor.nh.gov/",
    "domain": "governor.nh.gov",
    "official": true,
@@ -285,7 +284,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Welcome | Governor Kelly Ayotte; Office of the Governor NH"
    },
    "purpose": "Legislature: General Court at gc.nh.gov.",
@@ -296,7 +295,7 @@
    "state": "NH",
    "state_fips": "33",
    "category": "open_data",
-   "name": "New Hampshire open-data portal \u2014 not confirmed",
+   "name": "New Hampshire open-data portal — not confirmed",
    "url": null,
    "domain": null,
    "official": true,
@@ -402,11 +401,17 @@
    "domain": "211nh.org",
    "official": false,
    "discovered_via": "United Way 211 finder + NH DHHS ADRC official directory",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Snippet: Granite United Way initiative, 24/365 information & referral. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Snippet: Granite United Way initiative, 24/365 information & referral. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (About Us | 211 NH — New Hampshire's statewide information and referral service). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "211",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "About Us | 211 NH — New Hampshire's statewide information and referral service"
+   }
   },
   {
    "id": "pkg-nh-food-bank-new-hampshire-food-bank",
@@ -418,11 +423,17 @@
    "domain": "nhfoodbank.org",
    "official": false,
    "discovered_via": "United Way 211 finder + NH DHHS ADRC official directory",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Snippet: only food bank in NH, Catholic Charities NH program, 400+ partners, all 10 counties. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Snippet: only food bank in NH, Catholic Charities NH program, 400+ partners, all 10 counties. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Hunger in New Hampshire - New Hampshire Food Bank). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "food_bank",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Hunger in New Hampshire - New Hampshire Food Bank"
+   }
   },
   {
    "id": "pkg-nh-legal-aid-603-legal-aid",
@@ -434,11 +445,17 @@
    "domain": "www.603legalaid.org",
    "official": false,
    "discovered_via": "United Way 211 finder + NH DHHS ADRC official directory",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Snippet: free civil legal aid, LSC-funded, intake partner for New Hampshire Legal Assistance. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Snippet: free civil legal aid, LSC-funded, intake partner for New Hampshire Legal Assistance. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (About 603 Legal Aid | Free Legal Help in New Hampshire). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "legal_aid",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "About 603 Legal Aid | Free Legal Help in New Hampshire"
+   }
   },
   {
    "id": "pkg-nh-aging-adrc-nh-aging-disability-resource-centers-formerly-servicelink",
@@ -450,11 +467,17 @@
    "domain": "www.dhhs.nh.gov",
    "official": true,
    "discovered_via": "United Way 211 finder + NH DHHS ADRC official directory",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Snippet: NH DHHS official contact page for Aging & Disability Resource Centers. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Snippet: NH DHHS official contact page for Aging & Disability Resource Centers. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Contact Aging & Disability Resource Centers (ADRC) | NH DHHS). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "aging_adrc",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Contact Aging & Disability Resource Centers (ADRC) | NH DHHS"
+   }
   }
  ]
 }

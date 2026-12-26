@@ -3,12 +3,11 @@
  "state_code": "SC",
  "state_fips": "45",
  "as_of": "2026-12-25",
- "honesty": "Listed/connected/human_verified describe source identity/category evidence only \u2014 never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
  "count": 22,
  "verification_counts": {
   "connected": 2,
-  "human_verified": 16,
-  "listed": 4
+  "human_verified": 20
  },
  "sources": [
   {
@@ -27,7 +26,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Home | Department of Administration (parent agency root; State Clearinghouse function not confirmed in content read)"
    },
    "purpose": "State Clearinghouse intergovernmental review listing (admin.sc.gov) in search; root URL listed. Listed/connected only - not proof of facilities, coverage, or eligibility.",
@@ -49,8 +48,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
-    "evidence": "South Carolina Emergency Management Division \u2014 News"
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "South Carolina Emergency Management Division — News"
    },
    "purpose": "Mitigation/HMGP pages scemd.org in search. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -71,8 +70,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
-    "evidence": "Home | South Carolina Housing \u2014 Buy a home with SC Housing"
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Home | South Carolina Housing — Buy a home with SC Housing"
    },
    "purpose": "schousing.sc.gov confirmed in search; CDBG via Dept. of Commerce - verify. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -93,8 +92,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
-    "evidence": "South Carolina Department of Transportation \u2014 Your Complete Resource for South Carolina's Transportation System"
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "South Carolina Department of Transportation — Your Complete Resource for South Carolina's Transportation System"
    },
    "purpose": "scdot.org referenced in SC DSS resources search result. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -115,8 +114,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
-    "evidence": "Home | South Carolina Department of Environmental Services \u2014 A new era in environmental protection."
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Home | South Carolina Department of Environmental Services — A new era in environmental protection."
    },
    "purpose": "Post-DHEC split environmental agency; SRF/water within - verify current structure. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -137,7 +136,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Home | South Carolina Department of Agriculture"
    },
    "purpose": "Official entry. Listed/connected only - not proof of facilities, coverage, or eligibility.",
@@ -159,8 +158,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
-    "evidence": "Home - South Carolina Department of Education - 12/25/2026 7:27 PM \u2014 NEWS"
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Home - South Carolina Department of Education - 12/25/2026 7:27 PM — NEWS"
    },
    "purpose": "Official entry. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -181,8 +180,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
-    "evidence": "Homepage | South Carolina Department of Public Health \u2014 Promoting Your Health & Well-being"
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Homepage | South Carolina Department of Public Health — Promoting Your Health & Well-being"
    },
    "purpose": "DHHS separate scdhhs.gov; DSS dss.sc.gov confirmed in search. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -203,8 +202,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
-    "evidence": "South Carolina Department of Commerce | Economic Development \u2014 Welcome to South Carolina"
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "South Carolina Department of Commerce | Economic Development — Welcome to South Carolina"
    },
    "purpose": "Official commerce entry. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -225,8 +224,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
-    "evidence": "Home | South Carolina State Library \u2014 South Carolina Cooking and Cuisine Month"
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Home | South Carolina State Library — South Carolina Cooking and Cuisine Month"
    },
    "purpose": "Archives separate Dept. of Archives and History - verify. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -247,8 +246,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
-    "evidence": "Home | Energy.SC.Gov \u2014 Energy Efficiency, Renewable Energy, Energy Planning (SC Energy Office site)"
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Home | Energy.SC.Gov — Energy Efficiency, Renewable Energy, Energy Planning (SC Energy Office site)"
    },
    "purpose": "Energy office within Office of Regulatory Staff - verify domain via ors.sc.gov. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -269,8 +268,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
-    "evidence": "Home | Office of Regulatory Staff \u2014 Broadband / Broadband Office / Broadband Grant Notifications in navigation"
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Home | Office of Regulatory Staff — Broadband / Broadband Office / Broadband Grant Notifications in navigation"
    },
    "purpose": "SCBBO within ORS per NTIA/NCSL in search; ors.sc.gov BEAD docs in search; root listed. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -291,8 +290,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
-    "evidence": "Home | S.C. Governor Henry McMaster \u2014 South Carolina Office of the Governor Henry McMaster"
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Home | S.C. Governor Henry McMaster — South Carolina Office of the Governor Henry McMaster"
    },
    "purpose": "governor.sc.gov confirmed in search. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -390,11 +389,17 @@
    "domain": "www.sc211.org",
    "official": false,
    "discovered_via": "United Way / 211 finder",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Official about page: free confidential 24/7 information and referral by phone, text and searchable database; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official about page: free confidential 24/7 information and referral by phone, text and searchable database; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (About — SC 211). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "211",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "About — SC 211"
+   }
   },
   {
    "id": "pkg-sc-food-bank-harvest-hope-food-bank",
@@ -406,11 +411,17 @@
    "domain": "www.harvesthope.org",
    "official": false,
    "discovered_via": "association directory (Feeding America)",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Official page identifies Harvest Hope as Feeding America partner food bank serving Midlands, Pee Dee and Upstate South Carolina; news-page URL used, homepage not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official page identifies Harvest Hope as Feeding America partner food bank serving Midlands, Pee Dee and Upstate South Carolina; news-page URL used, homepage not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Harvest Hope Food Bank). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "food bank",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Harvest Hope Food Bank"
+   }
   },
   {
    "id": "pkg-sc-legal-aid-south-carolina-legal-services",
@@ -422,11 +433,17 @@
    "domain": "sclegal.org",
    "official": false,
    "discovered_via": "association directory (LSC)",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Official about page: free civil legal assistance to eligible low-income South Carolinians, funded in part by Legal Services Corporation; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official about page: free civil legal assistance to eligible low-income South Carolinians, funded in part by Legal Services Corporation; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (South Carolina Legal Services — statewide law firm). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "legal aid",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "South Carolina Legal Services — statewide law firm"
+   }
   },
   {
    "id": "pkg-sc-sbdc-south-carolina-small-business-development-centers",
@@ -438,11 +455,17 @@
    "domain": "www.scsbdc.com",
    "official": false,
    "discovered_via": "SBDC/SBA directory",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Official locations page lists area SBDCs statewide; SC SBDC materials describe no-fee consulting, training and resources; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official locations page lists area SBDCs statewide; SC SBDC materials describe no-fee consulting, training and resources; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (SC Small Business Development Centers locations). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "SBDC",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "SC Small Business Development Centers locations"
+   }
   }
  ]
 }

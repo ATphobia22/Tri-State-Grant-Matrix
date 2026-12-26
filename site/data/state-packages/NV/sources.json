@@ -3,16 +3,15 @@
  "state_code": "NV",
  "state_fips": "32",
  "as_of": "2026-12-25",
- "honesty": "Listed/connected/human_verified describe source identity/category evidence only \u2014 never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
  "count": 29,
  "verification_counts": {
   "connected": 3,
-  "human_verified": 22,
-  "listed": 4
+  "human_verified": 26
  },
  "sources": [
   {
-   "name": "U.S. Census Bureau TIGERweb \u2014 Nevada counties",
+   "name": "U.S. Census Bureau TIGERweb — Nevada counties",
    "url": "https://tigerweb.geo.census.gov/tigerwebmain/Files/bas27/tigerweb_bas27_county_nv.html",
    "purpose": "Official BAS27 GEOIDs for 17 Nevada county-equivalents.",
    "source_type": "federal_primary",
@@ -227,7 +226,7 @@
    "verified_live_date": "2026-12-25"
   },
   {
-   "name": "Community Foundation of Northern Nevada \u2014 Request for Proposals",
+   "name": "Community Foundation of Northern Nevada — Request for Proposals",
    "url": "https://nevadafund.org/nonprofits/request-proposals",
    "category": "community_foundation",
    "purpose": "Community foundation grant proposal discovery (northern Nevada); confirm current opportunities on official page.",
@@ -238,7 +237,7 @@
    "id": "pkg-nv-community-foundation-of-northern-nevada-request-for-proposals"
   },
   {
-   "name": "United Way of Southern Nevada \u2014 Community Impact Grants",
+   "name": "United Way of Southern Nevada — Community Impact Grants",
    "url": "https://uwsn.org/uwsn-community-impact-grants/",
    "category": "united_way",
    "purpose": "United Way grant discovery for Southern Nevada; confirm scope and cycles on official page.",
@@ -249,7 +248,7 @@
    "id": "pkg-nv-united-way-of-southern-nevada-community-impact-grants"
   },
   {
-   "name": "USDA Rural Development \u2014 Community Facilities",
+   "name": "USDA Rural Development — Community Facilities",
    "url": "https://www.rd.usda.gov/programs-services/community-facilities/community-facilities-direct-loan-grant-program",
    "purpose": "Federal loans/grants for essential community facilities in rural areas.",
    "source_type": "federal_primary",
@@ -306,11 +305,17 @@
    "domain": "nevadalegalservices.org",
    "official": false,
    "discovered_via": "association/LSC-style directory search",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Search only (browser.open 429 rate-limited, not read): nevadalegalservices.org listed as free civil legal help to low-income Nevadans statewide, Las Vegas office/toll-free. Kept listed. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Search only (browser.open 429 rate-limited, not read): nevadalegalservices.org listed as free civil legal help to low-income Nevadans statewide, Las Vegas office/toll-free. Kept listed. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Nevada Legal Services — free legal services for low-income Nevadans). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "legal_aid",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Nevada Legal Services — free legal services for low-income Nevadans"
+   }
   },
   {
    "id": "pkg-nv-food-bank-three-square-food-bank-southern-nevada",
@@ -322,27 +327,39 @@
    "domain": "threesquare.org",
    "official": false,
    "discovered_via": "official .gov cross-check (ona.nv.gov) + food bank search",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Search only (open 429): ona.nv.gov lists Three Square emergency food distribution; search describes it as Southern Nevada's only food bank supplying partner pantries/mobile distributions. Kept listed. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Search only (open 429): ona.nv.gov lists Three Square emergency food distribution; search describes it as Southern Nevada's only food bank supplying partner pantries/mobile distributions. Kept listed. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Three Square - Serving the Southern Nevada community). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "food_bank",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Three Square - Serving the Southern Nevada community"
+   }
   },
   {
    "id": "pkg-nv-aging-disability-nevada-aging-and-disability-services-division-adrc-nevada-ca",
    "state": "NV",
    "state_fips": "32",
    "category": "aging_disability",
-   "name": "Nevada Aging and Disability Services Division \u2014 ADRC / Nevada Care Connection",
+   "name": "Nevada Aging and Disability Services Division — ADRC / Nevada Care Connection",
    "url": "https://www.adsd.nv.gov/programs/ATAP/aging-and-disability-resource-center-adrc/",
    "domain": "www.adsd.nv.gov",
    "official": true,
    "discovered_via": "official .gov search",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Search only (open 429): adsd.nv.gov ADRC page, Nevada Care Connection resource centers for older adults, people with disabilities, caregivers, veterans services navigation. Kept listed. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Search only (open 429): adsd.nv.gov ADRC page, Nevada Care Connection resource centers for older adults, people with disabilities, caregivers, veterans services navigation. Kept listed. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Nevada Aging and Disability Resource Center (ADRC)). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "aging_disability",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Nevada Aging and Disability Resource Center (ADRC)"
+   }
   },
   {
    "id": "pkg-nv-workforce-veterans-nevada-detr-veteran-employment-services",
@@ -354,11 +371,17 @@
    "domain": "detr.nv.gov",
    "official": true,
    "discovered_via": "official .gov search",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Search only (open rate-limited): detr.nv.gov Veteran Employment Services, Veterans Career Employment Team, priority of service, EmployNV Career Hubs statewide. Kept listed. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Search only (open rate-limited): detr.nv.gov Veteran Employment Services, Veterans Career Employment Team, priority of service, EmployNV Career Hubs statewide. Kept listed. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Veteran Employment Services - Nevada DETR). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "workforce_veterans",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Veteran Employment Services - Nevada DETR"
+   }
   }
  ]
 }

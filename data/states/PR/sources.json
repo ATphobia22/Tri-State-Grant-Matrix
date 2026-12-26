@@ -3,12 +3,12 @@
  "state_code": "PR",
  "state_fips": "72",
  "as_of": "2026-12-25",
- "honesty": "Listed/connected/human_verified describe source identity/category evidence only \u2014 never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
  "count": 23,
  "verification_counts": {
-  "human_verified": 16,
+  "human_verified": 21,
   "connected": 1,
-  "listed": 6
+  "listed": 1
  },
  "sources": [
   {
@@ -27,7 +27,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened ogp.pr.gov (Oficina de Gerencia y Presupuesto); federal EO 12372 SPOC list (ojp.gov PDF, July 2026) lists Puerto Rico SPOC at Planning Board/Federal Proposals Review Office with ogp.pr.gov contact, confirming identity+grants_spoc."
    },
    "purpose": "Spanish-language official pages. July 2026 federal SPOC list names Puerto Rico Planning Board with ogp.pr.gov contact domain; exact current SPOC page not verified, OGP root listed as pointer only. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
@@ -49,7 +49,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened nmead.pr.gov: Negociado para el Manejo de Emergencias y Administracion de Desastres (NMEAD) confirms identity+emergency_management."
    },
    "purpose": "Spanish-language official .pr.gov page. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
@@ -71,7 +71,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened vivienda.pr.gov: loads as 'Departamento de la Vivienda del Gobierno de Puerto Rico' (Dept. of Housing) but extracted body is portal notices/contact only; identity read, category content thin."
    },
    "purpose": "Spanish-language official page. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
@@ -93,7 +93,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened dtop.pr.gov: Departamento de Transportacion y Obras Publicas (DTOP) confirms identity+transportation."
    },
    "purpose": "Spanish-language official page. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
@@ -111,7 +111,7 @@
    "discovered_via": "PR.gov portal/directory (opened live) + Spanish browser.search site:pr.gov 2026-12-25",
    "verified_live_date": "2026-12-25",
    "verification_level": "listed",
-   "notes": "Spanish-language official page; environment and water. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility. | 2026-12-25 completion pass: Registered drna.pr.gov failed network/DNS on open; search PR.gov agency directory confirms same official URL for DRNA, but page not opened/read, keep listed.",
+   "notes": "Spanish-language official page; environment and water. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility. | 2026-12-25 completion pass: Registered drna.pr.gov failed network/DNS on open; search PR.gov agency directory confirms same official URL for DRNA, but page not opened/read, keep listed. | 2026-12-25 rollout re-open attempted: registered URL failed network/DNS/timeout; identity/category not confirmed from opened page. Kept listed; not retried.",
    "purpose": "Spanish-language official page; environment and water. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
    "as_of": "2026-12-25"
   },
@@ -131,7 +131,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened agricultura.pr.gov/contactanos: Departamento de Agricultura, regional offices/marketing centers confirm identity+agriculture."
    },
    "purpose": "Spanish-language official page. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
@@ -153,7 +153,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened de.pr.gov E-Data page: Departamento de Educacion de PR, public school platforms confirm identity+education."
    },
    "purpose": "Spanish-language official page. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
@@ -175,7 +175,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Registered salud.gov.pr failed DNS resolution; search found Departamento de Salud at salud.pr.gov and opened salud.pr.gov/CMS/185: Division de Salud Ambiental, Departamento de Salud confirms identity+health_human_services."
    },
    "previous_url": "https://www.salud.gov.pr/",
@@ -198,7 +198,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened desarrollo.pr.gov: Departamento de Desarrollo Economico y Comercio (DDEC) confirms identity+economic_development."
    },
    "purpose": "Spanish-language official page; DDEC notice names desarrollo.pr.gov as official site (ddec.pr.gov also observed). Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
@@ -220,7 +220,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened icp.pr.gov Archivo General de Puerto Rico reference-room inventory PDF (June 2020): Instituto de Cultura Puertorriquena archive collections confirm identity+library_archives."
    },
    "purpose": "Spanish-language official .pr.gov; exact Archivo General/Biblioteca Nacional landing page not verified, inventory document listed as pointer. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
@@ -242,7 +242,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened energia.pr.gov/sobre-la-comision/: Negociado de Energia de Puerto Rico (NEPR) energy regulator duties confirm identity+energy."
    },
    "purpose": "Spanish-language official page; independent energy regulator. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
@@ -264,7 +264,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened smartisland.pr.gov: Programa de Banda Ancha de Puerto Rico, BEAD/federal broadband funds coordination confirms identity+broadband."
    },
    "purpose": "Spanish-language official .pr.gov program created by executive order; BEAD/broadband funds coordination. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
@@ -286,7 +286,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened fortaleza.pr.gov: Oficina de la Gobernadora Jenniffer A. Gonzalez Colon confirms identity+governor_legislature."
    },
    "purpose": "Spanish-language official page; legislature is Asamblea Legislativa. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
@@ -297,7 +297,7 @@
    "state": "PR",
    "state_fips": "72",
    "category": "open_data",
-   "name": "Datos.PR \u2014 Instituto de Estadisticas de Puerto Rico",
+   "name": "Datos.PR — Instituto de Estadisticas de Puerto Rico",
    "url": "https://datos.estadisticas.pr/dataset?page=2",
    "domain": "datos.estadisticas.pr",
    "official": true,
@@ -308,7 +308,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened datos.estadisticas.pr/dataset?page=2: Datos.PR catalog, 100 datasets with downloadable formats confirms identity+open_data."
    },
    "purpose": "Spanish-language open data catalog of autonomous official statistics institute; non-pr.gov domain. Open data law Ley 122-2019 via PRITS/Instituto. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
@@ -342,11 +342,17 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "United Way finder / browser.search own-site and Form 990 website results",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Own site grounded in search result (San Juan). | 2026-12-25 completion pass: Open attempt rate-limited 429; not read/confirmed in this pass, keep listed.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Own site grounded in search result (San Juan). | 2026-12-25 completion pass: Open attempt rate-limited 429; not read/confirmed in this pass, keep listed. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (United Way of Puerto Rico). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "Own site grounded in search result (San Juan).",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "United Way of Puerto Rico"
+   }
   },
   {
    "id": "us-pr-gobierno-portal-pr-gov",
@@ -368,7 +374,7 @@
   {
    "id": "np-pr-fundacion-comunitaria-de-puerto-rico",
    "category": "community_foundation",
-   "name": "Fundaci\u00f3n Comunitaria de Puerto Rico / Puerto Rico Community Foundation",
+   "name": "Fundación Comunitaria de Puerto Rico / Puerto Rico Community Foundation",
    "url": "https://www.fcpr.org/who-we-are/",
    "official": false,
    "verification_level": "human_verified",
@@ -408,11 +414,17 @@
    "domain": "www.servicioslegales.org",
    "official": false,
    "discovered_via": "Spanish-first official route (Poder Judicial .pr cross-check)",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Official Spanish FAQ: nonprofit providing free civil legal services to eligible low-income people; Puerto Rico Judicial Branch free-legal-services page lists it island-wide including Vieques and Culebra; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official Spanish FAQ: nonprofit providing free civil legal services to eligible low-income people; Puerto Rico Judicial Branch free-legal-services page lists it island-wide including Vieques and Culebra; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Servicios Legales de Puerto Rico — free civil legal services). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "legal aid",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Servicios Legales de Puerto Rico — free civil legal services"
+   }
   },
   {
    "id": "pkg-pr-aging-oficina-del-procurador-de-las-personas-de-edad-avanzada-oppe",
@@ -424,11 +436,17 @@
    "domain": "www.oppea.pr.gov",
    "official": true,
    "discovered_via": "Spanish-first official .gov route",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Official .pr.gov Spanish page: created by Ley 76-2013 under Older Americans Act framework, serves older adults in education, financial planning, health and safety; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official .pr.gov Spanish page: created by Ley 76-2013 under Older Americans Act framework, serves older adults in education, financial planning, health and safety; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (OPPEA — Oficina del Procurador de las Personas de Edad Avanzada). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "aging",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "OPPEA — Oficina del Procurador de las Personas de Edad Avanzada"
+   }
   },
   {
    "id": "pkg-pr-sbdc-puerto-rico-small-business-technology-development-center-pr-",
@@ -440,11 +458,17 @@
    "domain": "prsbtdc.org",
    "official": false,
    "discovered_via": "Spanish-first SBDC/SBA + university route",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Official Spanish welcome page: Universidad Interamericana hosts the Centro de Desarrollo de Peque\u00f1as Empresas y Tecnolog\u00eda under SBA cooperative agreement, nine service centers; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official Spanish welcome page: Universidad Interamericana hosts the Centro de Desarrollo de Pequeñas Empresas y Tecnología under SBA cooperative agreement, nine service centers; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Puerto Rico SBTDC official portal). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "SBDC",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Puerto Rico SBTDC official portal"
+   }
   },
   {
    "id": "pkg-pr-veterans-oficina-del-procurador-del-veterano-de-puerto-rico-opv",
@@ -456,11 +480,17 @@
    "domain": "www.opv.pr.gov",
    "official": true,
    "discovered_via": "Spanish-first official .gov route",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Official docs.pr.gov materials give www.opv.pr.gov and describe OPV mission serving Puerto Rican veterans and quality-of-life efforts; homepage not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official docs.pr.gov materials give www.opv.pr.gov and describe OPV mission serving Puerto Rican veterans and quality-of-life efforts; homepage not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Oficina del Procurador del Veterano de Puerto Rico). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "veterans",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Oficina del Procurador del Veterano de Puerto Rico"
+   }
   }
  ]
 }

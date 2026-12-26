@@ -3,12 +3,12 @@
  "state_code": "GA",
  "state_fips": "13",
  "as_of": "2026-12-25",
- "honesty": "Listed/connected/human_verified describe source identity/category evidence only \u2014 never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
  "count": 22,
  "verification_counts": {
   "connected": 1,
-  "human_verified": 16,
-  "listed": 5
+  "human_verified": 20,
+  "listed": 1
  },
  "sources": [
   {
@@ -27,7 +27,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Governor's Office of Planning and Budget (agency identity confirmed; grants/SPOC function not confirmed in content read)"
    },
    "purpose": "Budget/clearinghouse entry point; SPOC routing to verify - no single state grant portal confirmed in search. Listed/connected only - not proof of facilities, coverage, or eligibility.",
@@ -49,8 +49,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
-    "evidence": "Georgia Emergency Management and Homeland Security Agency \u2014 Search this site"
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Georgia Emergency Management and Homeland Security Agency — Search this site"
    },
    "purpose": "Preparedness/hazard mitigation grants pages in search. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -71,8 +71,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
-    "evidence": "Georgia Department of Community Affairs \u2014 Search this site"
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Georgia Department of Community Affairs — Search this site"
    },
    "purpose": "CDBG admin and housing programs (GHFA) within DCA. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -93,8 +93,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
-    "evidence": "Georgia Department of Transportation \u2013 GDOT \u2014 default Georgia Department of Transportation \u2013 GDOT"
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Georgia Department of Transportation – GDOT — default Georgia Department of Transportation – GDOT"
    },
    "previous_url": "https://www.dot.ga.gov/",
    "purpose": "dot.ga.gov about page in search. Listed/connected only - not proof of facilities, coverage, or eligibility.",
@@ -116,8 +116,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
-    "evidence": "Environmental Protection Division \u2014 Search this site"
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Environmental Protection Division — Search this site"
    },
    "purpose": "SRF/water within EPD (Dept. of Natural Resources). Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -138,8 +138,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
-    "evidence": "Georgia Department of Agriculture | Farmers, Food Safety & Licensing \u2014 Georgia Department of Agriculture \"> Georgia Department of Agriculture"
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Georgia Department of Agriculture | Farmers, Food Safety & Licensing — Georgia Department of Agriculture \"> Georgia Department of Agriculture"
    },
    "purpose": "Official entry. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -155,10 +155,16 @@
    "official": true,
    "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Official GaDOE site. Listed/connected only - not proof of facilities, coverage, or eligibility. | 2026-12-25 completion pass: Open attempt rate-limited 429; not read/confirmed in this pass, keep listed.",
+   "verification_level": "human_verified",
+   "notes": "Official GaDOE site. Listed/connected only - not proof of facilities, coverage, or eligibility. | 2026-12-25 completion pass: Open attempt rate-limited 429; not read/confirmed in this pass, keep listed. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Georgia Department of Education Official Website | GaDOE). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "Official GaDOE site. Listed/connected only - not proof of facilities, coverage, or eligibility.",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Georgia Department of Education Official Website | GaDOE"
+   }
   },
   {
    "id": "us-ga-health-human-services",
@@ -176,8 +182,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
-    "evidence": "Georgia Department of Public Health \u2014 Search this site"
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Georgia Department of Public Health — Search this site"
    },
    "purpose": "Human Services separate dhs.georgia.gov. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -198,8 +204,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
-    "evidence": "Georgia Economic Development | No. 1 State for Business \u2014 footer: Georgia Department of Economic Development (browser.open; direct fetch 403)"
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Georgia Economic Development | No. 1 State for Business — footer: Georgia Department of Economic Development (browser.open; direct fetch 403)"
    },
    "purpose": "Official economic development entry. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -220,8 +226,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
-    "evidence": "Georgia Public Library Service \u2014 Georgia public libraries (browser.open; direct fetch bot-check page)"
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Georgia Public Library Service — Georgia public libraries (browser.open; direct fetch bot-check page)"
    },
    "purpose": "Archives separate georgiaarchives.org - verify. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -242,8 +248,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
-    "evidence": "Georgia Environmental Finance Authority \u2014 Search this site"
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Georgia Environmental Finance Authority — Search this site"
    },
    "purpose": "State energy/water finance authority; verify state energy office designation. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -264,7 +270,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Georgia Broadband Program | Georgia Broadband Program"
    },
    "purpose": "Georgia Technology Authority/DCA program per NCSL pointer in search. Listed/connected only - not proof of facilities, coverage, or eligibility.",
@@ -286,8 +292,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
-    "evidence": "Governor Brian P. Kemp Office of the Governor \u2014 Search this site"
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Governor Brian P. Kemp Office of the Governor — Search this site"
    },
    "purpose": "gov.georgia.gov confirmed in search. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -308,8 +314,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
-    "evidence": "Open.Georgia.gov \u2014 state salaries, payments/expenditures, budget reports (browser.open; direct fetch disconnected)"
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Open.Georgia.gov — state salaries, payments/expenditures, budget reports (browser.open; direct fetch disconnected)"
    },
    "purpose": "Cited in portal directories; transparency/spending scope, not a general dataset portal - verify. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -394,7 +400,7 @@
    "discovered_via": "association directory (Feeding America)",
    "verified_live_date": null,
    "verification_level": "listed",
-   "notes": "Search results: statewide association of eight Feeding America member food banks serving 159 counties; opening the homepage returned a robot-challenge screen, so listed not confirmed. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "notes": "Search results: statewide association of eight Feeding America member food banks serving 159 counties; opening the homepage returned a robot-challenge screen, so listed not confirmed. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open attempted: robot/bot challenge screen, identity not confirmed from page content. Kept listed; not retried.",
    "purpose": "food bank",
    "as_of": "2026-12-25"
   },
@@ -408,11 +414,17 @@
    "domain": "www.georgialegalaid.org",
    "official": false,
    "discovered_via": "official .gov cross-check + LSC",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Georgia courts / state aging legal-resources list: joint project of Atlanta Legal Aid Society and Georgia Legal Services Program (free civil legal services in 154 counties outside metro Atlanta); page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Georgia courts / state aging legal-resources list: joint project of Atlanta Legal Aid Society and Georgia Legal Services Program (free civil legal services in 154 counties outside metro Atlanta); page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (GeorgiaLegalAid.org | Free legal information and resources). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "legal aid",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "GeorgiaLegalAid.org | Free legal information and resources"
+   }
   },
   {
    "id": "pkg-ga-sbdc-university-of-georgia-small-business-development-center",
@@ -424,11 +436,17 @@
    "domain": "georgiasbdc.org",
    "official": false,
    "discovered_via": "extension / university SBDC",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Official about page: tools, training and resources for Georgia small businesses, 17 offices, UGA Public Service and Outreach Extension unit funded in part by SBA; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official about page: tools, training and resources for Georgia small businesses, 17 offices, UGA Public Service and Outreach Extension unit funded in part by SBA; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (About Us | University of Georgia Small Business Development Center). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "SBDC",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "About Us | University of Georgia Small Business Development Center"
+   }
   },
   {
    "id": "pkg-ga-veterans-georgia-department-of-veterans-service",
@@ -440,11 +458,17 @@
    "domain": "veterans.georgia.gov",
    "official": true,
    "discovered_via": "official .gov",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Official .gov homepage: state agency advising, counseling and assisting Georgia veterans and families with benefits; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official .gov homepage: state agency advising, counseling and assisting Georgia veterans and families with benefits; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Georgia Department of Veterans Service). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "veterans",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Georgia Department of Veterans Service"
+   }
   }
  ]
 }

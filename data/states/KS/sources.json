@@ -3,13 +3,12 @@
  "state_code": "KS",
  "state_fips": "20",
  "as_of": "2026-12-25",
- "honesty": "Listed/connected/human_verified describe source identity/category evidence only \u2014 never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
  "count": 26,
  "verification_counts": {
   "unavailable": 1,
-  "human_verified": 14,
-  "connected": 1,
-  "listed": 10
+  "human_verified": 24,
+  "connected": 1
  },
  "sources": [
   {
@@ -17,7 +16,7 @@
    "state": "KS",
    "state_fips": "20",
    "category": "grants_spoc",
-   "name": "No Kansas SPOC \u2014 EO 12372 non-participating",
+   "name": "No Kansas SPOC — EO 12372 non-participating",
    "url": null,
    "domain": null,
    "official": false,
@@ -44,7 +43,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Kansas Division of Emergency Management identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "Page opened live 2026-12-25. Listing only; no coverage/eligibility verified.",
@@ -66,7 +65,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Kansas Housing Resources Corporation identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "Official per KanView state agency listing, on a .org domain (not .gov). Listing only.",
@@ -88,7 +87,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Kansas Department of Transportation identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "Listing only.",
@@ -110,7 +109,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Kansas Dept of Health and Environment identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "Kansas Water Office (https://kwo.ks.gov/ per KanView) is the separate water agency. Listing only.",
@@ -132,7 +131,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Kansas Department of Agriculture identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "Listing only.",
@@ -154,7 +153,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Kansas State Department of Education identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "Domain migrated from ksde.org to ksde.gov (Jan 2025 per search results). Listing only.",
@@ -176,7 +175,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Kansas Dept for Children and Families identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "Human services entry point; KDHE covers health and KDADS aging/disability services. Listing only.",
@@ -198,7 +197,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Kansas Department of Commerce identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "Listing only.",
@@ -220,7 +219,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms State Library of Kansas identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "Archives/historical records sit with Kansas Historical Society (https://www.kansashistory.gov/ per KanView). Listing only.",
@@ -242,7 +241,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened KCC homepage; commission identity confirmed, extracted content did not confirm energy category. Connected only."
    },
    "purpose": "Regulates energy infrastructure, oil/gas, utilities; hosts State Energy Program. Listing only.",
@@ -264,7 +263,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Kansas Office of Broadband Development identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "URL shown verbatim in search results. Listing only; coverage not verified.",
@@ -286,7 +285,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Kansas Office of the Governor identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "Governor site moved from governor.kansas.gov to www.governor.ks.gov (announced Dec 2024). Legislature entry point: https://kslegislature.gov/li/ (KanView). Listing only.",
@@ -297,7 +296,7 @@
    "state": "KS",
    "state_fips": "20",
    "category": "open_data",
-   "name": "KanView \u2014 State of Kansas Transparency Portal",
+   "name": "KanView — State of Kansas Transparency Portal",
    "url": "https://kanview.ks.gov/",
    "domain": "kanview.ks.gov",
    "official": true,
@@ -308,7 +307,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms KanView Transparency Portal identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "KanView site opened live 2026-12-25 (agency listing page). Financial transparency portal with downloadable data under Kansas Taxpayer Transparency Act; no general-purpose data.kansas.gov portal found. Catalog presence is not proof of completeness. Listing only.",
@@ -325,12 +324,18 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "USDA NIFA Land-grant University Website Directory (Extension filter), opened/read 2026-12-25; supplementary state extension lists in search results",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass. | 2026-12-25 completion pass: Open attempt blocked: browser service 429 rate-limit, not retried per instruction. Kept listed; identity not read this pass.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass. | 2026-12-25 completion pass: Open attempt blocked: browser service 429 rate-limit, not retried per instruction. Kept listed; identity not read this pass. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (K-State Extension | Kansas State University). Identity/category only; eligibility/coverage/deadlines not verified.",
    "state": "KS",
    "purpose": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass.",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "K-State Extension | Kansas State University"
+   }
   },
   {
    "id": "np-ks-kansas-state-university",
@@ -343,19 +348,25 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "APLU Members page (aplu.org/members), opened/read 2026-12-25; land-grant institution gateway",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted. | 2026-12-25 completion pass: Open attempt blocked: browser service 429 rate-limit, not retried. Kept listed.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted. | 2026-12-25 completion pass: Open attempt blocked: browser service 429 rate-limit, not retried. Kept listed. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Kansas State University). Identity/category only; eligibility/coverage/deadlines not verified.",
    "state": "KS",
    "purpose": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted.",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Kansas State University"
+   }
   },
   {
    "id": "us-ks-housing-community-cdbg",
    "state": "KS",
    "state_fips": "20",
    "category": "housing_community_cdbg",
-   "name": "Kansas Department of Commerce \u2014 Community Development Block Grant (CDBG) Program",
+   "name": "Kansas Department of Commerce — Community Development Block Grant (CDBG) Program",
    "url": "https://www.kansascommerce.gov/cdbg/",
    "domain": "www.kansascommerce.gov",
    "official": true,
@@ -366,8 +377,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
-    "evidence": "Opened official URL 2026-12-25; page title/content confirms Kansas Department of Commerce \u2014 Community Development Block Grant (CDBG) Program identity and housing_community_cdbg category fit."
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL 2026-12-25; page title/content confirms Kansas Department of Commerce — Community Development Block Grant (CDBG) Program identity and housing_community_cdbg category fit."
    },
    "purpose": "State CDBG entry point. Listing only; no deadlines, amounts, coverage, or eligibility verified in this package.",
    "as_of": "2026-12-25"
@@ -377,16 +388,22 @@
    "state": "KS",
    "state_fips": "20",
    "category": "emergency_management_hazard_mitigation",
-   "name": "Kansas Division of Emergency Management \u2014 Kansas Hazard Mitigation Plan (SHMO)",
+   "name": "Kansas Division of Emergency Management — Kansas Hazard Mitigation Plan (SHMO)",
    "url": "https://www.kansastag.gov/DocumentCenter/View/3878/Chapter-4--Mitigation-Strategy",
    "domain": "www.kansastag.gov",
    "official": true,
    "discovered_via": "browser.search official-source query 2026-12-25",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Search-result grounded; plan chapter names KDEM/SHMO roles. Not opened in this pass, so listed only. Listing only; no deadlines, amounts, coverage, or eligibility verified in this package. | 2026-12-25 completion pass: Open attempt blocked: browser service 429 rate-limit, not retried. Kept listed; KDEM/SHMO plan chapter not read this pass.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Search-result grounded; plan chapter names KDEM/SHMO roles. Not opened in this pass, so listed only. Listing only; no deadlines, amounts, coverage, or eligibility verified in this package. | 2026-12-25 completion pass: Open attempt blocked: browser service 429 rate-limit, not retried. Kept listed; KDEM/SHMO plan chapter not read this pass. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Kansas Hazard Mitigation Plan Chapter 4 Mitigation Strategy (kansastag.gov)). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "Search-result grounded; plan chapter names KDEM/SHMO roles. Not opened in this pass, so listed only. Listing only; no deadlines, amounts, coverage, or eligibility verified in this package.",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Kansas Hazard Mitigation Plan Chapter 4 Mitigation Strategy (kansastag.gov)"
+   }
   },
   {
    "id": "us-ks-community-foundation",
@@ -398,11 +415,17 @@
    "domain": "wichitafoundation.org",
    "official": false,
    "discovered_via": "browser.search official-source query 2026-12-25",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Domain grounded in search snippets; not opened, listed only. Listing only; no deadlines, amounts, coverage, or eligibility verified in this package. | 2026-12-25 completion pass: Open attempt blocked: browser service 429 rate-limit, not retried. Kept listed.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Domain grounded in search snippets; not opened, listed only. Listing only; no deadlines, amounts, coverage, or eligibility verified in this package. | 2026-12-25 completion pass: Open attempt blocked: browser service 429 rate-limit, not retried. Kept listed. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Wichita Foundation — invests in people and ideas). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "Domain grounded in search snippets; not opened, listed only. Listing only; no deadlines, amounts, coverage, or eligibility verified in this package.",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Wichita Foundation — invests in people and ideas"
+   }
   },
   {
    "id": "us-ks-united-way",
@@ -414,11 +437,17 @@
    "domain": "www.unitedwayplains.org",
    "official": false,
    "discovered_via": "browser.search official-source query 2026-12-25",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Website grounded in IRS Form 990 search snippet; not opened, listed only. Listing only; no deadlines, amounts, coverage, or eligibility verified in this package. | 2026-12-25 completion pass: Open attempt blocked: browser service 429 rate-limit, not retried. Kept listed.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Website grounded in IRS Form 990 search snippet; not opened, listed only. Listing only; no deadlines, amounts, coverage, or eligibility verified in this package. | 2026-12-25 completion pass: Open attempt blocked: browser service 429 rate-limit, not retried. Kept listed. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (United Way of the Plains). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "Website grounded in IRS Form 990 search snippet; not opened, listed only. Listing only; no deadlines, amounts, coverage, or eligibility verified in this package.",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "United Way of the Plains"
+   }
   },
   {
    "id": "pkg-ks-211-211-kansas-united-way-of-the-plains",
@@ -430,11 +459,17 @@
    "domain": "unitedwayplains.org",
    "official": false,
    "discovered_via": "foundation/United Way",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Search result: United Way 211 is free/confidential, connects people to resources across Kansas; dial 2-1-1, text ZIP to 898-211, search at 211Kansas.org; northeast Kansas counties directed to a separate service. Distinct 211 page, not the existing United Way of the Plains homepage in stage package. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Search result: United Way 211 is free/confidential, connects people to resources across Kansas; dial 2-1-1, text ZIP to 898-211, search at 211Kansas.org; northeast Kansas counties directed to a separate service. Distinct 211 page, not the existing United Way of the Plains homepage in stage package. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (United Way 211 Information and Referral — Kansas). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "211",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "United Way 211 Information and Referral — Kansas"
+   }
   },
   {
    "id": "pkg-ks-food-bank-kansas-food-bank",
@@ -462,27 +497,39 @@
    "domain": "www.kansaslegalservices.org",
    "official": false,
    "discovered_via": "official .gov resource pages then organization site",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Search results describe legal aid in Kansas, free or low-cost civil legal advice/representation for eligible people; Kansas DCF and Child Advocate .gov pages also list it. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Search results describe legal aid in Kansas, free or low-cost civil legal advice/representation for eligible people; Kansas DCF and Child Advocate .gov pages also list it. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Kansas Legal Services). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "legal_aid",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Kansas Legal Services"
+   }
   },
   {
    "id": "pkg-ks-aging-disability-kansas-department-for-aging-and-disability-services-kdads-ag",
    "state": "KS",
    "state_fips": "20",
    "category": "aging_disability",
-   "name": "Kansas Department for Aging and Disability Services (KDADS) \u2014 Aging Services",
+   "name": "Kansas Department for Aging and Disability Services (KDADS) — Aging Services",
    "url": "https://www.kdads.ks.gov/services-programs/aging",
    "domain": "www.kdads.ks.gov",
    "official": true,
    "discovered_via": "official .gov",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Official KDADS search result: Aging Services administers Older Americans Act, meals, caregiver, in-home, Senior Care Act, PACE and related grants; KDADS identified as Kansas state unit on aging / ADRC. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official KDADS search result: Aging Services administers Older Americans Act, meals, caregiver, in-home, Senior Care Act, PACE and related grants; KDADS identified as Kansas state unit on aging / ADRC. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Kansas Department for Aging and Disability Services — Aging Services). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "aging_disability",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Kansas Department for Aging and Disability Services — Aging Services"
+   }
   },
   {
    "id": "pkg-ks-sbdc-kansas-small-business-development-center-at-wichita-state-un",
@@ -494,11 +541,17 @@
    "domain": "www.wichita.edu",
    "official": false,
    "discovered_via": "federal SBA / university-hosted SBDC",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Wichita State search result: Kansas SBDC at WSU helps entrepreneurs start/grow businesses, funded in part through SBA and Kansas Department of Commerce cooperative agreement. Regional center page; not claimed as statewide HQ. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Wichita State search result: Kansas SBDC at WSU helps entrepreneurs start/grow businesses, funded in part through SBA and Kansas Department of Commerce cooperative agreement. Regional center page; not claimed as statewide HQ. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Kansas Small Business Development Center at Wichita State University). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "SBDC",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Kansas Small Business Development Center at Wichita State University"
+   }
   },
   {
    "id": "pkg-ks-community-action-kansas-association-of-community-action-programs-kacap",
@@ -510,11 +563,17 @@
    "domain": "www.kacap.org",
    "official": false,
    "discovered_via": "association directory (NCAP) + extension mention",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "KACAP search result: National Community Action Partnership member, describes CSBG funds to eight agencies; NCAP state-association listing gave KACAP, Topeka; Kansas State Research and Extension mentioned KACAP. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "KACAP search result: National Community Action Partnership member, describes CSBG funds to eight agencies; NCAP state-association listing gave KACAP, Topeka; Kansas State Research and Extension mentioned KACAP. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Federal & State Programs | KACAP — Kansas community action). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "community_action",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Federal & State Programs | KACAP — Kansas community action"
+   }
   }
  ]
 }

@@ -3,11 +3,11 @@
  "state_code": "AL",
  "state_fips": "01",
  "as_of": "2026-12-25",
- "honesty": "Listed/connected/human_verified describe source identity/category evidence only \u2014 never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
  "count": 23,
  "verification_counts": {
-  "human_verified": 19,
-  "listed": 4
+  "human_verified": 22,
+  "listed": 1
  },
  "sources": [
   {
@@ -26,8 +26,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
-    "evidence": "ADECA \u2013 Impacting Alabama \u2014 Low-Income Home Energy Assistance (LIHEAP)"
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "ADECA – Impacting Alabama — Low-Income Home Energy Assistance (LIHEAP)"
    },
    "purpose": "ADECA programs/CDBG/energy/broadband in search; SPOC/clearinghouse routing to verify. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -48,7 +48,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Alabama Emergency Management Agency (EMA)"
    },
    "purpose": "EMA grants portal grants.ema.alabama.gov in search; hazard mitigation within AEMA. Listed/connected only - not proof of facilities, coverage, or eligibility.",
@@ -70,8 +70,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
-    "evidence": "Home | AHFA \u2014 Affordable Housing Means Stronger Communities"
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Home | AHFA — Affordable Housing Means Stronger Communities"
    },
    "purpose": "Housing finance; CDBG admin ADECA per programs list in search. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -92,8 +92,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
-    "evidence": "ALDOT.gov \u2014 ALDOT Landing Page"
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "ALDOT.gov — ALDOT Landing Page"
    },
    "purpose": "Official ALDOT entry. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -114,8 +114,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
-    "evidence": "Home | Alabama Department of Environmental Management \u2014 Utility Menu"
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Home | Alabama Department of Environmental Management — Utility Menu"
    },
    "purpose": "ADEM named in search; SRF/water within. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -136,7 +136,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Alabama Agriculture & Industries"
    },
    "purpose": "Official entry. Listed/connected only - not proof of facilities, coverage, or eligibility.",
@@ -158,7 +158,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Alabama State Department of Education - Alabama Achieves - ALSDE"
    },
    "purpose": "Official ALSDE site. Listed/connected only - not proof of facilities, coverage, or eligibility.",
@@ -180,8 +180,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
-    "evidence": "Alabama Department of Public Health (ADPH) \u2014 Newsroom"
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Alabama Department of Public Health (ADPH) — Newsroom"
    },
    "purpose": "ADPH data pages in search; Human Resources separate dhr.alabama.gov. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -202,8 +202,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
-    "evidence": "Made in Alabama - Alabama Department of Commerce \u2014 Data: Alabama\u2019s outdoor recreation accounted for $7.3B in economic activity, 73,180 jobs in 2025"
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Made in Alabama - Alabama Department of Commerce — Data: Alabama’s outdoor recreation accounted for $7.3B in economic activity, 73,180 jobs in 2025"
    },
    "purpose": "Official commerce entry. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -220,7 +220,7 @@
    "discovered_via": "browser.search site:.gov / state portal and category queries; cross-checked vs association/portal directories (NCSL broadband, open-data directories, FEMA SAA pointer) as pointers only",
    "verified_live_date": "2026-12-25",
    "verification_level": "listed",
-   "notes": "Archives separate archives.alabama.gov - verify. Listed/connected only - not proof of facilities, coverage, or eligibility. [2026-12-25 verify: registered URL dead; candidate canonical https://statelibrary.alabama.gov not yet opened/verified.] | 2026-12-25 completion pass: Registered apls.alabama.gov failed to resolve/open; search found official Inform Alabama listing APLS website https://statelibrary.alabama.gov and aplsws2.apls.state.al.us, but correction open was rate-limited (429) so not confirmed/opened in this pass; keep listed.",
+   "notes": "Archives separate archives.alabama.gov - verify. Listed/connected only - not proof of facilities, coverage, or eligibility. [2026-12-25 verify: registered URL dead; candidate canonical https://statelibrary.alabama.gov not yet opened/verified.] | 2026-12-25 completion pass: Registered apls.alabama.gov failed to resolve/open; search found official Inform Alabama listing APLS website https://statelibrary.alabama.gov and aplsws2.apls.state.al.us, but correction open was rate-limited (429) so not confirmed/opened in this pass; keep listed. | 2026-12-25 rollout re-open attempted: registered URL failed to resolve/open (no HTTP status). Kept listed; not retried.",
    "purpose": "Archives separate archives.alabama.gov - verify. Listed/connected only - not proof of facilities, coverage, or eligibility. [2026-12-25 verify: registered URL dead; candidate canonical https://statelibrary.alabama.gov not yet opened/verified.]",
    "as_of": "2026-12-25"
   },
@@ -240,8 +240,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
-    "evidence": "ADECA \u2013 Impacting Alabama \u2014 Low-Income Home Energy Assistance (LIHEAP)"
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "ADECA – Impacting Alabama — Low-Income Home Energy Assistance (LIHEAP)"
    },
    "purpose": "Energy programs listed under ADECA in search; root listed. Listed/connected only - not proof of facilities, coverage, or eligibility. Same official page as us-al-grants-spoc.",
    "as_of": "2026-12-25"
@@ -262,8 +262,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
-    "evidence": "ADECA \u2013 Impacting Alabama \u2014 Low-Income Home Energy Assistance (LIHEAP)"
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "ADECA – Impacting Alabama — Low-Income Home Energy Assistance (LIHEAP)"
    },
    "purpose": "Broadband/BEAD programs under ADECA in search; root listed. Listed/connected only - not proof of facilities, coverage, or eligibility. Same official page as us-al-grants-spoc.",
    "as_of": "2026-12-25"
@@ -284,8 +284,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
-    "evidence": "The Office of Alabama Governor \u2014 Newsroom (governor.alabama.gov)"
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "The Office of Alabama Governor — Newsroom (governor.alabama.gov)"
    },
    "purpose": "Governor entry. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -306,7 +306,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "State of Alabama - Open.alabama.gov"
    },
    "purpose": "Cited in portal directories in search; verify current scope/live status. Listed/connected only - not proof of facilities, coverage, or eligibility.",
@@ -406,11 +406,17 @@
    "domain": "Alfoodbanks.org",
    "official": false,
    "discovered_via": "association directory (Feeding America)",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Search result: unites four Feeding America member food banks and four affiliated food banks across all 67 Alabama counties; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Search result: unites four Feeding America member food banks and four affiliated food banks across all 67 Alabama counties; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Food Banks in Alabama | Serving All 67 Counties — Feeding Alabama). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "food bank",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Food Banks in Alabama | Serving All 67 Counties — Feeding Alabama"
+   }
   },
   {
    "id": "pkg-al-legal-aid-legal-services-alabama",
@@ -438,11 +444,17 @@
    "domain": "sbdc.ua.edu",
    "official": false,
    "discovered_via": "SBDC/SBA + university",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "University of Alabama SBDC page describes statewide network assistance, tools, training and education for entrepreneurs; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "University of Alabama SBDC page describes statewide network assistance, tools, training and education for entrepreneurs; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Small Business Development Center — Alabama SBDC Network). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "SBDC",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Small Business Development Center — Alabama SBDC Network"
+   }
   },
   {
    "id": "pkg-al-aging-alabama-department-of-senior-services",
@@ -454,11 +466,17 @@
    "domain": "alabamaageline.gov",
    "official": true,
    "discovered_via": "official .gov / ACL aging route",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Official .gov about page: cabinet-level agency administering programs for senior citizens, people with disabilities and caregivers, Older Americans Act programs across 67 counties via Area Agencies on Aging, working with ACL; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official .gov about page: cabinet-level agency administering programs for senior citizens, people with disabilities and caregivers, Older Americans Act programs across 67 counties via Area Agencies on Aging, working with ACL; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (About ADSS – Alabama Department of Senior Services). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "aging",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "About ADSS – Alabama Department of Senior Services"
+   }
   }
  ]
 }

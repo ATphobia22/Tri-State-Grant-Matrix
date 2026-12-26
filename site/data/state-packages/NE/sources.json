@@ -3,12 +3,11 @@
  "state_code": "NE",
  "state_fips": "31",
  "as_of": "2026-12-25",
- "honesty": "Listed/connected/human_verified describe source identity/category evidence only \u2014 never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 26,
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "count": 27,
  "verification_counts": {
   "unavailable": 1,
-  "human_verified": 19,
-  "listed": 6
+  "human_verified": 26
  },
  "sources": [
   {
@@ -43,7 +42,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Nebraska Emergency Management Agency identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
@@ -65,7 +64,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Nebraska Investment Finance Authority identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "State housing finance authority. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
@@ -87,7 +86,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Nebraska Department of Transportation identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
@@ -109,7 +108,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened dee.nebraska.gov; page is DWEE with assets on dwee.nebraska.gov, identity/category confirmed. Canonical domain corrected."
    },
    "previous_url": "https://dee.nebraska.gov/",
@@ -132,7 +131,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Nebraska Department of Agriculture identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "NASDA member. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
@@ -154,7 +153,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Nebraska Department of Education identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
@@ -176,7 +175,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Nebraska Dept of Health and Human Services identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
@@ -198,7 +197,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Nebraska Dept of Economic Development identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
@@ -220,10 +219,32 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Nebraska Library Commission identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
+   "as_of": "2026-12-25"
+  },
+  {
+   "id": "us-ne-energy",
+   "state": "NE",
+   "state_fips": "31",
+   "category": "energy",
+   "name": "Nebraska Department of Water, Energy, and Environment — State Energy Program",
+   "url": "https://dwee.nebraska.gov/aid/energy-loans-grants-rebates/state-energy-program-iijabil-funding",
+   "domain": "dwee.nebraska.gov",
+   "official": true,
+   "discovered_via": "browser.search official-source query + opened official page",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "2026-12-25 rollout gap fill: official page opened; confirms identity/category (State Energy Program - IIJA/BIL Funding | DWEE NE). Identity/category only; eligibility/coverage/deadlines/amounts not verified.",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "State Energy Program - IIJA/BIL Funding | DWEE NE"
+   },
+   "purpose": "Official state source for category discovery. Identity/category only; not proof of facilities, coverage, or program eligibility.",
    "as_of": "2026-12-25"
   },
   {
@@ -242,7 +263,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Nebraska Broadband Office identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
@@ -264,7 +285,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Office of the Governor of Nebraska identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
@@ -286,7 +307,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms NebraskaMAP Open Data identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "Statewide GIS open data; catalog only. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
@@ -369,7 +390,7 @@
    "state": "NE",
    "state_fips": "31",
    "category": "housing_community_cdbg",
-   "name": "Nebraska Department of Economic Development \u2014 Community Development Block Grant (CDBG)",
+   "name": "Nebraska Department of Economic Development — Community Development Block Grant (CDBG)",
    "url": "https://opportunity.nebraska.gov/programs/community/cdbg/",
    "domain": "opportunity.nebraska.gov",
    "official": true,
@@ -380,8 +401,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
-    "evidence": "Opened official URL 2026-12-25; page title/content confirms Nebraska Department of Economic Development \u2014 Community Development Block Grant (CDBG) identity and housing_community_cdbg category fit."
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL 2026-12-25; page title/content confirms Nebraska Department of Economic Development — Community Development Block Grant (CDBG) identity and housing_community_cdbg category fit."
    },
    "purpose": "State CDBG entry point. Listing only; no deadlines, amounts, coverage, or eligibility verified in this package.",
    "as_of": "2026-12-25"
@@ -391,7 +412,7 @@
    "state": "NE",
    "state_fips": "31",
    "category": "emergency_management_hazard_mitigation",
-   "name": "Nebraska Emergency Management Agency (NEMA) \u2014 Hazard Mitigation / State Hazard Mitigation Plan",
+   "name": "Nebraska Emergency Management Agency (NEMA) — Hazard Mitigation / State Hazard Mitigation Plan",
    "url": "https://nema.nebraska.gov/hazard-mitigation.php",
    "domain": "nema.nebraska.gov",
    "official": true,
@@ -402,8 +423,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
-    "evidence": "Opened official URL 2026-12-25; page title/content confirms Nebraska Emergency Management Agency (NEMA) \u2014 Hazard Mitigation / State Hazard Mitigation Plan identity and emergency_management_hazard_mitigation category fit."
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL 2026-12-25; page title/content confirms Nebraska Emergency Management Agency (NEMA) — Hazard Mitigation / State Hazard Mitigation Plan identity and emergency_management_hazard_mitigation category fit."
    },
    "purpose": "NEMA Hazard Mitigation Unit / SHMP entry. Listing only; no deadlines, amounts, coverage, or eligibility verified in this package.",
    "as_of": "2026-12-25"
@@ -413,16 +434,22 @@
    "state": "NE",
    "state_fips": "31",
    "category": "community_foundation",
-   "name": "Search grounded own site: IRS Form 990 / GuideStar list Omaha Community Foundati",
+   "name": "Omaha Community Foundation",
    "url": "https://www.omahafoundation.org",
    "domain": "www.omahafoundation.org",
    "official": false,
    "discovered_via": "browser.search official-source query 2026-12-25",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Omaha Community Foundation named in nonprofit-edu gap record; own-site URL not grounded this pass. UNAVAILABLE rather than guessing a domain. Listing only; no deadlines, amounts, coverage, or eligibility verified in this package. | 2026-12-25 completion pass: Search grounded own site: IRS Form 990 / GuideStar list Omaha Community Foundation website www.omahafoundation.org. Open attempt blocked 429 rate-limit, not retried, so corrected URL at listed level only, not human_verified.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Omaha Community Foundation named in nonprofit-edu gap record; own-site URL not grounded this pass. UNAVAILABLE rather than guessing a domain. Listing only; no deadlines, amounts, coverage, or eligibility verified in this package. | 2026-12-25 completion pass: Search grounded own site: IRS Form 990 / GuideStar list Omaha Community Foundation website www.omahafoundation.org. Open attempt blocked 429 rate-limit, not retried, so corrected URL at listed level only, not human_verified. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Home - Omaha Community Foundation). Identity/category only; eligibility/coverage/deadlines not verified. Name corrected from garbled search-note text to Omaha Community Foundation per opened page.",
    "purpose": "Omaha Community Foundation named in nonprofit-edu gap record; own-site URL not grounded this pass. UNAVAILABLE rather than guessing a domain. Listing only; no deadlines, amounts, coverage, or eligibility verified in this package.",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Home - Omaha Community Foundation"
+   }
   },
   {
    "id": "pkg-ne-211-nebraska-211-ne211",
@@ -434,11 +461,17 @@
    "domain": "ne211.org",
    "official": false,
    "discovered_via": "foundation/United Way + official .gov mention",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Nebraska Legislature search result: NE211 statewide confidential helpline operated by United Way of the Midlands, https://ne211.org/; United Way material: serves all 93 Nebraska counties, dial 211/text ZIP. Distinct NE211 source, not existing United Way homepage. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Nebraska Legislature search result: NE211 statewide confidential helpline operated by United Way of the Midlands, https://ne211.org/; United Way material: serves all 93 Nebraska counties, dial 211/text ZIP. Distinct NE211 source, not existing United Way homepage. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (211 Serving Nebraska, Iowa & Illinois). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "211",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "211 Serving Nebraska, Iowa & Illinois"
+   }
   },
   {
    "id": "pkg-ne-food-bank-food-bank-for-the-heartland",
@@ -466,11 +499,17 @@
    "domain": "www.legalaidofnebraska.org",
    "official": false,
    "discovered_via": "official .gov (Nebraska Judicial Branch) + university resource page",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Nebraska Judicial Branch search result lists Legal Aid of Nebraska AccessLine and apply online at www.legalaidofnebraska.org; UNO page: serves people with limited resources in children/families, debt/finances, housing, income/benefits. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Nebraska Judicial Branch search result lists Legal Aid of Nebraska AccessLine and apply online at www.legalaidofnebraska.org; UNO page: serves people with limited resources in children/families, debt/finances, housing, income/benefits. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Legal Aid of Nebraska). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "legal_aid",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Legal Aid of Nebraska"
+   }
   },
   {
    "id": "pkg-ne-sbdc-nebraska-small-business-development-center-nebraska-sbdc-nbd",
@@ -482,11 +521,17 @@
    "domain": "www.unomaha.edu",
    "official": false,
    "discovered_via": "federal SBA / university-hosted SBDC (extension-adjacent university route)",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "UNO search result: Nebraska SBDC program of NBDC offers confidential consulting to entrepreneurs/small business owners, no/low cost, part of America's SBDC/SBA program; NBDC hosted by UNO with offices across Nebraska. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "UNO search result: Nebraska SBDC program of NBDC offers confidential consulting to entrepreneurs/small business owners, no/low cost, part of America's SBDC/SBA program; NBDC hosted by UNO with offices across Nebraska. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Nebraska Small Business Development Center (SBDC)). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "SBDC",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Nebraska Small Business Development Center (SBDC)"
+   }
   },
   {
    "id": "pkg-ne-veterans-nebraska-department-of-veterans-affairs",
@@ -498,11 +543,17 @@
    "domain": "veterans.nebraska.gov",
    "official": true,
    "discovered_via": "official .gov + federal VA state directory",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Official Nebraska veterans site search result lists community support services and department central/state service offices; VA.gov guide listed Nebraska veterans resource in older form. Region page used as exact found URL, not claimed as homepage. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official Nebraska veterans site search result lists community support services and department central/state service offices; VA.gov guide listed Nebraska veterans resource in older form. Region page used as exact found URL, not claimed as homepage. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Nebraska Department of Veterans' Affairs). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "veterans",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Nebraska Department of Veterans' Affairs"
+   }
   },
   {
    "id": "pkg-ne-housing-counseling-family-housing-advisory-services-inc",
@@ -514,11 +565,17 @@
    "domain": "fhasinc.org",
    "official": false,
    "discovered_via": "federal HUD/CFPB housing-counseling directory then organization site",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "HUD housing-counselor directory search result lists Family Housing Advisory Services, Omaha, pre-purchase/rental/mortgage delinquency/financial management/homeless counseling; FHAS mission page: HUD-certified Comprehensive Housing Counseling Agency since April 1970. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "HUD housing-counselor directory search result lists Family Housing Advisory Services, Omaha, pre-purchase/rental/mortgage delinquency/financial management/homeless counseling; FHAS mission page: HUD-certified Comprehensive Housing Counseling Agency since April 1970. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Mission & History: Family Housing Advisory Services — comprehensive housing counseling agency). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "housing_counseling",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Mission & History: Family Housing Advisory Services — comprehensive housing counseling agency"
+   }
   }
  ]
 }

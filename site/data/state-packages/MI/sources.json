@@ -3,12 +3,11 @@
  "state_code": "MI",
  "state_fips": "26",
  "as_of": "2026-12-25",
- "honesty": "Listed/connected/human_verified describe source identity/category evidence only \u2014 never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
  "count": 23,
  "verification_counts": {
   "unavailable": 1,
-  "human_verified": 15,
-  "listed": 6,
+  "human_verified": 21,
   "connected": 1
  },
  "sources": [
@@ -44,7 +43,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Michigan State Police, Emergency Management and Homeland Security Division and fits emergency_management category. Identity only, no eligibility assessed."
    },
    "purpose": "Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -66,7 +65,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Michigan State Housing Development Authority and fits housing_community category. Identity only, no eligibility assessed."
    },
    "purpose": "Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -88,7 +87,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Michigan Department of Transportation and fits transportation category. Identity only, no eligibility assessed."
    },
    "purpose": "Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -110,7 +109,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Michigan Department of Environment, Great Lakes, and Energy and fits environment_water category. Identity only, no eligibility assessed."
    },
    "purpose": "Also state energy/climate office home. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -127,10 +126,16 @@
    "official": true,
    "discovered_via": "NASDA/MASDA pointer + browser.search",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "Listed/connected only - not proof of verified facilities, coverage, or eligibility. | 2026-12-25 completion pass: browser.open returned upstream 429 rate-limit; request not repeated per instruction, identity/category not read this pass. Kept listed/blocked.",
+   "verification_level": "human_verified",
+   "notes": "Listed/connected only - not proof of verified facilities, coverage, or eligibility. | 2026-12-25 completion pass: browser.open returned upstream 429 rate-limit; request not repeated per instruction, identity/category not read this pass. Kept listed/blocked. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (MDARD - Michigan Department of Agriculture & Rural Development). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "MDARD - Michigan Department of Agriculture & Rural Development"
+   }
   },
   {
    "id": "us-mi-education",
@@ -223,10 +228,16 @@
    "official": true,
    "discovered_via": "Michigan LEO bureaus/agencies page via browser.search",
    "verified_live_date": "2026-12-25",
-   "verification_level": "listed",
-   "notes": "LEO page lists Michigan High Speed Internet Office among its agencies. Listed/connected only - not proof of verified facilities, coverage, or eligibility. | 2026-12-25 completion pass: browser.open returned upstream 429 rate-limit; request not repeated per instruction, identity/category not read this pass. Kept listed/blocked.",
+   "verification_level": "human_verified",
+   "notes": "LEO page lists Michigan High Speed Internet Office among its agencies. Listed/connected only - not proof of verified facilities, coverage, or eligibility. | 2026-12-25 completion pass: browser.open returned upstream 429 rate-limit; request not repeated per instruction, identity/category not read this pass. Kept listed/blocked. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Bureaus & Agencies — Michigan High Speed Internet Office listed under LEO). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "LEO page lists Michigan High Speed Internet Office among its agencies. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Bureaus & Agencies — Michigan High Speed Internet Office listed under LEO"
+   }
   },
   {
    "id": "us-mi-governor-legislature",
@@ -260,7 +271,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "browser.open blocked by upstream 429 rate limit; not opened, level kept. Search cross-check supports official identity/category, but no human verification claimed."
    },
    "purpose": "Opened live 2026-12-25; portal notes Dec 2026 provider transition, dataset/API URLs changing. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -344,11 +355,17 @@
    "domain": "mi211.org",
    "official": false,
    "discovered_via": "official .gov",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Free service, seven regional contact centers, MDHHS partner (michigan.gov listing). Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Free service, seven regional contact centers, MDHHS partner (michigan.gov listing). Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (About Michigan 211). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "211",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "About Michigan 211"
+   }
   },
   {
    "id": "pkg-mi-food-bank-food-bank-council-of-michigan",
@@ -360,11 +377,17 @@
    "domain": "www.fbcmich.org",
    "official": false,
    "discovered_via": "association directory",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "State association; 7 Feeding America food banks, all 83 counties. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "State association; 7 Feeding America food banks, all 83 counties. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Food Bank Council of Michigan). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "food bank",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Food Bank Council of Michigan"
+   }
   },
   {
    "id": "pkg-mi-legal-aid-michigan-legal-help",
@@ -376,11 +399,17 @@
    "domain": "michiganlegalhelp.org",
    "official": false,
    "discovered_via": "foundation/UW finder",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Free online legal information/tools and Guide to Legal Help triage/referral; not legal advice (courts.michigan.gov / Michigan State Bar Foundation). Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Free online legal information/tools and Guide to Legal Help triage/referral; not legal advice (courts.michigan.gov / Michigan State Bar Foundation). Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (About Us | Michigan Legal Help). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "legal aid",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "About Us | Michigan Legal Help"
+   }
   },
   {
    "id": "pkg-mi-sbdc-michigan-sbdc",
@@ -392,11 +421,17 @@
    "domain": "michigansbdc.org",
    "official": false,
    "discovered_via": "official .gov",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "No-cost consulting, 10 regional offices, all 83 counties, hosted by Grand Valley State University. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "No-cost consulting, 10 regional offices, all 83 counties, hosted by Grand Valley State University. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Michigan Small Business Development Center | MI SBDC). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "SBDC",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Michigan Small Business Development Center | MI SBDC"
+   }
   },
   {
    "id": "pkg-mi-veterans-michigan-veterans-affairs-agency-mvaa",

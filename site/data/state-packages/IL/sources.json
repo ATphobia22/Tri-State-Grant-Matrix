@@ -3,13 +3,12 @@
  "state_code": "IL",
  "state_fips": "17",
  "as_of": "2026-12-25",
- "honesty": "Listed/connected/human_verified describe source identity/category evidence only \u2014 never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
  "count": 23,
  "verification_counts": {
   "unavailable": 1,
-  "human_verified": 11,
-  "connected": 3,
-  "listed": 8
+  "human_verified": 19,
+  "connected": 3
  },
  "sources": [
   {
@@ -76,7 +75,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "browser.open blocked by upstream 429 rate limit; not opened, level kept. Search cross-check supports official identity/category, but no human verification claimed."
    },
    "purpose": "Already in 9-county catalog: IL-IDOT-ITEP. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -98,7 +97,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "browser.open blocked by upstream 429 rate limit; not opened, level kept. Search cross-check supports official identity/category, but no human verification claimed."
    },
    "purpose": "Already in 9-county catalog: IL-IEPA-WPCLP/PWSLP/LEAD/319/GRANTS; DNR grants also catalogued (IL-DNR-OSLAD, IL-DNR-FLOOD). Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -168,7 +167,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "browser.open blocked by upstream 429 rate limit; not opened, level kept. Search cross-check supports official identity/category, but no human verification claimed."
    },
    "purpose": "Already in 9-county catalog: IL-DCEO-CDBG-PI/HR/CR/DR, IL-DCEO-FGSP, IL-DCEO-ETC. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -265,11 +264,17 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "National Council of Nonprofits state-association directory (councilofnonprofits.org/find-your-state-association), opened/read 2026-12-25",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified. | 2026-12-25 completion pass: browser.open returned upstream 429 rate-limit; request not repeated per instruction, identity/category not read this pass. Kept listed/blocked.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified. | 2026-12-25 completion pass: browser.open returned upstream 429 rate-limit; request not repeated per instruction, identity/category not read this pass. Kept listed/blocked. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Forefront — membership association for Illinois grantmaker and nonprofit organizations). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified.",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Forefront — membership association for Illinois grantmaker and nonprofit organizations"
+   }
   },
   {
    "id": "np-il-university-of-illinois-extension",
@@ -282,11 +287,17 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "USDA NIFA Land-grant University Website Directory (Extension filter), opened/read 2026-12-25; supplementary state extension lists in search results",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass. | 2026-12-25 completion pass: browser.open returned upstream 429 rate-limit; request not repeated per instruction, identity/category not read this pass. Kept listed/blocked.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass. | 2026-12-25 completion pass: browser.open returned upstream 429 rate-limit; request not repeated per instruction, identity/category not read this pass. Kept listed/blocked. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (University of Illinois Extension). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass.",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "University of Illinois Extension"
+   }
   },
   {
    "id": "np-il-university-of-illinois-system",
@@ -299,11 +310,17 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "APLU Members page (aplu.org/members), opened/read 2026-12-25; land-grant institution gateway",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted. | 2026-12-25 completion pass: browser.open returned upstream 429 rate-limit; request not repeated per instruction, identity/category not read this pass. Kept listed/blocked.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted. | 2026-12-25 completion pass: browser.open returned upstream 429 rate-limit; request not repeated per instruction, identity/category not read this pass. Kept listed/blocked. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Home - University of Illinois System). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted.",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Home - University of Illinois System"
+   }
   },
   {
    "id": "np-il-united-way-of-metro-chicago",
@@ -316,11 +333,17 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "United Way finder / browser.search own-site and Form 990 website results",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Domain grounded in search result. | 2026-12-25 completion pass: browser.open returned upstream 429 rate-limit; request not repeated per instruction, identity/category not read this pass. Kept listed/blocked.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Domain grounded in search result. | 2026-12-25 completion pass: browser.open returned upstream 429 rate-limit; request not repeated per instruction, identity/category not read this pass. Kept listed/blocked. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Home - United Way of Metro Chicago). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "Domain grounded in search result.",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Home - United Way of Metro Chicago"
+   }
   },
   {
    "id": "pkg-il-211-211-illinois",
@@ -332,11 +355,17 @@
    "domain": "211illinois.org",
    "official": false,
    "discovered_via": "foundation/UW finder",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Statewide coverage all 102 counties; designated lead coordinating entity (IL GATA/CSFA program page). Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Statewide coverage all 102 counties; designated lead coordinating entity (IL GATA/CSFA program page). Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Home – 211 Illinois). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "211",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Home – 211 Illinois"
+   }
   },
   {
    "id": "pkg-il-food-bank-feeding-illinois",
@@ -348,11 +377,17 @@
    "domain": "www.feedingillinois.org",
    "official": false,
    "discovered_via": "association directory",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "State association of Feeding America food banks serving every IL county; partner food-bank directory. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "State association of Feeding America food banks serving every IL county; partner food-bank directory. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Food Banks — Feeding Illinois). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "food bank",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Food Banks — Feeding Illinois"
+   }
   },
   {
    "id": "pkg-il-legal-aid-illinois-legal-aid-online",
@@ -364,11 +399,17 @@
    "domain": "www.illinoislegalaid.org",
    "official": false,
    "discovered_via": "official .gov",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Free legal information/forms; connects eligible residents to lawyers; does not provide direct representation. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Free legal information/forms; connects eligible residents to lawyers; does not provide direct representation. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Legal Information | Illinois Legal Aid Online). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "legal aid",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Legal Information | Illinois Legal Aid Online"
+   }
   },
   {
    "id": "pkg-il-community-action-illinois-association-of-community-action-agencies-iacaa",
@@ -380,11 +421,17 @@
    "domain": "www.iacaanet.org",
    "official": false,
    "discovered_via": "association directory",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "30+ Community Action Agencies serving every IL county with lookup tool; association does not provide direct services (IL CSBG state plan). Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "30+ Community Action Agencies serving every IL county with lookup tool; association does not provide direct services (IL CSBG state plan). Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (About IACAA — Illinois Association of Community Action Agencies). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "community action",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "About IACAA — Illinois Association of Community Action Agencies"
+   }
   },
   {
    "id": "pkg-il-childcare-illinois-sunshine-licensed-childcare",

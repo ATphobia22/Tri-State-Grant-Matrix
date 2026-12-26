@@ -13,8 +13,7 @@
  "source_count": 23,
  "verification_counts": {
   "unavailable": 1,
-  "human_verified": 15,
-  "listed": 6,
+  "human_verified": 21,
   "connected": 1
  },
  "files": [
@@ -24,7 +23,7 @@
   "sources.json"
  ],
  "origin": "complete package in source repo; enriched copy generated from live registry+geography 2026-12-25",
- "honesty": "Listed/connected/human_verified describe source identity/category evidence only \u2014 never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
  "one_front_door": {
   "emergency": "911",
   "suicide_crisis": "988",

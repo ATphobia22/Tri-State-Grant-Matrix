@@ -3,12 +3,11 @@
  "state_code": "MS",
  "state_fips": "28",
  "as_of": "2026-12-25",
- "honesty": "Listed/connected/human_verified describe source identity/category evidence only \u2014 never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
  "count": 22,
  "verification_counts": {
   "connected": 4,
-  "human_verified": 14,
-  "listed": 4
+  "human_verified": 18
  },
  "sources": [
   {
@@ -27,7 +26,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened DFA homepage; agency identity confirmed, SPOC/clearinghouse category not confirmed on page. Connected only."
    },
    "purpose": "State finance/grants entry; SPOC/clearinghouse routing to verify - no single grant portal confirmed. Listed/connected only - not proof of facilities, coverage, or eligibility.",
@@ -49,7 +48,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Mississippi Emergency Management Agency identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "MEMA HMGP/safe room grants msema.org in search. Listed/connected only - not proof of facilities, coverage, or eligibility.",
@@ -71,7 +70,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Mississippi Home Corporation identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "Housing finance; CDBG via Mississippi Development Authority - verify. Listed/connected only - not proof of facilities, coverage, or eligibility.",
@@ -93,7 +92,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Mississippi Department of Transportation identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "Official MDOT entry. Listed/connected only - not proof of facilities, coverage, or eligibility.",
@@ -115,7 +114,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Mississippi Dept of Environmental Quality identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "SRF/water within MDEQ. Listed/connected only - not proof of facilities, coverage, or eligibility.",
@@ -137,7 +136,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Mississippi Dept of Agriculture and Commerce identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "Official entry. Listed/connected only - not proof of facilities, coverage, or eligibility.",
@@ -159,7 +158,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Mississippi Department of Education identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "Official MDE site. Listed/connected only - not proof of facilities, coverage, or eligibility.",
@@ -181,7 +180,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Mississippi State Department of Health identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "MSDH in search; Human Services separate mdhs.ms.gov. Listed/connected only - not proof of facilities, coverage, or eligibility.",
@@ -203,7 +202,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Mississippi Development Authority identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "Official MDA entry. Listed/connected only - not proof of facilities, coverage, or eligibility.",
@@ -225,7 +224,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Mississippi Library Commission identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "Archives: Dept. of Archives and History mdah.ms.gov in search. Listed/connected only - not proof of facilities, coverage, or eligibility.",
@@ -247,7 +246,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened MDA root (same as economic development); agency identity confirmed, energy-program category not confirmed on homepage. Connected only."
    },
    "purpose": "Energy programs within MDA; root listed, verify state energy office designation. Listed/connected only - not proof of facilities, coverage, or eligibility. Same official page as us-ms-economic-development.",
@@ -269,7 +268,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Broadband Expansion and Accessibility of Mississippi BEAM identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "BEAM office per NCSL/NTIA pointers in search. Listed/connected only - not proof of facilities, coverage, or eligibility.",
@@ -291,7 +290,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened MS.GOV state portal; portal identity confirmed, governor/legislature category not confirmed on page. Connected only."
    },
    "purpose": "ms.gov portal listed to avoid person-specific governor domain; verify governor path. Listed/connected only - not proof of facilities, coverage, or eligibility.",
@@ -391,11 +390,17 @@
    "domain": "www.msfoodnet.org",
    "official": false,
    "discovered_via": "association directory (Feeding America) + official .gov cross-check",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Official about page: Feeding America member distributing food through 430 member agencies across a 56-county service area; state agriculture material corroborates; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official about page: Feeding America member distributing food through 430 member agencies across a 56-county service area; state agriculture material corroborates; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (About Us - Mississippi Food Network). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "food bank",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "About Us - Mississippi Food Network"
+   }
   },
   {
    "id": "pkg-ms-legal-aid-mississippi-center-for-legal-services",
@@ -407,11 +412,17 @@
    "domain": "mscenterforlegalservices.org",
    "official": false,
    "discovered_via": "association directory (LSC)",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Official about page: free civil legal assistance to eligible low-income persons in a 43-county central/southern Mississippi service area; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official about page: free civil legal assistance to eligible low-income persons in a 43-county central/southern Mississippi service area; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (About Us – Mississippi Center for Legal Services). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "legal aid",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "About Us – Mississippi Center for Legal Services"
+   }
   },
   {
    "id": "pkg-ms-sbdc-mississippi-small-business-development-center-network",
@@ -423,11 +434,17 @@
    "domain": "www.mississippisbdc.org",
    "official": false,
    "discovered_via": "SBDC/SBA directory",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Official services page: personalized no-cost guidance from business counselors, market research and start/grow/scale support; SBA listings identify lead center at University of Mississippi; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official services page: personalized no-cost guidance from business counselors, market research and start/grow/scale support; SBA listings identify lead center at University of Mississippi; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (What We Do — Mississippi SBDC Network). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "SBDC",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "What We Do — Mississippi SBDC Network"
+   }
   },
   {
    "id": "pkg-ms-211-211-mississippi",
@@ -439,11 +456,17 @@
    "domain": "www.myunitedway.com",
    "official": false,
    "discovered_via": "United Way / 211 finder",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "United Way of the Capital Area page describes 211 Mississippi as statewide resource/referral service covering 82 counties; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "United Way of the Capital Area page describes 211 Mississippi as statewide resource/referral service covering 82 counties; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (211 Mississippi Helpline). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "211",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "211 Mississippi Helpline"
+   }
   }
  ]
 }

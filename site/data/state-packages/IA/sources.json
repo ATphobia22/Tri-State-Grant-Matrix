@@ -3,11 +3,10 @@
  "state_code": "IA",
  "state_fips": "19",
  "as_of": "2026-12-25",
- "honesty": "Listed/connected/human_verified describe source identity/category evidence only \u2014 never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
  "count": 22,
  "verification_counts": {
-  "human_verified": 18,
-  "listed": 4
+  "human_verified": 22
  },
  "sources": [
   {
@@ -26,7 +25,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page identifies Iowa Department of Management and links Iowa Grants portal. SPOC designation itself is from registry source, not stated on page; identity/category fit confirmed."
    },
    "purpose": "SPOC entity per July 2026 list (Dept. of Management, State Capitol); domain from SPOC contact email in list. State grant portal IowaGrants.gov also found in search. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -48,7 +47,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Iowa Homeland Security and Emergency Management and fits emergency_management category. Identity only, no eligibility assessed."
    },
    "purpose": "Current homepage per search (resolves hsemd.iowa.gov vs homelandsecurity.iowa.gov conflict in favor of the latter). Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -70,7 +69,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Registered iowafinanceauthority.gov unresolvable/dead; search cross-check and opened opportunityiowa.gov identify Iowa Economic Development Authority | Iowa Finance Authority with housing programs. Corrected URL shared with economic-development entry."
    },
    "previous_url": "http://www.iowafinanceauthority.gov/",
@@ -93,7 +92,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Iowa Department of Transportation and fits transportation category. Identity only, no eligibility assessed."
    },
    "purpose": "Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -115,7 +114,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Iowa Department of Natural Resources and fits environment_water category. Identity only, no eligibility assessed."
    },
    "purpose": "Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -137,7 +136,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Iowa Department of Agriculture and Land Stewardship and fits agriculture category. Identity only, no eligibility assessed."
    },
    "purpose": "Opened live 2026-12-25. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -159,7 +158,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Iowa Department of Education and fits education category. Identity only, no eligibility assessed."
    },
    "purpose": "Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -181,7 +180,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Iowa Department of Health and Human Services and fits health_human_services category. Identity only, no eligibility assessed."
    },
    "purpose": "Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -203,7 +202,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Iowa Economic Development Authority / Opportunity Iowa and fits economic_development category. Identity only, no eligibility assessed."
    },
    "purpose": "IEDA/IFA combined front door per NCSHA listing. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -225,7 +224,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies State Library of Iowa and fits library_archives category. Identity only, no eligibility assessed."
    },
    "purpose": "Division of Iowa Department of Education. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -247,7 +246,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Iowa Utilities Commission and fits energy category. Identity only, no eligibility assessed."
    },
    "purpose": "Energy/utility regulator (formerly Iowa Utilities Board). Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -269,7 +268,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page is Broadband under Iowa Department of Management (OCIO functions now presented there), with broadband grants/map content; category fit confirmed."
    },
    "purpose": "Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -291,7 +290,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Office of the Governor of Iowa and fits governor_legislature category. Identity only, no eligibility assessed."
    },
    "purpose": "Governor entry; legislature at legis.iowa.gov. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -313,7 +312,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Iowa Open Data Portal and fits open_data category. Identity only, no eligibility assessed."
    },
    "purpose": "URL as listed in portal directories (http); re-verify https canonical. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -380,11 +379,17 @@
    "domain": "211iowa.org",
    "official": false,
    "discovered_via": "extension",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Serves all 99 counties, free; text ZIP to 898211 (IA HHS / Iowa State Extension listings). Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Serves all 99 counties, free; text ZIP to 898211 (IA HHS / Iowa State Extension listings). Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Frequently Asked Questions - 211 Iowa). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "211",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Frequently Asked Questions - 211 Iowa"
+   }
   },
   {
    "id": "pkg-ia-food-bank-iowa-food-bank-association",
@@ -396,11 +401,17 @@
    "domain": "www.iowafba.org",
    "official": false,
    "discovered_via": "association directory",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Six Feeding America food banks serving Iowa, all 99 counties. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Six Feeding America food banks serving Iowa, all 99 counties. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Be the Voice for Alleviating Hunger | Iowa Food Bank Association). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "food bank",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Be the Voice for Alleviating Hunger | Iowa Food Bank Association"
+   }
   },
   {
    "id": "pkg-ia-legal-aid-iowa-legal-aid",
@@ -412,11 +423,17 @@
    "domain": "www.iowalegalaid.org",
    "official": false,
    "discovered_via": "official .gov",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Statewide free civil legal help, 10 offices, all 99 counties, LSC-funded (legis.iowa.gov listing). Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Statewide free civil legal help, 10 offices, all 99 counties, LSC-funded (legis.iowa.gov listing). Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Iowa Legal Aid | Free Legal Help for Low-Income Iowans). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "legal aid",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Iowa Legal Aid | Free Legal Help for Low-Income Iowans"
+   }
   },
   {
    "id": "pkg-ia-sbdc-america-s-sbdc-iowa",
@@ -428,11 +445,17 @@
    "domain": "iowasbdc.org",
    "official": false,
    "discovered_via": "extension",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "No-cost counseling all 99 counties, 15 regional centers, hosted by Iowa State University. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "No-cost counseling all 99 counties, 15 regional centers, hosted by Iowa State University. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (About America's SBDC Iowa). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "SBDC",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "About America's SBDC Iowa"
+   }
   },
   {
    "id": "pkg-ia-aging-lifelong-links-iowa-adrc",

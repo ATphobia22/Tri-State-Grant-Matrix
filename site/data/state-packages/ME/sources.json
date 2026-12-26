@@ -3,11 +3,10 @@
  "state_code": "ME",
  "state_fips": "23",
  "as_of": "2026-12-25",
- "honesty": "Listed/connected/human_verified describe source identity/category evidence only \u2014 never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
  "count": 22,
  "verification_counts": {
-  "human_verified": 18,
-  "listed": 4
+  "human_verified": 22
  },
  "sources": [
   {
@@ -15,7 +14,7 @@
    "state": "ME",
    "state_fips": "23",
    "category": "grants_spoc",
-   "name": "Maine Office of Community Affairs \u2014 Search Funding Opportunities",
+   "name": "Maine Office of Community Affairs — Search Funding Opportunities",
    "url": "https://www.maine.gov/moca/funding",
    "domain": "maine.gov",
    "official": true,
@@ -26,7 +25,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Search Funding Opportunities | Maine Office of Community Affairs"
    },
    "purpose": "Funding-search/finder entry indexing state/federal opportunities. No single statewide grant application portal or current SPOC page confirmed; not a universal portal.",
@@ -37,7 +36,7 @@
    "state": "ME",
    "state_fips": "23",
    "category": "emergency_management",
-   "name": "Maine Emergency Management Agency (MEMA) \u2014 Grants",
+   "name": "Maine Emergency Management Agency (MEMA) — Grants",
    "url": "http://www.maine.gov/mema/node/8",
    "domain": "maine.gov",
    "official": true,
@@ -48,7 +47,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Grants | Maine Emergency Management Agency (http url as registered)"
    },
    "purpose": "MEMA grants page; hazard mitigation via MEMA.",
@@ -59,7 +58,7 @@
    "state": "ME",
    "state_fips": "23",
    "category": "housing_community",
-   "name": "Maine DECD \u2014 Community Development Block Grant Program",
+   "name": "Maine DECD — Community Development Block Grant Program",
    "url": "https://www.maine.gov/decd/community-development/cdbg-program",
    "domain": "maine.gov",
    "official": true,
@@ -70,7 +69,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "CDBG Program | Department of Economic and Community Development (Maine)"
    },
    "purpose": "CDBG administrator. MaineHousing is the separate housing finance agency.",
@@ -92,7 +91,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Home | Maine Department of Transportation"
    },
    "purpose": "transportation",
@@ -114,7 +113,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Maine Department of Environmental Protection"
    },
    "purpose": "Environment/water; check DEP for SRF-related water funding.",
@@ -136,7 +135,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Maine Department of Agriculture, Conservation and Forestry"
    },
    "purpose": "agriculture",
@@ -158,7 +157,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Home | Department of Education; Maine DOE"
    },
    "purpose": "education",
@@ -180,7 +179,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "DHHS Home | Department of Health and Human Services (Maine)"
    },
    "purpose": "health_human_services",
@@ -202,7 +201,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Home | Maine Department of Economic and Community Development"
    },
    "purpose": "economic_development",
@@ -224,7 +223,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Maine State Library Home"
    },
    "purpose": "library_archives",
@@ -246,7 +245,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Homepage | Maine Department of Energy Resources"
    },
    "purpose": "Cabinet-level department launched Sep 2025 replacing Governor's Energy Office.",
@@ -268,7 +267,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Home | Maine Connectivity; Maine Connectivity Authority BEAD"
    },
    "purpose": "State public agency for broadband/BEAD on non-.gov domain.",
@@ -290,7 +289,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Maine State Legislature / Welcome to the Maine Legislature"
    },
    "purpose": "Governor's office under maine.gov/governor (path shown in official news URLs).",
@@ -312,7 +311,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Geolibrary Data Catalog (Maine GeoLibrary)"
    },
    "purpose": "Statewide geospatial data catalog. No current universal general open-data catalog confirmed; older DataShare/data.maine.gov references are dated.",
@@ -396,11 +395,17 @@
    "domain": "211maine.org",
    "official": false,
    "discovered_via": "Feeding America food bank + LSC-style legal aid + SBDC network search",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Snippet: statewide 211 operated with United Ways of Maine, Maine DHHS and Opportunity Alliance. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Snippet: statewide 211 operated with United Ways of Maine, Maine DHHS and Opportunity Alliance. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (211 Maine | Services Directory). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "211",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "211 Maine | Services Directory"
+   }
   },
   {
    "id": "pkg-me-food-bank-good-shepherd-food-bank",
@@ -412,11 +417,17 @@
    "domain": "www.gsfb.org",
    "official": false,
    "discovered_via": "Feeding America food bank + LSC-style legal aid + SBDC network search",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Own Food Map snippet: serves 600 partner organizations across Maine that serve people directly; map locates pantries/soup kitchens. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Own Food Map snippet: serves 600 partner organizations across Maine that serve people directly; map locates pantries/soup kitchens. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Food Map | Good Shepherd Food Bank). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "food_bank",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Food Map | Good Shepherd Food Bank"
+   }
   },
   {
    "id": "pkg-me-legal-aid-pine-tree-legal-assistance",
@@ -428,11 +439,17 @@
    "domain": "www.ptla.org",
    "official": false,
    "discovered_via": "Feeding America food bank + LSC-style legal aid + SBDC network search",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Snippet: free civil legal aid statewide since 1967. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Snippet: free civil legal aid statewide since 1967. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (How to Get Help | Pine Tree Legal Assistance). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "legal_aid",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "How to Get Help | Pine Tree Legal Assistance"
+   }
   },
   {
    "id": "pkg-me-sbdc-maine-small-business-development-centers",
@@ -444,11 +461,17 @@
    "domain": "www.mainesbdc.org",
    "official": false,
    "discovered_via": "Feeding America food bank + LSC-style legal aid + SBDC network search",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Own page snippet: no-cost business advising throughout Maine; program of SBA, Maine DECD and University of Southern Maine; accredited by America's SBDC. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Own page snippet: no-cost business advising throughout Maine; program of SBA, Maine DECD and University of Southern Maine; accredited by America's SBDC. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Maine SBDC Releases 2025 Results). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "sbdc",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Maine SBDC Releases 2025 Results"
+   }
   }
  ]
 }

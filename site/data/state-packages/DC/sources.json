@@ -3,12 +3,11 @@
  "state_code": "DC",
  "state_fips": "11",
  "as_of": "2026-12-25",
- "honesty": "Listed/connected/human_verified describe source identity/category evidence only \u2014 never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
  "count": 21,
  "verification_counts": {
-  "human_verified": 16,
-  "connected": 1,
-  "listed": 4
+  "human_verified": 20,
+  "connected": 1
  },
  "sources": [
   {
@@ -27,7 +26,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened opgs.dc.gov: now Mayor's Office on Volunteerism and Partnerships (ServeDC); page states Grant Services is DC Government's central clearinghouse for District/Federal/Foundation grant opportunities, confirming grants_spoc category (name evolved)."
    },
    "purpose": "Caveat: July 2026 federal SPOC list names Executive Office of the Mayor (spoc.request@dc.gov); older federal material and DC directory list OPGS. Current SPOC assignment not definitively verified. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
@@ -49,7 +48,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened hsema.dc.gov: District of Columbia Homeland Security and Emergency Management Agency confirms identity+emergency_management."
    },
    "purpose": "District equivalent. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
@@ -71,7 +70,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened dhcd.dc.gov: DC Department of Housing and Community Development, affordable housing solicitations confirms identity+housing_community."
    },
    "purpose": "District equivalent. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
@@ -93,7 +92,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened ddot.dc.gov: District Dept. of Transportation (DDOT), streets/moveDC transportation plan confirms identity+transportation."
    },
    "purpose": "District equivalent. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
@@ -115,7 +114,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened doee.dc.gov: DC Dept. of Energy & Environment, water pollution/air quality/Anacostia confirms identity+environment_water."
    },
    "purpose": "District equivalent; also energy. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
@@ -137,7 +136,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Same opened doee.dc.gov page loads and identity (Dept. of Energy & Environment) is clear, but no agriculture-specific content was read on the homepage (fisheries/wildlife only); category fit weak."
    },
    "purpose": "District equivalent: no DC agriculture department; DC Code establishes Office of Urban Agriculture within DOEE. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility. Same official page as us-dc-environment-water.",
@@ -159,7 +158,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened osse.dc.gov: Office of the State Superintendent of Education confirms identity+education."
    },
    "purpose": "District equivalent. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
@@ -181,7 +180,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened dchealth.dc.gov: District of Columbia Department of Health (DC Health) confirms identity+health_human_services."
    },
    "purpose": "Human services counterpart: dhs.dc.gov. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
@@ -203,7 +202,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened dmped.dc.gov: Office of the Deputy Mayor for Planning and Economic Development confirms identity+economic_development."
    },
    "purpose": "Small/local business: dslbd.dc.gov. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
@@ -225,7 +224,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened dclibrary.org/plan-visit: District of Columbia Public Library, 26 locations/People's Archive confirms identity+library_archives."
    },
    "purpose": "Independent District agency; non-.gov domain confirmed via DC CFO/DC directory material. DC Archives separate. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
@@ -236,7 +235,7 @@
    "state": "DC",
    "state_fips": "11",
    "category": "energy",
-   "name": "DC Department of Energy and Environment (DOEE) \u2014 Energy",
+   "name": "DC Department of Energy and Environment (DOEE) — Energy",
    "url": "https://doee.dc.gov/",
    "domain": "doee.dc.gov",
    "official": true,
@@ -247,7 +246,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Same opened doee.dc.gov page: Dept. of Energy & Environment, energy efficiency/utility bill services and Energy Efficiency RFA confirm identity+energy."
    },
    "purpose": "Same agency as environment_water. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility. Same official page as us-dc-environment-water.",
@@ -269,7 +268,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened octo.dc.gov BEAD announcement: DC State Broadband and Digital Equity Office (OCTO) confirms identity+broadband."
    },
    "purpose": "Within Office of the Chief Technology Officer; BEAD office. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
@@ -291,7 +290,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened mayor.dc.gov: Mayor Muriel Bowser homepage confirms identity+governor_legislature (mayor equivalent)."
    },
    "purpose": "Governor-equivalent; legislature is DC Council (dccouncil.gov). Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
@@ -313,7 +312,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened opendata.dc.gov: Open Data DC catalog/APIs confirms identity+open_data."
    },
    "purpose": "OCTO/DC GIS portal. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
@@ -380,11 +379,17 @@
    "domain": "211warmline.dc.gov",
    "official": true,
    "discovered_via": "dc.gov official directories (211 Warmline, DACL) + United Way NCA resource finder",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. dc.gov snippet: District residents dial 211 / (202) 463-6211; operating hours Mon-Fri 9-5 per page snippet, 24/7 not asserted. United Way NCA calls it DC centralized hub for social service referrals. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. dc.gov snippet: District residents dial 211 / (202) 463-6211; operating hours Mon-Fri 9-5 per page snippet, 24/7 not asserted. United Way NCA calls it DC centralized hub for social service referrals. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Get Help | 211warmline — DC 211 Warmline). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "211",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Get Help | 211warmline — DC 211 Warmline"
+   }
   },
   {
    "id": "pkg-dc-food-bank-capital-area-food-bank",
@@ -396,11 +401,17 @@
    "domain": "www.capitalareafoodbank.org",
    "official": false,
    "discovered_via": "dc.gov official directories (211 Warmline, DACL) + United Way NCA resource finder",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. MD DHS/UMD Extension snippets link get-help/find-food-assistance; DC facility in Washington, serves DC metro incl. Montgomery/Prince George's MD. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. MD DHS/UMD Extension snippets link get-help/find-food-assistance; DC facility in Washington, serves DC metro incl. Montgomery/Prince George's MD. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Food Assistance in the DC Region | Capital Area Food Bank). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "food_bank",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Food Assistance in the DC Region | Capital Area Food Bank"
+   }
   },
   {
    "id": "pkg-dc-legal-aid-legal-aid-dc",
@@ -412,11 +423,17 @@
    "domain": "www.legalaiddc.org",
    "official": false,
    "discovered_via": "dc.gov official directories (211 Warmline, DACL) + United Way NCA resource finder",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Own snippet: since 1932 free legal advice/services to low-income DC residents (housing, benefits, consumer, family, immigration, reentry). Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Own snippet: since 1932 free legal advice/services to low-income DC residents (housing, benefits, consumer, family, immigration, reentry). Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Who we are | Legal Aid DC). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "legal_aid",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Who we are | Legal Aid DC"
+   }
   },
   {
    "id": "pkg-dc-aging-adrc-dc-department-of-aging-and-community-living-adrc-information",
@@ -428,11 +445,17 @@
    "domain": "dacl.dc.gov",
    "official": true,
    "discovered_via": "dc.gov official directories (211 Warmline, DACL) + United Way NCA resource finder",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. dacl.dc.gov snippet: services incl. Information & Referral/Assistance intake, case management, caregiver, nutrition, senior centers for DC seniors/adults with disabilities. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. dacl.dc.gov snippet: services incl. Information & Referral/Assistance intake, case management, caregiver, nutrition, senior centers for DC seniors/adults with disabilities. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Services | dacl — DC Department of Aging and Community Living). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "aging_adrc",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Services | dacl — DC Department of Aging and Community Living"
+   }
   }
  ]
 }

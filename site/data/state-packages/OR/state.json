@@ -10,11 +10,11 @@
  "data_status": "complete",
  "scope": "Four-file state package: README.md, state.json, counties.json, sources.json",
  "package_status": "complete",
- "source_count": 29,
+ "source_count": 30,
  "verification_counts": {
   "connected": 5,
-  "human_verified": 23,
-  "listed": 1
+  "unavailable": 1,
+  "human_verified": 24
  },
  "files": [
   "README.md",
@@ -23,7 +23,7 @@
   "sources.json"
  ],
  "origin": "regional builder west-pacific 2026-12-25",
- "honesty": "Listed/connected/human_verified describe source identity/category evidence only \u2014 never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
  "one_front_door": {
   "emergency": "911",
   "suicide_crisis": "988",

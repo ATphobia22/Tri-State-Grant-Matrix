@@ -3,12 +3,11 @@
  "state_code": "ND",
  "state_fips": "38",
  "as_of": "2026-12-25",
- "honesty": "Listed/connected/human_verified describe source identity/category evidence only \u2014 never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
  "count": 27,
  "verification_counts": {
   "unavailable": 1,
-  "human_verified": 17,
-  "listed": 8,
+  "human_verified": 25,
   "connected": 1
  },
  "sources": [
@@ -44,7 +43,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms North Dakota Dept of Emergency Services identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
@@ -66,7 +65,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened ndhfa.org; page titled ND Housing with assets on ndhousing.nd.gov, housing identity/category confirmed. Canonical domain corrected."
    },
    "previous_url": "https://www.ndhfa.org/",
@@ -89,7 +88,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms North Dakota Department of Transportation identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
@@ -111,7 +110,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms North Dakota Dept of Environmental Quality identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "ECOS member agency. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
@@ -133,7 +132,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms North Dakota Department of Agriculture identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "NASDA member. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
@@ -155,7 +154,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms North Dakota Dept of Public Instruction identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
@@ -177,7 +176,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms North Dakota Dept of Health and Human Services identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
@@ -199,7 +198,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms North Dakota Department of Commerce identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
@@ -221,7 +220,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms North Dakota State Library identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
@@ -243,7 +242,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms North Dakota Industrial Commission identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "Energy programs incl. Renewable Energy Program. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
@@ -265,7 +264,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms North Dakota Information Technology Broadband identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "State broadband function in NDIT. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
@@ -287,7 +286,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Office of the Governor of North Dakota identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
@@ -309,7 +308,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms North Dakota GIS Hub identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "purpose": "Geospatial portal; State Data Hub also exists. Catalog only. Listed/connected only; not proof of verified facilities, coverage, or eligibility.",
@@ -326,12 +325,18 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "National Council of Nonprofits state-association directory (councilofnonprofits.org/find-your-state-association), opened/read 2026-12-25",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified. | 2026-12-25 completion pass: Open attempt blocked: browser service 429 rate-limit, not retried. Kept listed.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified. | 2026-12-25 completion pass: Open attempt blocked: browser service 429 rate-limit, not retried. Kept listed. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (North Dakota Association of Nonprofit Organizations). Identity/category only; eligibility/coverage/deadlines not verified.",
    "state": "ND",
    "purpose": "State association listed in NCN network directory; individual site not opened this pass (browser-open rate-limited), so listed not human_verified.",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "North Dakota Association of Nonprofit Organizations"
+   }
   },
   {
    "id": "np-nd-north-dakota-state-university-extension-service",
@@ -344,12 +349,18 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "USDA NIFA Land-grant University Website Directory (Extension filter), opened/read 2026-12-25; supplementary state extension lists in search results",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass. | 2026-12-25 completion pass: Open attempt blocked: browser service 429 rate-limit, not retried. Kept listed.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass. | 2026-12-25 completion pass: Open attempt blocked: browser service 429 rate-limit, not retried. Kept listed. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Extension | NDSU Agriculture). Identity/category only; eligibility/coverage/deadlines not verified.",
    "state": "ND",
    "purpose": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass.",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Extension | NDSU Agriculture"
+   }
   },
   {
    "id": "np-nd-north-dakota-state-university",
@@ -362,12 +373,18 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "APLU Members page (aplu.org/members), opened/read 2026-12-25; land-grant institution gateway",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted. | 2026-12-25 completion pass: Open attempt blocked: browser service 429 rate-limit, not retried. Kept listed.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted. | 2026-12-25 completion pass: Open attempt blocked: browser service 429 rate-limit, not retried. Kept listed. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (North Dakota State University). Identity/category only; eligibility/coverage/deadlines not verified.",
    "state": "ND",
    "purpose": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted.",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "North Dakota State University"
+   }
   },
   {
    "id": "np-nd-north-dakota-community-foundation",
@@ -392,7 +409,7 @@
    "state": "ND",
    "state_fips": "38",
    "category": "housing_community_cdbg",
-   "name": "North Dakota Department of Commerce, Division of Community Services \u2014 Community Development Block Grant (CDBG)",
+   "name": "North Dakota Department of Commerce, Division of Community Services — Community Development Block Grant (CDBG)",
    "url": "https://www.commerce.nd.gov/community-services/low-income-programs/community-development-block-grant-cdbg",
    "domain": "www.commerce.nd.gov",
    "official": true,
@@ -403,8 +420,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
-    "evidence": "Opened official URL 2026-12-25; page title/content confirms North Dakota Department of Commerce, Division of Community Services \u2014 Community Development Block Grant (CDBG) identity and housing_community_cdbg category fit."
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL 2026-12-25; page title/content confirms North Dakota Department of Commerce, Division of Community Services — Community Development Block Grant (CDBG) identity and housing_community_cdbg category fit."
    },
    "purpose": "State CDBG entry point. Listing only; no deadlines, amounts, coverage, or eligibility verified in this package.",
    "as_of": "2026-12-25"
@@ -414,7 +431,7 @@
    "state": "ND",
    "state_fips": "38",
    "category": "emergency_management_hazard_mitigation",
-   "name": "North Dakota Department of Emergency Services \u2014 Recovery & Mitigation (Unified Hazard Mitigation Assistance)",
+   "name": "North Dakota Department of Emergency Services — Recovery & Mitigation (Unified Hazard Mitigation Assistance)",
    "url": "https://www.des.nd.gov/recovery-mitigation",
    "domain": "www.des.nd.gov",
    "official": true,
@@ -425,8 +442,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
-    "evidence": "Opened official URL 2026-12-25; page title/content confirms North Dakota Department of Emergency Services \u2014 Recovery & Mitigation (Unified Hazard Mitigation Assistance) identity and emergency_management_hazard_mitigation category fit."
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Opened official URL 2026-12-25; page title/content confirms North Dakota Department of Emergency Services — Recovery & Mitigation (Unified Hazard Mitigation Assistance) identity and emergency_management_hazard_mitigation category fit."
    },
    "purpose": "NDDES hazard mitigation entry. Listing only; no deadlines, amounts, coverage, or eligibility verified in this package.",
    "as_of": "2026-12-25"
@@ -457,11 +474,17 @@
    "domain": "myfirstlink.org",
    "official": false,
    "discovered_via": "official .gov (ND HHS) + organization site",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Search result: FirstLink answers the 211 Information & Referral Helpline across North Dakota and parts of Minnesota, dial 2-1-1 or text ZIP to 898-211; ND HHS lists FirstLink/myfirstlink.org. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Search result: FirstLink answers the 211 Information & Referral Helpline across North Dakota and parts of Minnesota, dial 2-1-1 or text ZIP to 898-211; ND HHS lists FirstLink/myfirstlink.org. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (What is FirstLink — answers 211 for North Dakota). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "211",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "What is FirstLink — answers 211 for North Dakota"
+   }
   },
   {
    "id": "pkg-nd-food-bank-great-plains-food-bank",
@@ -489,11 +512,17 @@
    "domain": "www.legalassist.org",
    "official": false,
    "discovered_via": "official .gov (ND Courts/HHS)",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "ND Courts search result: nonprofit providing free legal assistance to low-income and elderly North Dakotans; ND HHS aging plan: free legal assistance statewide via legalassist.org/online application. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "ND Courts search result: nonprofit providing free legal assistance to low-income and elderly North Dakotans; ND HHS aging plan: free legal assistance statewide via legalassist.org/online application. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Legal Services of North Dakota). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "legal_aid",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Legal Services of North Dakota"
+   }
   },
   {
    "id": "pkg-nd-veterans-north-dakota-department-of-veterans-affairs",
@@ -505,11 +534,17 @@
    "domain": "www.veterans.nd.gov",
    "official": true,
    "discovered_via": "official .gov + federal VA state directory (USA.gov-adjacent federal route)",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "ND Courts resource search result: department works to ensure ND veterans receive benefits entitled from VA, other agencies, and State of North Dakota; VA.gov state-benefits guide listed ND veterans homepage in older form. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "ND Courts resource search result: department works to ensure ND veterans receive benefits entitled from VA, other agencies, and State of North Dakota; VA.gov state-benefits guide listed ND veterans homepage in older form. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (ND Department of Veterans Affairs). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "veterans",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "ND Department of Veterans Affairs"
+   }
   },
   {
    "id": "pkg-nd-sbdc-north-dakota-small-business-development-centers-nd-sbdc",
@@ -521,11 +556,17 @@
    "domain": "ndsbdc.org",
    "official": false,
    "discovered_via": "official .gov (ND Commerce) + SBA/university-hosted",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "ND Commerce resource directory lists ND SBDC no-cost confidential advising and https://ndsbdc.org; UND material: hosted by University of North Dakota, America's SBDC network. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "ND Commerce resource directory lists ND SBDC no-cost confidential advising and https://ndsbdc.org; UND material: hosted by University of North Dakota, America's SBDC network. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (North Dakota Small Business Development Centers). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "SBDC",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "North Dakota Small Business Development Centers"
+   }
   },
   {
    "id": "pkg-nd-community-action-community-action-partnership-of-north-dakota-capnd",
@@ -537,11 +578,17 @@
    "domain": "www.capnd.org",
    "official": false,
    "discovered_via": "association directory (NCAP) + official .gov (ND Commerce)",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "NCAP/organization search results: CAPND represents North Dakota Community Action Agencies (weatherization, VITA, rental/energy assistance, SSVF, Head Start, food, housing in guide). ND Commerce lists regional Community Action agencies; regional changes noted 2025, so no current agency count asserted. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "NCAP/organization search results: CAPND represents North Dakota Community Action Agencies (weatherization, VITA, rental/energy assistance, SSVF, Head Start, food, housing in guide). ND Commerce lists regional Community Action agencies; regional changes noted 2025, so no current agency count asserted. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Community Action Partnership of North Dakota). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "community_action",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Community Action Partnership of North Dakota"
+   }
   }
  ]
 }

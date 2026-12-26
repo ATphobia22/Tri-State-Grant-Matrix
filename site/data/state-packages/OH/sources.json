@@ -3,12 +3,11 @@
  "state_code": "OH",
  "state_fips": "39",
  "as_of": "2026-12-25",
- "honesty": "Listed/connected/human_verified describe source identity/category evidence only \u2014 never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
  "count": 24,
  "verification_counts": {
   "unavailable": 1,
-  "human_verified": 19,
-  "listed": 4
+  "human_verified": 23
  },
  "sources": [
   {
@@ -43,7 +42,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Ohio Emergency Management Agency and fits emergency_management category. Identity only, no eligibility assessed."
    },
    "purpose": "State EMA homepage as listed in search results. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -65,7 +64,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Ohio Housing Finance Agency and fits housing_community category. Identity only, no eligibility assessed."
    },
    "purpose": "State HFA; non-.gov authority domain per NCSHA/HUD listing. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -87,7 +86,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Ohio Department of Transportation and fits transportation category. Identity only, no eligibility assessed."
    },
    "purpose": "Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -109,7 +108,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Ohio Environmental Protection Agency and fits environment_water category. Identity only, no eligibility assessed."
    },
    "purpose": "Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -131,7 +130,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Ohio Department of Agriculture and fits agriculture category. Identity only, no eligibility assessed."
    },
    "purpose": "Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -153,7 +152,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Ohio Department of Education and Workforce and fits education category. Identity only, no eligibility assessed."
    },
    "purpose": "About page URL as returned in search. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -175,7 +174,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Ohio Department of Health and fits health_human_services category. Identity only, no eligibility assessed."
    },
    "purpose": "Domain is odh.ohio.gov per search results (not health.ohio.gov). Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -197,7 +196,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; Ohio Department of Development page with development grants/housing news; identity/category confirmed."
    },
    "purpose": "Also houses BroadbandOhio and community/housing programs. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -219,7 +218,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies State Library of Ohio and fits library_archives category. Identity only, no eligibility assessed."
    },
    "purpose": "Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -241,7 +240,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Public Utilities Commission of Ohio and fits energy category. Identity only, no eligibility assessed."
    },
    "purpose": "Energy/utility regulator. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -263,7 +262,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies BroadbandOhio (Ohio Department of Development) and fits broadband category. Identity only, no eligibility assessed."
    },
    "purpose": "Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -285,7 +284,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Office of the Governor of Ohio and fits governor_legislature category. Identity only, no eligibility assessed."
    },
    "purpose": "Governor entry; legislature at legislature.ohio.gov per search results. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -307,7 +306,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies DataOhio Portal and fits open_data category. Identity only, no eligibility assessed."
    },
    "purpose": "About page URL as returned; public datasets catalog. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -408,11 +407,17 @@
    "domain": "ohio211.org",
    "official": false,
    "discovered_via": "official .gov",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Statewide nonprofit coordinating 13 regional centers, all 88 counties as of July 1, 2026 (ohio.gov listings). Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Statewide nonprofit coordinating 13 regional centers, all 88 counties as of July 1, 2026 (ohio.gov listings). Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Ohio 211 | Get Connected - Get Answers). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "211",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Ohio 211 | Get Connected - Get Answers"
+   }
   },
   {
    "id": "pkg-oh-food-bank-ohio-association-of-foodbanks",
@@ -424,11 +429,17 @@
    "domain": "ohiofoodbanks.org",
    "official": false,
    "discovered_via": "association directory",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Represents 12 Feeding America foodbanks, 3,600 member charities, all 88 counties. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Represents 12 Feeding America foodbanks, 3,600 member charities, all 88 counties. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Ohio Association of Foodbanks). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "food bank",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Ohio Association of Foodbanks"
+   }
   },
   {
    "id": "pkg-oh-legal-aid-ohio-legal-help",
@@ -440,11 +451,17 @@
    "domain": "www.ohiolegalhelp.org",
    "official": false,
    "discovered_via": "official .gov",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Plain-language legal information and guided help to local legal aid; supported by Supreme Court of Ohio. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Plain-language legal information and guided help to local legal aid; supported by Supreme Court of Ohio. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Ohio Legal Help). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "legal aid",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Ohio Legal Help"
+   }
   },
   {
    "id": "pkg-oh-sbdc-ohio-sbdc",
@@ -456,11 +473,17 @@
    "domain": "www.ohiosbdc.net",
    "official": false,
    "discovered_via": "official .gov",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Statewide network all 88 counties, SBA + Ohio Department of Development partnership. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Statewide network all 88 counties, SBA + Ohio Department of Development partnership. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Ohio Small Business Development Centers). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "SBDC",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Ohio Small Business Development Centers"
+   }
   },
   {
    "id": "pkg-oh-community-action-ohio-association-of-community-action-agencies-oacaa",

@@ -3,12 +3,11 @@
  "state_code": "IN",
  "state_fips": "18",
  "as_of": "2026-12-25",
- "honesty": "Listed/connected/human_verified describe source identity/category evidence only \u2014 never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
  "count": 24,
  "verification_counts": {
-  "human_verified": 19,
-  "connected": 1,
-  "listed": 4
+  "human_verified": 23,
+  "connected": 1
  },
  "sources": [
   {
@@ -43,7 +42,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Indiana Department of Homeland Security, Grants Management and fits emergency_management category. Identity only, no eligibility assessed."
    },
    "purpose": "Already in 9-county catalog: IN-IDHS-SHSP, IN-IDHS-HMEP, IN-IDHS-SWIFT26; resource 'Indiana DHS grants'. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -65,7 +64,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Indiana Housing and Community Development Authority and fits housing_community category. Identity only, no eligibility assessed."
    },
    "purpose": "Already in 9-county catalog: IN-IHCDA-HTF. Community/CDBG side also already catalogued via OCRA (IN-OCRA-CDBG-2026-R2, IN-OCRA-PLAN, IN-OCRA-OOR). Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -87,7 +86,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Indiana Department of Transportation, Community Crossings Matching Grant and fits transportation category. Identity only, no eligibility assessed."
    },
    "purpose": "Already in 9-county catalog: IN-INDOT-CCMG-FY27, IN-INDOT-FED. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -109,7 +108,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Indiana Department of Environmental Management, Funding and fits environment_water category. Identity only, no eligibility assessed."
    },
    "purpose": "Already in 9-county catalog: IN-IDEM-319, IN-IDEM-205J; water finance also catalogued via IFA SRF (IN-IFA-CWSRF-2027, IN-IFA-DWSRF-2027) and DNR (IN-DNR-LARE etc.). Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -131,7 +130,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; ISDA homepage with About Indiana Agriculture / Indiana Grown content confirms agriculture identity/category."
    },
    "purpose": "Not in 9-county catalog programs checked. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -153,7 +152,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Indiana Department of Education and fits education category. Identity only, no eligibility assessed."
    },
    "purpose": "Path supported by in.gov/doe/ document URLs in search results. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -175,7 +174,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Indiana Department of Health and fits health_human_services category. Identity only, no eligibility assessed."
    },
    "purpose": "Human services also via Family and Social Services Administration (named in IN.gov agency lists). Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -197,7 +196,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Indiana Economic Development Corporation and fits economic_development category. Identity only, no eligibility assessed."
    },
    "purpose": "Already in 9-county catalog: IEDC-STOI-RTC; READI at indianareadi.com (non-.gov program site) also catalogued as IEDC-READI. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -219,7 +218,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Indiana State Library and fits library_archives category. Identity only, no eligibility assessed."
    },
    "purpose": "Archives via Indiana Archives and Records Administration (named in IN.gov agency lists). Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -241,7 +240,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Indiana Utility Regulatory Commission and fits energy category. Identity only, no eligibility assessed."
    },
    "purpose": "Energy/utility regulator; Office of Energy Development also named in IN.gov agency lists. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -263,7 +262,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Indiana Broadband Office, Indiana Connectivity Program and fits broadband category. Identity only, no eligibility assessed."
    },
    "purpose": "Already in 9-county catalog: IN-IBO-ICP, IN-IBO-BEAD. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -285,7 +284,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Office of the Governor of Indiana and fits governor_legislature category. Identity only, no eligibility assessed."
    },
    "purpose": "Governor entry; General Assembly at iga.in.gov per search results. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -307,7 +306,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened official URL; page title/content identifies Indiana Data Hub (Management Performance Hub) and fits open_data category. Identity only, no eligibility assessed."
    },
    "purpose": "Open-data hub URL from portal directory listing; re-verify before API use. Listed/connected only - not proof of verified facilities, coverage, or eligibility.",
@@ -408,11 +407,17 @@
    "domain": "www.in.gov",
    "official": true,
    "discovered_via": "official .gov",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Division of Indiana FSSA; free/confidential referrals, all 92 counties; dial 211 / 866-211-9966, text ZIP to 898-211, in211.org. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Division of Indiana FSSA; free/confidential referrals, all 92 counties; dial 211 / 866-211-9966, text ZIP to 898-211, in211.org. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Indiana 211 — FSSA About us). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "211",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Indiana 211 — FSSA About us"
+   }
   },
   {
    "id": "pkg-in-food-bank-feeding-indiana-s-hungry",
@@ -440,11 +445,17 @@
    "domain": "www.indianalegalservices.org",
    "official": false,
    "discovered_via": "official .gov",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Largest provider of free civil legal assistance to eligible low-income Hoosiers; serves every IN county; intake 1-844-243-8570. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Largest provider of free civil legal assistance to eligible low-income Hoosiers; serves every IN county; intake 1-844-243-8570. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (About - Indiana Legal Services). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "legal aid",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "About - Indiana Legal Services"
+   }
   },
   {
    "id": "pkg-in-sbdc-indiana-sbdc-sba-local-assistance-directory",
@@ -456,11 +467,17 @@
    "domain": "legacy.sba.gov",
    "official": true,
    "discovered_via": "USA.gov/federal",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "SBA Indiana District directory lists Indiana SBDC Lead Center and regional SBDCs (Central, East Central, Hoosier Heartland, North Central, Northeast, Northwest, South Central, Southeast, Southwest, West Central). Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "SBA Indiana District directory lists Indiana SBDC Lead Center and regional SBDCs (Central, East Central, Hoosier Heartland, North Central, Northeast, Northwest, South Central, Southeast, Southwest, West Central). Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Local assistance by district | SBA — Indiana SBDC Lead Center listed). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "SBDC",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Local assistance by district | SBA — Indiana SBDC Lead Center listed"
+   }
   },
   {
    "id": "pkg-in-community-action-indiana-community-action-association-in-caa",
@@ -472,11 +489,17 @@
    "domain": "www.incap.org",
    "official": false,
    "discovered_via": "official .gov",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "21 Community Action Agencies serve all 92 counties (IN CSBG state plan listing). Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "21 Community Action Agencies serve all 92 counties (IN CSBG state plan listing). Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (About Us | INCAA-Indiana Community Action Association). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "community action",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "About Us | INCAA-Indiana Community Action Association"
+   }
   }
  ]
 }

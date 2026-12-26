@@ -3,11 +3,10 @@
  "state_code": "PA",
  "state_fips": "42",
  "as_of": "2026-12-25",
- "honesty": "Listed/connected/human_verified describe source identity/category evidence only \u2014 never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
  "count": 23,
  "verification_counts": {
-  "human_verified": 19,
-  "listed": 4
+  "human_verified": 23
  },
  "sources": [
   {
@@ -15,7 +14,7 @@
    "state": "PA",
    "state_fips": "42",
    "category": "grants_spoc",
-   "name": "Pennsylvania \u2014 Discover State Grants",
+   "name": "Pennsylvania — Discover State Grants",
    "url": "https://www.pa.gov/grants",
    "domain": "pa.gov",
    "official": true,
@@ -26,7 +25,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Discover State Grants | Commonwealth of Pennsylvania"
    },
    "purpose": "Statewide grant discovery across 20+ agencies; Keystone Login needed to apply. Enterprise eGrants at grants.pa.gov.",
@@ -48,7 +47,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Pennsylvania Emergency Management Agency"
    },
    "purpose": "emergency_management",
@@ -70,7 +69,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "PA Department of Community and Economic Development"
    },
    "purpose": "Community/economic development incl. CDBG. Pennsylvania Housing Finance Agency (PHFA) is separate.",
@@ -92,7 +91,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Department of Transportation | Commonwealth of Pennsylvania (PennDOT)"
    },
    "purpose": "transportation",
@@ -110,14 +109,14 @@
    "discovered_via": "browser.search + ECOS/EPA pointer",
    "verified_live_date": "2026-12-25",
    "verification_level": "human_verified",
-   "notes": "Environment/water; SRF via PENNVEST \u2014 verify program page.",
+   "notes": "Environment/water; SRF via PENNVEST — verify program page.",
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Department of Environmental Protection | Commonwealth of Pennsylvania"
    },
-   "purpose": "Environment/water; SRF via PENNVEST \u2014 verify program page.",
+   "purpose": "Environment/water; SRF via PENNVEST — verify program page.",
    "as_of": "2026-12-25"
   },
   {
@@ -136,7 +135,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Department of Agriculture | Commonwealth of Pennsylvania"
    },
    "purpose": "agriculture",
@@ -158,7 +157,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Pennsylvania Department of Education (PDE)"
    },
    "purpose": "education",
@@ -180,7 +179,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Department of Human Services | Commonwealth of Pennsylvania"
    },
    "purpose": "Department of Health (health.pa.gov) is separate.",
@@ -191,7 +190,7 @@
    "state": "PA",
    "state_fips": "42",
    "category": "economic_development",
-   "name": "Pennsylvania Department of Community and Economic Development \u2014 Economic Development",
+   "name": "Pennsylvania Department of Community and Economic Development — Economic Development",
    "url": "https://dced.pa.gov",
    "domain": "dced.pa.gov",
    "official": true,
@@ -202,7 +201,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Same DCED homepage as housing entry; economic development identity in title"
    },
    "purpose": "Same department/domain as housing_community entry. Same official page as us-pa-housing-community.",
@@ -224,7 +223,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "State Library of Pennsylvania; Office of Commonwealth Libraries"
    },
    "purpose": "library_archives",
@@ -235,7 +234,7 @@
    "state": "PA",
    "state_fips": "42",
    "category": "energy",
-   "name": "Pennsylvania DEP \u2014 Energy Programs Office (Community Energy Development)",
+   "name": "Pennsylvania DEP — Energy Programs Office (Community Energy Development)",
    "url": "https://www.pa.gov/agencies/dep/residents/climate-change/local-climate-action-program/community-energy-development",
    "domain": "pa.gov",
    "official": true,
@@ -246,7 +245,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Community Energy Development | PA DEP Energy Programs Office"
    },
    "purpose": "DEP Energy Programs Office is the U.S. DOE-recognized State Energy Office; linked page is an EPO program page.",
@@ -268,7 +267,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Internet in Pennsylvania - Pennsylvania Broadband Development Authority"
    },
    "purpose": "BEAD/broadband authority.",
@@ -279,7 +278,7 @@
    "state": "PA",
    "state_fips": "42",
    "category": "governor_legislature",
-   "name": "Office of the Governor \u2014 Pennsylvania",
+   "name": "Office of the Governor — Pennsylvania",
    "url": "https://www.pa.gov/governor/",
    "domain": "pa.gov",
    "official": true,
@@ -290,7 +289,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Governor | Commonwealth of Pennsylvania; Office of the Governor"
    },
    "purpose": "Legislature: Pennsylvania General Assembly at legis.state.pa.us.",
@@ -312,7 +311,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "data.pa.gov | PA Open Data Portal (title)"
    },
    "purpose": "open_data",
@@ -413,11 +412,17 @@
    "domain": "www.uwp.org",
    "official": false,
    "discovered_via": "Community Action Partnership state association + Feeding Pennsylvania association",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Snippet: United Way of Pennsylvania PA 211 covering all 67 counties. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Snippet: United Way of Pennsylvania PA 211 covering all 67 counties. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (PA 211 - United Way of Pennsylvania, statewide network). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "211",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "PA 211 - United Way of Pennsylvania, statewide network"
+   }
   },
   {
    "id": "pkg-pa-food-bank-feeding-pennsylvania",
@@ -429,11 +434,17 @@
    "domain": "www.feedingpa.org",
    "official": false,
    "discovered_via": "Community Action Partnership state association + Feeding Pennsylvania association",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Snippet: state association of 9 Feeding America food banks, ~3,000 partners, 67 counties. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Snippet: state association of 9 Feeding America food banks, ~3,000 partners, 67 counties. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Feeding Pennsylvania — food banks archive). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "food_bank",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Feeding Pennsylvania — food banks archive"
+   }
   },
   {
    "id": "pkg-pa-legal-aid-pennsylvania-legal-aid-network",
@@ -445,11 +456,17 @@
    "domain": "palegalaid.net",
    "official": false,
    "discovered_via": "Community Action Partnership state association + Feeding Pennsylvania association",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Snippet: 8 regional + 6 specialized legal aid programs, all 67 counties; PLAN itself does not take cases. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Snippet: 8 regional + 6 specialized legal aid programs, all 67 counties; PLAN itself does not take cases. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Pennsylvania Legal Aid Network — statewide consortium). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "legal_aid",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Pennsylvania Legal Aid Network — statewide consortium"
+   }
   },
   {
    "id": "pkg-pa-community-action-community-action-association-of-pennsylvania",
@@ -461,11 +478,17 @@
    "domain": "www.thecaap.org",
    "official": false,
    "discovered_via": "Community Action Partnership state association + Feeding Pennsylvania association",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Snippet: association of 42 local Community Action Agencies covering all 67 counties. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Snippet: association of 42 local Community Action Agencies covering all 67 counties. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Community Action Association of Pennsylvania). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "community_action",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Community Action Association of Pennsylvania"
+   }
   }
  ]
 }

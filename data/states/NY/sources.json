@@ -3,11 +3,10 @@
  "state_code": "NY",
  "state_fips": "36",
  "as_of": "2026-12-25",
- "honesty": "Listed/connected/human_verified describe source identity/category evidence only \u2014 never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
  "count": 22,
  "verification_counts": {
-  "human_verified": 18,
-  "listed": 4
+  "human_verified": 22
  },
  "sources": [
   {
@@ -26,7 +25,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "New York State Grants Management"
    },
    "purpose": "Grants Gateway retired Jan 2024; grant-making/prequalification moved to Statewide Financial System (SFS). Do not list retired Grants Gateway as current.",
@@ -48,7 +47,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Division of Homeland Security and Emergency Services; Field Operations/OEM NY"
    },
    "purpose": "DHSES field operations page; emergency management/hazard mitigation within DHSES.",
@@ -70,7 +69,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Homes and Community Renewal Home Page (NY HCR)"
    },
    "purpose": "Affordable housing agency incl. Housing Finance Agency and CDBG community renewal.",
@@ -92,7 +91,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Department of Transportation; NYSDOT mission"
    },
    "purpose": "transportation",
@@ -110,14 +109,14 @@
    "discovered_via": "browser.search + ECOS/EPA pointer",
    "verified_live_date": "2026-12-25",
    "verification_level": "human_verified",
-   "notes": "Environment/water; SRF via Environmental Facilities Corporation \u2014 verify program page.",
+   "notes": "Environment/water; SRF via Environmental Facilities Corporation — verify program page.",
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "New York State Department of Environmental Conservation"
    },
-   "purpose": "Environment/water; SRF via Environmental Facilities Corporation \u2014 verify program page.",
+   "purpose": "Environment/water; SRF via Environmental Facilities Corporation — verify program page.",
    "as_of": "2026-12-25"
   },
   {
@@ -136,7 +135,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Agriculture and Markets (NY Department of Agriculture and Markets)"
    },
    "purpose": "agriculture",
@@ -158,7 +157,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "New York State Education Department"
    },
    "purpose": "education",
@@ -180,7 +179,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "New York State Department of Health"
    },
    "purpose": "Human services functions are split (e.g., OTDA, OCFS).",
@@ -202,7 +201,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "ESD Homepage | Empire State Development"
    },
    "purpose": "Economic development agency.",
@@ -224,7 +223,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "New York State Government Information; State Library collects publications (nysl)"
    },
    "purpose": "Within NYSED.",
@@ -246,7 +245,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "NYSERDA - New York State Energy Research and Development Authority"
    },
    "purpose": "Public-benefit corporation; state energy authority.",
@@ -257,7 +256,7 @@
    "state": "NY",
    "state_fips": "36",
    "category": "broadband",
-   "name": "ConnectALL \u2014 New York Broadband",
+   "name": "ConnectALL — New York Broadband",
    "url": "https://broadband.ny.gov/consumer-resources",
    "domain": "broadband.ny.gov",
    "official": true,
@@ -268,7 +267,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Consumer Resources | ConnectALL Office; NY broadband"
    },
    "purpose": "ConnectALL broadband initiative (Empire State Development); linked page is consumer resources under broadband.ny.gov.",
@@ -279,7 +278,7 @@
    "state": "NY",
    "state_fips": "36",
    "category": "governor_legislature",
-   "name": "Office of the Governor \u2014 New York",
+   "name": "Office of the Governor — New York",
    "url": "https://www.governor.ny.gov/",
    "domain": "governor.ny.gov",
    "official": true,
@@ -290,7 +289,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Governor Kathy Hochul | New York State"
    },
    "purpose": "Legislature: NY Senate/Assembly on separate official sites.",
@@ -312,7 +311,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "State of New York | Open Data"
    },
    "purpose": "open_data",
@@ -396,11 +395,17 @@
    "domain": "www.211newyork.org",
    "official": false,
    "discovered_via": "association directories (Feeding New York State, United Way of NYS 211, NYSOFA)",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Snippet: part of United Way of New York State, 12 regional 211s; NYC uses 311. Distinct from existing uwnys.org entry. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Snippet: part of United Way of New York State, 12 regional 211s; NYC uses 311. Distinct from existing uwnys.org entry. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (About 211 New York). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "211",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "About 211 New York"
+   }
   },
   {
    "id": "pkg-ny-food-bank-feeding-new-york-state",
@@ -412,11 +417,17 @@
    "domain": "feedingnys.org",
    "official": false,
    "discovered_via": "association directories (Feeding New York State, United Way of NYS 211, NYSOFA)",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Snippet: state association of 10 Feeding America food banks, member list on page. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Snippet: state association of 10 Feeding America food banks, member list on page. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Feeding New York State — member food banks). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "food_bank",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Feeding New York State — member food banks"
+   }
   },
   {
    "id": "pkg-ny-legal-aid-the-legal-aid-society-new-york-city",
@@ -428,11 +439,17 @@
    "domain": "legalaidnyc.org",
    "official": false,
    "discovered_via": "association directories (Feeding New York State, United Way of NYS 211, NYSOFA)",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Snippet: legal aid organization; scope is New York City only, not statewide. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Snippet: legal aid organization; scope is New York City only, not statewide. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (The Legal Aid Society - About Us (NYC)). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "legal_aid",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "The Legal Aid Society - About Us (NYC)"
+   }
   },
   {
    "id": "pkg-ny-aging-adrc-ny-connects-ny-state-office-for-the-aging",
@@ -444,11 +461,17 @@
    "domain": "aging.ny.gov",
    "official": true,
    "discovered_via": "association directories (Feeding New York State, United Way of NYS 211, NYSOFA)",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Snippet: No Wrong Door Aging & Disability Resource Center via NYSOFA. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Page open blocked: browser_open HTTP 429 rate limit this pass, not retried; identity/category from search snippet of own/official page only. Snippet: No Wrong Door Aging & Disability Resource Center via NYSOFA. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (NY Connects: Your Link to Long Term Services and Supports). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "aging_adrc",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "NY Connects: Your Link to Long Term Services and Supports"
+   }
   }
  ]
 }

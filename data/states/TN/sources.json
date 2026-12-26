@@ -3,12 +3,11 @@
  "state_code": "TN",
  "state_fips": "47",
  "as_of": "2026-12-25",
- "honesty": "Listed/connected/human_verified describe source identity/category evidence only \u2014 never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
  "count": 22,
  "verification_counts": {
   "connected": 3,
-  "human_verified": 15,
-  "listed": 4
+  "human_verified": 19
  },
  "sources": [
   {
@@ -27,7 +26,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Finance & Administration (F&A) (department identity confirmed; SPOC/grants-clearinghouse function not confirmed in content read)"
    },
    "purpose": "State finance/grants entry; SPOC/clearinghouse routing to verify. Listed/connected only - not proof of facilities, coverage, or eligibility.",
@@ -49,8 +48,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
-    "evidence": "Tennessee Emergency Management Authority \u2014 TN Emergency Management Authority (TEMA)"
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Tennessee Emergency Management Authority — TN Emergency Management Authority (TEMA)"
    },
    "purpose": "TEMA grants/mitigation pages tn.gov in search (note: Authority, formerly Agency). Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -71,8 +70,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
-    "evidence": "Tennessee Housing Development Agency \u00bb \u2014 Guiding you towards your housing goals"
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Tennessee Housing Development Agency » — Guiding you towards your housing goals"
    },
    "purpose": "Housing finance; CDBG via Dept. of Economic and Community Development. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -93,8 +92,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
-    "evidence": "TDOT \u2014 West Tennessee Construction December 23 \u2013 December 30, 2026"
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "TDOT — West Tennessee Construction December 23 – December 30, 2026"
    },
    "previous_url": "https://www.tn.gov/tdot.html",
    "purpose": "Official TDOT entry on tn.gov. Listed/connected only - not proof of facilities, coverage, or eligibility.",
@@ -116,7 +115,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Environment and Conservation"
    },
    "purpose": "SRF/water loans within TDEC per MTAS pointer in search. Listed/connected only - not proof of facilities, coverage, or eligibility.",
@@ -138,8 +137,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
-    "evidence": "Tennessee Department of Agriculture - TN.gov \u2014 Welcome to the Tennessee Department of Agriculture"
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Tennessee Department of Agriculture - TN.gov — Welcome to the Tennessee Department of Agriculture"
    },
    "purpose": "Official entry on tn.gov. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -160,8 +159,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
-    "evidence": "Education \u2014 Tennessee K-12 Education Vision and Priorities (tn.gov/education)"
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Education — Tennessee K-12 Education Vision and Priorities (tn.gov/education)"
    },
    "purpose": "Official entry on tn.gov. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -182,7 +181,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Tennessee Department of Health Homepage"
    },
    "purpose": "Human Services separate tn.gov/humanservices; health data healthdata.tn.gov in search. Listed/connected only - not proof of facilities, coverage, or eligibility.",
@@ -204,8 +203,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
-    "evidence": "Economic & Community Development (ECD) \u2014 Economic and Community Development"
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Economic & Community Development (ECD) — Economic and Community Development"
    },
    "purpose": "tn.gov/ecd confirmed in search snippet. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -226,8 +225,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
-    "evidence": "TSLA | Tennessee Secretary of State \u2014 Library & Archives"
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "TSLA | Tennessee Secretary of State — Library & Archives"
    },
    "purpose": "sos.tn.gov/tsla research databases page in search. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -248,8 +247,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
-    "evidence": "Environment and Conservation \u2014 Tennessee Department of Environment & Conservation (parent root; Energy listed as program area, Office of Energy Programs not named)"
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Environment and Conservation — Tennessee Department of Environment & Conservation (parent root; Energy listed as program area, Office of Energy Programs not named)"
    },
    "purpose": "Energy programs within TDEC; root listed. Listed/connected only - not proof of facilities, coverage, or eligibility. Same official page as us-tn-environment-water.",
    "as_of": "2026-12-25"
@@ -270,7 +269,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Economic & Community Development (ECD) (parent department root; Broadband Office not named in content read)"
    },
    "purpose": "Broadband office within ECD per NCSL pointer in search; root listed. Listed/connected only - not proof of facilities, coverage, or eligibility. Same official page as us-tn-economic-development.",
@@ -292,8 +291,8 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
-    "evidence": "Governor \u2014 Governor's Office"
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Governor — Governor's Office"
    },
    "purpose": "tn.gov/governor news page in search. Listed/connected only - not proof of facilities, coverage, or eligibility.",
    "as_of": "2026-12-25"
@@ -314,7 +313,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "State of Tennessee Downloadable GIS Data"
    },
    "purpose": "Cited in portal directories in search; GIS scope, plus healthdata.tn.gov - no general portal confirmed. Listed/connected only - not proof of facilities, coverage, or eligibility.",
@@ -398,11 +397,17 @@
    "domain": "www.uwtn.org",
    "official": false,
    "discovered_via": "United Way / 211 finder",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "United Ways of Tennessee: Tennessee 211 Collaborative covers all 95 counties through five regional contact centers; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "United Ways of Tennessee: Tennessee 211 Collaborative covers all 95 counties through five regional contact centers; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (TN 211 | United Ways of Tennessee). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "211",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "TN 211 | United Ways of Tennessee"
+   }
   },
   {
    "id": "pkg-tn-food-bank-second-harvest-food-bank-of-middle-tennessee",
@@ -414,11 +419,17 @@
    "domain": "www.secondharvestmidtn.org",
    "official": false,
    "discovered_via": "association directory (Feeding America) + official .gov cross-check",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Official about page: serves 46-county Middle/West Tennessee area; Tennessee .gov resource list links its find-food page; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official about page: serves 46-county Middle/West Tennessee area; Tennessee .gov resource list links its find-food page; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Second Harvest Food Bank of Middle Tennessee). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "food bank",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Second Harvest Food Bank of Middle Tennessee"
+   }
   },
   {
    "id": "pkg-tn-legal-aid-legal-aid-society-of-middle-tennessee-and-the-cumberlands",
@@ -430,11 +441,17 @@
    "domain": "las.org",
    "official": false,
    "discovered_via": "association directory (LSC)",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Official site provides free legal information/clinics; search evidence: free civil legal assistance to low-income people across 48-county service area; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official site provides free legal information/clinics; search evidence: free civil legal assistance to low-income people across 48-county service area; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Legal Aid Society of Middle Tennessee and the Cumberlands). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "legal aid",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Legal Aid Society of Middle Tennessee and the Cumberlands"
+   }
   },
   {
    "id": "pkg-tn-sbdc-tennessee-small-business-development-center",
@@ -446,11 +463,17 @@
    "domain": "tsbdc.org",
    "official": false,
    "discovered_via": "SBDC/SBA directory",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Official FAQ: one-on-one consulting, training and market research; confidential consulting at no charge, state/federal SBA partnership; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official FAQ: one-on-one consulting, training and market research; confidential consulting at no charge, state/federal SBA partnership; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Tennessee Small Business Development Center). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "SBDC",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Tennessee Small Business Development Center"
+   }
   }
  ]
 }

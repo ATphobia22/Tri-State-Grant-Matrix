@@ -3,12 +3,12 @@
  "state_code": "AR",
  "state_fips": "05",
  "as_of": "2026-12-25",
- "honesty": "Listed/connected/human_verified describe source identity/category evidence only \u2014 never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
  "count": 24,
  "verification_counts": {
-  "human_verified": 16,
+  "human_verified": 22,
   "connected": 1,
-  "listed": 7
+  "listed": 1
  },
  "sources": [
   {
@@ -16,7 +16,7 @@
    "state": "AR",
    "state_fips": "05",
    "category": "grants_spoc",
-   "name": "Arkansas DFA Office of Intergovernmental Services (IGS) \u2014 State Clearinghouse / SPOC",
+   "name": "Arkansas DFA Office of Intergovernmental Services (IGS) — State Clearinghouse / SPOC",
    "url": "https://www.dfa.arkansas.gov/office/office-of-state-controller/grants-administration/",
    "domain": "dfa.arkansas.gov",
    "official": true,
@@ -27,7 +27,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Arkansas DFA Office of Intergovernmental Services SPOC identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "sector": "official_registry",
@@ -50,7 +50,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Arkansas Division of Emergency Management identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "sector": "official_registry",
@@ -124,7 +124,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Arkansas Department of Agriculture identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "sector": "official_registry",
@@ -147,7 +147,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Arkansas Dept of Education DESE identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "sector": "official_registry",
@@ -170,7 +170,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Arkansas Department of Health identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "sector": "official_registry",
@@ -193,7 +193,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Arkansas Economic Development Commission identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "sector": "official_registry",
@@ -216,7 +216,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Arkansas State Library identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "sector": "official_registry",
@@ -239,7 +239,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Arkansas Public Service Commission identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "sector": "official_registry",
@@ -262,7 +262,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Arkansas State Broadband Office identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "sector": "official_registry",
@@ -285,7 +285,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Office of the Governor of Arkansas identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "sector": "official_registry",
@@ -308,7 +308,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened registered official URL; page title/content confirms Arkansas GIS Hub / GIS Office identity and category fit. Identity only; eligibility/coverage not verified."
    },
    "sector": "official_registry",
@@ -344,12 +344,18 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "USDA NIFA Land-grant University Website Directory (Extension filter), opened/read 2026-12-25; supplementary state extension lists in search results",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass. | 2026-12-25 completion pass: Open attempt rate-limited 429; not read/confirmed in this pass, keep listed.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass. | 2026-12-25 completion pass: Open attempt rate-limited 429; not read/confirmed in this pass, keep listed. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Arkansas Cooperative Extension Service | University of Arkansas Division of Agriculture). Identity/category only; eligibility/coverage/deadlines not verified.",
    "state": "AR",
    "purpose": "Land-grant Cooperative Extension; URL from NIFA directory / state extension list search result; individual site not opened this pass.",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Arkansas Cooperative Extension Service | University of Arkansas Division of Agriculture"
+   }
   },
   {
    "id": "np-ar-university-of-arkansas",
@@ -362,12 +368,18 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "APLU Members page (aplu.org/members), opened/read 2026-12-25; land-grant institution gateway",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted. | 2026-12-25 completion pass: Open attempt rate-limited 429; not read/confirmed in this pass, keep listed.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted. | 2026-12-25 completion pass: Open attempt rate-limited 429; not read/confirmed in this pass, keep listed. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (University of Arkansas). Identity/category only; eligibility/coverage/deadlines not verified.",
    "state": "AR",
    "purpose": "Land-grant university institutional gateway to research/grant offices; specific research-office page not separately verified this pass unless noted.",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "University of Arkansas"
+   }
   },
   {
    "id": "np-ar-heart-of-arkansas-united-way",
@@ -380,12 +392,18 @@
    "official": false,
    "sector": "nonprofit_edu",
    "discovered_via": "United Way finder / browser.search own-site and Form 990 website results",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Domain grounded in search result (Little Rock, capital region). | 2026-12-25 completion pass: Open attempt rate-limited 429; not read/confirmed in this pass, keep listed.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Domain grounded in search result (Little Rock, capital region). | 2026-12-25 completion pass: Open attempt rate-limited 429; not read/confirmed in this pass, keep listed. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Heart of Arkansas United Way). Identity/category only; eligibility/coverage/deadlines not verified.",
    "state": "AR",
    "purpose": "Domain grounded in search result (Little Rock, capital region).",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Heart of Arkansas United Way"
+   }
   },
   {
    "id": "pkg-ar-community_foundation-arkansas-community-foundation",
@@ -404,7 +422,7 @@
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened https://www.arcf.org/apply/nonprofits/ 2026-12-25; page title/content confirms Arkansas Community Foundation identity and category fit. Identity only; eligibility/coverage/deadlines/amounts not verified."
    },
    "purpose": "Fills nonprofit-edu community_foundation gap (URL was UNAVAILABLE there). Statewide community foundation grantmaking entry point; no deadlines/amounts/eligibility recorded.",
@@ -423,14 +441,14 @@
    "discovered_via": "browser.search + browser.open official page 2026-12-25",
    "verified_live_date": "2026-12-25",
    "verification_level": "human_verified",
-   "notes": "Official state portal page opened; it describes Arkansas 2-1-1 operated by United Way of Arkansas. Current operator/coverage area UNAVAILABLE in this package \u2014 search results conflict on 2026 operator/coverage, so no statewide-coverage claim is made. Dial 211 / 911 / 988 doors remain.",
+   "notes": "Official state portal page opened; it describes Arkansas 2-1-1 operated by United Way of Arkansas. Current operator/coverage area UNAVAILABLE in this package — search results conflict on 2026 operator/coverage, so no statewide-coverage claim is made. Dial 211 / 911 / 988 doors remain.",
    "verification": {
     "verified_at": "2026-12-25",
     "verifier": "agent-review",
-    "scope": "source identity and category only \u2014 not facilities, coverage, or eligibility",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
     "evidence": "Opened https://portal.arkansas.gov/11-services/ 2026-12-25; page title/content confirms Arkansas 2-1-1 (via Arkansas.gov *11 Services) identity and category fit. Identity only; eligibility/coverage/deadlines/amounts not verified."
    },
-   "purpose": "Official state portal page opened; it describes Arkansas 2-1-1 operated by United Way of Arkansas. Current operator/coverage area UNAVAILABLE in this package \u2014 search results conflict on 2026 operator/coverage, so no statewide-coverage claim is made. Dial 211 / 911 / 988 doors remain.",
+   "purpose": "Official state portal page opened; it describes Arkansas 2-1-1 operated by United Way of Arkansas. Current operator/coverage area UNAVAILABLE in this package — search results conflict on 2026 operator/coverage, so no statewide-coverage claim is made. Dial 211 / 911 / 988 doors remain.",
    "as_of": "2026-12-25"
   },
   {
@@ -443,11 +461,17 @@
    "domain": "arkansasfoodbank.org",
    "official": false,
    "discovered_via": "association directory (Feeding America)",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Search results identify it as a Feeding America member serving central and southern Arkansas through partner agencies; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Search results identify it as a Feeding America member serving central and southern Arkansas through partner agencies; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Arkansas Foodbank largest hunger relief organization in the state). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "food bank",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Arkansas Foodbank largest hunger relief organization in the state"
+   }
   },
   {
    "id": "pkg-ar-legal-aid-legal-aid-of-arkansas",
@@ -459,11 +483,17 @@
    "domain": "arlegalaid.org",
    "official": false,
    "discovered_via": "association directory (LSC)",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Official FAQ: nonprofit providing free legal services to low-income Arkansans in civil cases; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official FAQ: nonprofit providing free legal services to low-income Arkansans in civil cases; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (FAQs | Legal Aid of Arkansas). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "legal aid",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "FAQs | Legal Aid of Arkansas"
+   }
   },
   {
    "id": "pkg-ar-sbdc-arkansas-small-business-and-technology-development-center",
@@ -477,7 +507,7 @@
    "discovered_via": "SBDC/SBA directory",
    "verified_live_date": null,
    "verification_level": "listed",
-   "notes": "SBA resource-partner material lists ASBTDC lead center locations/services; network homepage not opened, lead-center URL used. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "notes": "SBA resource-partner material lists ASBTDC lead center locations/services; network homepage not opened, lead-center URL used. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open attempted: HTTP 404 at registered deep link. Kept listed; not retried.",
    "purpose": "SBDC",
    "as_of": "2026-12-25"
   },
@@ -491,11 +521,17 @@
    "domain": "www.veterans.arkansas.gov",
    "official": true,
    "discovered_via": "official .gov",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Official .gov about page: serves Arkansas veterans and eligible dependents via advocacy/education access to state and federal benefits; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Official .gov about page: serves Arkansas veterans and eligible dependents via advocacy/education access to state and federal benefits; page not opened. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (About Us | Arkansas Department of Veterans Affairs). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "veterans",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "About Us | Arkansas Department of Veterans Affairs"
+   }
   }
  ]
 }

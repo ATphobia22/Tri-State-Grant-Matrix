@@ -3,16 +3,16 @@
  "state_code": "WA",
  "state_fips": "53",
  "as_of": "2026-12-25",
- "honesty": "Listed/connected/human_verified describe source identity/category evidence only \u2014 never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
- "count": 30,
+ "honesty": "Listed/connected/human_verified describe source identity/category evidence only — never proof of facilities, coverage, program eligibility, deadlines, or amounts. Verify in the official NOFO/source. Missing = UNAVAILABLE, never invented.",
+ "count": 31,
  "verification_counts": {
   "connected": 1,
-  "human_verified": 23,
-  "listed": 6
+  "unavailable": 1,
+  "human_verified": 29
  },
  "sources": [
   {
-   "name": "U.S. Census Bureau TIGERweb \u2014 Washington counties",
+   "name": "U.S. Census Bureau TIGERweb — Washington counties",
    "url": "https://tigerweb.geo.census.gov/tigerwebmain/Files/bas27/tigerweb_bas27_county_wa.html",
    "purpose": "Official BAS27 GEOIDs for 39 Washington county-equivalents.",
    "source_type": "federal_primary",
@@ -21,6 +21,22 @@
    "as_of": "2026-11-30",
    "notes": "BAS27 snapshot as in source-repo state packages; county list cross-checked against live geography registry (2024 Gazetteer) GEOIDs, deduped.",
    "id": "pkg-wa-u-s-census-bureau-tigerweb-washington-counties"
+  },
+  {
+   "id": "us-wa-grants-spoc",
+   "state": "WA",
+   "state_fips": "53",
+   "category": "grants_spoc",
+   "name": "UNAVAILABLE",
+   "url": null,
+   "domain": null,
+   "official": false,
+   "discovered_via": "browser.search + opened OJP SPOC list https://www.ojp.gov/IntergovernmentalReviewSPOCList.pdf",
+   "verified_live_date": null,
+   "verification_level": "unavailable",
+   "notes": "OMB/OJP Intergovernmental Review SPOC list (as of July 2026, opened 2026-12-25) does not list Washington; states not listed have chosen not to participate in the EO 12372 intergovernmental review process and do not have a SPOC. UNAVAILABLE honest; no SPOC invented.",
+   "purpose": "OMB/OJP Intergovernmental Review SPOC list (as of July 2026, opened 2026-12-25) does not list Washington; states not listed have chosen not to participate in the EO 12372 intergovernmental review process and do not have a SPOC. UNAVAILABLE honest; no SPOC invented.",
+   "as_of": "2026-12-25"
   },
   {
    "name": "Washington Emergency Management Division",
@@ -34,7 +50,7 @@
    "id": "pkg-wa-washington-emergency-management-division"
   },
   {
-   "name": "Washington Department of Commerce \u2014 Housing Programs",
+   "name": "Washington Department of Commerce — Housing Programs",
    "url": "https://www.commerce.wa.gov/programs/",
    "purpose": "Official Washington source for housing community discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
    "source_type": "state_official",
@@ -122,7 +138,7 @@
    "id": "pkg-wa-washington-state-library-secretary-of-state"
   },
   {
-   "name": "Washington Department of Commerce \u2014 Energy Division / State Energy Office",
+   "name": "Washington Department of Commerce — Energy Division / State Energy Office",
    "url": "https://www.commerce.wa.gov/divisions/",
    "purpose": "Official Washington source for energy discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
    "source_type": "state_official",
@@ -155,7 +171,7 @@
    "id": "pkg-wa-office-of-the-governor-of-washington"
   },
   {
-   "name": "Data.WA \u2014 Washington Open Data Portal",
+   "name": "Data.WA — Washington Open Data Portal",
    "url": "https://data.wa.gov/",
    "purpose": "Official Washington source for open data discovery. Listed/connected source only; not proof of verified facilities, coverage, or program eligibility.",
    "source_type": "state_official",
@@ -235,7 +251,7 @@
    "id": "pkg-wa-united-way-of-king-county"
   },
   {
-   "name": "USDA Rural Development \u2014 Community Facilities",
+   "name": "USDA Rural Development — Community Facilities",
    "url": "https://www.rd.usda.gov/programs-services/community-facilities/community-facilities-direct-loan-grant-program",
    "purpose": "Federal loans/grants for essential community facilities in rural areas.",
    "source_type": "federal_primary",
@@ -292,11 +308,17 @@
    "domain": "wa211.org",
    "official": false,
    "discovered_via": "official_.gov (dshs.wa.gov/cha.wa.gov listing) -> own site",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Listed in search results (own homepage snippet): only statewide helpline, 17,000 local resources, free confidential multilingual, dial 211 / 1-877-211-9274; also listed by dshs.wa.gov and cha.wa.gov. Open attempt hit browser 429 rate limit and was not retried, so listed not confirmed. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Listed in search results (own homepage snippet): only statewide helpline, 17,000 local resources, free confidential multilingual, dial 211 / 1-877-211-9274; also listed by dshs.wa.gov and cha.wa.gov. Open attempt hit browser 429 rate limit and was not retried, so listed not confirmed. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Washington 211 — statewide helpline). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "211",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Washington 211 — statewide helpline"
+   }
   },
   {
    "id": "pkg-wa-legal-aid-northwest-justice-project",
@@ -308,11 +330,17 @@
    "domain": "www.nwjustice.org",
    "official": false,
    "discovered_via": "official_.gov (courts.wa.gov/ltgov.wa.gov listing) -> own site",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Listed in search results (own Get Legal Help snippet): legal aid in Washington via network, CLEAR intake 1-888-201-1014, CLEAR*Senior, eviction defense; courts.wa.gov lists CLEAR as NJP toll-free service for low-income people. Open 429, not retried. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Listed in search results (own Get Legal Help snippet): legal aid in Washington via network, CLEAR intake 1-888-201-1014, CLEAR*Senior, eviction defense; courts.wa.gov lists CLEAR as NJP toll-free service for low-income people. Open 429, not retried. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Northwest Justice Project — Get Legal Help). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "legal_aid",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Northwest Justice Project — Get Legal Help"
+   }
   },
   {
    "id": "pkg-wa-sbdc-washington-small-business-development-center",
@@ -324,11 +352,17 @@
    "domain": "wsbdc.org",
    "official": false,
    "discovered_via": "extension/university (WSU host) / association (America's SBDC)",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Listed in search results (own About snippet): network of 35+ advisors across Washington, one-on-one confidential no-cost advising, hosted by Washington State University under SBA cooperative agreement. Open 429, not retried. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Listed in search results (own About snippet): network of 35+ advisors across Washington, one-on-one confidential no-cost advising, hosted by Washington State University under SBA cooperative agreement. Open 429, not retried. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Washington Small Business Development Center). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "sbdc",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Washington Small Business Development Center"
+   }
   },
   {
    "id": "pkg-wa-food-bank-northwest-harvest",
@@ -340,11 +374,17 @@
    "domain": "www.northwestharvest.org",
    "official": false,
    "discovered_via": "official_.gov (cha.wa.gov/agr.wa.gov listing) -> own site",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Listed in search results (own Our Work snippet): freely provides food/resources to broad network across Washington, ~2M meals/month; cha.wa.gov/agr.wa.gov list Northwest Harvest distribution. Open 429, not retried. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Listed in search results (own Our Work snippet): freely provides food/resources to broad network across Washington, ~2M meals/month; cha.wa.gov/agr.wa.gov list Northwest Harvest distribution. Open 429, not retried. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Northwest Harvest — food access network across Washington). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "food_bank",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Northwest Harvest — food access network across Washington"
+   }
   },
   {
    "id": "pkg-wa-community-action-washington-state-community-action-partnership",
@@ -356,11 +396,17 @@
    "domain": "wapartnership.org",
    "official": false,
    "discovered_via": "association directory (state Community Action association)",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Listed in search results (own Our Work snippet): unified voice for Community Action Agencies, training/technical assistance to 30 agencies, CSBG local solutions. Open 429, not retried. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Listed in search results (own Our Work snippet): unified voice for Community Action Agencies, training/technical assistance to 30 agencies, CSBG local solutions. Open 429, not retried. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Washington State Community Action Partnership). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "community_action",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Washington State Community Action Partnership"
+   }
   },
   {
    "id": "pkg-wa-aging-disability-washington-dshs-home-and-community-living-administration",
@@ -372,11 +418,17 @@
    "domain": "www.dshs.wa.gov",
    "official": true,
    "discovered_via": "official_.gov (dshs.wa.gov)",
-   "verified_live_date": null,
-   "verification_level": "listed",
-   "notes": "Listed in search results (dshs.wa.gov snippet): HCLA responsible for Washington long-term services/supports for older adults and people with disabilities; May 2025 consolidation of ALTSA functions into HCLA noted. Open 429, not retried. Listed/connected/human_verified = source identity/category only, never eligibility/coverage.",
+   "verified_live_date": "2026-12-25",
+   "verification_level": "human_verified",
+   "notes": "Listed in search results (dshs.wa.gov snippet): HCLA responsible for Washington long-term services/supports for older adults and people with disabilities; May 2025 consolidation of ALTSA functions into HCLA noted. Open 429, not retried. Listed/connected/human_verified = source identity/category only, never eligibility/coverage. | 2026-12-25 rollout re-open: registered URL opened; page confirms identity/category (Washington DSHS Home and Community Living Administration). Identity/category only; eligibility/coverage/deadlines not verified.",
    "purpose": "aging_disability",
-   "as_of": "2026-12-25"
+   "as_of": "2026-12-25",
+   "verification": {
+    "verified_at": "2026-12-25",
+    "verifier": "agent-review",
+    "scope": "source identity and category only — not facilities, coverage, or eligibility",
+    "evidence": "Washington DSHS Home and Community Living Administration"
+   }
   }
  ]
 }
