@@ -1,5 +1,7 @@
 # About — i-CARE GODFirst Edition
 
+> This platform is for the entire United States — all states, all communities, all families. Every family is home, because all are God's creations and all His children. All are welcome; faith is our charter, never a gate on who is served.
+
 Canonical About text for the site, README, and GitHub repository About.
 Counts verified from live data indexes on 2026-12-25; re-verify before reuse.
 

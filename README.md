@@ -4,7 +4,7 @@
 
 **God First. Love · Grace · Mercy. Care for every community — every state, county, township, and city. Find funding pathways, research official sources, organize a local project, prepare an application draft.**
 
-i-CARE GODFirst Edition is a free, public-interest national community care and grant development platform for **every state, county, township, and city** — 52 states/DC/Puerto Rico, 3,222 counties, 32,333 places, 36,421 townships/subdivisions, 808 registered source entries (728 state pathways, 34 federal, 46 supplemental), 620 human-verified beacons (591 state + 29 federal), 201 nonprofit/.edu resources, and 944 United States Grant Matrix records. Its **United States Grant Matrix** module (https://tri-state-grant-matrix.pages.dev/us-grant-matrix.html) covers all 52 states/DC/PR in one matrix — federal opportunities, 728 state grant pathways, and the 101-program curated catalog retained as the verified-depth subset for the nine-county Ohio–Wabash home region of **Indiana, Illinois, and Kentucky** — alongside the national dashboard, lighthouses, and USA source routes. See `docs/enterprise/US-GRANT-MATRIX.md`. (The repository now lives at https://github.com/ATphobia22/i-CARE-GODFirst-USA; the former Tri-State-Grant-Matrix URL redirects there.) It brings a curated funding catalog, county-aware discovery, official government resource links, local project tracking, application-draft generation, cost-share arithmetic, public-meeting source indexes, and source-monitoring evidence into one browser-based workspace.
+i-CARE GODFirst Edition is a free, public-interest national community care and grant development platform for **every state, county, township, and city** — 52 states/DC/Puerto Rico, 3,222 counties, 32,333 places, 36,421 townships/subdivisions, 808 registered source entries (728 state pathways, 34 federal, 46 supplemental), 620 human-verified beacons (591 state + 29 federal), 201 nonprofit/.edu resources, and 944 United States Grant Matrix records. Its **United States Grant Matrix** module (https://tri-state-grant-matrix.pages.dev/us-grant-matrix.html) covers all 52 states/DC/PR in one matrix — federal opportunities, 728 state grant pathways, and the 101-program curated catalog integrated as verified-depth records (Indiana, Illinois, Kentucky and federal scope tags) — alongside the national dashboard, lighthouses, and USA source routes. See `docs/enterprise/US-GRANT-MATRIX.md`. (The repository now lives at https://github.com/ATphobia22/i-CARE-GODFirst-USA; the former Tri-State-Grant-Matrix URL redirects there.) It brings a curated funding catalog, county-aware discovery, official government resource links, local project tracking, application-draft generation, cost-share arithmetic, public-meeting source indexes, and source-monitoring evidence into one browser-based workspace.
 
 - **Live application:** https://tri-state-grant-matrix.pages.dev/
 - **United States Grant Matrix module:** https://tri-state-grant-matrix.pages.dev/us-grant-matrix.html
@@ -16,6 +16,9 @@ i-CARE GODFirst Edition is a free, public-interest national community care and g
 > **Important:** This is an independent research and preparation tool. It is not a government agency, grant administrator, legal or engineering adviser, eligibility determination service, award database, or application-submission portal. A listing is a research lead—not proof that a program is open, that an applicant qualifies, or that funds are available. The current official notice and awarding agency control.
 
 ## About
+
+> This platform is for the entire United States — all states, all communities, all families. Every family is home, because all are God's creations and all His children. All are welcome; faith is our charter, never a gate on who is served.
+
 
 **i-CARE GODFirst Edition** is a free, open-source (GPL-3.0) national community care and grant development platform stewarded by **Anthony John Tucker**. Its goal: no community left behind — every state, county, township, and city gets the same free access to official grant sources, care resources, application criteria, and preparation tools, whatever its size or finances. God First · Love · Grace · Mercy — all are welcome; there is no belief test to use it.
 
@@ -57,7 +60,7 @@ what you came to do:
 
 | I want to… | Go to |
 |---|---|
-| Find grants for my county (nine-county home region) and prepare a draft | [Home — Find grants](https://tri-state-grant-matrix.pages.dev/) |
+| Find grants for my community anywhere in the United States and prepare a draft | [Home — Find grants](https://tri-state-grant-matrix.pages.dev/) |
 | See my state or the whole nation at a glance | [Dashboard](https://tri-state-grant-matrix.pages.dev/dashboard) |
 | Find official state/federal sources ("lighthouses") | [Lighthouses](https://tri-state-grant-matrix.pages.dev/lighthouses) |
 | Browse federal + every state's grant pathways in one matrix | [United States Grant Matrix](https://tri-state-grant-matrix.pages.dev/us-grant-matrix) |
@@ -100,12 +103,12 @@ i-CARE GODFirst Edition is an installable web app — no app store, no account, 
 | Home / Find grants | Keyword search + county, jurisdiction, sector, and funding-stage filters over the curated catalog; official program and forms links on every result. |
 | Dashboard | Care resources, beacons, crisis doors (911/988/211), active opportunities (live Grants.gov when available, dated snapshot otherwise), coverage and source-status evidence by state. |
 | Lighthouses | Searchable registry of official state and federal grant sources for every state, DC, and Puerto Rico, linking to the agency source itself. |
-| US Grant Matrix | Federal opportunities and state grant pathways for all 52 states/DC/PR in one matrix, down to county/township/city where recorded; deepest verified catalog in the nine-county Ohio–Wabash home region. |
+| US Grant Matrix | Federal opportunities and state grant pathways for all 52 states/DC/PR in one matrix, down to county/township/city where recorded; curated verified-depth records integrated by scope tag; depth grows for every state. |
 | Apply criteria library | SAM.gov, SF-424, NOFO anatomy, budgets, match, indirect costs, procurement, Single Audit, calculators with formulas shown, printable/copyable draft templates. |
 | Jurisdiction picker | State → county → township/city research filtering that keeps federal pathways visible. |
 | Pipeline & drafts | Track program/county pairs through preparation stages with a review checklist; document generator for draft narratives/budgets; export/backup. Stored on-device only. |
 | Cost-share calculator | Illustrative federal/state/local funding-split scenarios with arithmetic shown. |
-| Public-meeting records | Index of official county meeting archives and observed document links (home-region counties). |
+| Public-meeting records | Index of official county meeting archives and observed document links, growing state by state. |
 | Source monitoring & audit | Published link checks, change flags, and timestamps — reachable is never dressed up as verified. |
 | Installable web app | Home-screen/desktop install on iPhone, Android, and desktop; app shortcuts; limited offline reading from cache. |
 | Accessibility | Small-phone (375px) layouts, visible keyboard focus, landmarks and skip links, plain-language evidence labels. |
@@ -155,7 +158,7 @@ The Matrix can help a user identify a possible funding route, collect official r
 
 ## Geographic coverage
 
-The Matrix's county selector is built for **nine counties across three states**. County names, state abbreviations, and FIPS identifiers below match the published catalog and county source registry.
+The national geography registry covers **every county in every state**; the applicant-type picker currently carries 120 fully mapped units across Indiana, Illinois, and Kentucky as the worked example each state package follows. County names, state abbreviations, and FIPS identifiers below match the published catalog and county source registry.
 
 | State | County | County FIPS | Example communities shown in the catalog |
 |---|---|---:|---|
@@ -173,7 +176,7 @@ The Matrix's county selector is built for **nine counties across three states**.
 
 ## What is included
 
-The published project inventory has documented **101 funding pathways**, **23 government and supporting-data resource links**, and a nine-county public-record source registry. Those are catalog inventory counts—not counts of open competitions, verified eligible applicants, awards, or available dollars. The catalog snapshot identifies its data date in `site/data/catalog.json`; always check the current agency notice.
+The published project inventory has documented **101 funding pathways**, **23 government and supporting-data resource links**, and a public-record source registry growing state by state. Those are catalog inventory counts—not counts of open competitions, verified eligible applicants, awards, or available dollars. The catalog snapshot identifies its data date in `site/data/catalog.json`; always check the current agency notice.
 
 | Capability | Purpose |
 |---|---|
@@ -195,7 +198,7 @@ The published project inventory has documented **101 funding pathways**, **23 go
 
 1. Open the **[live Grant Matrix](https://tri-state-grant-matrix.pages.dev/)** in Safari, Chrome, Edge, or another modern browser.
 2. Select **Find grants**.
-3. Choose one of the nine counties, or leave county unselected to search across the catalog's geographic scope.
+3. Choose your state and community, or leave county unselected to search across the catalog.
 4. Enter a search phrase such as `water`, `wastewater`, `roads`, `flood`, `fire`, `broadband`, or a project/program name.
 5. Narrow the results using the subject sector, funding stage, and jurisdiction filters.
 6. Open the **Official program** and **Forms / guidance** links for each promising result. Check the original notice for applicant type, eligible area, expenses, deadline, match, required registrations, and submission instructions.
@@ -218,7 +221,7 @@ Use this section to discover and compare entries in the curated funding catalog.
 **Controls and behavior**
 
 - **Search:** searches program name, sector, jurisdiction, notes, and program identifier.
-- **County:** selects one of the nine counties. Federal catalog entries remain visible alongside programs for the selected state's jurisdiction.
+- **County:** selects a mapped county (national geography for every county is in the Dashboard and US Grant Matrix). Federal catalog entries remain visible alongside programs for the selected state's jurisdiction.
 - **Department / purpose (sector):** filters by the catalog's subject-area classification.
 - **Funding stage:** narrows entries to deadline-bearing, rolling/ongoing, or other program pathways according to the catalog status and date logic.
 - **Funding jurisdiction:** narrows entries to federal or a state jurisdiction.
@@ -364,7 +367,7 @@ This is arithmetic only. It does not establish an allowable match rate, eligible
 
 Use this section to locate county meeting archive indexes and source-listed agenda/minutes attachments.
 
-- Browse the nine county entries.
+- Browse the mapped county entries; every county nationwide is in the geography registry.
 - Review county FIPS, source authority, and archive-research notes.
 - Open official or delegated archive sources.
 - Review the most recent published source observation and last successful check where available.
@@ -546,7 +549,7 @@ The monitor is designed around the approved source registry and produces source-
 
 ### Deploy
 
-The GitHub Actions workflow **Deploy nine-county grant portal** runs on relevant pushes to `main`, successful completion of the configured audit workflows, or manual dispatch. It checks out `main`, installs the specified Python and Node runtimes, runs the frontend and Python tests, uploads `site/` as the Pages artifact, and deploys it to GitHub Pages.
+The GitHub Actions workflow **Deploy grant portal** (historical workflow name) runs on relevant pushes to `main`, successful completion of the configured audit workflows, or manual dispatch. It checks out `main`, installs the specified Python and Node runtimes, runs the frontend and Python tests, uploads `site/` as the Pages artifact, and deploys it to GitHub Pages.
 
 - Workflow: [pages.yml](.github/workflows/pages.yml)
 - Actions: https://github.com/ATphobia22/i-CARE-GODFirst-USA/actions
@@ -567,7 +570,7 @@ For API/backend development, inspect the Worker and database migration files in 
 | `site/data/backend.json` | Public API base URL configuration. |
 | `site/data/discovery.json` | Published federal opportunity discovery snapshot. |
 | `site/data/audit.json` | Published official-link audit snapshot. |
-| `site/data/public-record-sources.json` | Nine-county public-meeting source registry. |
+| `site/data/public-record-sources.json` | Public-meeting source registry (growing state by state). |
 | `site/data/public-records-audit.json` | Latest committed public-record source observations. |
 | `site/service-worker.js` | Application-shell and selected static-data caching. |
 | `docs/public-records.md` | Public-record source validation and monitoring methodology. |
@@ -592,6 +595,6 @@ When in doubt, rely on the awarding agency's current notice, official program of
 
 ---
 
-**Project:** Tri-State River Valley Grant Matrix  
+**Project:** i-CARE GODFirst Edition — United States Grant Matrix  
 **Geographic scope:** Posey, Vanderburgh, Gibson, Warrick (Indiana); White, Gallatin, Wabash (Illinois); Henderson, Union (Kentucky).  
 **Public application:** https://tri-state-grant-matrix.pages.dev/

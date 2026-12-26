@@ -20,7 +20,7 @@ const jurisdictionsData = JSON.parse(readFileSync(resolve(root, "site/data/juris
 new vm.Script(jurisdictionSource, { filename: "site/jurisdictions.js" });
 new vm.Script(recordSource, { filename: "site/public-records.js" });
 new vm.Script(commandSource, { filename: "site/command-center.js" });
-const source = page.match(/<script>([\s\S]*?)<\/script>/)?.[1];
+const source = [...page.matchAll(/<script>([\s\S]*?)<\/script>/g)].map(m => m[1]).sort((a, b) => b.length - a.length)[0];
 assert.ok(source, "Expected inline application script");
 new vm.Script(source, { filename: "site/index.html" });
 
@@ -56,6 +56,7 @@ class Element {
   replaceChildren(...nodes) { this.children = nodes; }
   cloneNode() { const out = new Element(this.tagName, this.id); out.value = this.value; out.textContent = this.textContent; return out; }
   setAttribute(name, value) { this.attrs[name] = value; }
+  removeAttribute(name) { delete this.attrs[name]; }
   scrollIntoView() {}
   focus() {}
   remove() {}
@@ -349,7 +350,7 @@ test("official county archive view has nine counties and explicitly flags Wabash
     "Avoid cache-busting query strings that break the offline snapshot.");
   assert.equal(app.errors.length, 0);
   assert.match(serviceWorker, /public-record-sources\.json/);
-  assert.match(serviceWorker, /public-records-audit\.json/);
+  assert.doesNotMatch(serviceWorker, /public-records-audit\.json/, "audit snapshot is runtime-cached (lazy-load), not precached");
   assert.match(serviceWorker, /public-records\.js/);
 });
 
@@ -388,7 +389,7 @@ test("grant and county archive links navigate same-tab with visible source addre
         "show archive URL for copying when embedded browser blocks a source");
     }
   }
-  assert.match(serviceWorker, /cloudflare-v10/);
+  assert.match(serviceWorker, /cloudflare-v11/);
 });
 
 test("backend integration preserves public offline fallback without browser Grants.gov POST", () => {
